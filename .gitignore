@@ -1,0 +1,48 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+tempCodeRunnerFile.py
+*.pyc
+# Dataset dire\ctories
+data/
+datasets/
+*.tar.gz
+*.zip
+
+# Model checkpoints and results
+checkpoints/
+logs/
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Secrets
+kaggle.json
