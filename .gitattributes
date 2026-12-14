@@ -1,0 +1,10 @@
+# Normalise line endings of text files
+.gitattributes text eol=lf
+
+# Keep cross-platform scripts and project text files stable.
+*.sh text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf

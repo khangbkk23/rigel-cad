@@ -1,0 +1,15 @@
+# Extra dependencies of the research code (exps/, nanm/, models/, training/, dataset/, scripts/).
+# Install after requirements.txt:  pip install -r requirements.txt -r requirements-exps.txt
+torchvision==0.25.0
+pandas==3.0.6
+PyYAML==6.0.3
+tqdm==4.70.1
+safetensors==0.8.0
+transformers==5.20.1
+wandb==0.31.0
+matplotlib==3.11.2
+# MVTec AD 2 submission maps (rigel_cad ad2 --no-submission skips it)
+tifffile
+# Optional: numba speeds up dataset/noise.py; pyarrow enables Parquet in older feature-probe scripts.
+# numba
+# pyarrow
