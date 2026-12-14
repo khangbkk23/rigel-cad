@@ -1,0 +1,83 @@
+{
+ "dataset": "visa",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "P10 / P50 / P90 of per-image AP over defective images; normal image at median image score",
+ "rows": [
+  {
+   "category": "pcb2",
+   "P10": {
+    "image": "pcb2/Data/Images/Anomaly/053.JPG",
+    "image_ap": 0.0705353394150734
+   },
+   "P50": {
+    "image": "pcb2/Data/Images/Anomaly/097.JPG",
+    "image_ap": 0.4709942042827606
+   },
+   "P90": {
+    "image": "pcb2/Data/Images/Anomaly/044.JPG",
+    "image_ap": 0.738071084022522
+   },
+   "Bình thường": {
+    "image": "pcb2/Data/Images/Normal/0617.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "pcb3",
+   "P10": {
+    "image": "pcb3/Data/Images/Anomaly/048.JPG",
+    "image_ap": 0.077498659491539
+   },
+   "P50": {
+    "image": "pcb3/Data/Images/Anomaly/029.JPG",
+    "image_ap": 0.42801934480667114
+   },
+   "P90": {
+    "image": "pcb3/Data/Images/Anomaly/089.JPG",
+    "image_ap": 0.7548717856407166
+   },
+   "Bình thường": {
+    "image": "pcb3/Data/Images/Normal/0958.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "pcb4",
+   "P10": {
+    "image": "pcb4/Data/Images/Anomaly/075.JPG",
+    "image_ap": 0.17654886841773987
+   },
+   "P50": {
+    "image": "pcb4/Data/Images/Anomaly/087.JPG",
+    "image_ap": 0.5029386878013611
+   },
+   "P90": {
+    "image": "pcb4/Data/Images/Anomaly/091.JPG",
+    "image_ap": 0.8187505006790161
+   },
+   "Bình thường": {
+    "image": "pcb4/Data/Images/Normal/0952.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "pipe_fryum",
+   "P10": {
+    "image": "pipe_fryum/Data/Images/Anomaly/033.JPG",
+    "image_ap": 0.10779846459627151
+   },
+   "P50": {
+    "image": "pipe_fryum/Data/Images/Anomaly/071.JPG",
+    "image_ap": 0.3628135323524475
+   },
+   "P90": {
+    "image": "pipe_fryum/Data/Images/Anomaly/095.JPG",
+    "image_ap": 0.8479088544845581
+   },
+   "Bình thường": {
+    "image": "pipe_fryum/Data/Images/Normal/342.JPG",
+    "image_ap": null
+   }
+  }
+ ]
+}

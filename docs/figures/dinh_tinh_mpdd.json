@@ -1,0 +1,67 @@
+{
+ "dataset": "mpdd",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "illustrative (chosen for clarity, not representative): among defective images whose defect covers 0.5-25 % of the image and does not touch the border, those with per-image AP >= max(0.5, 80th percentile of the category); of these, the map with the highest contrast (mean inside the defect / 99th percentile outside, above the normal median). Representative P10/P50/P90 images are in the appendix figures",
+ "panels": [
+  {
+   "category": "bracket_black",
+   "image": "bracket_black/test/scratches/019.png",
+   "image_ap": 0.6488462686538696,
+   "image_ap_rank_among_defective": "44/47",
+   "clarity": 1.7716517448425293,
+   "category_ap_final": 0.18228191137313843,
+   "vmin": 312.3162841796875,
+   "vmax": 629.8543701171875
+  },
+  {
+   "category": "bracket_brown",
+   "image": "bracket_brown/test/bend_and_parts_mismatch/000.png",
+   "image_ap": 0.6289774179458618,
+   "image_ap_rank_among_defective": "45/51",
+   "clarity": 1.2209948301315308,
+   "category_ap_final": 0.3831247091293335,
+   "vmin": 301.4005432128906,
+   "vmax": 634.739013671875
+  },
+  {
+   "category": "bracket_white",
+   "image": "bracket_white/test/scratches/015.png",
+   "image_ap": 0.5656107664108276,
+   "image_ap_rank_among_defective": "29/30",
+   "clarity": 2.14788818359375,
+   "category_ap_final": 0.060734882950782776,
+   "vmin": 316.66314697265625,
+   "vmax": 676.2053833007812
+  },
+  {
+   "category": "connector",
+   "image": "connector/test/parts_mismatch/012.png",
+   "image_ap": 0.9130524396896362,
+   "image_ap_rank_among_defective": "13/14",
+   "clarity": 1.8250011205673218,
+   "category_ap_final": 0.7666935920715332,
+   "vmin": 317.01092529296875,
+   "vmax": 772.793212890625
+  },
+  {
+   "category": "metal_plate",
+   "image": "metal_plate/test/total_rust/015.png",
+   "image_ap": 0.9852679371833801,
+   "image_ap_rank_among_defective": "69/71",
+   "clarity": 1.9158291816711426,
+   "category_ap_final": 0.8843340277671814,
+   "vmin": 359.22076416015625,
+   "vmax": 1063.218505859375
+  },
+  {
+   "category": "tubes",
+   "image": "tubes/test/anomalous/004.png",
+   "image_ap": 0.9627208113670349,
+   "image_ap_rank_among_defective": "60/69",
+   "clarity": 1.9864344596862793,
+   "category_ap_final": 0.772188663482666,
+   "vmin": 309.79119873046875,
+   "vmax": 843.6270141601562
+  }
+ ]
+}

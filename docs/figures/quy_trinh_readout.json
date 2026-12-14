@@ -1,0 +1,9 @@
+{
+ "dataset": "mvtec",
+ "category": "zipper",
+ "image": "zipper/test/broken_teeth/014.png",
+ "image_ap": 0.972784698009491,
+ "image_score": 788.0673828125,
+ "rule": "illustrative: highest-contrast map among MVTec AD defects covering 1-10 % of the image with per-image AP >= 0.5",
+ "colour_b_c_d": "one scale [min, max] of the 28x28 energies"
+}

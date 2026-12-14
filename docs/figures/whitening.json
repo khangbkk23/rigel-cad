@@ -1,0 +1,99 @@
+{
+ "arms": [
+  "B1",
+  "E"
+ ],
+ "rule": "per dataset: category with the largest and the median final-AP gain of whitening (E - B1, same keys); image (illustrative) = among visible defects (0.5-10 %) whose per-image AP differs by >= 0.1 in the direction of the category difference, the clearest map of the better arm",
+ "rows": [
+  {
+   "dataset": "mvtec",
+   "category": "leather",
+   "chosen_as": "largest whitening gain",
+   "category_delta_ap": 0.13717350363731384,
+   "image": "leather/test/glue/001.png",
+   "image_ap": {
+    "B1": 0.8519819378852844,
+    "E": 0.9661404490470886
+   },
+   "category_ap": {
+    "B1": 0.28960058093070984,
+    "E": 0.4267740845680237
+   }
+  },
+  {
+   "dataset": "mvtec",
+   "category": "pill",
+   "chosen_as": "median whitening gain",
+   "category_delta_ap": 0.0407966673374176,
+   "image": "pill/test/color/022.png",
+   "image_ap": {
+    "B1": 0.7417742013931274,
+    "E": 0.9343199133872986
+   },
+   "category_ap": {
+    "B1": 0.4691660702228546,
+    "E": 0.5099627375602722
+   }
+  },
+  {
+   "dataset": "visa",
+   "category": "fryum",
+   "chosen_as": "largest whitening gain",
+   "category_delta_ap": 0.18153701722621918,
+   "image": "fryum/Data/Images/Anomaly/006.JPG",
+   "image_ap": {
+    "B1": 0.6709303259849548,
+    "E": 0.7707539796829224
+   },
+   "category_ap": {
+    "B1": 0.2290085405111313,
+    "E": 0.41054555773735046
+   }
+  },
+  {
+   "dataset": "visa",
+   "category": "pipe_fryum",
+   "chosen_as": "median whitening gain",
+   "category_delta_ap": 0.07701149582862854,
+   "image": "pipe_fryum/Data/Images/Anomaly/095.JPG",
+   "image_ap": {
+    "B1": 0.7496873736381531,
+    "E": 0.8479088544845581
+   },
+   "category_ap": {
+    "B1": 0.44264718890190125,
+    "E": 0.5196586847305298
+   }
+  },
+  {
+   "dataset": "mpdd",
+   "category": "connector",
+   "chosen_as": "largest whitening gain",
+   "category_delta_ap": 0.1183551549911499,
+   "image": "connector/test/parts_mismatch/011.png",
+   "image_ap": {
+    "B1": 0.7755311131477356,
+    "E": 0.8789561986923218
+   },
+   "category_ap": {
+    "B1": 0.6483384370803833,
+    "E": 0.7666935920715332
+   }
+  },
+  {
+   "dataset": "mpdd",
+   "category": "metal_plate",
+   "chosen_as": "median whitening gain",
+   "category_delta_ap": 0.04590123891830444,
+   "image": "metal_plate/test/scratches/027.png",
+   "image_ap": {
+    "B1": 0.5889145731925964,
+    "E": 0.722520649433136
+   },
+   "category_ap": {
+    "B1": 0.838432788848877,
+    "E": 0.8843340277671814
+   }
+  }
+ ]
+}

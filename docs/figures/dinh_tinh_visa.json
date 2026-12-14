@@ -1,0 +1,127 @@
+{
+ "dataset": "visa",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "illustrative (chosen for clarity, not representative): among defective images whose defect covers 0.5-25 % of the image and does not touch the border, those with per-image AP >= max(0.5, 80th percentile of the category); of these, the map with the highest contrast (mean inside the defect / 99th percentile outside, above the normal median). Representative P10/P50/P90 images are in the appendix figures",
+ "panels": [
+  {
+   "category": "candle",
+   "image": "candle/Data/Images/Anomaly/067.JPG",
+   "image_ap": 0.94881272315979,
+   "image_ap_rank_among_defective": "98/100",
+   "clarity": 2.0594120025634766,
+   "category_ap_final": 0.4220735430717468,
+   "vmin": 506.423583984375,
+   "vmax": 871.61669921875
+  },
+  {
+   "category": "capsules",
+   "image": "capsules/Data/Images/Anomaly/075.JPG",
+   "image_ap": 0.9933205842971802,
+   "image_ap_rank_among_defective": "100/100",
+   "clarity": 2.5377399921417236,
+   "category_ap_final": 0.6055200695991516,
+   "vmin": 552.9620361328125,
+   "vmax": 949.5348510742188
+  },
+  {
+   "category": "cashew",
+   "image": "cashew/Data/Images/Anomaly/095.JPG",
+   "image_ap": 0.9144511818885803,
+   "image_ap_rank_among_defective": "97/100",
+   "clarity": 1.2010136842727661,
+   "category_ap_final": 0.651757001876831,
+   "vmin": 483.8816833496094,
+   "vmax": 1005.8734130859375
+  },
+  {
+   "category": "chewinggum",
+   "image": "chewinggum/Data/Images/Anomaly/016.JPG",
+   "image_ap": 0.8833985328674316,
+   "image_ap_rank_among_defective": "83/100",
+   "clarity": 1.5909500122070312,
+   "category_ap_final": 0.6707891225814819,
+   "vmin": 544.119873046875,
+   "vmax": 1212.44677734375
+  },
+  {
+   "category": "fryum",
+   "image": "fryum/Data/Images/Anomaly/076.JPG",
+   "image_ap": 0.9302393794059753,
+   "image_ap_rank_among_defective": "100/100",
+   "clarity": 1.862187385559082,
+   "category_ap_final": 0.41054555773735046,
+   "vmin": 516.3720092773438,
+   "vmax": 1042.571044921875
+  },
+  {
+   "category": "macaroni1",
+   "image": "macaroni1/Data/Images/Anomaly/052.JPG",
+   "image_ap": 0.7132596373558044,
+   "image_ap_rank_among_defective": "92/100",
+   "clarity": 2.578827381134033,
+   "category_ap_final": 0.1819593459367752,
+   "vmin": 494.4860534667969,
+   "vmax": 756.0323486328125
+  },
+  {
+   "category": "macaroni2",
+   "image": "macaroni2/Data/Images/Anomaly/019.JPG",
+   "image_ap": 0.5643288493156433,
+   "image_ap_rank_among_defective": "87/100",
+   "clarity": 2.052457809448242,
+   "category_ap_final": 0.0938115194439888,
+   "vmin": 469.5098571777344,
+   "vmax": 737.06689453125
+  },
+  {
+   "category": "pcb1",
+   "image": "pcb1/Data/Images/Anomaly/046.JPG",
+   "image_ap": 0.9888354539871216,
+   "image_ap_rank_among_defective": "99/100",
+   "clarity": 1.8504869937896729,
+   "category_ap_final": 0.7842364311218262,
+   "vmin": 505.53125,
+   "vmax": 987.1069946289062
+  },
+  {
+   "category": "pcb2",
+   "image": "pcb2/Data/Images/Anomaly/042.JPG",
+   "image_ap": 0.7819175124168396,
+   "image_ap_rank_among_defective": "94/100",
+   "clarity": 1.287433385848999,
+   "category_ap_final": 0.41654568910598755,
+   "vmin": 492.3665771484375,
+   "vmax": 905.041015625
+  },
+  {
+   "category": "pcb3",
+   "image": "pcb3/Data/Images/Anomaly/019.JPG",
+   "image_ap": 0.9805434942245483,
+   "image_ap_rank_among_defective": "100/100",
+   "clarity": 1.6394593715667725,
+   "category_ap_final": 0.3908873200416565,
+   "vmin": 473.1431884765625,
+   "vmax": 921.2327270507812
+  },
+  {
+   "category": "pcb4",
+   "image": "pcb4/Data/Images/Anomaly/041.JPG",
+   "image_ap": 0.9778666496276855,
+   "image_ap_rank_among_defective": "100/100",
+   "clarity": 1.9665026664733887,
+   "category_ap_final": 0.37522488832473755,
+   "vmin": 452.60809326171875,
+   "vmax": 913.5662231445312
+  },
+  {
+   "category": "pipe_fryum",
+   "image": "pipe_fryum/Data/Images/Anomaly/096.JPG",
+   "image_ap": 0.9546056389808655,
+   "image_ap_rank_among_defective": "99/100",
+   "clarity": 1.489087700843811,
+   "category_ap_final": 0.5196586847305298,
+   "vmin": 442.31475830078125,
+   "vmax": 1110.0394287109375
+  }
+ ]
+}

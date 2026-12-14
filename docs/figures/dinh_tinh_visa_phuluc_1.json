@@ -1,0 +1,159 @@
+{
+ "dataset": "visa",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "P10 / P50 / P90 of per-image AP over defective images; normal image at median image score",
+ "rows": [
+  {
+   "category": "candle",
+   "P10": {
+    "image": "candle/Data/Images/Anomaly/036.JPG",
+    "image_ap": 0.0077642104588449
+   },
+   "P50": {
+    "image": "candle/Data/Images/Anomaly/092.JPG",
+    "image_ap": 0.2850188910961151
+   },
+   "P90": {
+    "image": "candle/Data/Images/Anomaly/061.JPG",
+    "image_ap": 0.7902790904045105
+   },
+   "Bình thường": {
+    "image": "candle/Data/Images/Normal/0320.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "capsules",
+   "P10": {
+    "image": "capsules/Data/Images/Anomaly/036.JPG",
+    "image_ap": 0.02809547260403633
+   },
+   "P50": {
+    "image": "capsules/Data/Images/Anomaly/051.JPG",
+    "image_ap": 0.6291742324829102
+   },
+   "P90": {
+    "image": "capsules/Data/Images/Anomaly/068.JPG",
+    "image_ap": 0.9355807900428772
+   },
+   "Bình thường": {
+    "image": "capsules/Data/Images/Normal/170.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "cashew",
+   "P10": {
+    "image": "cashew/Data/Images/Anomaly/063.JPG",
+    "image_ap": 0.019385360181331635
+   },
+   "P50": {
+    "image": "cashew/Data/Images/Anomaly/001.JPG",
+    "image_ap": 0.2988313138484955
+   },
+   "P90": {
+    "image": "cashew/Data/Images/Anomaly/034.JPG",
+    "image_ap": 0.8163488507270813
+   },
+   "Bình thường": {
+    "image": "cashew/Data/Images/Normal/143.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "chewinggum",
+   "P10": {
+    "image": "chewinggum/Data/Images/Anomaly/066.JPG",
+    "image_ap": 0.11386983096599579
+   },
+   "P50": {
+    "image": "chewinggum/Data/Images/Anomaly/064.JPG",
+    "image_ap": 0.657034158706665
+   },
+   "P90": {
+    "image": "chewinggum/Data/Images/Anomaly/014.JPG",
+    "image_ap": 0.900880753993988
+   },
+   "Bình thường": {
+    "image": "chewinggum/Data/Images/Normal/377.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "fryum",
+   "P10": {
+    "image": "fryum/Data/Images/Anomaly/099.JPG",
+    "image_ap": 0.002704984974116087
+   },
+   "P50": {
+    "image": "fryum/Data/Images/Anomaly/071.JPG",
+    "image_ap": 0.23421920835971832
+   },
+   "P90": {
+    "image": "fryum/Data/Images/Anomaly/056.JPG",
+    "image_ap": 0.7760939002037048
+   },
+   "Bình thường": {
+    "image": "fryum/Data/Images/Normal/309.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "macaroni1",
+   "P10": {
+    "image": "macaroni1/Data/Images/Anomaly/097.JPG",
+    "image_ap": 0.016534369438886642
+   },
+   "P50": {
+    "image": "macaroni1/Data/Images/Anomaly/035.JPG",
+    "image_ap": 0.23646622896194458
+   },
+   "P90": {
+    "image": "macaroni1/Data/Images/Anomaly/056.JPG",
+    "image_ap": 0.7073603868484497
+   },
+   "Bình thường": {
+    "image": "macaroni1/Data/Images/Normal/0654.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "macaroni2",
+   "P10": {
+    "image": "macaroni2/Data/Images/Anomaly/053.JPG",
+    "image_ap": 0.011241916567087173
+   },
+   "P50": {
+    "image": "macaroni2/Data/Images/Anomaly/099.JPG",
+    "image_ap": 0.1467895656824112
+   },
+   "P90": {
+    "image": "macaroni2/Data/Images/Anomaly/021.JPG",
+    "image_ap": 0.659146249294281
+   },
+   "Bình thường": {
+    "image": "macaroni2/Data/Images/Normal/0297.JPG",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "pcb1",
+   "P10": {
+    "image": "pcb1/Data/Images/Anomaly/097.JPG",
+    "image_ap": 0.1373724490404129
+   },
+   "P50": {
+    "image": "pcb1/Data/Images/Anomaly/065.JPG",
+    "image_ap": 0.5063161849975586
+   },
+   "P90": {
+    "image": "pcb1/Data/Images/Anomaly/042.JPG",
+    "image_ap": 0.9188560843467712
+   },
+   "Bình thường": {
+    "image": "pcb1/Data/Images/Normal/0994.JPG",
+    "image_ap": null
+   }
+  }
+ ]
+}

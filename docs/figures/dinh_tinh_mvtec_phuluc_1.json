@@ -1,0 +1,159 @@
+{
+ "dataset": "mvtec",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "P10 / P50 / P90 of per-image AP over defective images; normal image at median image score",
+ "rows": [
+  {
+   "category": "bottle",
+   "P10": {
+    "image": "bottle/test/broken_small/011.png",
+    "image_ap": 0.8154493570327759
+   },
+   "P50": {
+    "image": "bottle/test/broken_small/012.png",
+    "image_ap": 0.9229448437690735
+   },
+   "P90": {
+    "image": "bottle/test/broken_large/017.png",
+    "image_ap": 0.968856155872345
+   },
+   "Bình thường": {
+    "image": "bottle/test/good/007.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "cable",
+   "P10": {
+    "image": "cable/test/poke_insulation/005.png",
+    "image_ap": 0.3554203510284424
+   },
+   "P50": {
+    "image": "cable/test/cut_inner_insulation/007.png",
+    "image_ap": 0.6578779220581055
+   },
+   "P90": {
+    "image": "cable/test/cut_inner_insulation/004.png",
+    "image_ap": 0.9007569551467896
+   },
+   "Bình thường": {
+    "image": "cable/test/good/021.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "capsule",
+   "P10": {
+    "image": "capsule/test/squeeze/002.png",
+    "image_ap": 0.10126275569200516
+   },
+   "P50": {
+    "image": "capsule/test/scratch/001.png",
+    "image_ap": 0.5163743495941162
+   },
+   "P90": {
+    "image": "capsule/test/faulty_imprint/008.png",
+    "image_ap": 0.8053551912307739
+   },
+   "Bình thường": {
+    "image": "capsule/test/good/002.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "carpet",
+   "P10": {
+    "image": "carpet/test/metal_contamination/001.png",
+    "image_ap": 0.5188221335411072
+   },
+   "P50": {
+    "image": "carpet/test/thread/001.png",
+    "image_ap": 0.8002426028251648
+   },
+   "P90": {
+    "image": "carpet/test/cut/006.png",
+    "image_ap": 0.966732382774353
+   },
+   "Bình thường": {
+    "image": "carpet/test/good/009.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "grid",
+   "P10": {
+    "image": "grid/test/broken/004.png",
+    "image_ap": 0.391526460647583
+   },
+   "P50": {
+    "image": "grid/test/bent/010.png",
+    "image_ap": 0.5969526767730713
+   },
+   "P90": {
+    "image": "grid/test/glue/003.png",
+    "image_ap": 0.8682363629341125
+   },
+   "Bình thường": {
+    "image": "grid/test/good/014.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "hazelnut",
+   "P10": {
+    "image": "hazelnut/test/crack/012.png",
+    "image_ap": 0.46769145131111145
+   },
+   "P50": {
+    "image": "hazelnut/test/cut/001.png",
+    "image_ap": 0.6930423974990845
+   },
+   "P90": {
+    "image": "hazelnut/test/crack/000.png",
+    "image_ap": 0.929497241973877
+   },
+   "Bình thường": {
+    "image": "hazelnut/test/good/000.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "leather",
+   "P10": {
+    "image": "leather/test/poke/008.png",
+    "image_ap": 0.17053945362567902
+   },
+   "P50": {
+    "image": "leather/test/cut/013.png",
+    "image_ap": 0.5429922342300415
+   },
+   "P90": {
+    "image": "leather/test/fold/010.png",
+    "image_ap": 0.8023378252983093
+   },
+   "Bình thường": {
+    "image": "leather/test/good/027.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "metal_nut",
+   "P10": {
+    "image": "metal_nut/test/color/001.png",
+    "image_ap": 0.6388827562332153
+   },
+   "P50": {
+    "image": "metal_nut/test/flip/018.png",
+    "image_ap": 0.8173799514770508
+   },
+   "P90": {
+    "image": "metal_nut/test/bent/000.png",
+    "image_ap": 0.925899088382721
+   },
+   "Bình thường": {
+    "image": "metal_nut/test/good/011.png",
+    "image_ap": null
+   }
+  }
+ ]
+}

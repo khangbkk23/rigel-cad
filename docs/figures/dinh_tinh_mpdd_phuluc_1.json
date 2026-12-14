@@ -1,0 +1,121 @@
+{
+ "dataset": "mpdd",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "P10 / P50 / P90 of per-image AP over defective images; normal image at median image score",
+ "rows": [
+  {
+   "category": "bracket_black",
+   "P10": {
+    "image": "bracket_black/test/scratches/026.png",
+    "image_ap": 0.011926647275686264
+   },
+   "P50": {
+    "image": "bracket_black/test/hole/008.png",
+    "image_ap": 0.2511886954307556
+   },
+   "P90": {
+    "image": "bracket_black/test/hole/007.png",
+    "image_ap": 0.6080334186553955
+   },
+   "Bình thường": {
+    "image": "bracket_black/test/good/019.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "bracket_brown",
+   "P10": {
+    "image": "bracket_brown/test/parts_mismatch/025.png",
+    "image_ap": 0.06858856230974197
+   },
+   "P50": {
+    "image": "bracket_brown/test/bend_and_parts_mismatch/005.png",
+    "image_ap": 0.42164769768714905
+   },
+   "P90": {
+    "image": "bracket_brown/test/parts_mismatch/008.png",
+    "image_ap": 0.6304410099983215
+   },
+   "Bình thường": {
+    "image": "bracket_brown/test/good/009.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "bracket_white",
+   "P10": {
+    "image": "bracket_white/test/defective_painting/003.png",
+    "image_ap": 0.030492443591356277
+   },
+   "P50": {
+    "image": "bracket_white/test/scratches/004.png",
+    "image_ap": 0.08812301605939865
+   },
+   "P90": {
+    "image": "bracket_white/test/scratches/010.png",
+    "image_ap": 0.33786746859550476
+   },
+   "Bình thường": {
+    "image": "bracket_white/test/good/019.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "connector",
+   "P10": {
+    "image": "connector/test/parts_mismatch/007.png",
+    "image_ap": 0.7083800435066223
+   },
+   "P50": {
+    "image": "connector/test/parts_mismatch/010.png",
+    "image_ap": 0.8208718299865723
+   },
+   "P90": {
+    "image": "connector/test/parts_mismatch/012.png",
+    "image_ap": 0.9130524396896362
+   },
+   "Bình thường": {
+    "image": "connector/test/good/028.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "metal_plate",
+   "P10": {
+    "image": "metal_plate/test/major_rust/001.png",
+    "image_ap": 0.7319641709327698
+   },
+   "P50": {
+    "image": "metal_plate/test/total_rust/016.png",
+    "image_ap": 0.9543043971061707
+   },
+   "P90": {
+    "image": "metal_plate/test/total_rust/013.png",
+    "image_ap": 0.9809933304786682
+   },
+   "Bình thường": {
+    "image": "metal_plate/test/good/021.png",
+    "image_ap": null
+   }
+  },
+  {
+   "category": "tubes",
+   "P10": {
+    "image": "tubes/test/anomalous/059.png",
+    "image_ap": 0.6407892107963562
+   },
+   "P50": {
+    "image": "tubes/test/anomalous/027.png",
+    "image_ap": 0.873548150062561
+   },
+   "P90": {
+    "image": "tubes/test/anomalous/003.png",
+    "image_ap": 0.9638907313346863
+   },
+   "Bình thường": {
+    "image": "tubes/test/good/003.png",
+    "image_ap": null
+   }
+  }
+ ]
+}

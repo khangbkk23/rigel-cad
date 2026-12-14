@@ -1,0 +1,157 @@
+{
+ "dataset": "mvtec",
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "illustrative (chosen for clarity, not representative): among defective images whose defect covers 0.5-25 % of the image and does not touch the border, those with per-image AP >= max(0.5, 80th percentile of the category); of these, the map with the highest contrast (mean inside the defect / 99th percentile outside, above the normal median). Representative P10/P50/P90 images are in the appendix figures",
+ "panels": [
+  {
+   "category": "bottle",
+   "image": "bottle/test/contamination/006.png",
+   "image_ap": 0.9711097478866577,
+   "image_ap_rank_among_defective": "59/63",
+   "clarity": 1.684367299079895,
+   "category_ap_final": 0.8334002494812012,
+   "vmin": 423.2356872558594,
+   "vmax": 1028.3804931640625
+  },
+  {
+   "category": "cable",
+   "image": "cable/test/poke_insulation/009.png",
+   "image_ap": 0.9158862829208374,
+   "image_ap_rank_among_defective": "87/92",
+   "clarity": 1.654597520828247,
+   "category_ap_final": 0.4846082031726837,
+   "vmin": 475.96722412109375,
+   "vmax": 970.6875
+  },
+  {
+   "category": "capsule",
+   "image": "capsule/test/scratch/014.png",
+   "image_ap": 0.8807986974716187,
+   "image_ap_rank_among_defective": "106/109",
+   "clarity": 1.7484861612319946,
+   "category_ap_final": 0.47223448753356934,
+   "vmin": 428.4885559082031,
+   "vmax": 796.43505859375
+  },
+  {
+   "category": "carpet",
+   "image": "carpet/test/cut/005.png",
+   "image_ap": 0.9642947316169739,
+   "image_ap_rank_among_defective": "79/89",
+   "clarity": 1.8920844793319702,
+   "category_ap_final": 0.7028050422668457,
+   "vmin": 400.8739013671875,
+   "vmax": 935.048828125
+  },
+  {
+   "category": "grid",
+   "image": "grid/test/glue/002.png",
+   "image_ap": 0.9370318651199341,
+   "image_ap_rank_among_defective": "55/57",
+   "clarity": 1.8496863842010498,
+   "category_ap_final": 0.4849756360054016,
+   "vmin": 451.53497314453125,
+   "vmax": 984.3811645507812
+  },
+  {
+   "category": "hazelnut",
+   "image": "hazelnut/test/print/011.png",
+   "image_ap": 0.9447021484375,
+   "image_ap_rank_among_defective": "67/70",
+   "clarity": 1.3554819822311401,
+   "category_ap_final": 0.7562412619590759,
+   "vmin": 433.61370849609375,
+   "vmax": 966.2743530273438
+  },
+  {
+   "category": "leather",
+   "image": "leather/test/glue/001.png",
+   "image_ap": 0.9661404490470886,
+   "image_ap_rank_among_defective": "92/92",
+   "clarity": 1.3235300779342651,
+   "category_ap_final": 0.4267740845680237,
+   "vmin": 386.80963134765625,
+   "vmax": 893.1130981445312
+  },
+  {
+   "category": "metal_nut",
+   "image": "metal_nut/test/bent/001.png",
+   "image_ap": 0.9485206604003906,
+   "image_ap_rank_among_defective": "90/93",
+   "clarity": 1.7559407949447632,
+   "category_ap_final": 0.6366724371910095,
+   "vmin": 454.57122802734375,
+   "vmax": 957.8863525390625
+  },
+  {
+   "category": "pill",
+   "image": "pill/test/scratch/012.png",
+   "image_ap": 0.9754623770713806,
+   "image_ap_rank_among_defective": "138/141",
+   "clarity": 2.2515902519226074,
+   "category_ap_final": 0.5099627375602722,
+   "vmin": 430.34832763671875,
+   "vmax": 821.851318359375
+  },
+  {
+   "category": "screw",
+   "image": "screw/test/scratch_neck/001.png",
+   "image_ap": 0.9416778087615967,
+   "image_ap_rank_among_defective": "118/119",
+   "clarity": 1.6518936157226562,
+   "category_ap_final": 0.4912116229534149,
+   "vmin": 407.49688720703125,
+   "vmax": 689.775390625
+  },
+  {
+   "category": "tile",
+   "image": "tile/test/oil/009.png",
+   "image_ap": 0.9797677993774414,
+   "image_ap_rank_among_defective": "83/84",
+   "clarity": 1.333280324935913,
+   "category_ap_final": 0.7251074314117432,
+   "vmin": 461.72735595703125,
+   "vmax": 1040.3399658203125
+  },
+  {
+   "category": "toothbrush",
+   "image": "toothbrush/test/defective/020.png",
+   "image_ap": 0.9215362071990967,
+   "image_ap_rank_among_defective": "30/30",
+   "clarity": 1.3050686120986938,
+   "category_ap_final": 0.6609691977500916,
+   "vmin": 429.2970886230469,
+   "vmax": 1010.6201782226562
+  },
+  {
+   "category": "transistor",
+   "image": "transistor/test/damaged_case/002.png",
+   "image_ap": 0.8780540227890015,
+   "image_ap_rank_among_defective": "40/40",
+   "clarity": 2.0588786602020264,
+   "category_ap_final": 0.44915100932121277,
+   "vmin": 445.23712158203125,
+   "vmax": 908.738037109375
+  },
+  {
+   "category": "wood",
+   "image": "wood/test/color/004.png",
+   "image_ap": 0.9764117002487183,
+   "image_ap_rank_among_defective": "59/60",
+   "clarity": 1.846839427947998,
+   "category_ap_final": 0.6693031787872314,
+   "vmin": 483.65838623046875,
+   "vmax": 1003.1636962890625
+  },
+  {
+   "category": "zipper",
+   "image": "zipper/test/broken_teeth/014.png",
+   "image_ap": 0.972784698009491,
+   "image_ap_rank_among_defective": "119/119",
+   "clarity": 2.7538540363311768,
+   "category_ap_final": 0.5863691568374634,
+   "vmin": 379.95147705078125,
+   "vmax": 821.01708984375
+  }
+ ]
+}
