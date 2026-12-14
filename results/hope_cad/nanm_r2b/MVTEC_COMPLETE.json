@@ -1,0 +1,21 @@
+{
+ "files": {
+  "mv_bottle.pt": "5b36dc81cc41fb2e0aef82716217c6aba0db00f50f63e699b0ab0e0fd1f86bbd",
+  "mv_cable.pt": "5cb4334198a7f0eeb816d1073c46c9e5ba7e6d495a86c259dd4a21a2f267ab82",
+  "mv_capsule.pt": "8428fd78ad4600d3daf12ffc4548c53e6bd916d7a27d31ae39f545e04f33cb93",
+  "mv_carpet.pt": "d854c12406cfc16cd1ff682843c37192c6e9fdc98b95ed3b40ca86eb55f6b1db",
+  "mv_grid.pt": "196c8529690657c4450dcec329073d18bdb677f8fc71bd9c8a295adf264d031f",
+  "mv_hazelnut.pt": "e63e8c7d21dd06a322082bd3cf6360c0bc5cf705229e0d2cac7337dc8924f63b",
+  "mv_leather.pt": "e4d23d16b009f4f58defe3ee9e919c42d24f8836825dab73de07bd4550965842",
+  "mv_metal_nut.pt": "eed9cfd78b26e93fd2eda58dc59e01a360be7947f3f379fce0cff810af93e154",
+  "mv_pill.pt": "0bda4ab300ff2acc34caca4a42b4014cd16927ce595b4b2655c53ad207178fa3",
+  "mv_screw.pt": "3bab1b9a02fdfda26259b4b2daec248b39a1b871536b0c84e348bb2e230d1927",
+  "mv_tile.pt": "1e349e9f8b40db82fdb3a2004df610126d275b88516245d7d4ab883269360e10",
+  "mv_toothbrush.pt": "00c290ee04fcb9cc1dd70237145ce626956c0dec3858cca60b49baa7bd23d1df",
+  "mv_transistor.pt": "c78298bece6427f9fd54c3666c141b75761c63d350bf745300cb33d5a3d7ce69",
+  "mv_wood.pt": "9844824f20d6fecb14dcd6c1fe42f16efb7f11e7fe1f373a3103cd88f625c9f9",
+  "mv_zipper.pt": "025067a92a39818d1aee16dca13bff27c8b68bc3e0abb1d90addf2a45dc4fbc8"
+ },
+ "r1_distance_parity_max_abs": 0.0005379319190979004,
+ "seconds": 3712.338543285994
+}

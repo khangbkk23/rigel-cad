@@ -1,0 +1,122 @@
+{
+ "mvtec|b|2711": {
+  "seconds": 178.37859201431274,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|c|2711": {
+  "seconds": 180.3310205936432,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|a|2712": {
+  "seconds": 183.5391173362732,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|b|2712": {
+  "seconds": 177.77920794487,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|c|2712": {
+  "seconds": 178.94357895851135,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|a|2713": {
+  "seconds": 179.54175186157227,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|b|2713": {
+  "seconds": 179.64198422431946,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "mvtec|c|2713": {
+  "seconds": 194.95153880119324,
+  "peak_vram": 307187200,
+  "parity_eval01_U_all": null
+ },
+ "visa|b|2711": {
+  "seconds": 194.8861916065216,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|c|2711": {
+  "seconds": 184.98475527763367,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|a|2712": {
+  "seconds": 194.97104597091675,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|b|2712": {
+  "seconds": 188.44505190849304,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|c|2712": {
+  "seconds": 182.5383107662201,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|a|2713": {
+  "seconds": 190.59246802330017,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|b|2713": {
+  "seconds": 203.63410925865173,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "visa|c|2713": {
+  "seconds": 185.41388869285583,
+  "peak_vram": 384043520,
+  "parity_eval01_U_all": null
+ },
+ "s33|b|2711": {
+  "seconds": 439.583544254303,
+  "peak_vram": 423615488,
+  "parity_eval01_U_all": null
+ },
+ "s33|c|2711": {
+  "seconds": 440.6982219219208,
+  "peak_vram": 424614400,
+  "parity_eval01_U_all": null
+ },
+ "s33|a|2712": {
+  "seconds": 420.0814287662506,
+  "peak_vram": 423615488,
+  "parity_eval01_U_all": null
+ },
+ "s33|b|2712": {
+  "seconds": 434.3743543624878,
+  "peak_vram": 423615488,
+  "parity_eval01_U_all": null
+ },
+ "s33|c|2712": {
+  "seconds": 429.960595369339,
+  "peak_vram": 424614400,
+  "parity_eval01_U_all": null
+ },
+ "s33|a|2713": {
+  "seconds": 420.8557574748993,
+  "peak_vram": 423615488,
+  "parity_eval01_U_all": null
+ },
+ "s33|b|2713": {
+  "seconds": 423.6549825668335,
+  "peak_vram": 423615488,
+  "parity_eval01_U_all": null
+ },
+ "s33|c|2713": {
+  "seconds": 439.4243881702423,
+  "peak_vram": 424614400,
+  "parity_eval01_U_all": null
+ }
+}

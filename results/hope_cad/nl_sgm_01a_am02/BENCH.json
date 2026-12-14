@@ -1,0 +1,60 @@
+{
+ "carried": {
+  "pq_encode_per_row_s": 0.00020525625220919807,
+  "pq_fit_100k_s": 160.24225330352783,
+  "source": "results/hope_cad/nl_sgm_01a/logs/bench_cpu_preflight.log (BM4)"
+ },
+ "cpu_threads": 6,
+ "exact_nn": {
+  "pairs_per_s": 213843555.57038316,
+  "queries": 4096,
+  "rows": 75121
+ },
+ "fps_cpu": [
+  {
+   "rows": 2499,
+   "s_per_iteration": 0.000651543935139974
+  },
+  {
+   "rows": 37632,
+   "s_per_iteration": 0.006228170394897461
+  },
+  {
+   "rows": 75121,
+   "s_per_iteration": 0.012596360842386882
+  },
+  {
+   "rows": 108192,
+   "s_per_iteration": 0.017774076461791993
+  },
+  {
+   "rows": 166208,
+   "s_per_iteration": 0.03068981329600016
+  },
+  {
+   "rows": 241472,
+   "s_per_iteration": 0.04357382297515869
+  }
+ ],
+ "fps_cpu_fit": {
+  "intercept_s": -0.0006248586738347642,
+  "per_row_s": 1.8263121026673643e-07
+ },
+ "fps_cuda": {
+  "index_parity_20k_500": true,
+  "peak_vram_gb": 3.4645676612854004,
+  "points": [
+   {
+    "rows": 75121,
+    "s_per_iteration": 0.003583087921142578
+   },
+   {
+    "rows": 241472,
+    "s_per_iteration": 0.009578061103820801
+   }
+  ]
+ },
+ "iters_per_point": 150,
+ "peak_rss_gb": 4.611057281494141,
+ "wall_s": 24.84937071800232
+}

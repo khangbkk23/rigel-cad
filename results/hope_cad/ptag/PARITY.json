@@ -1,0 +1,22 @@
+{
+ "comparisons": {
+  "calm": 120,
+  "nn64": 870,
+  "ntm": 30,
+  "p2": 360
+ },
+ "max_abs": {
+  "calm": 0.0,
+  "nn64": 3.467448550509289e-12,
+  "ntm": 2.205347016115411e-12,
+  "p2": 0.0
+ },
+ "pass": true,
+ "scope": "development NORMAL images only; stored frozen-detector patch scores",
+ "tolerance": {
+  "calm": 1e-09,
+  "nn64": 1e-09,
+  "ntm": 1e-09,
+  "p2": 0.0001
+ }
+}

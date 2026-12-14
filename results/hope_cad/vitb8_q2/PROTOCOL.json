@@ -1,0 +1,68 @@
+{
+ "backbone": {
+  "checkpoint": "checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+  "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "feature": [
+   784,
+   768
+  ],
+  "frozen": true,
+  "input": "224x224 PIL bilinear, ImageNet mean/std",
+  "layer": "9 (one-based), CLS removed",
+  "precision": "FP32 cached features"
+ },
+ "decoder": {
+  "blocks": "8 x LinearAttention2 Block, 12 heads, mlp 4, LayerNorm eps 1e-8, qkv_bias",
+  "bottleneck": "bMlp 768-3072-768 dropout 0.2",
+  "class": "exps.vitb8_q2.common.SingleStreamDecoder",
+  "init": "official init_trainable after manual_seed(2711)",
+  "numerics": "bf16 autocast training forward, FP32 linear-attention core (D4'), FP32 evaluation",
+  "prefix_tokens": 0,
+  "readout": "mean of the 8 decoder block outputs (one group)",
+  "target": "frozen layer-9 map (stop-gradient)"
+ },
+ "evaluation_cohort": "full MVTec AD test set (1,725 images), every acquired category after every stage",
+ "historical_reference": {
+  "FS_B_image_auroc": 0.9492,
+  "FS_B_pixel_ap": 0.5791,
+  "note": "DINOv2-reg ViT-B/14 two-group representation, branched from R15 at stage 6, 3-seed aggregate; descriptive only"
+ },
+ "iters_per_stage": 667,
+ "objective": {
+  "aux": "Fixed Q2 from stage 1: g = g_N + rho*||g_N||/(||g_Q2||+eps)*g_Q2 before clip; rho=0.25, eps=1e-12, K_SYN=1, 4 current + 4 replay OPT items (stage 1: 4 current only), tau=0.05, 64 negatives, dropout off in aux pass",
+  "generator": "exps.ptag.synth.q2 NativePerlin (DRAEM Perlin + DTD), 2 variants per lawful host",
+  "normal": "global_cosine_hm_percent p ramp 0->0.9 over 10% of stage, factor 0.1"
+ },
+ "one_seed": "not a statistically validated improvement",
+ "optimizer": "StableAdamW per-block groups (lr 2e-3 -> 2e-4 WarmCosine, warmup 100, wd 1e-4, amsgrad, eps 1e-10), fresh optimizer per stage, clip_grad_norm 0.1, batch 16 (8 current + 8 replay; stage 1: 16 current), micro-batch 8",
+ "replay": "Replay-24 total, exps.rh01.common.buffer_index(seed 2711): per-class permutations seed+9000, remainder priority seed+9001; replay features = cached ViT-B/8 features of the same identities",
+ "scorer": {
+  "forgetting": "AP(category at its acquisition stage) - AP(category at stage 15), macro over 14",
+  "image": "mean of top 1% of the 256x256 map",
+  "image_metric": "Image AUROC per category (sklearn)",
+  "macro": "category-balanced mean over acquired",
+  "map": "1-cos 28x28 -> 224 bilinear align_corners=True -> 256 bilinear -> Gaussian 5x5 sigma 4",
+  "native": "exps.dinomaly.readout.native (bilinear, align_corners=False, antialias=False); masks never resized",
+  "pixel_metric": "exact native Pixel AP per category (exps.cadfinal.metrics.exact_ap)"
+ },
+ "seed": 2711,
+ "stage_seeds": "exps.rh01b.run.stage_seeds('R15', 2711, s)",
+ "stream": [
+  "bottle",
+  "cable",
+  "capsule",
+  "carpet",
+  "grid",
+  "hazelnut",
+  "leather",
+  "metal_nut",
+  "pill",
+  "screw",
+  "tile",
+  "toothbrush",
+  "transistor",
+  "wood",
+  "zipper"
+ ],
+ "task": "protocols/task_vitb8_q2_single_stream.md"
+}

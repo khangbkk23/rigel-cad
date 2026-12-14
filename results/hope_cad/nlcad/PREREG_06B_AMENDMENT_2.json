@@ -1,0 +1,13 @@
+{
+ "prereg_sha256": "b99195e904f65486aec4b091aa5b5e053c9de60091328b370ba597cb7ed87d47",
+ "reason": "OOM at ID stage 8 (2.46 GiB allocated vs 2.6 GiB cap): train() kept the previous stage's StableAdamW (exp_avg, exp_avg_sq, max_exp_avg_sq, ~705 MB) alive through the unpacked return value while the next stage built its optimizer. train_stage_protected no longer returns the optimizer; the amendment chain now supports several records. No computation changes (stage-7 peak 1917 MiB without the leak).",
+ "results_seen_before_amendment": "ID arm stage 7 only: bitwise parity with R15 theta_7 True, integrity True, its probe values (ID-only; no arm comparison exists). The failed stage-8 attempt wrote nothing.",
+ "sources": {
+  "exps/nlcad/closed_loop_06b.py": {
+   "amended_sha256": "04bc54cff90e6efbdb424cffb12ae9c0f459f131a28a90dbddcb3a8e7d4265e0",
+   "locked_sha256": "3b16f482412c8e6be5adaac8aa5764a9a5bb5bb2dde9f05e89e9a23d2fe4be35"
+  }
+ },
+ "unchanged": "arms, alphas, bases, seeds, stages, steps, measurements, sets, rules, decision code, tolerances, budget",
+ "utc": "2026-10-28T04:54:24.629770+00:00"
+}

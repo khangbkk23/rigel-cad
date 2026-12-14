@@ -1,0 +1,8 @@
+{
+ "change": "Bug fix in the AMENDMENT_3 summary step only: R15_FORGETTING.json mixed int and str JSON keys and failed during serialization, leaving a 3-byte partial file ('{' + whitespace) that was removed. Keys are now strings. SCORES_2712.json, METRICS_2712.json and REPLICATES_2712.json were written before the failure by the locked scorer/metric code and are untouched; the summary is recomputed from them.",
+ "files": {},
+ "new_files": {
+  "exps/rh01/eval_r15.py": "331b2099506a610f63cfc03cee1cea438a086c39b284edb9129fff13a00c77bb"
+ },
+ "utc": "2026-10-25T00:45:40.058422+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "artifact_access": {
+    "normal_only_source_artifact_support": true,
+    "limitation": "No OS access trace; source and hash-bound normal identities establish learning inputs, not arbitrary process behavior.",
+    "profile_source_archive_verified": true
+  },
+  "memory": {
+    "encoder": 343231488,
+    "decoder": 245701632,
+    "archived": 50872320,
+    "slow_initialization": 3391488,
+    "log_rates": 272,
+    "continual_payload": 299965712,
+    "complete_payload": 643197200,
+    "inference_only_without_slow": 639805440,
+    "extra_resident_cache": 50872320,
+    "measured_peak_increase": 47480832,
+    "model_shared_fraction": 0.9156338367144633,
+    "serialized_original": 643577536,
+    "serialized_zlib1_sum": 598702597,
+    "serialized_without_regenerable_base": 397846153,
+    "runtime_payload_changed_by_regeneration": false
+  },
+  "detector_reduction_percent": 24.463921311660563,
+  "end_to_end_reduction_percent": 20.682811448350492,
+  "profiling_cold_encoder_max_ms": 356.119595002383,
+  "forensic_cpu_seconds": 55.01162614504574,
+  "next_experiment": "One conventional warm-start control; no execution in this task; <=45min total / <=0.5 GPU-hour / 5GiB allocated CUDA / 8.5GB RSS / <=0.7GB new artifacts; reuse caches and native scoring."
+}

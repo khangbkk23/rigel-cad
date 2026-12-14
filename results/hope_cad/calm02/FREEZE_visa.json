@@ -1,0 +1,44 @@
+{
+  "arms": {
+    "CALM_L1": "L1_FIXED_U8",
+    "CALM_L2": "L2_NESTED_U8"
+  },
+  "benchmark": "visa",
+  "budgets": {
+    "B1": 7680000,
+    "B2": 30720000
+  },
+  "features_manifest_sha256": "891777bc46fddb051143b57fa9f52683da7e2cd38688f0bc8f4bd21de23c61d7",
+  "frozen": {
+    "b_neighbours": 9,
+    "bootstrap_bins": 8192,
+    "bootstrap_reps": 1000,
+    "bootstrap_seed": 20261023,
+    "eta": 2.0,
+    "floor": 1,
+    "margin": 0.005,
+    "shortlist": 16
+  },
+  "frozen_utc": "2026-10-23T07:01:50Z",
+  "sha256": {
+    "protocols/task_calm_02_cadic_benchmark.md": "5cf6549e66e6331797e86c1bd49da2db3daf9c6c7ab79fa6412ee0308a5c0304",
+    "protocols/task_calm_02a_early_gate.md": "f8b3aef47b62408825f43c13a9d447eade925f448fbd123ac77172c4f4745b0c",
+    "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
+    "exps/calm/stats.py": "1c9316863d87b1f49761c2dd8ed8dded3472ee0d5bec4bb2c898f067fda68f01",
+    "exps/calm01/arms.py": "9dd91c4765cea00a2d327e01b15889ac4e89792e50a8b6aecc7dfe9be3a849bd",
+    "exps/calm01/calm.py": "ad2cd15372bef4434436f187f62236d53180ea7ab66d78bc608b09d45271e626",
+    "exps/calm01/closest_pair.py": "8102daed3c8ec56ad4c425386691495d20df2ec5d993e3cba42c6d0f2f081030",
+    "exps/calm01/storage.py": "cb74d199085eb78dfb185c0d7be8d2e374673737918cf0fffe83ae37017b440c",
+    "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+    "exps/calm02/extract.py": "2a5760de0cdc5dea31c321131495adc9c4018d4578c4ff92ca44112c3681bf22",
+    "exps/calm02/gate.py": "52e40ea4d3e300ed44bd46318ce3a8c6a9523847204b920f0323a05c3e868da8",
+    "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "exps/calm02/run.py": "ff58d398a82216f117070602840dbb21a121de88d228ecbfd459d6a92dcefd6d",
+    "exps/calm02/score.py": "c8db6b9f5bef5dad84fdea0e542ce5a0aae6d24212c2c4cc9ef372ea66d291e1",
+    "exps/calm02/test_calm02.py": "30c4e9ef1b4942025eac29114fc42cc302fdbfffc0b48770e423c012fc780fc7",
+    "exps/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+    "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a",
+    "training/benchmark_metrics_v1.py": "688a2dbbd4971b0bebaeeb2a40b4edcdb3cb7d932d9e825a1dd92db85b78dca2"
+  }
+}

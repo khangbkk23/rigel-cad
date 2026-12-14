@@ -1,0 +1,1763 @@
+{
+ "source": "existing FORENSIC_SYN ID maps; no new forward pass",
+ "stages": {
+  "7": {
+   "Q2/current": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "leather"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "leather": {
+       "background_p99": 0.2959619164466858,
+       "distinct_hosts": 8,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "leather",
+         5
+        ],
+        [
+         "leather",
+         6
+        ],
+        [
+         "leather",
+         17
+        ],
+        [
+         "leather",
+         31
+        ],
+        [
+         "leather",
+         62
+        ],
+        [
+         "leather",
+         72
+        ],
+        [
+         "leather",
+         84
+        ],
+        [
+         "leather",
+         103
+        ]
+       ],
+       "per_image_ap": 0.9724064384356257,
+       "pooled_ap": 0.9667295447149772,
+       "positive_patches": 448,
+       "ranking_margin": 0.07230159640312195
+      }
+     }
+    },
+    "eligibility": {
+     "leather": {
+      "distinct_hosts": 16,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.29457274079322815,
+     "items": 28,
+     "per_image_ap": 0.980848033869355,
+     "pooled_ap": 0.960029053974344,
+     "ranking_margin": 0.3351237933550562
+    }
+   },
+   "Q2/replay": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "bottle": {
+       "background_p99": 0.29594725370407104,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "bottle",
+         3
+        ],
+        [
+         "bottle",
+         34
+        ],
+        [
+         "bottle",
+         45
+        ],
+        [
+         "bottle",
+         121
+        ]
+       ],
+       "per_image_ap": 0.9247672011382981,
+       "pooled_ap": 0.9366146729016496,
+       "positive_patches": 211,
+       "ranking_margin": 0.06543675065040588
+      },
+      "cable": {
+       "background_p99": 0.1570776402950287,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "cable",
+         113
+        ],
+        [
+         "cable",
+         171
+        ],
+        [
+         "cable",
+         192
+        ],
+        [
+         "cable",
+         213
+        ]
+       ],
+       "per_image_ap": 0.9966133020986765,
+       "pooled_ap": 0.9936309153051727,
+       "positive_patches": 216,
+       "ranking_margin": 0.22168231010437012
+      },
+      "capsule": {
+       "background_p99": 0.29014891386032104,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "capsule",
+         26
+        ],
+        [
+         "capsule",
+         71
+        ],
+        [
+         "capsule",
+         143
+        ],
+        [
+         "capsule",
+         193
+        ]
+       ],
+       "per_image_ap": 0.8990546805096586,
+       "pooled_ap": 0.9783381538198549,
+       "positive_patches": 175,
+       "ranking_margin": 0.11144930124282837
+      },
+      "carpet": {
+       "background_p99": 0.20377197861671448,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "carpet",
+         5
+        ],
+        [
+         "carpet",
+         34
+        ],
+        [
+         "carpet",
+         90
+        ],
+        [
+         "carpet",
+         99
+        ]
+       ],
+       "per_image_ap": 0.9822197116825228,
+       "pooled_ap": 0.966285695715718,
+       "positive_patches": 473,
+       "ranking_margin": 0.08413669466972351
+      },
+      "grid": {
+       "background_p99": 0.22603027522563934,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "grid",
+         100
+        ],
+        [
+         "grid",
+         167
+        ],
+        [
+         "grid",
+         223
+        ],
+        [
+         "grid",
+         259
+        ]
+       ],
+       "per_image_ap": 0.9865284038984907,
+       "pooled_ap": 0.9796918666049506,
+       "positive_patches": 176,
+       "ranking_margin": 0.17607375979423523
+      },
+      "hazelnut": {
+       "background_p99": 0.2970605492591858,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "hazelnut",
+         25
+        ],
+        [
+         "hazelnut",
+         31
+        ],
+        [
+         "hazelnut",
+         46
+        ],
+        [
+         "hazelnut",
+         77
+        ]
+       ],
+       "per_image_ap": 0.9407131772946482,
+       "pooled_ap": 0.9508533626052866,
+       "positive_patches": 180,
+       "ranking_margin": 0.08581957221031189
+      }
+     }
+    },
+    "eligibility": {
+     "bottle": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "cable": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "capsule": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "carpet": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "grid": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "hazelnut": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.27170655131340027,
+     "items": 41,
+     "per_image_ap": 0.9527032626170797,
+     "pooled_ap": 0.9249028984686787,
+     "ranking_margin": 0.3192784764417788
+    }
+   },
+   "Q3/current": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "leather"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "leather": {
+       "background_p99": 0.14552368223667145,
+       "distinct_hosts": 8,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "leather",
+         5
+        ],
+        [
+         "leather",
+         6
+        ],
+        [
+         "leather",
+         17
+        ],
+        [
+         "leather",
+         31
+        ],
+        [
+         "leather",
+         62
+        ],
+        [
+         "leather",
+         72
+        ],
+        [
+         "leather",
+         84
+        ],
+        [
+         "leather",
+         103
+        ]
+       ],
+       "per_image_ap": 0.7304747181138864,
+       "pooled_ap": 0.9127599494985825,
+       "positive_patches": 1073,
+       "ranking_margin": -0.07797285914421082
+      }
+     }
+    },
+    "eligibility": {
+     "leather": {
+      "distinct_hosts": 16,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.14224854111671448,
+     "items": 32,
+     "per_image_ap": 0.7399130570967603,
+     "pooled_ap": 0.6293252326607697,
+     "ranking_margin": 0.08338168752379715
+    }
+   },
+   "Q3/replay": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "bottle": {
+       "background_p99": 0.23880615830421448,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "bottle",
+         3
+        ],
+        [
+         "bottle",
+         34
+        ],
+        [
+         "bottle",
+         45
+        ],
+        [
+         "bottle",
+         121
+        ]
+       ],
+       "per_image_ap": 0.8453275284018748,
+       "pooled_ap": 0.8955899742522383,
+       "positive_patches": 647,
+       "ranking_margin": -0.060644298791885376
+      },
+      "cable": {
+       "background_p99": 0.18994140625,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "cable",
+         113
+        ],
+        [
+         "cable",
+         171
+        ],
+        [
+         "cable",
+         192
+        ],
+        [
+         "cable",
+         213
+        ]
+       ],
+       "per_image_ap": 0.8617448736412869,
+       "pooled_ap": 0.9113241757749581,
+       "positive_patches": 719,
+       "ranking_margin": -0.023593425750732422
+      },
+      "capsule": {
+       "background_p99": 0.244537353515625,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "capsule",
+         26
+        ],
+        [
+         "capsule",
+         71
+        ],
+        [
+         "capsule",
+         143
+        ],
+        [
+         "capsule",
+         193
+        ]
+       ],
+       "per_image_ap": 0.7899562544732218,
+       "pooled_ap": 0.8327404338546007,
+       "positive_patches": 615,
+       "ranking_margin": -0.10471054911613464
+      },
+      "carpet": {
+       "background_p99": 0.056480102241039276,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "carpet",
+         5
+        ],
+        [
+         "carpet",
+         34
+        ],
+        [
+         "carpet",
+         90
+        ],
+        [
+         "carpet",
+         99
+        ]
+       ],
+       "per_image_ap": 0.9731075217562136,
+       "pooled_ap": 0.9606501494663996,
+       "positive_patches": 340,
+       "ranking_margin": 0.020664244890213013
+      },
+      "grid": {
+       "background_p99": 0.20079833269119263,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "grid",
+         100
+        ],
+        [
+         "grid",
+         167
+        ],
+        [
+         "grid",
+         223
+        ],
+        [
+         "grid",
+         259
+        ]
+       ],
+       "per_image_ap": 0.7766927410629626,
+       "pooled_ap": 0.87571931049089,
+       "positive_patches": 523,
+       "ranking_margin": -0.07445457577705383
+      },
+      "hazelnut": {
+       "background_p99": 0.2153637707233429,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "hazelnut",
+         25
+        ],
+        [
+         "hazelnut",
+         31
+        ],
+        [
+         "hazelnut",
+         46
+        ],
+        [
+         "hazelnut",
+         77
+        ]
+       ],
+       "per_image_ap": 0.8355886618738386,
+       "pooled_ap": 0.8694721313755984,
+       "positive_patches": 494,
+       "ranking_margin": -0.0527469664812088
+      }
+     }
+    },
+    "eligibility": {
+     "bottle": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "cable": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "capsule": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "carpet": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "grid": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "hazelnut": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.20473632216453552,
+     "items": 48,
+     "per_image_ap": 0.847069596868233,
+     "pooled_ap": 0.7849613502742444,
+     "ranking_margin": 0.16279947897419333
+    }
+   }
+  },
+  "8": {
+   "Q2/current": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "metal_nut"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "metal_nut": {
+       "background_p99": 0.21552734076976776,
+       "distinct_hosts": 8,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "metal_nut",
+         5
+        ],
+        [
+         "metal_nut",
+         37
+        ],
+        [
+         "metal_nut",
+         48
+        ],
+        [
+         "metal_nut",
+         52
+        ],
+        [
+         "metal_nut",
+         102
+        ],
+        [
+         "metal_nut",
+         117
+        ],
+        [
+         "metal_nut",
+         120
+        ],
+        [
+         "metal_nut",
+         128
+        ]
+       ],
+       "per_image_ap": 0.9751469474553363,
+       "pooled_ap": 0.9467607180002904,
+       "positive_patches": 432,
+       "ranking_margin": 0.025950878858566284
+      }
+     }
+    },
+    "eligibility": {
+     "metal_nut": {
+      "distinct_hosts": 16,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.21179687976837158,
+     "items": 32,
+     "per_image_ap": 0.9481153517598745,
+     "pooled_ap": 0.8838582215189694,
+     "ranking_margin": 0.22774273296818137
+    }
+   },
+   "Q2/replay": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut",
+      "leather"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "bottle": {
+       "background_p99": 0.2818969786167145,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "bottle",
+         3
+        ],
+        [
+         "bottle",
+         34
+        ],
+        [
+         "bottle",
+         45
+        ],
+        [
+         "bottle",
+         121
+        ]
+       ],
+       "per_image_ap": 0.8894497032132588,
+       "pooled_ap": 0.8988723101510419,
+       "positive_patches": 211,
+       "ranking_margin": 0.03689083456993103
+      },
+      "cable": {
+       "background_p99": 0.15078124403953552,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "cable",
+         113
+        ],
+        [
+         "cable",
+         192
+        ],
+        [
+         "cable",
+         213
+        ]
+       ],
+       "per_image_ap": 0.9965478321938592,
+       "pooled_ap": 0.9918137077107118,
+       "positive_patches": 179,
+       "ranking_margin": 0.18258804082870483
+      },
+      "capsule": {
+       "background_p99": 0.25181883573532104,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "capsule",
+         26
+        ],
+        [
+         "capsule",
+         71
+        ],
+        [
+         "capsule",
+         143
+        ],
+        [
+         "capsule",
+         193
+        ]
+       ],
+       "per_image_ap": 0.9417096158183375,
+       "pooled_ap": 0.9885782261723473,
+       "positive_patches": 175,
+       "ranking_margin": 0.12054851651191711
+      },
+      "carpet": {
+       "background_p99": 0.18947266042232513,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "carpet",
+         5
+        ],
+        [
+         "carpet",
+         34
+        ],
+        [
+         "carpet",
+         99
+        ]
+       ],
+       "per_image_ap": 0.9857529230423391,
+       "pooled_ap": 0.9465782765165688,
+       "positive_patches": 340,
+       "ranking_margin": 0.0556701123714447
+      },
+      "grid": {
+       "background_p99": 0.2178991734981537,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "grid",
+         100
+        ],
+        [
+         "grid",
+         167
+        ],
+        [
+         "grid",
+         223
+        ]
+       ],
+       "per_image_ap": 0.9949781543949328,
+       "pooled_ap": 0.9857867782030507,
+       "positive_patches": 176,
+       "ranking_margin": 0.17294761538505554
+      },
+      "hazelnut": {
+       "background_p99": 0.2530786097049713,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "hazelnut",
+         25
+        ],
+        [
+         "hazelnut",
+         31
+        ],
+        [
+         "hazelnut",
+         77
+        ]
+       ],
+       "per_image_ap": 0.949973971722789,
+       "pooled_ap": 0.9613813560148528,
+       "positive_patches": 153,
+       "ranking_margin": 0.08545264601707458
+      },
+      "leather": {
+       "background_p99": 0.2531103491783142,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "leather",
+         33
+        ],
+        [
+         "leather",
+         91
+        ],
+        [
+         "leather",
+         137
+        ],
+        [
+         "leather",
+         198
+        ]
+       ],
+       "per_image_ap": 0.9778755126133393,
+       "pooled_ap": 0.9588067234150728,
+       "positive_patches": 217,
+       "ranking_margin": 0.08780452609062195
+      }
+     }
+    },
+    "eligibility": {
+     "bottle": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "cable": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "capsule": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "carpet": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "grid": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "hazelnut": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "leather": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.24744872748851776,
+     "items": 42,
+     "per_image_ap": 0.9575350601645836,
+     "pooled_ap": 0.9181234671958485,
+     "ranking_margin": 0.28404211394843604
+    }
+   },
+   "Q3/current": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "metal_nut"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "metal_nut": {
+       "background_p99": 0.1402319371700287,
+       "distinct_hosts": 8,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "metal_nut",
+         5
+        ],
+        [
+         "metal_nut",
+         37
+        ],
+        [
+         "metal_nut",
+         48
+        ],
+        [
+         "metal_nut",
+         52
+        ],
+        [
+         "metal_nut",
+         102
+        ],
+        [
+         "metal_nut",
+         117
+        ],
+        [
+         "metal_nut",
+         120
+        ],
+        [
+         "metal_nut",
+         128
+        ]
+       ],
+       "per_image_ap": 0.8277614432240192,
+       "pooled_ap": 0.9153820288790705,
+       "positive_patches": 1035,
+       "ranking_margin": -0.050512269139289856
+      }
+     }
+    },
+    "eligibility": {
+     "metal_nut": {
+      "distinct_hosts": 16,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.14615722000598907,
+     "items": 32,
+     "per_image_ap": 0.8201153518513864,
+     "pooled_ap": 0.7738452296624122,
+     "ranking_margin": 0.12056335702072829
+    }
+   },
+   "Q3/replay": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut",
+      "leather"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "bottle": {
+       "background_p99": 0.22251708805561066,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "bottle",
+         3
+        ],
+        [
+         "bottle",
+         34
+        ],
+        [
+         "bottle",
+         45
+        ],
+        [
+         "bottle",
+         121
+        ]
+       ],
+       "per_image_ap": 0.8440994640091432,
+       "pooled_ap": 0.8939434374833672,
+       "positive_patches": 647,
+       "ranking_margin": -0.051816195249557495
+      },
+      "cable": {
+       "background_p99": 0.1727001965045929,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "cable",
+         113
+        ],
+        [
+         "cable",
+         192
+        ],
+        [
+         "cable",
+         213
+        ]
+       ],
+       "per_image_ap": 0.8640789391034488,
+       "pooled_ap": 0.9027969068068488,
+       "positive_patches": 551,
+       "ranking_margin": -0.005308687686920166
+      },
+      "capsule": {
+       "background_p99": 0.213958740234375,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "capsule",
+         26
+        ],
+        [
+         "capsule",
+         71
+        ],
+        [
+         "capsule",
+         143
+        ],
+        [
+         "capsule",
+         193
+        ]
+       ],
+       "per_image_ap": 0.8075146871914628,
+       "pooled_ap": 0.8533365943056321,
+       "positive_patches": 615,
+       "ranking_margin": -0.07068639993667603
+      },
+      "carpet": {
+       "background_p99": 0.05536498874425888,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "carpet",
+         5
+        ],
+        [
+         "carpet",
+         34
+        ],
+        [
+         "carpet",
+         99
+        ]
+       ],
+       "per_image_ap": 0.9745427163399413,
+       "pooled_ap": 0.9683268033424393,
+       "positive_patches": 277,
+       "ranking_margin": 0.024069033563137054
+      },
+      "grid": {
+       "background_p99": 0.2023632824420929,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "grid",
+         100
+        ],
+        [
+         "grid",
+         167
+        ],
+        [
+         "grid",
+         223
+        ]
+       ],
+       "per_image_ap": 0.7523489911972766,
+       "pooled_ap": 0.8590406534108385,
+       "positive_patches": 448,
+       "ranking_margin": -0.06294046342372894
+      },
+      "hazelnut": {
+       "background_p99": 0.21959473192691803,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "hazelnut",
+         25
+        ],
+        [
+         "hazelnut",
+         31
+        ],
+        [
+         "hazelnut",
+         77
+        ]
+       ],
+       "per_image_ap": 0.7884013483866189,
+       "pooled_ap": 0.8347917093661392,
+       "positive_patches": 367,
+       "ranking_margin": -0.039749518036842346
+      },
+      "leather": {
+       "background_p99": 0.12069275230169296,
+       "distinct_hosts": 4,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "leather",
+         33
+        ],
+        [
+         "leather",
+         91
+        ],
+        [
+         "leather",
+         137
+        ],
+        [
+         "leather",
+         198
+        ]
+       ],
+       "per_image_ap": 0.8265605896091313,
+       "pooled_ap": 0.8562818703531951,
+       "positive_patches": 524,
+       "ranking_margin": -0.04198995977640152
+      }
+     }
+    },
+    "eligibility": {
+     "bottle": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "cable": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "capsule": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     },
+     "carpet": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "grid": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "hazelnut": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "leather": {
+      "distinct_hosts": 4,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.1844812035560608,
+     "items": 48,
+     "per_image_ap": 0.8354506228467002,
+     "pooled_ap": 0.7693365190196855,
+     "ranking_margin": 0.13766913690293828
+    }
+   }
+  },
+  "9": {
+   "Q2/current": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "pill"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "pill": {
+       "background_p99": 0.171630859375,
+       "distinct_hosts": 8,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "pill",
+         18
+        ],
+        [
+         "pill",
+         61
+        ],
+        [
+         "pill",
+         63
+        ],
+        [
+         "pill",
+         67
+        ],
+        [
+         "pill",
+         87
+        ],
+        [
+         "pill",
+         127
+        ],
+        [
+         "pill",
+         133
+        ],
+        [
+         "pill",
+         149
+        ]
+       ],
+       "per_image_ap": 0.9931195102291484,
+       "pooled_ap": 0.9880879390738525,
+       "positive_patches": 542,
+       "ranking_margin": 0.08176538348197937
+      }
+     }
+    },
+    "eligibility": {
+     "pill": {
+      "distinct_hosts": 16,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.18684326112270355,
+     "items": 27,
+     "per_image_ap": 0.9886296312429588,
+     "pooled_ap": 0.9716748712635538,
+     "ranking_margin": 0.23565740552213457
+    }
+   },
+   "Q2/replay": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut",
+      "leather",
+      "metal_nut"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "bottle": {
+       "background_p99": 0.24564819037914276,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "bottle",
+         3
+        ],
+        [
+         "bottle",
+         34
+        ],
+        [
+         "bottle",
+         121
+        ]
+       ],
+       "per_image_ap": 0.9234643449028354,
+       "pooled_ap": 0.9622430853670563,
+       "positive_patches": 202,
+       "ranking_margin": 0.07374110817909241
+      },
+      "cable": {
+       "background_p99": 0.14752197265625,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "cable",
+         113
+        ],
+        [
+         "cable",
+         192
+        ],
+        [
+         "cable",
+         213
+        ]
+       ],
+       "per_image_ap": 0.9964846995222661,
+       "pooled_ap": 0.992335360122645,
+       "positive_patches": 179,
+       "ranking_margin": 0.18480703234672546
+      },
+      "capsule": {
+       "background_p99": 0.2385876476764679,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "capsule",
+         26
+        ],
+        [
+         "capsule",
+         143
+        ],
+        [
+         "capsule",
+         193
+        ]
+       ],
+       "per_image_ap": 0.9376892751151645,
+       "pooled_ap": 0.9936843114950333,
+       "positive_patches": 132,
+       "ranking_margin": 0.15770572423934937
+      },
+      "carpet": {
+       "background_p99": 0.1863745152950287,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "carpet",
+         5
+        ],
+        [
+         "carpet",
+         34
+        ],
+        [
+         "carpet",
+         99
+        ]
+       ],
+       "per_image_ap": 0.9866351306088349,
+       "pooled_ap": 0.9495622719238339,
+       "positive_patches": 340,
+       "ranking_margin": 0.07481017708778381
+      },
+      "grid": {
+       "background_p99": 0.22203369438648224,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "grid",
+         100
+        ],
+        [
+         "grid",
+         167
+        ],
+        [
+         "grid",
+         223
+        ]
+       ],
+       "per_image_ap": 0.9966225028740798,
+       "pooled_ap": 0.9846008442109644,
+       "positive_patches": 176,
+       "ranking_margin": 0.183502197265625
+      },
+      "hazelnut": {
+       "background_p99": 0.2419470250606537,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "hazelnut",
+         25
+        ],
+        [
+         "hazelnut",
+         31
+        ],
+        [
+         "hazelnut",
+         77
+        ]
+       ],
+       "per_image_ap": 0.9633825793291765,
+       "pooled_ap": 0.9754504260945493,
+       "positive_patches": 153,
+       "ranking_margin": 0.11082130670547485
+      },
+      "leather": {
+       "background_p99": 0.260498046875,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "leather",
+         33
+        ],
+        [
+         "leather",
+         137
+        ],
+        [
+         "leather",
+         198
+        ]
+       ],
+       "per_image_ap": 0.9685850749725705,
+       "pooled_ap": 0.9476281309348222,
+       "positive_patches": 213,
+       "ranking_margin": 0.09070634841918945
+      },
+      "metal_nut": {
+       "background_p99": 0.1826196312904358,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "metal_nut",
+         38
+        ],
+        [
+         "metal_nut",
+         74
+        ],
+        [
+         "metal_nut",
+         87
+        ]
+       ],
+       "per_image_ap": 0.9475650085250982,
+       "pooled_ap": 0.9885076292369674,
+       "positive_patches": 103,
+       "ranking_margin": 0.14592260122299194
+      }
+     }
+    },
+    "eligibility": {
+     "bottle": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "cable": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "capsule": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "carpet": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "grid": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "hazelnut": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "leather": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "metal_nut": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.23417235910892487,
+     "items": 42,
+     "per_image_ap": 0.9640893272902661,
+     "pooled_ap": 0.9393355828230051,
+     "ranking_margin": 0.29289103689647855
+    }
+   },
+   "Q3/current": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "pill"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "pill": {
+       "background_p99": 0.13739624619483948,
+       "distinct_hosts": 8,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "pill",
+         18
+        ],
+        [
+         "pill",
+         61
+        ],
+        [
+         "pill",
+         63
+        ],
+        [
+         "pill",
+         67
+        ],
+        [
+         "pill",
+         87
+        ],
+        [
+         "pill",
+         127
+        ],
+        [
+         "pill",
+         133
+        ],
+        [
+         "pill",
+         149
+        ]
+       ],
+       "per_image_ap": 0.8572761252941605,
+       "pooled_ap": 0.9147216457151307,
+       "positive_patches": 994,
+       "ranking_margin": -0.0664094090461731
+      }
+     }
+    },
+    "eligibility": {
+     "pill": {
+      "distinct_hosts": 16,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.13706055283546448,
+     "items": 32,
+     "per_image_ap": 0.8430508499766596,
+     "pooled_ap": 0.804956988672518,
+     "ranking_margin": 0.1411497553344816
+    }
+   },
+   "Q3/replay": {
+    "cross_image_B": {
+     "eligible_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut",
+      "leather",
+      "metal_nut"
+     ],
+     "ineligible_categories": [],
+     "per_category": {
+      "bottle": {
+       "background_p99": 0.19153808057308197,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "bottle",
+         3
+        ],
+        [
+         "bottle",
+         34
+        ],
+        [
+         "bottle",
+         121
+        ]
+       ],
+       "per_image_ap": 0.8631221856801385,
+       "pooled_ap": 0.8883234584677038,
+       "positive_patches": 433,
+       "ranking_margin": -0.009309694170951843
+      },
+      "cable": {
+       "background_p99": 0.1677819788455963,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "cable",
+         113
+        ],
+        [
+         "cable",
+         192
+        ],
+        [
+         "cable",
+         213
+        ]
+       ],
+       "per_image_ap": 0.8601745913533824,
+       "pooled_ap": 0.9015909106201493,
+       "positive_patches": 551,
+       "ranking_margin": -0.004810333251953125
+      },
+      "capsule": {
+       "background_p99": 0.22779174149036407,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "capsule",
+         26
+        ],
+        [
+         "capsule",
+         143
+        ],
+        [
+         "capsule",
+         193
+        ]
+       ],
+       "per_image_ap": 0.7921838255959787,
+       "pooled_ap": 0.8236287051065606,
+       "positive_patches": 435,
+       "ranking_margin": -0.06027296185493469
+      },
+      "carpet": {
+       "background_p99": 0.04761962965130806,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "carpet",
+         5
+        ],
+        [
+         "carpet",
+         34
+        ],
+        [
+         "carpet",
+         99
+        ]
+       ],
+       "per_image_ap": 0.9855283417454936,
+       "pooled_ap": 0.9833135040633143,
+       "positive_patches": 277,
+       "ranking_margin": 0.0356297567486763
+      },
+      "grid": {
+       "background_p99": 0.21458496153354645,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "grid",
+         100
+        ],
+        [
+         "grid",
+         167
+        ],
+        [
+         "grid",
+         223
+        ]
+       ],
+       "per_image_ap": 0.7658679045175204,
+       "pooled_ap": 0.8590067988110658,
+       "positive_patches": 448,
+       "ranking_margin": -0.06803062558174133
+      },
+      "hazelnut": {
+       "background_p99": 0.2251904308795929,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "hazelnut",
+         25
+        ],
+        [
+         "hazelnut",
+         31
+        ],
+        [
+         "hazelnut",
+         77
+        ]
+       ],
+       "per_image_ap": 0.8148607590984113,
+       "pooled_ap": 0.847386549943131,
+       "positive_patches": 367,
+       "ranking_margin": -0.03495575487613678
+      },
+      "leather": {
+       "background_p99": 0.13885498046875,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "leather",
+         33
+        ],
+        [
+         "leather",
+         137
+        ],
+        [
+         "leather",
+         198
+        ]
+       ],
+       "per_image_ap": 0.8651600639116449,
+       "pooled_ap": 0.8422484615766006,
+       "positive_patches": 384,
+       "ranking_margin": -0.027932479977607727
+      },
+      "metal_nut": {
+       "background_p99": 0.1387939453125,
+       "distinct_hosts": 3,
+       "hard_negative_patches": 64,
+       "hosts": [
+        [
+         "metal_nut",
+         38
+        ],
+        [
+         "metal_nut",
+         74
+        ],
+        [
+         "metal_nut",
+         87
+        ]
+       ],
+       "per_image_ap": 0.8902958860891408,
+       "pooled_ap": 0.8937467575964967,
+       "positive_patches": 401,
+       "ranking_margin": 0.016385897994041443
+      }
+     }
+    },
+    "eligibility": {
+     "bottle": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "cable": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "capsule": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "carpet": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "grid": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "hazelnut": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "leather": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     },
+     "metal_nut": {
+      "distinct_hosts": 3,
+      "source": "legal_allowed_hosts"
+     }
+    },
+    "within_image_A": {
+     "background_p99": 0.17609862983226776,
+     "items": 48,
+     "per_image_ap": 0.8546491947489638,
+     "pooled_ap": 0.7958095964751305,
+     "ranking_margin": 0.15175738697871566
+    }
+   }
+  }
+ }
+}

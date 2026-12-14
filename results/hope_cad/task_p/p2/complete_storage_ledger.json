@@ -1,0 +1,61 @@
+{
+  "arms": {
+    "A": {
+      "head_export_bytes": 669649,
+      "head_export_sha256": "338dd1fd643c8817b9c449043edf08e56e7513adb21a3cda4259fbc81f43cd55",
+      "head_tensor_bytes": 666496,
+      "normal_only_export_score_parity": true,
+      "note": "All learners instantiate an unused controller for A/B/C; A/B also serialize unused fast/moment copies. These bytes are included.",
+      "online_tensor_bytes": 3968096,
+      "optimized_controller_parameters": 0,
+      "optimized_predictor_parameters": 165056,
+      "serialized_online_bytes_including_metadata": 3981910
+    },
+    "B": {
+      "head_export_bytes": 669649,
+      "head_export_sha256": "53f8365794abd335c44c59444de0de858f8aacf7c289d409007c757605fa6a45",
+      "head_tensor_bytes": 666496,
+      "normal_only_export_score_parity": true,
+      "note": "All learners instantiate an unused controller for A/B/C; A/B also serialize unused fast/moment copies. These bytes are included.",
+      "online_tensor_bytes": 61775904,
+      "optimized_controller_parameters": 0,
+      "optimized_predictor_parameters": 165056,
+      "serialized_online_bytes_including_metadata": 61797451
+    },
+    "C": {
+      "head_export_bytes": 669521,
+      "head_export_sha256": "b1ccdde426cafad64b0966465b18b63459b97b6124c7e83f77142f368092f7ed",
+      "head_tensor_bytes": 666496,
+      "normal_only_export_score_parity": true,
+      "note": "All learners instantiate an unused controller for A/B/C; A/B also serialize unused fast/moment copies. These bytes are included.",
+      "online_tensor_bytes": 61775904,
+      "optimized_controller_parameters": 0,
+      "optimized_predictor_parameters": 165056,
+      "serialized_online_bytes_including_metadata": 61797451
+    },
+    "D": {
+      "head_export_bytes": 669521,
+      "head_export_sha256": "dd147d86335cce1ba4c50e2e271ce559dec74dfaca7d768a124502682670c791",
+      "head_tensor_bytes": 666496,
+      "normal_only_export_score_parity": true,
+      "note": "All learners instantiate an unused controller for A/B/C; A/B also serialize unused fast/moment copies. These bytes are included.",
+      "online_tensor_bytes": 61776832,
+      "optimized_controller_parameters": 114,
+      "optimized_predictor_parameters": 165056,
+      "serialized_online_bytes_including_metadata": 61801511
+    },
+    "D_noinner": {
+      "head_export_bytes": 669521,
+      "head_export_sha256": "bae8b5e4bd777c6fb50408f03a9c7513b9ad7e63b42ee9536452ad051145c9a9",
+      "head_tensor_bytes": 666496,
+      "normal_only_export_score_parity": true,
+      "note": "All learners instantiate an unused controller for A/B/C; A/B also serialize unused fast/moment copies. These bytes are included.",
+      "online_tensor_bytes": 61776832,
+      "optimized_controller_parameters": 114,
+      "optimized_predictor_parameters": 165056,
+      "serialized_online_bytes_including_metadata": 61801511
+    }
+  },
+  "scope": "head and adaptation state; immutable teacher/shared caches excluded and reported separately",
+  "source_checkpoint": "canonical_seed2711/state_t350.pt"
+}

@@ -1,0 +1,8 @@
+{
+  "historical_audit_sha256": "85bcee22ba11f6cf390797a3eb4624d50f70c50962bc563953e816163fb9d252",
+  "historical_script_sha256": "01fa467b91ec67ec30c0be123c86956fcf221d4b8c1771b1854a174178bcdfdb",
+  "wrapper_sha256": "7fa09bfc89235d15ed7e489cf3467296571f7685237fd7643c1dc677740fc664",
+  "only_edit": "redirect FINAL_AUDIT.json write to new ARTIFACT_RECHECK.json",
+  "identical_named_checks": true,
+  "limitation": "New session source/artifact recheck; not independent algorithm implementation or training replication."
+}

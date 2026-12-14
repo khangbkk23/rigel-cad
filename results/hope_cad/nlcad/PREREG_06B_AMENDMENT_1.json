@@ -1,0 +1,28 @@
+{
+ "budget": {
+  "cap_gpu_h": 3.5,
+  "overrun_stop_h": 3.8,
+  "preflight_projection_gpu_h": 3.0957472048900114,
+  "previous": [
+   2.0,
+   2.4
+  ]
+ },
+ "code_change": "launch gate accepts an integrity-passing preflight whose projection is within the amended cap; resource stop uses the amended overrun limit; source check honours this record",
+ "preflight_sha256": "9999cc934662ad694363ff8a82ff9a34e085285703e4530504932b325109e0d1",
+ "prereg_sha256": "b99195e904f65486aec4b091aa5b5e053c9de60091328b370ba597cb7ed87d47",
+ "results_seen_before_amendment": "preflight timing and integrity only; no arm trained, no efficacy outcome",
+ "sources": {
+  "exps/nlcad/chain_06b.sh": {
+   "amended_sha256": "b3cb0c0f28619f5a45d11d7fd17a43771c53f68f3e0df5eecda8ae4f51dc1d17",
+   "locked_sha256": "346e3b5723a74a77e5db27a05206027e71b700aa9addf786e32ceb0f92413cc2"
+  },
+  "exps/nlcad/closed_loop_06b.py": {
+   "amended_sha256": "3b16f482412c8e6be5adaac8aa5764a9a5bb5bb2dde9f05e89e9a23d2fe4be35",
+   "locked_sha256": "9f5303455168b0bed97a93e567e482ba0ba45616b15d5ea88d76ca4e7bffb276"
+  }
+ },
+ "unchanged": "arms, alphas, bases, seeds, stages, steps, measurements, sets, rules, decision code, tolerances",
+ "user_authorization": "User, 2026-10-28, after the HOLD_BUDGET report (projected 3.10 GPU-h vs 2.0 cap): 'CHo php\u00e9 ch\u1ea1y \u0111\u00f3, ch\u1ea1y \u0111i' (permission granted to run it; run it). Interpreted as option A: the unchanged seven-arm design.",
+ "utc": "2026-10-28T04:43:43.689813+00:00"
+}

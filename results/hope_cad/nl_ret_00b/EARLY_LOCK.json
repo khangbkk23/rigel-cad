@@ -1,0 +1,100 @@
+{
+ "authorisation": "owner, 2026-11-05: 'Cho ph\u00e9p. Ch\u1ea1y xong cho \u0111\u1ea7y \u0111\u1ee7' (about 10 GPU-min label-free inference to fill the stage 2-6 full-test gap)",
+ "cells_per_seed": [
+  [
+   1,
+   "bottle"
+  ],
+  [
+   2,
+   "bottle"
+  ],
+  [
+   2,
+   "cable"
+  ],
+  [
+   3,
+   "bottle"
+  ],
+  [
+   3,
+   "cable"
+  ],
+  [
+   3,
+   "capsule"
+  ],
+  [
+   4,
+   "bottle"
+  ],
+  [
+   4,
+   "cable"
+  ],
+  [
+   4,
+   "capsule"
+  ],
+  [
+   4,
+   "carpet"
+  ],
+  [
+   5,
+   "bottle"
+  ],
+  [
+   5,
+   "cable"
+  ],
+  [
+   5,
+   "capsule"
+  ],
+  [
+   5,
+   "carpet"
+  ],
+  [
+   5,
+   "grid"
+  ],
+  [
+   6,
+   "bottle"
+  ],
+  [
+   6,
+   "cable"
+  ],
+  [
+   6,
+   "capsule"
+  ],
+  [
+   6,
+   "carpet"
+  ],
+  [
+   6,
+   "grid"
+  ],
+  [
+   6,
+   "hazelnut"
+  ]
+ ],
+ "parity_rule": "stage == acquisition cells vs sealed M1 acq maps, max |diff| <= 1e-3",
+ "sources": {
+  "exps/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/nl_align_02/m.py": "b5f9ae0f71e54de9cd38e0d07e6f392084463133c332e28de9bb04a948cec086",
+  "exps/nl_ret_00b/early.py": "10dccbdd8cb24cf75d81314115acd2ff1cc015110c45f90870affcc46e41efba"
+ },
+ "trajectory_rule": "same exact streaming AP and Shapley factorial as decomp.py (frozen AUDIT_LOCK); transitions are descriptive, no new decision rule",
+ "utc": "2026-11-05T16:40:43Z"
+}

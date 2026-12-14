@@ -1,0 +1,65 @@
+{
+  "all_ok": true,
+  "checkpoint_bytes": 343282995,
+  "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "cuda_memory": {
+    "free_bytes": 4744806400,
+    "max_allocated_bytes": 480607232,
+    "max_reserved_bytes": 553648128,
+    "total_bytes": 6438780928
+  },
+  "device": "cuda",
+  "elapsed_seconds": 4.800361004003207,
+  "events": [
+    1,
+    50,
+    101,
+    250
+  ],
+  "no_anomaly_attestation": "four normal train/good writer images only",
+  "note": "tolerance-defined parity; block-8 output, CLS removed, no normalization",
+  "records": [
+    {
+      "bitwise_equal": false,
+      "event": 1,
+      "max_abs": 3.0279159545898438e-05,
+      "relative_l2": 2.3505972216926967e-06,
+      "relative_path": "bottle/train/good/044.png",
+      "row_ok": true,
+      "scaled_max_abs": 5.067131209519181e-08
+    },
+    {
+      "bitwise_equal": false,
+      "event": 50,
+      "max_abs": 0.00016021728515625,
+      "relative_l2": 2.412934859282916e-06,
+      "relative_path": "bottle/train/good/046.png",
+      "row_ok": true,
+      "scaled_max_abs": 2.6863145216144995e-07
+    },
+    {
+      "bitwise_equal": false,
+      "event": 101,
+      "max_abs": 0.00040435791015625,
+      "relative_l2": 4.328266069952408e-06,
+      "relative_path": "carpet/train/good/012.png",
+      "row_ok": true,
+      "scaled_max_abs": 6.777702798776699e-07
+    },
+    {
+      "bitwise_equal": false,
+      "event": 250,
+      "max_abs": 0.0008640289306640625,
+      "relative_l2": 5.494681144644134e-06,
+      "relative_path": "hazelnut/train/good/036.png",
+      "row_ok": true,
+      "scaled_max_abs": 1.6646718486361955e-06
+    }
+  ],
+  "tolerance": {
+    "bitwise_required": false,
+    "relative_l2": 3.0517578125e-05,
+    "scaled_max_abs": 0.0001220703125,
+    "source": "repository cache parity convention"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "arms": [
+    "GRID16_GREEDY",
+    "FULL784_GREEDY",
+    "FULL784_RESERVOIR"
+  ],
+  "authorization_required": "explicit user decision permitting consumed development evaluation",
+  "boundaries": [
+    100,
+    200,
+    300,
+    350
+  ],
+  "budget": "8 MiB including RNG, serials, nearest-other graph, metadata; shared backbone separate",
+  "calibration": "none; no task ID/category scale, normalization, learned transform or threshold",
+  "capacities": {
+    "FULL784_GREEDY": 2702,
+    "FULL784_RESERVOIR": 2716,
+    "GRID16_GREEDY": 2702
+  },
+  "categories": [
+    "bottle",
+    "carpet",
+    "hazelnut"
+  ],
+  "criteria": {
+    "failure": "all arms at acquisition: every category image AUROC<=.55 and pixel AP<=prevalence+.02; identifies only joint representation/scorer failure",
+    "justification": "project feasibility margins, not paper-derived industrial requirements; chance AUROC .5, constant-score AP prevalence; sparse native defects require lift; .02 practical comparison and .10 retention margin fixed without anomaly outcomes",
+    "otherwise": "P1_INCONCLUSIVE; report mixed findings and each arm separately",
+    "retention_failure": "an initially useful category (same .70 / AP criterion) loses >.10 absolute image AUROC or pixel AP at any later distinct-task boundary; require paired loss CI lower>0",
+    "signal": "one arm: final image AUROC>=.70 and AP>=max(3*prevalence, prevalence+.05) in >=2/3 categories, macro image CI lower>.5 and AP-minus-prevalence CI lower>0"
+  },
+  "dataset": "MVTec AD v1",
+  "diagnostics": "no oracle/neural/extra arm; scorer-vs-representation cause remains unresolved absent separate authorized diagnostic",
+  "evaluation_rule": "historical first 10 normal + first 10 round-robin anomalies/category; next 10 sealed",
+  "exposure": "DEVELOPMENT EVIDENCE; historical official-test and AD-01/02 exposure",
+  "grid": {
+    "FULL784_GREEDY": "row-major all 784",
+    "FULL784_RESERVOIR": "row-major all 784",
+    "GRID16_GREEDY": [
+      87,
+      94,
+      101,
+      108,
+      283,
+      290,
+      297,
+      304,
+      479,
+      486,
+      493,
+      500,
+      675,
+      682,
+      689,
+      696
+    ]
+  },
+  "heatmaps": "final highest-score normal and lowest-score defective image/category/arm; raw shared color limits for each image; annotations visualization only",
+  "map": "FP32 [28,28] -> native H,W; bilinear align_corners=False antialias=False; no smoothing",
+  "mask": "native binary >0; permitted values {0,1,255}; no resize; require nonempty defect masks",
+  "metrics": {
+    "false_positives": "normal image-score median/p95/max and raw pixel means",
+    "primary": "native pixel AP (non-interpolated AUPR), category then equal-category macro",
+    "secondary": "image AUROC, pixel AUROC, globally pooled pixel AP, prevalence, forgetting",
+    "separation": "normal/defective image and normal/defect pixel raw means; no scale fitting"
+  },
+  "references": [
+    "https://www.mvtec.com/research-teaching/datasets/mvtec-ad",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html",
+    "https://docs.pytorch.org/docs/main/generated/torch.nn.functional.interpolate.html"
+  ],
+  "representation": {
+    "RGB_resize": "canonical PIL bilinear 224 square",
+    "block_index": 8,
+    "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+    "dtype": "float32",
+    "normalization": "none",
+    "shape": [
+      784,
+      768
+    ]
+  },
+  "schema": "task_p_p1_design_v1",
+  "score": "raw FP64 Euclidean 1-NN with P0 cancellation repair; all 784 queries; max patch image score",
+  "sealed_rule": "identity names only; never open, hash, decode, extract or evaluate next-10 payloads",
+  "selectors": "unmodified P0 Support STREAM_GREEDY / Algorithm R; reservoir seed 7202",
+  "source_sha256": {
+    "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
+    "exps/anomaly/hope_anomaly_signal.py": "910e7a648ec671efbd14367599a5e8ecdc821778eb1cf860e5423ef758a12ee8",
+    "exps/task_p/analyze_p1.py": "8e36fa639a326aad2d27b690503f302d741b79a20c1923de86f462f59418d48e",
+    "exps/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+    "exps/task_p/p1_data.py": "aaeaf57e07e225ff69a57bf13f46650494abbefa8e25677956bfe6cb1408b12a",
+    "exps/task_p/p1_protocol.py": "b542e366fd5c6ffaef3a20a312ef91bf5dacaf6b365d6f676235d3b2e199c5f0",
+    "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "exps/task_p/test_p1.py": "5c3ee15cb825c4df16f8c3c5fabb18ead2dcd9c72cd1ed86e5aa4f77c5c3ccca",
+    "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a"
+  },
+  "statistics": {
+    "contrasts": "C-B and B-A macro pixel AP; point >=.02 and lower CI>0 improves; CI within +/-.02 matches; otherwise inconclusive; reverse for underperformance",
+    "interval": "percentile 95%; fixed categories/order/seed; no familywise discovery claim",
+    "pairing": "same image multiplicities across all arms and temporal boundaries",
+    "pixel_bootstrap": "exact point AP; 65536 bins for uncertainty only; harmonic-sum AP bounds over all within-bin rankings; no pixel sampling",
+    "repetitions": 1000,
+    "seed": 102701,
+    "unit": "whole source images, stratified by category and normal/anomaly label"
+  },
+  "stop": "one run, exclusive start marker, no rescue/tuning; fail closed on provenance, gating or degenerate metrics",
+  "updates": "exact 350-event P0c normal stream; no regenerated normal features"
+}

@@ -1,0 +1,219 @@
+{
+  "cells": {
+    "bottle_00": {
+      "frac_change_decision_differs_tau_owner_vs_tau_c": 0.0,
+      "frac_changed_by_ntm_floor": 0.0007653061224489796,
+      "frac_dM_gt_tau_own_category": 0.011989795918367347,
+      "frac_dM_gt_tau_owner": 0.011989795918367347,
+      "frac_dX_lt_dM": 0.011352040816326531,
+      "frac_foreign_nn": 0.0,
+      "max_reduction": 0.42216715876484123,
+      "mean_abs_tau_owner_minus_tau_c_on_foreign": 0.0,
+      "mean_reduction_all": 0.00011218976791349307,
+      "mean_reduction_if_changed": 0.14659463007363094,
+      "n_normal_patches": 7840,
+      "tails": {
+        "top10pct": {
+          "frac_changed": 0.007653061224489796,
+          "mean_reduction": 0.0011218976791349308,
+          "q_after": 7.525550390115976,
+          "q_before": 7.525550390115976
+        },
+        "top1pct": {
+          "frac_changed": 0.0379746835443038,
+          "mean_reduction": 0.009517639652826133,
+          "q_after": 9.457171069204689,
+          "q_before": 9.488888855406715
+        },
+        "top5pct": {
+          "frac_changed": 0.015306122448979591,
+          "mean_reduction": 0.0022437953582698615,
+          "q_after": 8.206359218227961,
+          "q_before": 8.206359218227961
+        }
+      }
+    },
+    "bottle_14": {
+      "frac_change_decision_differs_tau_owner_vs_tau_c": 0.0,
+      "frac_changed_by_ntm_floor": 0.034183673469387756,
+      "frac_dM_gt_tau_own_category": 0.08762755102040816,
+      "frac_dM_gt_tau_owner": 0.08737244897959184,
+      "frac_dX_lt_dM": 0.08647959183673469,
+      "frac_foreign_nn": 0.00025510204081632655,
+      "max_reduction": 4.686245103684669,
+      "mean_abs_tau_owner_minus_tau_c_on_foreign": 2.8400836619591523,
+      "mean_reduction_all": 0.02528191537605226,
+      "mean_reduction_if_changed": 0.7395903602546632,
+      "n_normal_patches": 7840,
+      "tails": {
+        "top10pct": {
+          "frac_changed": 0.34183673469387754,
+          "mean_reduction": 0.2528191537605226,
+          "q_after": 9.155219497204108,
+          "q_before": 9.155219497204108
+        },
+        "top1pct": {
+          "frac_changed": 0.5443037974683544,
+          "mean_reduction": 0.6521074540465436,
+          "q_after": 11.43764791683761,
+          "q_before": 11.754101642313772
+        },
+        "top5pct": {
+          "frac_changed": 0.4336734693877551,
+          "mean_reduction": 0.4337047875471185,
+          "q_after": 9.767962279227481,
+          "q_before": 10.05067703554985
+        }
+      }
+    },
+    "carpet_03": {
+      "frac_change_decision_differs_tau_owner_vs_tau_c": 0.0,
+      "frac_changed_by_ntm_floor": 0.02806122448979592,
+      "frac_dM_gt_tau_own_category": 0.034183673469387756,
+      "frac_dM_gt_tau_owner": 0.034183673469387756,
+      "frac_dX_lt_dM": 0.7116071428571429,
+      "frac_foreign_nn": 0.0,
+      "max_reduction": 1.647631961041661,
+      "mean_abs_tau_owner_minus_tau_c_on_foreign": 0.0,
+      "mean_reduction_all": 0.011910981884283143,
+      "mean_reduction_if_changed": 0.42446408169445377,
+      "n_normal_patches": 7840,
+      "tails": {
+        "top10pct": {
+          "frac_changed": 0.28061224489795916,
+          "mean_reduction": 0.11910981884283142,
+          "q_after": 12.575403325866237,
+          "q_before": 12.575403325866237
+        },
+        "top1pct": {
+          "frac_changed": 0.7974683544303798,
+          "mean_reduction": 0.7165058506785783,
+          "q_after": 13.236206883696003,
+          "q_before": 13.852145918019446
+        },
+        "top5pct": {
+          "frac_changed": 0.5612244897959183,
+          "mean_reduction": 0.23821963768566284,
+          "q_after": 13.013966850343175,
+          "q_before": 13.013966850343175
+        }
+      }
+    },
+    "carpet_14": {
+      "frac_change_decision_differs_tau_owner_vs_tau_c": 0.0005102040816326531,
+      "frac_changed_by_ntm_floor": 0.08150510204081633,
+      "frac_dM_gt_tau_own_category": 0.08801020408163265,
+      "frac_dM_gt_tau_owner": 0.08724489795918368,
+      "frac_dX_lt_dM": 0.8034438775510204,
+      "frac_foreign_nn": 0.007908163265306122,
+      "max_reduction": 4.915378425203411,
+      "mean_abs_tau_owner_minus_tau_c_on_foreign": 2.9371162928672727,
+      "mean_reduction_all": 0.04774802999663557,
+      "mean_reduction_if_changed": 0.5858287248413505,
+      "n_normal_patches": 7840,
+      "tails": {
+        "top10pct": {
+          "frac_changed": 0.8150510204081632,
+          "mean_reduction": 0.4774802999663557,
+          "q_after": 13.09683960985809,
+          "q_before": 13.09683960985809
+        },
+        "top1pct": {
+          "frac_changed": 0.8987341772151899,
+          "mean_reduction": 1.3950335709789778,
+          "q_after": 13.70369312721126,
+          "q_before": 14.663274435738474
+        },
+        "top5pct": {
+          "frac_changed": 0.9387755102040817,
+          "mean_reduction": 0.8269975809902456,
+          "q_after": 13.197591034597197,
+          "q_before": 13.597873108539577
+        }
+      }
+    },
+    "hazelnut_05": {
+      "frac_change_decision_differs_tau_owner_vs_tau_c": 0.0,
+      "frac_changed_by_ntm_floor": 0.016198979591836735,
+      "frac_dM_gt_tau_own_category": 0.020025510204081633,
+      "frac_dM_gt_tau_owner": 0.02040816326530612,
+      "frac_dX_lt_dM": 0.8308673469387755,
+      "frac_foreign_nn": 0.0006377551020408163,
+      "max_reduction": 3.2838982714020855,
+      "mean_abs_tau_owner_minus_tau_c_on_foreign": 4.232979791302792,
+      "mean_reduction_all": 0.014908507857176307,
+      "mean_reduction_if_changed": 0.9203362330729312,
+      "n_normal_patches": 7840,
+      "tails": {
+        "top10pct": {
+          "frac_changed": 0.16198979591836735,
+          "mean_reduction": 0.1490850785717631,
+          "q_after": 13.995008588020465,
+          "q_before": 13.995008588020465
+        },
+        "top1pct": {
+          "frac_changed": 0.8227848101265823,
+          "mean_reduction": 1.1930235667889235,
+          "q_after": 15.682952626625612,
+          "q_before": 16.451009262440596
+        },
+        "top5pct": {
+          "frac_changed": 0.3239795918367347,
+          "mean_reduction": 0.2981701571435261,
+          "q_after": 14.806850856773327,
+          "q_before": 14.806850856773327
+        }
+      }
+    },
+    "hazelnut_14": {
+      "frac_change_decision_differs_tau_owner_vs_tau_c": 0.00012755102040816328,
+      "frac_changed_by_ntm_floor": 0.029464285714285714,
+      "frac_dM_gt_tau_own_category": 0.034183673469387756,
+      "frac_dM_gt_tau_owner": 0.03431122448979592,
+      "frac_dX_lt_dM": 0.8659438775510204,
+      "frac_foreign_nn": 0.004209183673469388,
+      "max_reduction": 9.395744203266261,
+      "mean_abs_tau_owner_minus_tau_c_on_foreign": 2.8205577011989105,
+      "mean_reduction_all": 0.03417739121973072,
+      "mean_reduction_if_changed": 1.1599599444272248,
+      "n_normal_patches": 7840,
+      "tails": {
+        "top10pct": {
+          "frac_changed": 0.29464285714285715,
+          "mean_reduction": 0.3417739121973073,
+          "q_after": 14.362211900858844,
+          "q_before": 14.36398323436826
+        },
+        "top1pct": {
+          "frac_changed": 0.8354430379746836,
+          "mean_reduction": 2.1880963786927725,
+          "q_after": 15.682952626625612,
+          "q_before": 17.19068990644694
+        },
+        "top5pct": {
+          "frac_changed": 0.5892857142857143,
+          "mean_reduction": 0.6835478243946146,
+          "q_after": 15.266170915342247,
+          "q_before": 15.280205389861417
+        }
+      }
+    }
+  },
+  "tau": {
+    "bottle": 9.357292864003588,
+    "cable": 14.377726755572144,
+    "capsule": 9.168074127083846,
+    "carpet": 13.197591034597197,
+    "grid": 15.367915039790418,
+    "hazelnut": 15.682952626625612,
+    "leather": 14.508298189034063,
+    "metal_nut": 14.649482360631666,
+    "pill": 11.508106218412749,
+    "screw": 17.086307252740664,
+    "tile": 16.379846863974464,
+    "toothbrush": 13.363199957220656,
+    "transistor": 16.92328897003122,
+    "wood": 17.870134125981668,
+    "zipper": 12.19737652596274
+  }
+}

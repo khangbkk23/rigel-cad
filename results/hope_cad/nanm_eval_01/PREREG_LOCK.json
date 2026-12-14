@@ -1,0 +1,4310 @@
+{
+ "registration": {
+  "protocols/task_nanm_eval_01_registration.md": "30a155ebeebe5e254ead1a4e10f63394ce32ff6686eed6f61ca01afadea69409"
+ },
+ "task": {
+  "protocols/task_nanm_eval_01.md": "fb6069d6ba90c4115335b87db351617c207168f74202ac47c4035ff011989977"
+ },
+ "code": {
+  "exps/nanm_eval_01/common.py": "a83f94cd13291bd89515b0f2a20b72a18bf79bab16a9f13f7936ca7fe623dc50",
+  "exps/nanm_eval_01/audit.py": "e03f16cd403414d5936f09f49612e39e6cc0c2048ed9360678030f5302083115",
+  "exps/nanm_eval_01/arms.py": "de1449fdc2097d2c3b95ef4c7166eb38b42ca5ca9a699bda0ac11dcbb247bc26",
+  "exps/nanm_eval_01/metrics.py": "05b75168edcba1daa6f186b98c963356d0f755cf25afcc62aa956c8b78a41c59",
+  "exps/nanm_eval_01/run.py": "387aed085939a8b498acb6230c10659d3daf38f02ec84bb64bfab1df450cc5b4",
+  "exps/nanm_eval_01/summary.py": "4a7bffa1f9ffdb2311d96727213e6e4eb871972b17c1ddc3b78c8e56ba4b3be1",
+  "exps/nanm_eval_01/test_eval.py": "0e1fca276e4c135c069d2d2bd874493209b7ad7e48a093ddd9ce4b5975d93b16"
+ },
+ "canonical_sources": {
+  "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
+  "exps/bench_g3/run.py": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
+  "exps/bench_g3/metrics_split.py": "5be4771a27b380d2a3adbc822e373d43292a075d2ba0dccd0f4aea2015a0383a",
+  "exps/bench_g3/test_run.py": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
+  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+  "exps/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+  "exps/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+  "exps/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/nanm_repro_01/run.py": "87268cd07a40d80b218be7bcd52a45d74441e126548d6e5720dcebad0cd2e09b",
+  "protocols/task_bench_g3.md": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
+  "protocols/task_bench_g3_amendment_a1.md": "a318ae80df9695457d9c25c881d7c6807df2d143403985a9ea5e6aaaceae89a3",
+  "protocols/task_bench_g3_amendment_a2.md": "f1e397b2b1872c421bcdc576d081a5d2eac0ce549f0e8234634c44f2d2887f29",
+  "protocols/task_nanm_repro_01.md": "825ea6790132aa629f0e9b4b9be98070fd15eb7f1d7fd94ce41fa66662780490"
+ },
+ "source_audit_sha256": "78183b206630d99fd5a06c940533574289a52db89dcf38fa30b851265e1b6029",
+ "repro_artifacts": {
+  "bench_g3/NORMAL.json": "2b4c2367dabba081607f53c64366f09c6773aaaf4bec33d4b30c05ed21f68c93",
+  "bench_g3/SCORES_COMPLETE.json": "912bca824ceb21c44d7cc98a9b852d1311becda6b9e862df84eb861d478eacbf",
+  "bench_g3/EXTRACT_COMPLETE.json": "cf305961616294456128a6ec207fe2c64a33f8d17645e16dc860983ee388f523",
+  "bench_g3/LOCK.json": "9f7fa935037b16e1282efea2b471deb23e2e7d402662c3c7a435223f5bcced49",
+  "vbench_00/LOCK.json": "4e990c675300114fe7b6fdc3d6c2e4b349a93fcda86494577a247aea1e092e71",
+  "bench_g3/CELLS_mpdd.json": "83551161974ce9a55ee3d8185d393182c598faa265c95af4db36d20c2a122be0",
+  "bench_g3/CELLS_visa.json": "ed9e8e977946f8e03ba7f6c9fc1090755d0cd2034c2cd29b55697d0383ce0a4e",
+  "bench_g3/RESULT_mpdd.json": "ca3628c251f43502e1d7a36070270b974cf8bc2907b451e7400165ebabbf37b9",
+  "bench_g3/RESULT_visa.json": "1ad1191608ff1f27a15d4ee160b8e609b892823b3f2d9c0abc51067d15d42a95"
+ },
+ "env": {
+  "python": "3.11.17",
+  "torch": "2.10.0+cu126",
+  "cuda": "12.6",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "cudnn": 91002,
+  "driver": "560.94, 6141 MiB"
+ },
+ "plan": {
+  "mpdd": {
+   "cells": {
+    "a|2711": {
+     "order": [
+      "bracket_black",
+      "bracket_brown",
+      "bracket_white",
+      "connector",
+      "metal_plate",
+      "tubes"
+     ],
+     "seed": 2711,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       true,
+       true
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       true
+      ],
+      "B5": [
+       "B5",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ],
+      "B6": [
+       "B6",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ]
+     },
+     "arms_t2": {
+      "B3": [
+       "B3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ],
+      "B4a": [
+       "B4a",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ],
+      "B4b": [
+       "B4b",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ],
+      "N5P2": [
+       "N5P2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ],
+      "N5P4": [
+       "N5P4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       true
+      ],
+      "G3r@r0.25": [
+       "G3r",
+       {
+        "bracket_black": 343,
+        "bracket_brown": 218,
+        "bracket_white": 130,
+        "connector": 153,
+        "metal_plate": 67,
+        "tubes": 146
+       },
+       false,
+       true
+      ],
+      "A0r@r0.25": [
+       "A0r",
+       {
+        "bracket_black": 844,
+        "bracket_brown": 535,
+        "bracket_white": 318,
+        "connector": 376,
+        "metal_plate": 164,
+        "tubes": 357
+       },
+       false,
+       true
+      ],
+      "G1r@r0.25": [
+       "G1r",
+       {
+        "bracket_black": 343,
+        "bracket_brown": 218,
+        "bracket_white": 130,
+        "connector": 153,
+        "metal_plate": 67,
+        "tubes": 146
+       },
+       false,
+       true
+      ],
+      "G3r@r0.5": [
+       "G3r",
+       {
+        "bracket_black": 686,
+        "bracket_brown": 436,
+        "bracket_white": 259,
+        "connector": 306,
+        "metal_plate": 134,
+        "tubes": 291
+       },
+       false,
+       true
+      ],
+      "A0r@r0.5": [
+       "A0r",
+       {
+        "bracket_black": 1186,
+        "bracket_brown": 753,
+        "bracket_white": 448,
+        "connector": 529,
+        "metal_plate": 231,
+        "tubes": 502
+       },
+       false,
+       true
+      ],
+      "G1r@r0.5": [
+       "G1r",
+       {
+        "bracket_black": 686,
+        "bracket_brown": 436,
+        "bracket_white": 259,
+        "connector": 306,
+        "metal_plate": 134,
+        "tubes": 291
+       },
+       false,
+       true
+      ],
+      "G3r@r2": [
+       "G3r",
+       {
+        "bracket_black": 2744,
+        "bracket_brown": 1741,
+        "bracket_white": 1035,
+        "connector": 1224,
+        "metal_plate": 534,
+        "tubes": 1161
+       },
+       false,
+       true
+      ],
+      "A0r@r2": [
+       "A0r",
+       {
+        "bracket_black": 3245,
+        "bracket_brown": 2058,
+        "bracket_white": 1224,
+        "connector": 1446,
+        "metal_plate": 631,
+        "tubes": 1372
+       },
+       false,
+       true
+      ],
+      "G1r@r2": [
+       "G1r",
+       {
+        "bracket_black": 2744,
+        "bracket_brown": 1741,
+        "bracket_white": 1035,
+        "connector": 1224,
+        "metal_plate": 534,
+        "tubes": 1161
+       },
+       false,
+       true
+      ],
+      "G3r@cap16": [
+       "G3r",
+       {
+        "bracket_black": 3053,
+        "bracket_brown": 1936,
+        "bracket_white": 1152,
+        "connector": 1361,
+        "metal_plate": 593,
+        "tubes": 1291
+       },
+       false,
+       true
+      ],
+      "N1r@cap16": [
+       "N1r",
+       {
+        "bracket_black": 3053,
+        "bracket_brown": 1936,
+        "bracket_white": 1152,
+        "connector": 1361,
+        "metal_plate": 593,
+        "tubes": 1291
+       },
+       false,
+       true
+      ],
+      "N4r@cap16": [
+       "N4r",
+       {
+        "bracket_black": 3053,
+        "bracket_brown": 1936,
+        "bracket_white": 1152,
+        "connector": 1361,
+        "metal_plate": 593,
+        "tubes": 1291
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap16": [
+       "N5P2r",
+       {
+        "bracket_black": 3053,
+        "bracket_brown": 1936,
+        "bracket_white": 1152,
+        "connector": 1361,
+        "metal_plate": 593,
+        "tubes": 1291
+       },
+       false,
+       true
+      ],
+      "A0cap@cap16": [
+       "A0cap",
+       {
+        "bracket_black": 3552,
+        "bracket_brown": 2253,
+        "bracket_white": 1340,
+        "connector": 1584,
+        "metal_plate": 691,
+        "tubes": 1502
+       },
+       false,
+       true
+      ],
+      "G1r@cap16": [
+       "G1r",
+       {
+        "bracket_black": 3052,
+        "bracket_brown": 1936,
+        "bracket_white": 1151,
+        "connector": 1361,
+        "metal_plate": 593,
+        "tubes": 1291
+       },
+       false,
+       true
+      ],
+      "G3r@cap32": [
+       "G3r",
+       {
+        "bracket_black": 6606,
+        "bracket_brown": 4190,
+        "bracket_white": 2492,
+        "connector": 2944,
+        "metal_plate": 1284,
+        "tubes": 2793
+       },
+       false,
+       true
+      ],
+      "N1r@cap32": [
+       "N1r",
+       {
+        "bracket_black": 6606,
+        "bracket_brown": 4190,
+        "bracket_white": 2492,
+        "connector": 2944,
+        "metal_plate": 1284,
+        "tubes": 2793
+       },
+       false,
+       true
+      ],
+      "N4r@cap32": [
+       "N4r",
+       {
+        "bracket_black": 6606,
+        "bracket_brown": 4190,
+        "bracket_white": 2492,
+        "connector": 2944,
+        "metal_plate": 1284,
+        "tubes": 2793
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap32": [
+       "N5P2r",
+       {
+        "bracket_black": 6606,
+        "bracket_brown": 4190,
+        "bracket_white": 2492,
+        "connector": 2944,
+        "metal_plate": 1284,
+        "tubes": 2793
+       },
+       false,
+       true
+      ],
+      "A0cap@cap32": [
+       "A0cap",
+       {
+        "bracket_black": 7105,
+        "bracket_brown": 4507,
+        "bracket_white": 2680,
+        "connector": 3167,
+        "metal_plate": 1381,
+        "tubes": 3005
+       },
+       false,
+       true
+      ],
+      "G1r@cap32": [
+       "G1r",
+       {
+        "bracket_black": 6605,
+        "bracket_brown": 4190,
+        "bracket_white": 2491,
+        "connector": 2944,
+        "metal_plate": 1284,
+        "tubes": 2793
+       },
+       false,
+       true
+      ],
+      "G3r@cap64": [
+       "G3r",
+       {
+        "bracket_black": 13711,
+        "bracket_brown": 8697,
+        "bracket_white": 5172,
+        "connector": 6112,
+        "metal_plate": 2664,
+        "tubes": 5798
+       },
+       false,
+       true
+      ],
+      "N1r@cap64": [
+       "N1r",
+       {
+        "bracket_black": 13711,
+        "bracket_brown": 8697,
+        "bracket_white": 5172,
+        "connector": 6112,
+        "metal_plate": 2664,
+        "tubes": 5798
+       },
+       false,
+       true
+      ],
+      "N4r@cap64": [
+       "N4r",
+       {
+        "bracket_black": 13711,
+        "bracket_brown": 8697,
+        "bracket_white": 5172,
+        "connector": 6112,
+        "metal_plate": 2664,
+        "tubes": 5798
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap64": [
+       "N5P2r",
+       {
+        "bracket_black": 13711,
+        "bracket_brown": 8697,
+        "bracket_white": 5172,
+        "connector": 6112,
+        "metal_plate": 2664,
+        "tubes": 5798
+       },
+       false,
+       true
+      ],
+      "A0cap@cap64": [
+       "A0cap",
+       {
+        "bracket_black": 14211,
+        "bracket_brown": 9014,
+        "bracket_white": 5360,
+        "connector": 6334,
+        "metal_plate": 2761,
+        "tubes": 6010
+       },
+       false,
+       true
+      ],
+      "G1r@cap64": [
+       "G1r",
+       {
+        "bracket_black": 13711,
+        "bracket_brown": 8697,
+        "bracket_white": 5171,
+        "connector": 6111,
+        "metal_plate": 2664,
+        "tubes": 5798
+       },
+       false,
+       true
+      ],
+      "G3r@cap128": [
+       "G3r",
+       {
+        "bracket_black": 27923,
+        "bracket_brown": 17712,
+        "bracket_white": 10531,
+        "connector": 12446,
+        "metal_plate": 5425,
+        "tubes": 11808
+       },
+       false,
+       true
+      ],
+      "N1r@cap128": [
+       "N1r",
+       {
+        "bracket_black": 27923,
+        "bracket_brown": 17712,
+        "bracket_white": 10531,
+        "connector": 12446,
+        "metal_plate": 5425,
+        "tubes": 11808
+       },
+       false,
+       true
+      ],
+      "N4r@cap128": [
+       "N4r",
+       {
+        "bracket_black": 27923,
+        "bracket_brown": 17712,
+        "bracket_white": 10531,
+        "connector": 12446,
+        "metal_plate": 5425,
+        "tubes": 11808
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap128": [
+       "N5P2r",
+       {
+        "bracket_black": 27923,
+        "bracket_brown": 17712,
+        "bracket_white": 10531,
+        "connector": 12446,
+        "metal_plate": 5425,
+        "tubes": 11808
+       },
+       false,
+       true
+      ],
+      "A0cap@cap128": [
+       "A0cap",
+       {
+        "bracket_black": 28423,
+        "bracket_brown": 18028,
+        "bracket_white": 10720,
+        "connector": 12669,
+        "metal_plate": 5522,
+        "tubes": 12019
+       },
+       false,
+       true
+      ],
+      "G1r@cap128": [
+       "G1r",
+       {
+        "bracket_black": 27922,
+        "bracket_brown": 17711,
+        "bracket_white": 10531,
+        "connector": 12446,
+        "metal_plate": 5425,
+        "tubes": 11808
+       },
+       false,
+       true
+      ],
+      "EQB": [
+       "EQB",
+       {
+        "bracket_black": 945,
+        "bracket_brown": 600,
+        "bracket_white": 357,
+        "connector": 422,
+        "metal_plate": 184,
+        "tubes": 400
+       },
+       false,
+       true
+      ]
+     }
+    },
+    "b|2711": {
+     "order": [
+      "tubes",
+      "metal_plate",
+      "connector",
+      "bracket_white",
+      "bracket_brown",
+      "bracket_black"
+     ],
+     "seed": 2711,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "c|2711": {
+     "order": [
+      "metal_plate",
+      "connector",
+      "bracket_black",
+      "bracket_brown",
+      "tubes",
+      "bracket_white"
+     ],
+     "seed": 2711,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "a|2712": {
+     "order": [
+      "bracket_black",
+      "bracket_brown",
+      "bracket_white",
+      "connector",
+      "metal_plate",
+      "tubes"
+     ],
+     "seed": 2712,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       true,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "B5": [
+       "B5",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B6": [
+       "B6",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "b|2712": {
+     "order": [
+      "tubes",
+      "metal_plate",
+      "connector",
+      "bracket_white",
+      "bracket_brown",
+      "bracket_black"
+     ],
+     "seed": 2712,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "c|2712": {
+     "order": [
+      "metal_plate",
+      "connector",
+      "bracket_black",
+      "bracket_brown",
+      "tubes",
+      "bracket_white"
+     ],
+     "seed": 2712,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "a|2713": {
+     "order": [
+      "bracket_black",
+      "bracket_brown",
+      "bracket_white",
+      "connector",
+      "metal_plate",
+      "tubes"
+     ],
+     "seed": 2713,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       true,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       true,
+       false
+      ],
+      "B5": [
+       "B5",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B6": [
+       "B6",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "b|2713": {
+     "order": [
+      "tubes",
+      "metal_plate",
+      "connector",
+      "bracket_white",
+      "bracket_brown",
+      "bracket_black"
+     ],
+     "seed": 2713,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "c|2713": {
+     "order": [
+      "metal_plate",
+      "connector",
+      "bracket_black",
+      "bracket_brown",
+      "tubes",
+      "bracket_white"
+     ],
+     "seed": 2713,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "bracket_black": 1872,
+        "bracket_brown": 1188,
+        "bracket_white": 707,
+        "connector": 835,
+        "metal_plate": 364,
+        "tubes": 792
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "bracket_black": 1372,
+        "bracket_brown": 871,
+        "bracket_white": 518,
+        "connector": 612,
+        "metal_plate": 267,
+        "tubes": 581
+       },
+       false,
+       false
+      ]
+     }
+    }
+   },
+   "infeasible": {},
+   "sizes": {
+    "n_fit": {
+     "bracket_black": 137200,
+     "bracket_brown": 87024,
+     "bracket_white": 51744,
+     "connector": 61152,
+     "metal_plate": 26656,
+     "tubes": 58016
+    },
+    "k1": {
+     "bracket_black": 1372,
+     "bracket_brown": 871,
+     "bracket_white": 518,
+     "connector": 612,
+     "metal_plate": 267,
+     "tubes": 581
+    },
+    "a0b": {
+     "bracket_black": 1872,
+     "bracket_brown": 1188,
+     "bracket_white": 707,
+     "connector": 835,
+     "metal_plate": 364,
+     "tubes": 792
+    },
+    "n_fit_list": [
+     137200,
+     87024,
+     51744,
+     61152,
+     26656,
+     58016
+    ]
+   },
+   "orders": {
+    "a": [
+     "bracket_black",
+     "bracket_brown",
+     "bracket_white",
+     "connector",
+     "metal_plate",
+     "tubes"
+    ],
+    "b": [
+     "tubes",
+     "metal_plate",
+     "connector",
+     "bracket_white",
+     "bracket_brown",
+     "bracket_black"
+    ],
+    "c": [
+     "metal_plate",
+     "connector",
+     "bracket_black",
+     "bracket_brown",
+     "tubes",
+     "bracket_white"
+    ]
+   },
+   "eqb_bytes": 4466696
+  },
+  "visa": {
+   "cells": {
+    "a|2711": {
+     "order": [
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "macaroni1",
+      "macaroni2",
+      "pcb1",
+      "pcb2",
+      "pcb3",
+      "pcb4",
+      "pipe_fryum"
+     ],
+     "seed": 2711,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       true,
+       true
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       true
+      ],
+      "B5": [
+       "B5",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ],
+      "B6": [
+       "B6",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ]
+     },
+     "arms_t2": {
+      "B3": [
+       "B3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ],
+      "B4a": [
+       "B4a",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ],
+      "B4b": [
+       "B4b",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ],
+      "N5P2": [
+       "N5P2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ],
+      "N5P4": [
+       "N5P4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       true
+      ],
+      "G3r@r0.25": [
+       "G3r",
+       {
+        "candle": 1059,
+        "capsules": 639,
+        "cashew": 530,
+        "chewinggum": 536,
+        "fryum": 530,
+        "macaroni1": 1059,
+        "macaroni2": 1059,
+        "pcb1": 1067,
+        "pcb2": 1061,
+        "pcb3": 1065,
+        "pcb4": 1067,
+        "pipe_fryum": 530
+       },
+       false,
+       true
+      ],
+      "A0r@r0.25": [
+       "A0r",
+       {
+        "candle": 1219,
+        "capsules": 736,
+        "cashew": 610,
+        "chewinggum": 616,
+        "fryum": 610,
+        "macaroni1": 1219,
+        "macaroni2": 1219,
+        "pcb1": 1227,
+        "pcb2": 1221,
+        "pcb3": 1225,
+        "pcb4": 1227,
+        "pipe_fryum": 610
+       },
+       false,
+       true
+      ],
+      "G1r@r0.25": [
+       "G1r",
+       {
+        "candle": 1059,
+        "capsules": 639,
+        "cashew": 530,
+        "chewinggum": 536,
+        "fryum": 530,
+        "macaroni1": 1059,
+        "macaroni2": 1059,
+        "pcb1": 1067,
+        "pcb2": 1061,
+        "pcb3": 1065,
+        "pcb4": 1067,
+        "pipe_fryum": 530
+       },
+       false,
+       true
+      ],
+      "G3r@r0.5": [
+       "G3r",
+       {
+        "candle": 2117,
+        "capsules": 1278,
+        "cashew": 1059,
+        "chewinggum": 1071,
+        "fryum": 1059,
+        "macaroni1": 2117,
+        "macaroni2": 2117,
+        "pcb1": 2133,
+        "pcb2": 2121,
+        "pcb3": 2129,
+        "pcb4": 2133,
+        "pipe_fryum": 1059
+       },
+       false,
+       true
+      ],
+      "A0r@r0.5": [
+       "A0r",
+       {
+        "candle": 2277,
+        "capsules": 1375,
+        "cashew": 1139,
+        "chewinggum": 1151,
+        "fryum": 1139,
+        "macaroni1": 2277,
+        "macaroni2": 2277,
+        "pcb1": 2293,
+        "pcb2": 2281,
+        "pcb3": 2289,
+        "pcb4": 2293,
+        "pipe_fryum": 1139
+       },
+       false,
+       true
+      ],
+      "G1r@r0.5": [
+       "G1r",
+       {
+        "candle": 2117,
+        "capsules": 1278,
+        "cashew": 1059,
+        "chewinggum": 1071,
+        "fryum": 1059,
+        "macaroni1": 2117,
+        "macaroni2": 2117,
+        "pcb1": 2133,
+        "pcb2": 2121,
+        "pcb3": 2129,
+        "pcb4": 2133,
+        "pipe_fryum": 1059
+       },
+       false,
+       true
+      ],
+      "G3r@r2": [
+       "G3r",
+       {
+        "candle": 8468,
+        "capsules": 5112,
+        "cashew": 4234,
+        "chewinggum": 4281,
+        "fryum": 4234,
+        "macaroni1": 8468,
+        "macaroni2": 8468,
+        "pcb1": 8530,
+        "pcb2": 8483,
+        "pcb3": 8515,
+        "pcb4": 8530,
+        "pipe_fryum": 4234
+       },
+       false,
+       true
+      ],
+      "A0r@r2": [
+       "A0r",
+       {
+        "candle": 8627,
+        "capsules": 5209,
+        "cashew": 4314,
+        "chewinggum": 4362,
+        "fryum": 4314,
+        "macaroni1": 8627,
+        "macaroni2": 8627,
+        "pcb1": 8691,
+        "pcb2": 8643,
+        "pcb3": 8675,
+        "pcb4": 8691,
+        "pipe_fryum": 4314
+       },
+       false,
+       true
+      ],
+      "G1r@r2": [
+       "G1r",
+       {
+        "candle": 8468,
+        "capsules": 5112,
+        "cashew": 4234,
+        "chewinggum": 4281,
+        "fryum": 4234,
+        "macaroni1": 8468,
+        "macaroni2": 8468,
+        "pcb1": 8530,
+        "pcb2": 8483,
+        "pcb3": 8515,
+        "pcb4": 8530,
+        "pipe_fryum": 4234
+       },
+       false,
+       true
+      ],
+      "G3r@cap16": [
+       "G3r",
+       {
+        "candle": 974,
+        "capsules": 589,
+        "cashew": 487,
+        "chewinggum": 493,
+        "fryum": 487,
+        "macaroni1": 974,
+        "macaroni2": 974,
+        "pcb1": 982,
+        "pcb2": 976,
+        "pcb3": 980,
+        "pcb4": 982,
+        "pipe_fryum": 487
+       },
+       false,
+       true
+      ],
+      "N1r@cap16": [
+       "N1r",
+       {
+        "candle": 974,
+        "capsules": 589,
+        "cashew": 487,
+        "chewinggum": 493,
+        "fryum": 487,
+        "macaroni1": 974,
+        "macaroni2": 974,
+        "pcb1": 982,
+        "pcb2": 976,
+        "pcb3": 980,
+        "pcb4": 982,
+        "pipe_fryum": 487
+       },
+       false,
+       true
+      ],
+      "N4r@cap16": [
+       "N4r",
+       {
+        "candle": 974,
+        "capsules": 589,
+        "cashew": 487,
+        "chewinggum": 493,
+        "fryum": 487,
+        "macaroni1": 974,
+        "macaroni2": 974,
+        "pcb1": 982,
+        "pcb2": 976,
+        "pcb3": 980,
+        "pcb4": 982,
+        "pipe_fryum": 487
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap16": [
+       "N5P2r",
+       {
+        "candle": 974,
+        "capsules": 589,
+        "cashew": 487,
+        "chewinggum": 493,
+        "fryum": 487,
+        "macaroni1": 974,
+        "macaroni2": 974,
+        "pcb1": 982,
+        "pcb2": 976,
+        "pcb3": 980,
+        "pcb4": 982,
+        "pipe_fryum": 487
+       },
+       false,
+       true
+      ],
+      "A0cap@cap16": [
+       "A0cap",
+       {
+        "candle": 1134,
+        "capsules": 685,
+        "cashew": 567,
+        "chewinggum": 574,
+        "fryum": 567,
+        "macaroni1": 1134,
+        "macaroni2": 1134,
+        "pcb1": 1142,
+        "pcb2": 1136,
+        "pcb3": 1140,
+        "pcb4": 1142,
+        "pipe_fryum": 567
+       },
+       false,
+       true
+      ],
+      "G1r@cap16": [
+       "G1r",
+       {
+        "candle": 974,
+        "capsules": 588,
+        "cashew": 487,
+        "chewinggum": 493,
+        "fryum": 487,
+        "macaroni1": 974,
+        "macaroni2": 974,
+        "pcb1": 982,
+        "pcb2": 976,
+        "pcb3": 980,
+        "pcb4": 982,
+        "pipe_fryum": 487
+       },
+       false,
+       true
+      ],
+      "G3r@cap32": [
+       "G3r",
+       {
+        "candle": 2108,
+        "capsules": 1273,
+        "cashew": 1054,
+        "chewinggum": 1066,
+        "fryum": 1054,
+        "macaroni1": 2108,
+        "macaroni2": 2108,
+        "pcb1": 2124,
+        "pcb2": 2112,
+        "pcb3": 2120,
+        "pcb4": 2124,
+        "pipe_fryum": 1054
+       },
+       false,
+       true
+      ],
+      "N1r@cap32": [
+       "N1r",
+       {
+        "candle": 2108,
+        "capsules": 1273,
+        "cashew": 1054,
+        "chewinggum": 1066,
+        "fryum": 1054,
+        "macaroni1": 2108,
+        "macaroni2": 2108,
+        "pcb1": 2124,
+        "pcb2": 2112,
+        "pcb3": 2120,
+        "pcb4": 2124,
+        "pipe_fryum": 1054
+       },
+       false,
+       true
+      ],
+      "N4r@cap32": [
+       "N4r",
+       {
+        "candle": 2108,
+        "capsules": 1273,
+        "cashew": 1054,
+        "chewinggum": 1066,
+        "fryum": 1054,
+        "macaroni1": 2108,
+        "macaroni2": 2108,
+        "pcb1": 2124,
+        "pcb2": 2112,
+        "pcb3": 2120,
+        "pcb4": 2124,
+        "pipe_fryum": 1054
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap32": [
+       "N5P2r",
+       {
+        "candle": 2108,
+        "capsules": 1273,
+        "cashew": 1054,
+        "chewinggum": 1066,
+        "fryum": 1054,
+        "macaroni1": 2108,
+        "macaroni2": 2108,
+        "pcb1": 2124,
+        "pcb2": 2112,
+        "pcb3": 2120,
+        "pcb4": 2124,
+        "pipe_fryum": 1054
+       },
+       false,
+       true
+      ],
+      "A0cap@cap32": [
+       "A0cap",
+       {
+        "candle": 2268,
+        "capsules": 1369,
+        "cashew": 1134,
+        "chewinggum": 1147,
+        "fryum": 1134,
+        "macaroni1": 2268,
+        "macaroni2": 2268,
+        "pcb1": 2285,
+        "pcb2": 2272,
+        "pcb3": 2281,
+        "pcb4": 2285,
+        "pipe_fryum": 1134
+       },
+       false,
+       true
+      ],
+      "G1r@cap32": [
+       "G1r",
+       {
+        "candle": 2108,
+        "capsules": 1273,
+        "cashew": 1054,
+        "chewinggum": 1066,
+        "fryum": 1054,
+        "macaroni1": 2108,
+        "macaroni2": 2108,
+        "pcb1": 2124,
+        "pcb2": 2112,
+        "pcb3": 2120,
+        "pcb4": 2124,
+        "pipe_fryum": 1054
+       },
+       false,
+       true
+      ],
+      "G3r@cap64": [
+       "G3r",
+       {
+        "candle": 4376,
+        "capsules": 2642,
+        "cashew": 2188,
+        "chewinggum": 2213,
+        "fryum": 2188,
+        "macaroni1": 4376,
+        "macaroni2": 4376,
+        "pcb1": 4409,
+        "pcb2": 4385,
+        "pcb3": 4401,
+        "pcb4": 4409,
+        "pipe_fryum": 2188
+       },
+       false,
+       true
+      ],
+      "N1r@cap64": [
+       "N1r",
+       {
+        "candle": 4376,
+        "capsules": 2642,
+        "cashew": 2188,
+        "chewinggum": 2213,
+        "fryum": 2188,
+        "macaroni1": 4376,
+        "macaroni2": 4376,
+        "pcb1": 4409,
+        "pcb2": 4385,
+        "pcb3": 4401,
+        "pcb4": 4409,
+        "pipe_fryum": 2188
+       },
+       false,
+       true
+      ],
+      "N4r@cap64": [
+       "N4r",
+       {
+        "candle": 4376,
+        "capsules": 2642,
+        "cashew": 2188,
+        "chewinggum": 2213,
+        "fryum": 2188,
+        "macaroni1": 4376,
+        "macaroni2": 4376,
+        "pcb1": 4409,
+        "pcb2": 4385,
+        "pcb3": 4401,
+        "pcb4": 4409,
+        "pipe_fryum": 2188
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap64": [
+       "N5P2r",
+       {
+        "candle": 4376,
+        "capsules": 2642,
+        "cashew": 2188,
+        "chewinggum": 2213,
+        "fryum": 2188,
+        "macaroni1": 4376,
+        "macaroni2": 4376,
+        "pcb1": 4409,
+        "pcb2": 4385,
+        "pcb3": 4401,
+        "pcb4": 4409,
+        "pipe_fryum": 2188
+       },
+       false,
+       true
+      ],
+      "A0cap@cap64": [
+       "A0cap",
+       {
+        "candle": 4536,
+        "capsules": 2739,
+        "cashew": 2268,
+        "chewinggum": 2293,
+        "fryum": 2268,
+        "macaroni1": 4536,
+        "macaroni2": 4536,
+        "pcb1": 4570,
+        "pcb2": 4545,
+        "pcb3": 4561,
+        "pcb4": 4570,
+        "pipe_fryum": 2268
+       },
+       false,
+       true
+      ],
+      "G1r@cap64": [
+       "G1r",
+       {
+        "candle": 4376,
+        "capsules": 2642,
+        "cashew": 2188,
+        "chewinggum": 2213,
+        "fryum": 2188,
+        "macaroni1": 4376,
+        "macaroni2": 4376,
+        "pcb1": 4409,
+        "pcb2": 4385,
+        "pcb3": 4401,
+        "pcb4": 4409,
+        "pipe_fryum": 2188
+       },
+       false,
+       true
+      ],
+      "G3r@cap128": [
+       "G3r",
+       {
+        "candle": 8912,
+        "capsules": 5381,
+        "cashew": 4456,
+        "chewinggum": 4506,
+        "fryum": 4456,
+        "macaroni1": 8912,
+        "macaroni2": 8912,
+        "pcb1": 8979,
+        "pcb2": 8929,
+        "pcb3": 8962,
+        "pcb4": 8979,
+        "pipe_fryum": 4456
+       },
+       false,
+       true
+      ],
+      "N1r@cap128": [
+       "N1r",
+       {
+        "candle": 8912,
+        "capsules": 5381,
+        "cashew": 4456,
+        "chewinggum": 4506,
+        "fryum": 4456,
+        "macaroni1": 8912,
+        "macaroni2": 8912,
+        "pcb1": 8979,
+        "pcb2": 8929,
+        "pcb3": 8962,
+        "pcb4": 8979,
+        "pipe_fryum": 4456
+       },
+       false,
+       true
+      ],
+      "N4r@cap128": [
+       "N4r",
+       {
+        "candle": 8912,
+        "capsules": 5381,
+        "cashew": 4456,
+        "chewinggum": 4506,
+        "fryum": 4456,
+        "macaroni1": 8912,
+        "macaroni2": 8912,
+        "pcb1": 8979,
+        "pcb2": 8929,
+        "pcb3": 8962,
+        "pcb4": 8979,
+        "pipe_fryum": 4456
+       },
+       false,
+       true
+      ],
+      "N5P2r@cap128": [
+       "N5P2r",
+       {
+        "candle": 8912,
+        "capsules": 5381,
+        "cashew": 4456,
+        "chewinggum": 4506,
+        "fryum": 4456,
+        "macaroni1": 8912,
+        "macaroni2": 8912,
+        "pcb1": 8979,
+        "pcb2": 8929,
+        "pcb3": 8962,
+        "pcb4": 8979,
+        "pipe_fryum": 4456
+       },
+       false,
+       true
+      ],
+      "A0cap@cap128": [
+       "A0cap",
+       {
+        "candle": 9072,
+        "capsules": 5477,
+        "cashew": 4536,
+        "chewinggum": 4587,
+        "fryum": 4536,
+        "macaroni1": 9072,
+        "macaroni2": 9072,
+        "pcb1": 9140,
+        "pcb2": 9089,
+        "pcb3": 9123,
+        "pcb4": 9140,
+        "pipe_fryum": 4536
+       },
+       false,
+       true
+      ],
+      "G1r@cap128": [
+       "G1r",
+       {
+        "candle": 8912,
+        "capsules": 5381,
+        "cashew": 4456,
+        "chewinggum": 4506,
+        "fryum": 4456,
+        "macaroni1": 8912,
+        "macaroni2": 8912,
+        "pcb1": 8979,
+        "pcb2": 8929,
+        "pcb3": 8962,
+        "pcb4": 8979,
+        "pipe_fryum": 4456
+       },
+       false,
+       true
+      ],
+      "EQB": [
+       "EQB",
+       {
+        "candle": 599,
+        "capsules": 362,
+        "cashew": 300,
+        "chewinggum": 303,
+        "fryum": 300,
+        "macaroni1": 599,
+        "macaroni2": 599,
+        "pcb1": 603,
+        "pcb2": 600,
+        "pcb3": 602,
+        "pcb4": 603,
+        "pipe_fryum": 300
+       },
+       false,
+       true
+      ]
+     }
+    },
+    "b|2711": {
+     "order": [
+      "pipe_fryum",
+      "pcb4",
+      "pcb3",
+      "pcb2",
+      "pcb1",
+      "macaroni2",
+      "macaroni1",
+      "fryum",
+      "chewinggum",
+      "cashew",
+      "capsules",
+      "candle"
+     ],
+     "seed": 2711,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "c|2711": {
+     "order": [
+      "capsules",
+      "macaroni2",
+      "fryum",
+      "pipe_fryum",
+      "chewinggum",
+      "pcb4",
+      "candle",
+      "macaroni1",
+      "pcb2",
+      "pcb3",
+      "pcb1",
+      "cashew"
+     ],
+     "seed": 2711,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "a|2712": {
+     "order": [
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "macaroni1",
+      "macaroni2",
+      "pcb1",
+      "pcb2",
+      "pcb3",
+      "pcb4",
+      "pipe_fryum"
+     ],
+     "seed": 2712,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       true,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "B5": [
+       "B5",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B6": [
+       "B6",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "b|2712": {
+     "order": [
+      "pipe_fryum",
+      "pcb4",
+      "pcb3",
+      "pcb2",
+      "pcb1",
+      "macaroni2",
+      "macaroni1",
+      "fryum",
+      "chewinggum",
+      "cashew",
+      "capsules",
+      "candle"
+     ],
+     "seed": 2712,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "c|2712": {
+     "order": [
+      "capsules",
+      "macaroni2",
+      "fryum",
+      "pipe_fryum",
+      "chewinggum",
+      "pcb4",
+      "candle",
+      "macaroni1",
+      "pcb2",
+      "pcb3",
+      "pcb1",
+      "cashew"
+     ],
+     "seed": 2712,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "a|2713": {
+     "order": [
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "macaroni1",
+      "macaroni2",
+      "pcb1",
+      "pcb2",
+      "pcb3",
+      "pcb4",
+      "pipe_fryum"
+     ],
+     "seed": 2713,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       true,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       true,
+       false
+      ],
+      "B5": [
+       "B5",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B6": [
+       "B6",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "b|2713": {
+     "order": [
+      "pipe_fryum",
+      "pcb4",
+      "pcb3",
+      "pcb2",
+      "pcb1",
+      "macaroni2",
+      "macaroni1",
+      "fryum",
+      "chewinggum",
+      "cashew",
+      "capsules",
+      "candle"
+     ],
+     "seed": 2713,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    },
+    "c|2713": {
+     "order": [
+      "capsules",
+      "macaroni2",
+      "fryum",
+      "pipe_fryum",
+      "chewinggum",
+      "pcb4",
+      "candle",
+      "macaroni1",
+      "pcb2",
+      "pcb3",
+      "pcb1",
+      "cashew"
+     ],
+     "seed": 2713,
+     "tier": 1,
+     "arms": {
+      "N0": [
+       "N0",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "A1": [
+       "A1",
+       {
+        "candle": 4394,
+        "capsules": 2653,
+        "cashew": 2197,
+        "chewinggum": 2221,
+        "fryum": 2197,
+        "macaroni1": 4394,
+        "macaroni2": 4394,
+        "pcb1": 4425,
+        "pcb2": 4402,
+        "pcb3": 4418,
+        "pcb4": 4425,
+        "pipe_fryum": 2197
+       },
+       false,
+       false
+      ],
+      "A2": [
+       "A2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "B1": [
+       "B1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N1": [
+       "N1",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N2": [
+       "N2",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N3": [
+       "N3",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ],
+      "N4": [
+       "N4",
+       {
+        "candle": 4234,
+        "capsules": 2556,
+        "cashew": 2117,
+        "chewinggum": 2141,
+        "fryum": 2117,
+        "macaroni1": 4234,
+        "macaroni2": 4234,
+        "pcb1": 4265,
+        "pcb2": 4242,
+        "pcb3": 4258,
+        "pcb4": 4265,
+        "pipe_fryum": 2117
+       },
+       false,
+       false
+      ]
+     }
+    }
+   },
+   "infeasible": {},
+   "sizes": {
+    "n_fit": {
+     "candle": 423360,
+     "capsules": 255584,
+     "cashew": 211680,
+     "chewinggum": 214032,
+     "fryum": 211680,
+     "macaroni1": 423360,
+     "macaroni2": 423360,
+     "pcb1": 426496,
+     "pcb2": 424144,
+     "pcb3": 425712,
+     "pcb4": 426496,
+     "pipe_fryum": 211680
+    },
+    "k1": {
+     "candle": 4234,
+     "capsules": 2556,
+     "cashew": 2117,
+     "chewinggum": 2141,
+     "fryum": 2117,
+     "macaroni1": 4234,
+     "macaroni2": 4234,
+     "pcb1": 4265,
+     "pcb2": 4242,
+     "pcb3": 4258,
+     "pcb4": 4265,
+     "pipe_fryum": 2117
+    },
+    "a0b": {
+     "candle": 4394,
+     "capsules": 2653,
+     "cashew": 2197,
+     "chewinggum": 2221,
+     "fryum": 2197,
+     "macaroni1": 4394,
+     "macaroni2": 4394,
+     "pcb1": 4425,
+     "pcb2": 4402,
+     "pcb3": 4418,
+     "pcb4": 4425,
+     "pipe_fryum": 2197
+    },
+    "n_fit_list": [
+     423360,
+     255584,
+     211680,
+     214032,
+     211680,
+     423360,
+     423360,
+     426496,
+     424144,
+     425712,
+     426496,
+     211680
+    ]
+   },
+   "orders": {
+    "a": [
+     "candle",
+     "capsules",
+     "cashew",
+     "chewinggum",
+     "fryum",
+     "macaroni1",
+     "macaroni2",
+     "pcb1",
+     "pcb2",
+     "pcb3",
+     "pcb4",
+     "pipe_fryum"
+    ],
+    "b": [
+     "pipe_fryum",
+     "pcb4",
+     "pcb3",
+     "pcb2",
+     "pcb1",
+     "macaroni2",
+     "macaroni1",
+     "fryum",
+     "chewinggum",
+     "cashew",
+     "capsules",
+     "candle"
+    ],
+    "c": [
+     "capsules",
+     "macaroni2",
+     "fryum",
+     "pipe_fryum",
+     "chewinggum",
+     "pcb4",
+     "candle",
+     "macaroni1",
+     "pcb2",
+     "pcb3",
+     "pcb1",
+     "cashew"
+    ]
+   },
+   "eqb_bytes": 8862728
+  }
+ },
+ "budget": {
+  "gpu_hours": 4.0,
+  "cpu_wall_hours": 14.0,
+  "k_new_bytes": 42949672960,
+  "rss_bytes": 10200547328,
+  "d_free_min": 32212254720
+ },
+ "storage": {
+  "D_free": 295519645696,
+  "E_free": 207176028160,
+  "K_free": 237146136576,
+  "VHDX": 199127728128,
+  "time": "2026-11-23T08:23:45"
+ },
+ "time": "2026-11-23T08:23:45",
+ "git_head": "6c85597e2b9114396d55420d7eb259dc8e922eb9",
+ "exposure": "all MPDD/VisA metrics are EXPOSED-DEV; stored G3/A0b/G1b grids are pre-existing exposed artifacts"
+}

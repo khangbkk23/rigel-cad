@@ -1,0 +1,173 @@
+{
+ "timm_pretrained_cfg": {
+  "mean": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "std": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "interpolation": "bicubic",
+  "crop_pct": 0.9
+ },
+ "project_mean_std": [
+  [
+   0.485,
+   0.456,
+   0.406
+  ],
+  [
+   0.229,
+   0.224,
+   0.225
+  ]
+ ],
+ "categories": {
+  "bottle": {
+   "reproduce_cache_max_abs_diff": 0.0005970001220703125,
+   "reproduce_cache_rel": 3.645406422947417e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.38351550698280334,
+    "p05": 0.12528857588768005,
+    "min": -0.11499291658401489
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9181749224662781,
+   "rel_feature_change": 1.1040068864822388
+  },
+  "cable": {
+   "reproduce_cache_max_abs_diff": 0.0015583038330078125,
+   "reproduce_cache_rel": 5.556408723350614e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.6338071227073669,
+    "p05": 0.24533534049987793,
+    "min": -0.0450107641518116
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9851738214492798,
+   "rel_feature_change": 0.8244262933731079
+  },
+  "capsule": {
+   "reproduce_cache_max_abs_diff": 0.0007638931274414062,
+   "reproduce_cache_rel": 5.83507289775298e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.2872411906719208,
+    "p05": 0.11185051500797272,
+    "min": -0.17316074669361115
+   },
+   "token_norm_ratio_0.5_over_imagenet": 1.0055054426193237,
+   "rel_feature_change": 1.2284055948257446
+  },
+  "screw": {
+   "reproduce_cache_max_abs_diff": 0.0008144378662109375,
+   "reproduce_cache_rel": 6.871685400255956e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.3122794032096863,
+    "p05": 0.09428517520427704,
+    "min": -0.21992847323417664
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9487764239311218,
+   "rel_feature_change": 1.1650315523147583
+  },
+  "transistor": {
+   "reproduce_cache_max_abs_diff": 0.0024394989013671875,
+   "reproduce_cache_rel": 6.718630629620748e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.5580455660820007,
+    "p05": 0.1434749811887741,
+    "min": 0.002639044774696231
+   },
+   "token_norm_ratio_0.5_over_imagenet": 1.0011661052703857,
+   "rel_feature_change": 0.8845034837722778
+  },
+  "zipper": {
+   "reproduce_cache_max_abs_diff": 0.0004024505615234375,
+   "reproduce_cache_rel": 5.702570433641085e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.45955684781074524,
+    "p05": 0.20984317362308502,
+    "min": 0.06609146296977997
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9679485559463501,
+   "rel_feature_change": 1.0286600589752197
+  },
+  "grid": {
+   "reproduce_cache_max_abs_diff": 0.0006651878356933594,
+   "reproduce_cache_rel": 5.256030817690771e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.7449185252189636,
+    "p05": 0.29508957266807556,
+    "min": -0.028731344267725945
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9383152723312378,
+   "rel_feature_change": 0.6739926338195801
+  },
+  "leather": {
+   "reproduce_cache_max_abs_diff": 0.0020236968994140625,
+   "reproduce_cache_rel": 1.54781955643557e-05,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.8026394248008728,
+    "p05": 0.3952552378177643,
+    "min": 0.01942426711320877
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9884600043296814,
+   "rel_feature_change": 0.5919711589813232
+  },
+  "pill": {
+   "reproduce_cache_max_abs_diff": 0.00016498565673828125,
+   "reproduce_cache_rel": 4.2175579437753186e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.30405154824256897,
+    "p05": 0.1364005208015442,
+    "min": -0.026842214167118073
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9700648188591003,
+   "rel_feature_change": 1.204666018486023
+  },
+  "metal_nut": {
+   "reproduce_cache_max_abs_diff": 0.00028228759765625,
+   "reproduce_cache_rel": 3.917839876521612e-06,
+   "patch_cosine_imagenet_vs_0.5": {
+    "mean": 0.4029889702796936,
+    "p05": 0.12474352866411209,
+    "min": -0.022673632949590683
+   },
+   "token_norm_ratio_0.5_over_imagenet": 0.9731984734535217,
+   "rel_feature_change": 1.1347815990447998
+  }
+ },
+ "opened_project_files": [
+  "./checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+  "./data/mvtec/bottle/train/good/000.png",
+  "./data/mvtec/bottle/train/good/001.png",
+  "./data/mvtec/cable/train/good/000.png",
+  "./data/mvtec/cable/train/good/001.png",
+  "./data/mvtec/capsule/train/good/000.png",
+  "./data/mvtec/capsule/train/good/001.png",
+  "./data/mvtec/grid/train/good/000.png",
+  "./data/mvtec/grid/train/good/001.png",
+  "./data/mvtec/leather/train/good/000.png",
+  "./data/mvtec/leather/train/good/001.png",
+  "./data/mvtec/metal_nut/train/good/000.png",
+  "./data/mvtec/metal_nut/train/good/001.png",
+  "./data/mvtec/pill/train/good/000.png",
+  "./data/mvtec/pill/train/good/001.png",
+  "./data/mvtec/screw/train/good/000.png",
+  "./data/mvtec/screw/train/good/001.png",
+  "./data/mvtec/transistor/train/good/000.png",
+  "./data/mvtec/transistor/train/good/001.png",
+  "./data/mvtec/zipper/train/good/000.png",
+  "./data/mvtec/zipper/train/good/001.png",
+  "./results/hope_cad/calm02/features/mvtec/bottle_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/cable_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/capsule_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/grid_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/leather_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/metal_nut_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/pill_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/screw_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/transistor_train.pt",
+  "./results/hope_cad/calm02/features/mvtec/zipper_train.pt"
+ ]
+}

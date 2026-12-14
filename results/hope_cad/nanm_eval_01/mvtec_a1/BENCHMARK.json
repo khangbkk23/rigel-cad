@@ -1,0 +1,682 @@
+{
+ "datasets": {
+  "mvtec": {
+   "N0": {
+    "final_ap": 0.6324545284112294,
+    "final_ap_exact": 0.632551652518184,
+    "final_auroc": 0.993543373150507,
+    "final_ap224": 0.6325541570767361,
+    "fm_ap": 0.003079069512231009,
+    "fm_auroc": 0.00037100584316279717,
+    "acq_ap": 0.6252165218194325,
+    "acq_auroc": 0.9930206206572648,
+    "per_task": {
+     "bottle": {
+      "acq_ap": 0.8442029356956482,
+      "final_ap": 0.8588871359825134,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8589673738872815,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "cable": {
+      "acq_ap": 0.46815967559814453,
+      "final_ap": 0.48726731538772583,
+      "acq_auroc": 0.9763868065967016,
+      "final_auroc": 0.9838830584707646,
+      "final_ap_exact": 0.48741630644298317,
+      "final_auroc_mapmax": 0.9707646176911545,
+      "final_auroc_gridmax": 0.9628935532233883
+     },
+     "capsule": {
+      "acq_ap": 0.5963682532310486,
+      "final_ap": 0.5933300852775574,
+      "acq_auroc": 0.9752692461108895,
+      "final_auroc": 0.9788591942560829,
+      "final_ap_exact": 0.5934427022461034,
+      "final_auroc_mapmax": 0.9656960510570403,
+      "final_auroc_gridmax": 0.9461507778220981
+     },
+     "carpet": {
+      "acq_ap": 0.7157570123672485,
+      "final_ap": 0.7396684288978577,
+      "acq_auroc": 0.9975922953451043,
+      "final_auroc": 0.9975922953451043,
+      "final_ap_exact": 0.7397552604502682,
+      "final_auroc_mapmax": 0.9979935794542536,
+      "final_auroc_gridmax": 0.9983948635634029
+     },
+     "grid": {
+      "acq_ap": 0.49729421734809875,
+      "final_ap": 0.4922143518924713,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.4922905864665408,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "hazelnut": {
+      "acq_ap": 0.7800870537757874,
+      "final_ap": 0.7954720258712769,
+      "acq_auroc": 0.9996428571428572,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7955580107337801,
+      "final_auroc_mapmax": 0.9996428571428572,
+      "final_auroc_gridmax": 0.9957142857142857
+     },
+     "leather": {
+      "acq_ap": 0.43222713470458984,
+      "final_ap": 0.4509661793708801,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.4510730148274268,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "metal_nut": {
+      "acq_ap": 0.7061730623245239,
+      "final_ap": 0.7177724838256836,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7178110156361625,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "pill": {
+      "acq_ap": 0.5722336769104004,
+      "final_ap": 0.5646217465400696,
+      "acq_auroc": 0.9860883797054009,
+      "final_auroc": 0.9863611565739225,
+      "final_ap_exact": 0.5647358422714644,
+      "final_auroc_mapmax": 0.9757228587015822,
+      "final_auroc_gridmax": 0.9705400981996727
+     },
+     "screw": {
+      "acq_ap": 0.5851005911827087,
+      "final_ap": 0.5869635939598083,
+      "acq_auroc": 0.9739700758352122,
+      "final_auroc": 0.973560155769625,
+      "final_ap_exact": 0.5870968841638655,
+      "final_auroc_mapmax": 0.9680262348841976,
+      "final_auroc_gridmax": 0.9635171141627381
+     },
+     "tile": {
+      "acq_ap": 0.7147018313407898,
+      "final_ap": 0.7404122352600098,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7404837364608365,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "toothbrush": {
+      "acq_ap": 0.698248028755188,
+      "final_ap": 0.6908944249153137,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.6909602532465653,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9944444444444445
+     },
+     "transistor": {
+      "acq_ap": 0.4952576160430908,
+      "final_ap": 0.494110107421875,
+      "acq_auroc": 0.9924999999999999,
+      "final_auroc": 0.9916666666666667,
+      "final_ap_exact": 0.49425999686573935,
+      "final_auroc_mapmax": 0.9920833333333333,
+      "final_auroc_gridmax": 0.9829166666666667
+     },
+     "wood": {
+      "acq_ap": 0.6779189109802246,
+      "final_ap": 0.6797199845314026,
+      "acq_auroc": 0.9938596491228071,
+      "final_auroc": 0.9912280701754386,
+      "final_ap_exact": 0.6798296127593743,
+      "final_auroc_mapmax": 0.9938596491228071,
+      "final_auroc_gridmax": 0.9956140350877194
+     },
+     "zipper": {
+      "acq_ap": 0.5945178270339966,
+      "final_ap": 0.5945178270339966,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.594594191314368,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9997373949579832
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.6324545284112294,
+     "2712": 0.6328490058581034,
+     "2713": 0.635343321164449
+    },
+    "seeds_final_auroc": {
+     "2711": 0.993543373150507,
+     "2712": 0.993497403735369,
+     "2713": 0.993783393308679
+    },
+    "orders_final_ap": {
+     "a": 0.6324545284112294,
+     "b": 0.6324574291706085,
+     "c": 0.6324552377065022
+    },
+    "bytes": 28707848
+   },
+   "A1": {
+    "final_ap": 0.6147296528021494,
+    "final_ap_exact": 0.614829416634143,
+    "final_auroc": 0.9923836887800483,
+    "final_ap224": 0.6148853190598373,
+    "fm_ap": 0.0015062008585248674,
+    "fm_auroc": 0.000471857579062667,
+    "acq_ap": 0.6084585070610047,
+    "acq_auroc": 0.9926866579028158,
+    "per_task": {
+     "bottle": {
+      "acq_ap": 0.8482642769813538,
+      "final_ap": 0.8628693222999573,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8629217444714533,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "cable": {
+      "acq_ap": 0.48315078020095825,
+      "final_ap": 0.4884929656982422,
+      "acq_auroc": 0.9814467766116941,
+      "final_auroc": 0.9835082458770615,
+      "final_ap_exact": 0.4886379822536472,
+      "final_auroc_mapmax": 0.9694527736131935,
+      "final_auroc_gridmax": 0.9561469265367317
+     },
+     "capsule": {
+      "acq_ap": 0.58583664894104,
+      "final_ap": 0.5858436822891235,
+      "acq_auroc": 0.9776625448743518,
+      "final_auroc": 0.9764658954926206,
+      "final_ap_exact": 0.5859471526685358,
+      "final_auroc_mapmax": 0.9601116872756283,
+      "final_auroc_gridmax": 0.943358595931392
+     },
+     "carpet": {
+      "acq_ap": 0.7165138125419617,
+      "final_ap": 0.7376532554626465,
+      "acq_auroc": 0.9975922953451043,
+      "final_auroc": 0.9975922953451043,
+      "final_ap_exact": 0.7377604962202202,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "grid": {
+      "acq_ap": 0.49133262038230896,
+      "final_ap": 0.4752556383609772,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.4753541578828496,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "hazelnut": {
+      "acq_ap": 0.7848691344261169,
+      "final_ap": 0.7880455255508423,
+      "acq_auroc": 0.9996428571428572,
+      "final_auroc": 0.9996428571428572,
+      "final_ap_exact": 0.7881297705474372,
+      "final_auroc_mapmax": 0.9992857142857142,
+      "final_auroc_gridmax": 0.9971428571428571
+     },
+     "leather": {
+      "acq_ap": 0.34995201230049133,
+      "final_ap": 0.3792790174484253,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.37939162300694074,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "metal_nut": {
+      "acq_ap": 0.7048219442367554,
+      "final_ap": 0.707041323184967,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7070821194710581,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "pill": {
+      "acq_ap": 0.5738991498947144,
+      "final_ap": 0.5685207843780518,
+      "acq_auroc": 0.9896344789961811,
+      "final_auroc": 0.9896344789961811,
+      "final_ap_exact": 0.5686365254891425,
+      "final_auroc_mapmax": 0.9852700490998364,
+      "final_auroc_gridmax": 0.9762684124386252
+     },
+     "screw": {
+      "acq_ap": 0.5808298587799072,
+      "final_ap": 0.5806834697723389,
+      "acq_auroc": 0.9629022340643574,
+      "final_auroc": 0.9629022340643574,
+      "final_ap_exact": 0.5808181141613485,
+      "final_auroc_mapmax": 0.9651567944250872,
+      "final_auroc_gridmax": 0.9540889526542323
+     },
+     "tile": {
+      "acq_ap": 0.6395750045776367,
+      "final_ap": 0.6749959588050842,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.6750461015309762,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "toothbrush": {
+      "acq_ap": 0.6771067380905151,
+      "final_ap": 0.6795895099639893,
+      "acq_auroc": 0.9944444444444445,
+      "final_auroc": 0.9916666666666667,
+      "final_ap_exact": 0.679676350578953,
+      "final_auroc_mapmax": 0.9944444444444445,
+      "final_auroc_gridmax": 0.9944444444444445
+     },
+     "transistor": {
+      "acq_ap": 0.505382776260376,
+      "final_ap": 0.505294144153595,
+      "acq_auroc": 0.9924999999999999,
+      "final_auroc": 0.9924999999999999,
+      "final_ap_exact": 0.5054468414887584,
+      "final_auroc_mapmax": 0.9883333333333333,
+      "final_auroc_gridmax": 0.9770833333333334
+     },
+     "wood": {
+      "acq_ap": 0.651067316532135,
+      "final_ap": 0.6531046628952026,
+      "acq_auroc": 0.9947368421052631,
+      "final_auroc": 0.9921052631578947,
+      "final_ap_exact": 0.6532341928534241,
+      "final_auroc_mapmax": 0.9929824561403509,
+      "final_auroc_gridmax": 0.9964912280701754
+     },
+     "zipper": {
+      "acq_ap": 0.5342755317687988,
+      "final_ap": 0.5342755317687988,
+      "acq_auroc": 0.9997373949579832,
+      "final_auroc": 0.9997373949579832,
+      "final_ap_exact": 0.5343580768874023,
+      "final_auroc_mapmax": 0.9997373949579832,
+      "final_auroc_gridmax": 1.0
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.6147296528021494,
+     "2712": 0.6151941219965616,
+     "2713": 0.6149195492267608
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9923836887800483,
+     "2712": 0.9924958355559235,
+     "2713": 0.9928470039952769
+    },
+    "orders_final_ap": {
+     "a": 0.6147296528021494,
+     "b": 0.6147283951441447,
+     "c": 0.6147290706634522
+    },
+    "bytes": 28709376
+   },
+   "A2": {
+    "final_ap": 0.6260731180508932,
+    "final_ap_exact": 0.6261720462030197,
+    "final_auroc": 0.9926004038716467,
+    "final_ap224": 0.6261442971464137,
+    "fm_ap": 0.0027052227939878193,
+    "fm_auroc": -3.0409522571471304e-05,
+    "acq_ap": 0.6143024981021881,
+    "acq_auroc": 0.9905726335139857,
+    "per_task": {
+     "bottle": {
+      "acq_ap": 0.838671088218689,
+      "final_ap": 0.8596414923667908,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8597167972830931,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "cable": {
+      "acq_ap": 0.4241832494735718,
+      "final_ap": 0.4555402994155884,
+      "acq_auroc": 0.9563343328335833,
+      "final_auroc": 0.9827586206896551,
+      "final_ap_exact": 0.455678562634254,
+      "final_auroc_mapmax": 0.9600824587706147,
+      "final_auroc_gridmax": 0.9537106446776612
+     },
+     "capsule": {
+      "acq_ap": 0.5963101983070374,
+      "final_ap": 0.5941244959831238,
+      "acq_auroc": 0.9752692461108895,
+      "final_auroc": 0.9784603111288392,
+      "final_ap_exact": 0.5942277509323973,
+      "final_auroc_mapmax": 0.9637016354208217,
+      "final_auroc_gridmax": 0.9453530115676108
+     },
+     "carpet": {
+      "acq_ap": 0.7327268123626709,
+      "final_ap": 0.755529522895813,
+      "acq_auroc": 0.9975922953451043,
+      "final_auroc": 0.997191011235955,
+      "final_ap_exact": 0.7556241734389008,
+      "final_auroc_mapmax": 0.9983948635634029,
+      "final_auroc_gridmax": 0.9991974317817015
+     },
+     "grid": {
+      "acq_ap": 0.49972817301750183,
+      "final_ap": 0.4835975766181946,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.4836778400261139,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "hazelnut": {
+      "acq_ap": 0.724236786365509,
+      "final_ap": 0.7733279466629028,
+      "acq_auroc": 0.9992857142857142,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7734149459036929,
+      "final_auroc_mapmax": 0.9992857142857142,
+      "final_auroc_gridmax": 0.9942857142857142
+     },
+     "leather": {
+      "acq_ap": 0.45179638266563416,
+      "final_ap": 0.48175954818725586,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.48188700833016146,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "metal_nut": {
+      "acq_ap": 0.674808919429779,
+      "final_ap": 0.6964173316955566,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.6964760663930066,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "pill": {
+      "acq_ap": 0.5618895292282104,
+      "final_ap": 0.5563794374465942,
+      "acq_auroc": 0.9860883797054011,
+      "final_auroc": 0.986633933442444,
+      "final_ap_exact": 0.5564892624604517,
+      "final_auroc_mapmax": 0.975177304964539,
+      "final_auroc_gridmax": 0.9656301145662848
+     },
+     "screw": {
+      "acq_ap": 0.5883030891418457,
+      "final_ap": 0.5928995609283447,
+      "acq_auroc": 0.971920475507276,
+      "final_auroc": 0.9727403156384505,
+      "final_ap_exact": 0.5930316489148973,
+      "final_auroc_mapmax": 0.9663865546218487,
+      "final_auroc_gridmax": 0.9590079934412791
+     },
+     "tile": {
+      "acq_ap": 0.6940107941627502,
+      "final_ap": 0.7208217978477478,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7208883169462079,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9996392496392497
+     },
+     "toothbrush": {
+      "acq_ap": 0.6788961887359619,
+      "final_ap": 0.6724366545677185,
+      "acq_auroc": 0.9944444444444445,
+      "final_auroc": 0.9944444444444445,
+      "final_ap_exact": 0.6724940758451229,
+      "final_auroc_mapmax": 0.9972222222222222,
+      "final_auroc_gridmax": 0.9888888888888889
+     },
+     "transistor": {
+      "acq_ap": 0.4799341857433319,
+      "final_ap": 0.47935950756073,
+      "acq_auroc": 0.9895833333333334,
+      "final_auroc": 0.9895833333333334,
+      "final_ap_exact": 0.47950261610827954,
+      "final_auroc_mapmax": 0.9866666666666666,
+      "final_auroc_gridmax": 0.9695833333333332
+     },
+     "wood": {
+      "acq_ap": 0.6875867247581482,
+      "final_ap": 0.687806248664856,
+      "acq_auroc": 0.9885964912280701,
+      "final_auroc": 0.987719298245614,
+      "final_ap_exact": 0.6879401725251553,
+      "final_auroc_mapmax": 0.9885964912280703,
+      "final_auroc_gridmax": 0.9903508771929825
+     },
+     "zipper": {
+      "acq_ap": 0.5814553499221802,
+      "final_ap": 0.5814553499221802,
+      "acq_auroc": 0.9994747899159664,
+      "final_auroc": 0.9994747899159664,
+      "final_ap_exact": 0.5815314553035603,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9994747899159664
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.6260731180508932,
+     "2712": 0.6261040429274242,
+     "2713": 0.6275193472703298
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9926004038716467,
+     "2712": 0.9927781247846043,
+     "2713": 0.9932963025314021
+    },
+    "orders_final_ap": {
+     "a": 0.6260731180508932,
+     "b": 0.6260698795318603,
+     "c": 0.6260689059893291
+    },
+    "bytes": 28710920
+   },
+   "B1": {
+    "final_ap": 0.6132729113101959,
+    "final_ap_exact": 0.613373239953376,
+    "final_auroc": 0.992122101871706,
+    "final_ap224": 0.6134336816491339,
+    "fm_ap": 0.0014514327049255371,
+    "fm_auroc": 0.0004835244192991718,
+    "acq_ap": 0.6062077860037486,
+    "acq_auroc": 0.9925234163172247,
+    "per_task": {
+     "bottle": {
+      "acq_ap": 0.8469185829162598,
+      "final_ap": 0.8621878623962402,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8622412774274487,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "cable": {
+      "acq_ap": 0.4771585166454315,
+      "final_ap": 0.48316970467567444,
+      "acq_auroc": 0.9840704647676162,
+      "final_auroc": 0.9842578710644677,
+      "final_ap_exact": 0.4833149688009912,
+      "final_auroc_mapmax": 0.9705772113943029,
+      "final_auroc_gridmax": 0.953335832083958
+     },
+     "capsule": {
+      "acq_ap": 0.585416853427887,
+      "final_ap": 0.5856597423553467,
+      "acq_auroc": 0.9776625448743519,
+      "final_auroc": 0.9768647786198644,
+      "final_ap_exact": 0.5857638971796301,
+      "final_auroc_mapmax": 0.960510570402872,
+      "final_auroc_gridmax": 0.9393697646589549
+     },
+     "carpet": {
+      "acq_ap": 0.7122161388397217,
+      "final_ap": 0.7402641773223877,
+      "acq_auroc": 0.9979935794542536,
+      "final_auroc": 0.9979935794542536,
+      "final_ap_exact": 0.7403724442067258,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "grid": {
+      "acq_ap": 0.48546114563941956,
+      "final_ap": 0.4699350595474243,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.47003194441289126,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "hazelnut": {
+      "acq_ap": 0.7799192667007446,
+      "final_ap": 0.7841403484344482,
+      "acq_auroc": 0.9992857142857142,
+      "final_auroc": 0.9992857142857142,
+      "final_ap_exact": 0.7842248581298678,
+      "final_auroc_mapmax": 0.9992857142857142,
+      "final_auroc_gridmax": 0.9939285714285714
+     },
+     "leather": {
+      "acq_ap": 0.3513234555721283,
+      "final_ap": 0.38228291273117065,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.3823969054789248,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "metal_nut": {
+      "acq_ap": 0.7022552490234375,
+      "final_ap": 0.7041881680488586,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7042299990668413,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "pill": {
+      "acq_ap": 0.567906379699707,
+      "final_ap": 0.5621316432952881,
+      "acq_auroc": 0.9855428259683578,
+      "final_auroc": 0.9855428259683578,
+      "final_ap_exact": 0.5622461764683316,
+      "final_auroc_mapmax": 0.9800872885979268,
+      "final_auroc_gridmax": 0.969721767594108
+     },
+     "screw": {
+      "acq_ap": 0.5753905773162842,
+      "final_ap": 0.5748865604400635,
+      "acq_auroc": 0.9618774339003895,
+      "final_auroc": 0.9618774339003895,
+      "final_ap_exact": 0.5750222714916212,
+      "final_auroc_mapmax": 0.9665915146546423,
+      "final_auroc_gridmax": 0.9575732732117238
+     },
+     "tile": {
+      "acq_ap": 0.6383315920829773,
+      "final_ap": 0.6746874451637268,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.6747378848860902,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "toothbrush": {
+      "acq_ap": 0.6805664300918579,
+      "final_ap": 0.6829588413238525,
+      "acq_auroc": 0.9944444444444445,
+      "final_auroc": 0.9916666666666667,
+      "final_ap_exact": 0.6830488488447043,
+      "final_auroc_mapmax": 0.9944444444444445,
+      "final_auroc_gridmax": 0.9916666666666667
+     },
+     "transistor": {
+      "acq_ap": 0.5013354420661926,
+      "final_ap": 0.5011969804763794,
+      "acq_auroc": 0.9924999999999999,
+      "final_auroc": 0.9924999999999999,
+      "final_ap_exact": 0.5013497340775215,
+      "final_auroc_mapmax": 0.9908333333333333,
+      "final_auroc_gridmax": 0.9770833333333333
+     },
+     "wood": {
+      "acq_ap": 0.652479350566864,
+      "final_ap": 0.654966413974762,
+      "acq_auroc": 0.9947368421052631,
+      "final_auroc": 0.9921052631578947,
+      "final_ap_exact": 0.6550960457123172,
+      "final_auroc_mapmax": 0.9929824561403509,
+      "final_auroc_gridmax": 0.9964912280701754
+     },
+     "zipper": {
+      "acq_ap": 0.5364378094673157,
+      "final_ap": 0.5364378094673157,
+      "acq_auroc": 0.9997373949579832,
+      "final_auroc": 0.9997373949579832,
+      "final_ap_exact": 0.5365213431167342,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.6132729113101959,
+     "2712": 0.6136475225289663,
+     "2713": 0.6149822533130646
+    },
+    "seeds_final_auroc": {
+     "2711": 0.992122101871706,
+     "2712": 0.9923132406614706,
+     "2713": 0.9918325521839116
+    },
+    "orders_final_ap": {
+     "a": 0.6132729113101959,
+     "b": 0.613271709283193,
+     "c": 0.6132721503575643
+    },
+    "bytes": 26348544
+   }
+  }
+ },
+ "coverage": {
+  "mvtec": {
+   "status": "OWNER_GO_REQUIRED",
+   "tasks": 15,
+   "reason": "local images complete, no G3 token cache (extraction = new resource cost)"
+  },
+  "visa": {
+   "status": "NOT_RUN",
+   "tasks": 12,
+   "note": "exposed DEV; REPRO-01 verified caches"
+  },
+  "mpdd": {
+   "status": "NOT_RUN",
+   "tasks": 6,
+   "note": "exposed DEV (BENCH-G3 confirmation consumed)"
+  },
+  "realiad": {
+   "status": "OWNER_GO_REQUIRED",
+   "tasks": 30,
+   "reason": "not on disk; download/extraction need GO"
+  },
+  "four_dataset_complete": false,
+  "cross_dataset_mean_reported": false
+ }
+}

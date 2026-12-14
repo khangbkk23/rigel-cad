@@ -1,0 +1,24 @@
+{
+ "mvtec": {
+  "status": "OWNER_GO_REQUIRED",
+  "tasks": 15,
+  "reason": "local images complete, no G3 token cache (extraction = new resource cost)"
+ },
+ "visa": {
+  "status": "NOT_RUN",
+  "tasks": 12,
+  "note": "exposed DEV; REPRO-01 verified caches"
+ },
+ "mpdd": {
+  "status": "NOT_RUN",
+  "tasks": 6,
+  "note": "exposed DEV (BENCH-G3 confirmation consumed)"
+ },
+ "realiad": {
+  "status": "OWNER_GO_REQUIRED",
+  "tasks": 30,
+  "reason": "not on disk; download/extraction need GO"
+ },
+ "four_dataset_complete": false,
+ "cross_dataset_mean_reported": false
+}

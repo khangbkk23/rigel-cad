@@ -1,0 +1,13 @@
+{
+ "category": "bottle",
+ "codebook_sha256": "fe1a1c534f692b779069a684ebe277b2dcfe8ceeddb483a8821140ef1867d1c3",
+ "encode_seconds": 21.5911226272583,
+ "fit_pool_rows": 54096,
+ "fit_rows": 54096,
+ "fit_sample_gids_sha": "cde4efe1c97cbf52974114f2feaf56cc292681ad2176537e150b79c2362b197c",
+ "fit_seconds": 178.59777784347534,
+ "peak_rss_gb": 2.5465850830078125,
+ "sel_nmse": 0.07336223153073967,
+ "sel_pool_rows": 54096,
+ "t": 0
+}

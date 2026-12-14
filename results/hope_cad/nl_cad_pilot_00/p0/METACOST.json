@@ -1,0 +1,327 @@
+{
+ "_access": {
+  "audited_project_opens": [
+   "./results/hope_cad/calm02/features/mvtec/bottle_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/cable_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/capsule_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/carpet_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/grid_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/hazelnut_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/leather_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/metal_nut_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/pill_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/screw_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/tile_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/toothbrush_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/transistor_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/wood_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/zipper_train.pt",
+   "./results/hope_cad/nl_cad_pilot_00/p0/STREAM.json",
+   "./results/hope_cad/nl_cad_pilot_00/p0/residuals/R_t14.pt",
+   "./results/hope_cad/nl_cad_pilot_00/p0/residuals/state_cumulative_t06.pt",
+   "./results/hope_cad/nl_cad_pilot_00/p0/residuals/state_cumulative_t14.pt",
+   "./results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/boundary_t05.json",
+   "./results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/boundary_t14.json",
+   "./results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t05.pt",
+   "./results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t14.pt",
+   "./results/hope_cad/rh01b/PROTOCOL.json"
+  ],
+  "explicit_loads": [
+   "./results/hope_cad/calm02/features/mvtec/bottle_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/cable_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/capsule_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/carpet_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/grid_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/hazelnut_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/leather_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/metal_nut_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/pill_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/screw_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/tile_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/toothbrush_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/transistor_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/wood_train.pt",
+   "./results/hope_cad/calm02/features/mvtec/zipper_train.pt",
+   "./results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t05.pt",
+   "./results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t14.pt"
+  ]
+ },
+ "_env": {
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "tf32": false,
+  "threads": 6,
+  "torch": "2.10.0+cu126",
+  "utc": "2026-11-15T05:36:17Z"
+ },
+ "full_metric_search": {
+  "bank_rows": 128719,
+  "device": "cuda",
+  "max_s": 0.4884516429883661,
+  "median_s": 0.4816714610060444,
+  "min_s": 0.4746810990036465,
+  "queries": 9408,
+  "raw_s": [
+   0.4884516429883661,
+   0.4746810990036465,
+   0.4816714610060444
+  ],
+  "reps": 3,
+  "seconds_per_query": 5.119807196067649e-05
+ },
+ "p5_bank_t05": {
+  "bank_rows": 128719,
+  "cand_per_query": 65.6108630952381,
+  "fallback": {
+   "gamma=0.1,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 0.6373299360275269,
+    "mu_theta": 0.5786857926073545
+   },
+   "gamma=0.1,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.31377550959587097,
+    "mu_theta": 0.7049342406834318
+   },
+   "gamma=0.1,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.012967687100172043,
+    "mu_theta": 0.8459045072199533
+   },
+   "gamma=0.25,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 0.9105017185211182,
+    "mu_theta": 0.2547458103627048
+   },
+   "gamma=0.25,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.84375,
+    "mu_theta": 0.4172261448611506
+   },
+   "gamma=0.25,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.44610968232154846,
+    "mu_theta": 0.658117360963992
+   },
+   "gamma=0.5,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 0.9931972622871399,
+    "mu_theta": 0.06489542789735117
+   },
+   "gamma=0.5,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.9509991407394409,
+    "mu_theta": 0.17407765595569785
+   },
+   "gamma=0.5,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.8312074542045593,
+    "mu_theta": 0.4331184608022094
+   },
+   "gamma=1.0,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.004211416561980304
+   },
+   "gamma=1.0,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.9998937249183655,
+    "mu_theta": 0.030303030303030304
+   },
+   "gamma=1.0,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.9397321343421936,
+    "mu_theta": 0.18759160108767498
+   },
+   "gamma=1.5,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.00027330167984370335
+   },
+   "gamma=1.5,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.005275080483505995
+   },
+   "gamma=1.5,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.9903273582458496,
+    "mu_theta": 0.08124938552251586
+   },
+   "gamma=2.0,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 1.7736029458522e-05
+   },
+   "gamma=2.0,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.0009182736455463728
+   },
+   "gamma=2.0,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.9994685649871826,
+    "mu_theta": 0.035190608798637384
+   },
+   "real_cumulative_state_gamma1_theta0": {
+    "fallback_rate": 0.9028486609458923,
+    "mu_t": 0.2797940098188108
+   }
+  },
+  "oracle_parity_256_max_rel": 2.336860500272564e-16,
+  "queries": 9408,
+  "ratio_d64_over_d1_quantiles": {
+   "0.01": 1.0841031496573488,
+   "0.1": 1.1257113413551132,
+   "0.5": 1.2520862857464743,
+   "0.9": 1.8519799136518225,
+   "0.99": 3.43873521798807
+  },
+  "seconds": 0.9285840779921273
+ },
+ "p5_bank_t14": {
+  "bank_rows": 93680,
+  "cand_per_query": 65.20187074829931,
+  "fallback": {
+   "gamma=0.1,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 0.5278911590576172,
+    "mu_theta": 0.5786857926073545
+   },
+   "gamma=0.1,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.2742772102355957,
+    "mu_theta": 0.7049342406834318
+   },
+   "gamma=0.1,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.009778911247849464,
+    "mu_theta": 0.8459045072199533
+   },
+   "gamma=0.25,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 0.9021683931350708,
+    "mu_theta": 0.2547458103627048
+   },
+   "gamma=0.25,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.746853768825531,
+    "mu_theta": 0.4172261448611506
+   },
+   "gamma=0.25,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.3804847002029419,
+    "mu_theta": 0.658117360963992
+   },
+   "gamma=0.5,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 0.9954931735992432,
+    "mu_theta": 0.06489542789735117
+   },
+   "gamma=0.5,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.9559098482131958,
+    "mu_theta": 0.17407765595569785
+   },
+   "gamma=0.5,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.7279336452484131,
+    "mu_theta": 0.4331184608022094
+   },
+   "gamma=1.0,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.004211416561980304
+   },
+   "gamma=1.0,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 0.9994472861289978,
+    "mu_theta": 0.030303030303030304
+   },
+   "gamma=1.0,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.9462584853172302,
+    "mu_theta": 0.18759160108767498
+   },
+   "gamma=1.5,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.00027330167984370335
+   },
+   "gamma=1.5,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.005275080483505995
+   },
+   "gamma=1.5,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.9923469424247742,
+    "mu_theta": 0.08124938552251586
+   },
+   "gamma=2.0,theta_tau=-2.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 1.7736029458522e-05
+   },
+   "gamma=2.0,theta_tau=0.0": {
+    "fallback_rate_at_mu_theta": 1.0,
+    "mu_theta": 0.0009182736455463728
+   },
+   "gamma=2.0,theta_tau=2.0": {
+    "fallback_rate_at_mu_theta": 0.999234676361084,
+    "mu_theta": 0.035190608798637384
+   },
+   "real_cumulative_state_gamma1_theta0": {
+    "fallback_rate": 0.949234664440155,
+    "mu_t": 0.1840298667737883
+   }
+  },
+  "oracle_parity_256_max_rel": 2.2182484691858963e-16,
+  "queries": 23520,
+  "ratio_d64_over_d1_quantiles": {
+   "0.01": 1.087540999177,
+   "0.1": 1.1336090986473886,
+   "0.5": 1.2963295177017002,
+   "0.9": 1.9680935659111871,
+   "0.99": 3.3267171248064153
+  },
+  "seconds": 1.6783184919913765
+ },
+ "prox_update_paths_real_t15": {
+  "gram_build_once": {
+   "max_s": 0.02657696299138479,
+   "median_s": 0.0249715149984695,
+   "min_s": 0.02236690498830285,
+   "raw_s": [
+    0.0249715149984695,
+    0.02657696299138479,
+    0.02236690498830285
+   ],
+   "reps": 3
+  },
+  "gram_eigh_path": {
+   "max_s": 0.029361820008489303,
+   "median_s": 0.02664716298750136,
+   "min_s": 0.024150654004188254,
+   "raw_s": [
+    0.029361820008489303,
+    0.027702141989720985,
+    0.026244569991831668,
+    0.024150654004188254,
+    0.02664716298750136
+   ],
+   "reps": 5
+  },
+  "rel_diff_K": 0.0,
+  "svd_path": {
+   "max_s": 0.6287096260057297,
+   "median_s": 0.5467219810088864,
+   "min_s": 0.5339096620009514,
+   "raw_s": [
+    0.5339096620009514,
+    0.6287096260057297,
+    0.5467219810088864
+   ],
+   "reps": 3
+  }
+ },
+ "prox_update_seconds_median": 0.5733027149981353,
+ "residual_nn_final_bank": {
+  "device": "cuda",
+  "ids_equal_cpu_run": true,
+  "max_rel_dist_diff_cpu_run": 2.836392324628962e-16,
+  "max_s": 0.14662184999906458,
+  "median_s": 0.1439048190077301,
+  "min_s": 0.14347607400850393,
+  "raw_s": [
+   0.14662184999906458,
+   0.14347607400850393,
+   0.1439048190077301
+  ],
+  "reps": 3
+ },
+ "residual_nn_seconds_cpu": [
+  1.4394725549936993,
+  2.5572367179993307,
+  2.8970297659980133,
+  2.769631739007309,
+  2.6403764370043064,
+  2.627784837008221,
+  2.6083114159991965,
+  2.5694677849969594,
+  2.430928795001819,
+  2.4142576169979293,
+  2.2046880239940947,
+  2.2217197050049435,
+  2.0715855510061374,
+  2.02878537599463,
+  1.9477674619993195
+ ],
+ "schema": "nl_cad_p0_metacost_v1"
+}

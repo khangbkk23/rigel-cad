@@ -1,0 +1,5 @@
+{
+  "relative_mean_abs_error": 0.01597091651839319,
+  "passed": true,
+  "dtype": "torch.bfloat16"
+}

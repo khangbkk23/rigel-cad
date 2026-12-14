@@ -1,0 +1,43 @@
+{
+ "arms": [
+  "PAR",
+  "ORC_FIN",
+  "ORC_RET",
+  "INS_RET"
+ ],
+ "boot": {
+  "B": 10000,
+  "seed": 20261117
+ },
+ "caps": {
+  "rss_gb": 8.5,
+  "wall_h": 1.0
+ },
+ "present": {
+  "lower_bound_gt": 0.0,
+  "min_point": 0.01
+ },
+ "sand_e2a_00": {
+  "CALIB.json": "a9e8a122cb89c5a0600abb490b0a139cd6e6bb1a0493d0e3efbfb867b7eeddde",
+  "LOCK.json": "6bee0362258adb70febb12673d515c66ad25c859d2e109d52fd44015d019cd37",
+  "RESULT.json": "34462103e9cf73df072c5e91217d10b83249973bd726550e064c24968d25385f"
+ },
+ "schema": "sand_orc_00_lock_v1",
+ "sources": {
+  "protocols/plans/sand_orc_00_prereg.md": "03ee50b5b8bcda395c14249d8d58365c9f25b026fb2711b763cae56276363fc6",
+  "protocols/task_sand_orc_00.md": "4feed8b40a5778721b597b82ebbb6c0e21c92dcd0249e927febeae6936e8bdf3",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+  "exps/sand/common.py": "86e01e834effe7ecb790633e5a9ea5894d9cb4e631c550538b2ee77f18a4b3a7",
+  "exps/sand/score.py": "1e42eec8930eed531ed02510ddf6c8c3cb054989cedf9d20650fc7901599c05d",
+  "exps/sand_e2a_00/common.py": "208b54267c82ae956ef6bb68886a497876a80944024727645d8df92850a197c7",
+  "exps/sand_e2a_00/run.py": "771780d3d7e30e131ddfede338c0c88e170b2fb14847a2f3b9719eb41d8b6034",
+  "exps/sand_orc_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/sand_orc_00/run.py": "f8df1bad6b944f709233d89237e0c38f18972e1903ecc1b6d267413957b51429",
+  "exps/sand_orc_00/test_sand_orc.py": "b5bc18a0d033ae6efeb97dfcdd4677e3e42887ff2c357cb23a20866eb4193df2",
+  "exps/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+  "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
+ },
+ "utc": "2026-11-16T23:36:22Z"
+}

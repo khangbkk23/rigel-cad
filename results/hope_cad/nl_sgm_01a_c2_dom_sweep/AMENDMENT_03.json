@@ -1,0 +1,9 @@
+{
+ "amendment": 3,
+ "protocol_change": false,
+ "reason": "Scheduling only. DOM_PQ_B1 on the canonical CPU function took 6,062 s for boundary t=1 under CPU contention (nice 10, which an unprivileged user cannot lower). It is stopped after its hash-verified boundary t=1 and resumed with --gpu (amendment-02 path) from t=2. Boundaries t=0..1 of DOM_PQ_B1 are canonical CPU decisions.",
+ "sources": {},
+ "test_data_opened_before": false,
+ "utc": "2026-11-11T19:00:32Z",
+ "validation_plan": "streams_validation/: canonical-CPU re-run of DOM_PQ_B1 when CPU is free, compared per boundary (identity overlap, per-category gid sets) with the registered GPU-path run; reported, never substituted."
+}

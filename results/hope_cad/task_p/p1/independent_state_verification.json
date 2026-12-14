@@ -1,0 +1,95 @@
+{
+  "final_descriptor_composition": {
+    "FULL784_GREEDY": {
+      "bottle": 149,
+      "carpet": 608,
+      "hazelnut": 1945
+    },
+    "FULL784_RESERVOIR": {
+      "bottle": 1214,
+      "carpet": 760,
+      "hazelnut": 742
+    },
+    "GRID16_GREEDY": {
+      "bottle": 276,
+      "carpet": 1600,
+      "hazelnut": 826
+    }
+  },
+  "method": "Independent torch.equal comparison of every tensor field and exact scalar equality; all 12 P1/P0c boundary states.",
+  "passed": true,
+  "states": [
+    {
+      "arm": "GRID16_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 100,
+      "state_sha256": "13a870c8200211ba038800c62fbab78a2657e912bd534bc38cd8b9cb09008cc1"
+    },
+    {
+      "arm": "FULL784_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 100,
+      "state_sha256": "eed13bfc3acfa5098b642bd3598e6289615c34c45910ccdd731c01228615a0c8"
+    },
+    {
+      "arm": "FULL784_RESERVOIR",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 100,
+      "state_sha256": "e7a25310e13716acc51ac9848a1d3d0696754359f9e8a6c739a7859a3ea9bd1b"
+    },
+    {
+      "arm": "GRID16_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 200,
+      "state_sha256": "f3141f6ca24543d1fefb9cf454914d87bf4ba30116cc92d34d7418a7a2488753"
+    },
+    {
+      "arm": "FULL784_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 200,
+      "state_sha256": "321e06bbfe1b7729ec0248d4a086b077218e8392a5e44e2a5da6af44e4a6e984"
+    },
+    {
+      "arm": "FULL784_RESERVOIR",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 200,
+      "state_sha256": "2ee458b475deb00ae8d84e8ad6401ff98e419ab0e0c5848634c3e291c14844a3"
+    },
+    {
+      "arm": "GRID16_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 300,
+      "state_sha256": "f460133c85cde27cfa9d9a68e16ec5397e71ddf15faa9fec067f08d96cb7418f"
+    },
+    {
+      "arm": "FULL784_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 300,
+      "state_sha256": "203c47b37be00a0f0792c6a90ebd964bf476dd71c915249bb07c83c29872cb50"
+    },
+    {
+      "arm": "FULL784_RESERVOIR",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 300,
+      "state_sha256": "e9e66ebedb6cc13c24877a62359b758b981829194eb3ad4043df24cab9760616"
+    },
+    {
+      "arm": "GRID16_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 350,
+      "state_sha256": "cdd2060b185d134c5ef64be53c3e37878fa2a1d0bb6ccb3ba88556fe2eb3032e"
+    },
+    {
+      "arm": "FULL784_GREEDY",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 350,
+      "state_sha256": "3f3ea24226cda89dc5f8482a7bea87e35533d65a054bf23fe6fd7ac17ffafc40"
+    },
+    {
+      "arm": "FULL784_RESERVOIR",
+      "bitwise_all_tensor_and_scalar_fields": true,
+      "boundary": 350,
+      "state_sha256": "d64f2e2341aadc5d420a17b823146fce46f9238c761eef7952322aa197cbd795"
+    }
+  ]
+}

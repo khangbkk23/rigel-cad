@@ -1,0 +1,185 @@
+{
+ "chosen_primary": "I4",
+ "false_alarm_stable_top20pct": {
+  "I1": 0.2032520325203252,
+  "actual_Y1": 0.2032520325203252,
+  "best_fixed": 0.21951219512195122,
+  "chosen_primary": 0.21138211382113822,
+  "other_primary": 0.22764227642276422
+ },
+ "groups": {
+  "calibration": {
+   "I1": {
+    "n": 72,
+    "spearman": 0.4255579136921989
+   },
+   "actual_Y1": {
+    "n": 72,
+    "spearman": 0.44481960254678765
+   },
+   "best_fixed": {
+    "n": 72,
+    "spearman": 0.34424482144627233
+   },
+   "chosen_primary": {
+    "n": 72,
+    "spearman": 0.44716702038716327
+   },
+   "other_primary": {
+    "n": 72,
+    "spearman": 0.4851437391472121
+   }
+  },
+  "stable_or_improving": {
+   "I1": {
+    "n": 123,
+    "spearman": -0.258799705924082
+   },
+   "actual_Y1": {
+    "n": 123,
+    "spearman": -0.13966026492628755
+   },
+   "best_fixed": {
+    "n": 123,
+    "spearman": -0.33385844824470784
+   },
+   "chosen_primary": {
+    "n": 123,
+    "spearman": -0.25353729475951553
+   },
+   "other_primary": {
+    "n": 123,
+    "spearman": -0.21484954405334644
+   }
+  },
+  "within_image": {
+   "I1": {
+    "n": 120,
+    "spearman": 0.21845267032432805
+   },
+   "actual_Y1": {
+    "n": 120,
+    "spearman": 0.09563164108618653
+   },
+   "best_fixed": {
+    "n": 120,
+    "spearman": 0.22996422415890838
+   },
+   "chosen_primary": {
+    "n": 120,
+    "spearman": 0.15437183137717897
+   },
+   "other_primary": {
+    "n": 120,
+    "spearman": 0.2231821654281547
+   }
+  }
+ },
+ "label": "POSTHOC_EXPOSED_REAL_AP_DIAGNOSTIC",
+ "overall": {
+  "I1": {
+   "n": 315,
+   "spearman": 0.09543889151242212
+  },
+  "actual_Y1": {
+   "n": 315,
+   "spearman": 0.09956769291607638
+  },
+  "best_fixed": {
+   "n": 315,
+   "spearman": -0.019219569147652774
+  },
+  "chosen_primary": {
+   "n": 315,
+   "spearman": 0.06225298794838422
+  },
+  "other_primary": {
+   "n": 315,
+   "spearman": 0.1052944180171464
+  }
+ },
+ "per_category": {
+  "bottle": {
+   "n": 42,
+   "spearman": -0.17202819868730249
+  },
+  "cable": {
+   "n": 39,
+   "spearman": 0.1348178137651822
+  },
+  "capsule": {
+   "n": 36,
+   "spearman": -0.025740025740025742
+  },
+  "carpet": {
+   "n": 33,
+   "spearman": -0.05882352941176471
+  },
+  "grid": {
+   "n": 30,
+   "spearman": 0.3388209121245828
+  },
+  "hazelnut": {
+   "n": 27,
+   "spearman": 0.04395604395604395
+  },
+  "leather": {
+   "n": 24,
+   "spearman": -0.2626086956521739
+  },
+  "metal_nut": {
+   "n": 21,
+   "spearman": 0.3116883116883117
+  },
+  "pill": {
+   "n": 18,
+   "spearman": 0.7337461300309597
+  },
+  "screw": {
+   "n": 15,
+   "spearman": -0.21071428571428572
+  },
+  "tile": {
+   "n": 12,
+   "spearman": -0.7272727272727274
+  },
+  "toothbrush": {
+   "n": 9,
+   "spearman": -0.13333333333333333
+  },
+  "transistor": {
+   "n": 6,
+   "spearman": 0.7142857142857143
+  },
+  "wood": {
+   "n": 3,
+   "spearman": null
+  },
+  "zipper": {
+   "n": 0,
+   "spearman": null
+  }
+ },
+ "per_seed": {
+  "2711": {
+   "n": 105,
+   "spearman": 0.03798465685258138
+  },
+  "2712": {
+   "n": 105,
+   "spearman": 0.037953555878084175
+  },
+  "2713": {
+   "n": 105,
+   "spearman": 0.09890109890109891
+  }
+ },
+ "severe_capture_top20pct": {
+  "I1": 0.39285714285714285,
+  "actual_Y1": 0.4642857142857143,
+  "best_fixed": 0.32142857142857145,
+  "chosen_primary": 0.42857142857142855,
+  "other_primary": 0.32142857142857145
+ },
+ "severe_transitions_Y4_ge_0.05": 28
+}

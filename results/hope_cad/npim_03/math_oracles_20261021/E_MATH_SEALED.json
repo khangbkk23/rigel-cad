@@ -1,0 +1,6 @@
+{
+  "analytic_lrt_auc": 0.7048327646991335,
+  "math_oracles_sha256": "a7462bed56f76a4bda295177f90d0731492cd119de6c515c3827004a415bc60d",
+  "note": "simulation CI is over five independent seeds; only the LRT AUC is analytic",
+  "schema": "npim03_math_seal_v1"
+}

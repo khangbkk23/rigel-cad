@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-10-16T03:07:40Z",
+  "status": "R1_FAIL",
+  "recommendation": "REVISE_MECHANISM",
+  "artifact_files_excluding_this_manifest": {
+    "results/hope_cad/r1_conditional_pairing/access_log.json": {
+      "bytes": 37733,
+      "sha256": "28cb5c96ad258e88c67bc2f4ffc730a5d7d4bf2771ad3d38aa98bbb93caceab5"
+    },
+    "results/hope_cad/r1_conditional_pairing/analysis_stdout.json": {
+      "bytes": 3501,
+      "sha256": "a5b9093d6b827a9378b0bb81bb14297c0fe0319f82a3b2055ad8de781084e84f"
+    },
+    "results/hope_cad/r1_conditional_pairing/boundaries.json": {
+      "bytes": 7988,
+      "sha256": "cc663f1194a8e432fcd22d29c334c3ab8df41bedbb0255ff60d6573357586144"
+    },
+    "results/hope_cad/r1_conditional_pairing/execution_error.json": {
+      "bytes": 102,
+      "sha256": "fc985e63cc17ca4bd7f076285e4739cfa8c63b68503dbadd50650bdaf57b885b"
+    },
+    "results/hope_cad/r1_conditional_pairing/feasibility.json": {
+      "bytes": 488,
+      "sha256": "9b0d10078585dba5a7134dba85333dcbb16381f1bbe6245548c49f7846f66eda"
+    },
+    "results/hope_cad/r1_conditional_pairing/final_states.pt": {
+      "bytes": 19350799,
+      "sha256": "828d7e5c64038619f3638388eeb0d5e59611ce5332a385b923279e09c3bc0ca7"
+    },
+    "results/hope_cad/r1_conditional_pairing/forensic_analysis.json": {
+      "bytes": 15124,
+      "sha256": "6f7e9de487f33319d96912c27e0015c7624146696e3ae98e3eca13727a154a15"
+    },
+    "results/hope_cad/r1_conditional_pairing/input_verification.json": {
+      "bytes": 1073,
+      "sha256": "2478c305aa3d9c6c126e6ef48ff0c1a217b0a6373f4c5b336c8d33eb91dea3b2"
+    },
+    "results/hope_cad/r1_conditional_pairing/per_image_results.json": {
+      "bytes": 63584,
+      "sha256": "a0bbcb065a56a45003f7c5e295551ed805dcc8c76302d5fbee9e908a42bbe449"
+    },
+    "results/hope_cad/r1_conditional_pairing/postrun_integrity.json": {
+      "bytes": 1876,
+      "sha256": "35ca1cb78ce3b8024f25ed8beaf38cd219c8c1ad862bde9e687852557c72a6dc"
+    },
+    "results/hope_cad/r1_conditional_pairing/prior_blocked_report.md": {
+      "bytes": 26028,
+      "sha256": "475c485029bd532eb4748fcb28d3584c437c6549882387557c1237a936b0de9c"
+    },
+    "results/hope_cad/r1_conditional_pairing/protocol.sha256": {
+      "bytes": 65,
+      "sha256": "69d01a8d64cfa7d395cf47b3388c7a147408f2dbef52daa0b2847e81d85c9453"
+    },
+    "results/hope_cad/r1_conditional_pairing/protocol_resolved.json": {
+      "bytes": 284374,
+      "sha256": "a633b0b9b8f6586b5e55b39cf7c534a0ccf3b1765b7ddc2c62995d42a72a8d6c"
+    },
+    "results/hope_cad/r1_conditional_pairing/resources.json": {
+      "bytes": 1734,
+      "sha256": "49ee3a8f3bb093a9259c18fdf030d11cf58dc8aa28bef12a59fce10d7859bab7"
+    },
+    "results/hope_cad/r1_conditional_pairing/run_started.json": {
+      "bytes": 126,
+      "sha256": "cb159b7474efc408508697dcc35d870d27bd0059bb42189c97b1403de189ffcd"
+    },
+    "results/hope_cad/r1_conditional_pairing/state_chain.json": {
+      "bytes": 27679,
+      "sha256": "71d6d0d3b271f6c97d65711fae9facbce035b845aa91a991472d20b9a2efd994"
+    },
+    "results/hope_cad/r1_conditional_pairing/summary.json": {
+      "bytes": 3501,
+      "sha256": "a5b9093d6b827a9378b0bb81bb14297c0fe0319f82a3b2055ad8de781084e84f"
+    },
+    "results/hope_cad/r1_conditional_pairing/training_trace.json": {
+      "bytes": 903303,
+      "sha256": "bba7613f8d947cd79a76bab21c43c767699b2ee9ad0b119b44a59aa9e6a16dd0"
+    },
+    "results/hope_cad/r1_conditional_pairing/unit_tests.txt": {
+      "bytes": 99,
+      "sha256": "c3d2a85fcf1f5ffcdf556835f0391d77a1e4756347d1ce944f5d8bb3f75f02de"
+    },
+    "exps/r1/analyze_r1_conditional_pairing.py": {
+      "bytes": 7741,
+      "sha256": "8534c658d85f20a2efdbd8657d0eb9362f2f88d116927a97a19256296b8dfed3"
+    },
+    "exps/r1/run_r1_conditional_pairing.py": {
+      "bytes": 30752,
+      "sha256": "67484c7ce5789e8f8aec37fe819a67fb8868519a705a6274998837f5cace36a7"
+    },
+    "exps/r1/test_r1_conditional_pairing.py": {
+      "bytes": 5919,
+      "sha256": "f88cca763e0ee9ae479ba54df9a6ed4faf030072d93cf55c708b15f97d9c9e4c"
+    },
+    "protocols/reports/hope_cad_r1_conditional_pairing_falsification.md": {
+      "bytes": 38112,
+      "sha256": "bc9d0e4c390e88b24c4ed61b668998174a8cf955884a5d205ccefea83c1bcb20"
+    }
+  },
+  "results_bytes_excluding_this_manifest": 20729177,
+  "report_fields_checked": true,
+  "note": "Hashes preserve saved measurements; no additional fitting, inference, bootstrap tuning or protected data access."
+}

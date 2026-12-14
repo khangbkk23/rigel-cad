@@ -1,0 +1,14 @@
+{
+ "inputs": "recorded one-step J_ret credit only; no anomaly label, no Q2 outcome",
+ "lambda": 0.0001,
+ "rule": "lambda = the analyze_05a null-separated open-loop rule (grid, null, starts unchanged) applied to the RECORDED\n    J_ret one-step dJ/da (RETREC, stages 7-9, x3 horizon proxy). Gate (fixed before reading RETREC): if the open-loop\n    J_ret profile at the chosen lambda has cos(log a) > N1_LIKE_GATE with N1's learned stage-15 profile, RET1 is\n    N1-like and is not preregistered. No anomaly label, no Q2 outcome is used.\nPenalty selection rule (fixed before the 60-event data were read; no label, no Q2 outcome).\n    Movement statistic m = mean |log a| over the second half of the replay (the controller's realised deviation).\n    For each lam: real m, and the distribution of m over `draws` sign-randomised null sequences.\n    Admissible lam: no saturated block event in the real replay, AND the real m exceeds the SEP_MIN quantile of the\n    null (the movement comes from a consistent direction, not from noise that Adam amplifies at small lam).\n    Chosen lam: the admissible value with the largest separation (real m / null median m); ties -> the larger lam.\n    If none is admissible, report SIGNAL_NOT_SEPARABLE (no lam is chosen; the learned arm is not justified as is).",
+ "sources": {
+  "OPENLOOP_RET_05B": "dc3b6a7dc89828c19cbbe99ac4686c0c350b294e2be91258c1604caeef7d7c91",
+  "RETREC_events": {
+   "7": "e595b39eb843dd05feece43b258ff3e8b12a2684e21278b8359712b92472f1cd",
+   "8": "5b723eb2b44e0987c3f54677d2174edf89337d0bf345186c6eaa2ace7a2d0891",
+   "9": "ad0bb14553b6e590e72cbcd45e6dbb9abd72b347b83d1579c294d3b7461b85b5"
+  }
+ },
+ "utc": "2026-10-27T18:37:34.210173+00:00"
+}

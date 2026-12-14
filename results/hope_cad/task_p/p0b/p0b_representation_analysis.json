@@ -1,0 +1,175 @@
+{
+  "floors": {
+    "bottle": {
+      "scale": 21.788624124037703,
+      "same_position_cross_image_floor": {
+        "top7_mean_raw": 7.365383614291403,
+        "top7_mean_normalized": 0.338038031789522,
+        "all64_mean_raw": 3.1742273542267707,
+        "all64_mean_normalized": 0.14568278089321351,
+        "bulk57_mean_raw": 2.659523953867956,
+        "median_raw": 2.493617810029645,
+        "max_raw": 11.486961243398193
+      },
+      "within_image_position_shift": {
+        "top7_mean_raw": 20.269218046067998,
+        "top7_mean_normalized": 0.9302660842960954,
+        "all64_mean_raw": 11.724330464848904,
+        "all64_mean_normalized": 0.5380941172836314,
+        "bulk57_mean_raw": 10.674958305751824,
+        "median_raw": 11.646918389232095,
+        "max_raw": 22.41519100943368
+      }
+    },
+    "carpet": {
+      "scale": 17.835779295349234,
+      "same_position_cross_image_floor": {
+        "top7_mean_raw": 14.175329910806434,
+        "top7_mean_normalized": 0.7947693047818059,
+        "all64_mean_raw": 11.500960053708605,
+        "all64_mean_normalized": 0.6448252057429045,
+        "bulk57_mean_raw": 11.17252866774922,
+        "median_raw": 11.458834368937998,
+        "max_raw": 28.234816373895207
+      },
+      "within_image_position_shift": {
+        "top7_mean_raw": 19.454799492388002,
+        "top7_mean_normalized": 1.0907737290436723,
+        "all64_mean_raw": 13.697595731585892,
+        "all64_mean_normalized": 0.7679841460674279,
+        "bulk57_mean_raw": 12.99057070832949,
+        "median_raw": 13.172008848122452,
+        "max_raw": 65.06924478091751
+      }
+    },
+    "hazelnut": {
+      "scale": 8.999278426842293,
+      "same_position_cross_image_floor": {
+        "top7_mean_raw": 15.311157717341771,
+        "top7_mean_normalized": 1.7013761538561727,
+        "all64_mean_raw": 8.089615046972604,
+        "all64_mean_normalized": 0.898918186911917,
+        "bulk57_mean_raw": 7.202758929558848,
+        "median_raw": 5.821845930825829,
+        "max_raw": 23.708481783831253
+      },
+      "within_image_position_shift": {
+        "top7_mean_raw": 19.138768305100577,
+        "top7_mean_normalized": 2.1267003194406184,
+        "all64_mean_raw": 9.555767064275544,
+        "all64_mean_normalized": 1.0618370285970264,
+        "bulk57_mean_raw": 8.378907262770717,
+        "median_raw": 7.296758822388757,
+        "max_raw": 27.239286033537283
+      }
+    }
+  },
+  "spatial_structure_final_arm_C": {
+    "bottle": {
+      "scale": 21.788624124037703,
+      "mean_distance_by_chebyshev_offset": {
+        "1": {
+          "positions": 9,
+          "mean_raw": 10.048610188681605,
+          "mean_normalized": 0.46118608185065485
+        },
+        "2": {
+          "positions": 55,
+          "mean_raw": 10.784088536206903,
+          "mean_normalized": 0.4949412351516796
+        }
+      },
+      "mean_distance_by_probe_row": {
+        "1": 8.655984911005891,
+        "4": 9.877294231416359,
+        "8": 11.268011662687424,
+        "11": 12.6426446214571,
+        "15": 11.437855048900545,
+        "18": 10.536030298550708,
+        "22": 12.071822566497824,
+        "26": 8.955651808173403
+      },
+      "mean_distance_by_probe_column": {
+        "1": 8.849332549996532,
+        "4": 9.885573136067183,
+        "8": 11.465001711923668,
+        "11": 12.471389891239067,
+        "15": 12.463304631775856,
+        "18": 10.067623590541487,
+        "22": 11.165671231031535,
+        "26": 9.077398406113923
+      }
+    },
+    "carpet": {
+      "scale": 17.835779295349234,
+      "mean_distance_by_chebyshev_offset": {
+        "1": {
+          "positions": 9,
+          "mean_raw": 10.61767955100646,
+          "mean_normalized": 0.5953022503353735
+        },
+        "2": {
+          "positions": 55,
+          "mean_raw": 11.08386622292448,
+          "mean_normalized": 0.6214399740758539
+        }
+      },
+      "mean_distance_by_probe_row": {
+        "1": 11.806190559473398,
+        "4": 11.113001295326317,
+        "8": 10.964898713275932,
+        "11": 10.638949924194279,
+        "15": 10.764410274655077,
+        "18": 10.679651101021845,
+        "22": 10.888623124704608,
+        "26": 11.290744784836619
+      },
+      "mean_distance_by_probe_column": {
+        "1": 11.252130267044365,
+        "4": 11.008957677875353,
+        "8": 10.730019311676134,
+        "11": 10.827972800260257,
+        "15": 10.852824521379837,
+        "18": 10.847448011590117,
+        "22": 11.130213757772292,
+        "26": 11.496903429889723
+      }
+    },
+    "hazelnut": {
+      "scale": 8.999278426842293,
+      "mean_distance_by_chebyshev_offset": {
+        "1": {
+          "positions": 9,
+          "mean_raw": 10.182058291353044,
+          "mean_normalized": 1.1314305223608656
+        },
+        "2": {
+          "positions": 55,
+          "mean_raw": 9.652976606559681,
+          "mean_normalized": 1.0726389548930493
+        }
+      },
+      "mean_distance_by_probe_row": {
+        "1": 7.328231551243128,
+        "4": 7.985398335108205,
+        "8": 10.513940363558927,
+        "11": 11.754664931668954,
+        "15": 11.696908827678172,
+        "18": 11.177896089027366,
+        "22": 10.398528354616996,
+        "26": 6.963461294968238
+      },
+      "mean_distance_by_probe_column": {
+        "1": 7.937557015739719,
+        "4": 8.118993654155577,
+        "8": 10.510228192714676,
+        "11": 11.069584271556398,
+        "15": 11.478346149673603,
+        "18": 11.058470807601957,
+        "22": 10.307908780427443,
+        "26": 7.33794087600061
+      }
+    }
+  },
+  "notes": "same-position floor: nearest descriptor at the SAME probe position among the 350 admitted images; within-image position shift: nearest of the 16 training positions of the probe image itself; both audit-only, no learner involvement"
+}

@@ -1,0 +1,392 @@
+{
+ "int4_triangular": {
+  "capacity": 18672,
+  "per_stage": [
+   {
+    "task": "visa/candle",
+    "replay_bitwise": true,
+    "n_keys": 7056,
+    "coreset": 7056,
+    "keys_per_task": [
+     7056
+    ]
+   },
+   {
+    "task": "visa/capsules",
+    "replay_bitwise": true,
+    "n_keys": 11306,
+    "coreset": 4250,
+    "keys_per_task": [
+     7056,
+     4250
+    ]
+   },
+   {
+    "task": "visa/cashew",
+    "replay_bitwise": true,
+    "n_keys": 14834,
+    "coreset": 3528,
+    "keys_per_task": [
+     7056,
+     4250,
+     3528
+    ]
+   },
+   {
+    "task": "visa/chewinggum",
+    "replay_bitwise": true,
+    "n_keys": 18386,
+    "coreset": 3552,
+    "keys_per_task": [
+     7056,
+     4250,
+     3528,
+     3552
+    ]
+   },
+   {
+    "task": "visa/fryum",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 3528,
+    "keys_per_task": [
+     4871,
+     4210,
+     3190,
+     3470,
+     2931
+    ]
+   },
+   {
+    "task": "visa/macaroni1",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 7056,
+    "keys_per_task": [
+     3476,
+     3935,
+     2608,
+     3100,
+     2133,
+     3420
+    ]
+   },
+   {
+    "task": "visa/macaroni2",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 7056,
+    "keys_per_task": [
+     2876,
+     3574,
+     2228,
+     2725,
+     1773,
+     2634,
+     2862
+    ]
+   },
+   {
+    "task": "visa/pcb1",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 7088,
+    "keys_per_task": [
+     2417,
+     3154,
+     1915,
+     2407,
+     1503,
+     2219,
+     2353,
+     2704
+    ]
+   },
+   {
+    "task": "visa/pcb2",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 7064,
+    "keys_per_task": [
+     2137,
+     2847,
+     1711,
+     2187,
+     1336,
+     1958,
+     2053,
+     2058,
+     2385
+    ]
+   },
+   {
+    "task": "visa/pcb3",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 7096,
+    "keys_per_task": [
+     1983,
+     2632,
+     1585,
+     2044,
+     1229,
+     1750,
+     1839,
+     1871,
+     2149,
+     1590
+    ]
+   },
+   {
+    "task": "visa/pcb4",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 7088,
+    "keys_per_task": [
+     1795,
+     2415,
+     1434,
+     1853,
+     1135,
+     1570,
+     1644,
+     1653,
+     1870,
+     1394,
+     1909
+    ]
+   },
+   {
+    "task": "visa/pipe_fryum",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 3528,
+    "keys_per_task": [
+     1663,
+     2248,
+     1324,
+     1714,
+     1055,
+     1462,
+     1523,
+     1525,
+     1716,
+     1295,
+     1736,
+     1411
+    ]
+   }
+  ],
+  "final_keep_fraction": {
+   "visa/candle": 0.2356859410430839,
+   "visa/capsules": 0.5289411764705882,
+   "visa/cashew": 0.37528344671201813,
+   "visa/chewinggum": 0.48254504504504503,
+   "visa/fryum": 0.29903628117913833,
+   "visa/macaroni1": 0.20719954648526076,
+   "visa/macaroni2": 0.21584467120181405,
+   "visa/pcb1": 0.21515237020316028,
+   "visa/pcb2": 0.24292185730464327,
+   "visa/pcb3": 0.18249718151071026,
+   "visa/pcb4": 0.24492099322799096,
+   "visa/pipe_fryum": 0.39994331065759636
+  },
+  "all_replay_bitwise": true,
+  "first_binding_stage": "visa/fryum"
+ },
+ "fp16": {
+  "capacity": 3925,
+  "per_stage": [
+   {
+    "task": "visa/candle",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7056,
+    "keys_per_task": [
+     3925
+    ]
+   },
+   {
+    "task": "visa/capsules",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 4250,
+    "keys_per_task": [
+     1236,
+     2689
+    ]
+   },
+   {
+    "task": "visa/cashew",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 3528,
+    "keys_per_task": [
+     1015,
+     2129,
+     781
+    ]
+   },
+   {
+    "task": "visa/chewinggum",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 3552,
+    "keys_per_task": [
+     806,
+     1596,
+     577,
+     946
+    ]
+   },
+   {
+    "task": "visa/fryum",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 3528,
+    "keys_per_task": [
+     699,
+     1392,
+     486,
+     806,
+     542
+    ]
+   },
+   {
+    "task": "visa/macaroni1",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7056,
+    "keys_per_task": [
+     592,
+     1216,
+     427,
+     709,
+     404,
+     577
+    ]
+   },
+   {
+    "task": "visa/macaroni2",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7056,
+    "keys_per_task": [
+     512,
+     1048,
+     366,
+     616,
+     349,
+     410,
+     624
+    ]
+   },
+   {
+    "task": "visa/pcb1",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7088,
+    "keys_per_task": [
+     448,
+     848,
+     317,
+     498,
+     304,
+     342,
+     495,
+     673
+    ]
+   },
+   {
+    "task": "visa/pcb2",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7064,
+    "keys_per_task": [
+     394,
+     742,
+     262,
+     445,
+     273,
+     288,
+     439,
+     444,
+     638
+    ]
+   },
+   {
+    "task": "visa/pcb3",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7096,
+    "keys_per_task": [
+     353,
+     658,
+     238,
+     415,
+     239,
+     241,
+     368,
+     375,
+     545,
+     493
+    ]
+   },
+   {
+    "task": "visa/pcb4",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 7088,
+    "keys_per_task": [
+     324,
+     595,
+     208,
+     356,
+     217,
+     208,
+     327,
+     312,
+     419,
+     404,
+     555
+    ]
+   },
+   {
+    "task": "visa/pipe_fryum",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 3528,
+    "keys_per_task": [
+     299,
+     561,
+     197,
+     333,
+     203,
+     189,
+     305,
+     299,
+     394,
+     386,
+     514,
+     245
+    ]
+   }
+  ],
+  "final_keep_fraction": {
+   "visa/candle": 0.04237528344671202,
+   "visa/capsules": 0.132,
+   "visa/cashew": 0.0558390022675737,
+   "visa/chewinggum": 0.09375,
+   "visa/fryum": 0.057539682539682536,
+   "visa/macaroni1": 0.026785714285714284,
+   "visa/macaroni2": 0.04322562358276644,
+   "visa/pcb1": 0.04218397291196388,
+   "visa/pcb2": 0.055775764439411096,
+   "visa/pcb3": 0.05439684329199549,
+   "visa/pcb4": 0.07251693002257337,
+   "visa/pipe_fryum": 0.06944444444444445
+  },
+  "all_replay_bitwise": true,
+  "first_binding_stage": "visa/candle"
+ }
+}

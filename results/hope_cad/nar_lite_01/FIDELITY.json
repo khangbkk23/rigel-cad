@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "dtype": "torch.float16",
+      "failure": "RuntimeError('nonfinite expert score')",
+      "category": "bottle",
+      "passed": false
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "relative_mean_abs_error": 0.019429510501492633,
+      "token_cosine_min": 0.989916205406189,
+      "token_cosine_mean": 0.9976435383160909,
+      "images": 60,
+      "passed": true
+    }
+  ],
+  "chosen": "torch.bfloat16"
+}

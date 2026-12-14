@@ -1,0 +1,45 @@
+{
+  "amendments": [
+    "CSG00-AMEND-R1 device placement",
+    "CSG00-AMEND-R2 decision parser"
+  ],
+  "command": "python -m pytest exps/csg00 -q --junitxml=.../g1/pytest.xml",
+  "counts": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 44
+  },
+  "lock_sha256": "984cb47122f7d2323cb064afb3ad9b152efe19fcc48c978587fd08390b6808fb",
+  "locked_utc": "2026-10-21T16:21:15Z",
+  "no_anomaly_attestation": "G1 read only normal train/good identities, the P0c normal stream protocol, the frozen normal feature cache and synthetic temporary fixtures.",
+  "passed": true,
+  "pytest_txt": {
+    "path": "g1/pytest.txt",
+    "sha256": "dafed8ced65ddfbb5713477bf1ba4fa159a1456bb815ec8525c06eb38511b050"
+  },
+  "pytest_xml": {
+    "path": "g1/pytest.xml",
+    "sha256": "7ba246fbc49bfa322d359c53bae1a07cb746d0c68ddc505b0349df3944ea145d"
+  },
+  "runtime_seconds": 80.698,
+  "schema": "csg00_g1_evidence_v1",
+  "source_hashes": {
+    "exps/csg00/__init__.py": "a68705876adf0cdaf91695c414b9e4cb0af30b97da8ccbfda6990779728eb205",
+    "exps/csg00/contract.py": "77fa450d262285ca3df52a7211c05db2958d1a4f17102b9943794ea8c828d9d4",
+    "exps/csg00/features.py": "1bd068878104d9622cc481ec772bc7c262c77ff9827496eb88f8337f261284a4",
+    "exps/csg00/fit_modes.py": "7391312a1e159de8ca02ce6724db14943391b77c9dae5f8adcba48d90b5e274c",
+    "exps/csg00/g0.py": "ebe3c4a0e9cde7fc1b137266ee0f52c76a10c2b226529fcdf5d05ac877ffa0bd",
+    "exps/csg00/g3_design.py": "6eff4ec12590e69671e90dbab7f4482561dad946f3f076caae0ec770fd6c9985",
+    "exps/csg00/geometry_diagnostics.py": "f88d95ed53b207234e9b41c0bfe2d96ea8b179f588fe58744aaf265fc72ca65e",
+    "exps/csg00/reservoir.py": "0ca30d13fa60a78106587c5d22b8e86d5b217aeb4aa772a26b61b16e7d77d6c9",
+    "exps/csg00/run.py": "def2da96b79a13427f8fe108dacf6a0f3b0ae955d04f6504462f0e57a0bab833",
+    "exps/csg00/scoring.py": "d0938f8ad615bd8aba5ebc231bde81e1b7cabc175a6dfebcf9b3aa5ab8ad0f48",
+    "exps/csg00/test_causality_guard.py": "3956333a62873b362cf7168b1406b090fbf10b4d35c010b9e22ccda0dd9e712e",
+    "exps/csg00/test_g3_design.py": "11a4a919026b7009fb5390a47de751fbcafe0431a521582159d7d6db1568d122",
+    "exps/csg00/test_math_oracle.py": "4473342ff4f6290edb73cf1e82d25fb4154e8ac01c9aae58d61fe46955edee69",
+    "exps/csg00/test_metrics.py": "020652e24b599445f1a59ec054fda20ceeaca9433dd0e7fd5c08d02fce4dcded",
+    "exps/csg00/test_spatial_and_arms.py": "1ee8bf4348527be18d64ddfb4f4c012f305cb79af86abb09f66770e1674eae1d",
+    "exps/csg00/test_state_and_bytes.py": "7fcd67efc56d08ee24216a50a11c450c3e3c29a1727f3c9506232e2db3066907"
+  }
+}

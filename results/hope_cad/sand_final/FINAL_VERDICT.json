@@ -1,0 +1,50 @@
+{
+ "A1": {
+  "final_image_auroc": 0.919951919418113,
+  "final_pixel_ap": 0.5312241425306976
+ },
+ "A2": {
+  "final_image_auroc": 0.9088841782225171,
+  "final_pixel_ap": 0.5322794415889963
+ },
+ "A3": {
+  "final_image_auroc": 0.9145194873599384,
+  "final_pixel_ap": 0.5366357177250488
+ },
+ "amendments": [],
+ "exposure": "MVTec test split historically exposed; exploratory",
+ "gate_G0": {
+  "final_image_auroc_diff_to_best_single": -0.005432432058174674,
+  "final_pixel_ap_gain_over_best_single": 0.004356276136052495,
+  "pass": false,
+  "thresholds": {
+   "max_final_image_auroc_loss": 0.01,
+   "min_final_pixel_ap_gain": 0.01
+  },
+  "verdict": "FUSION_NOT_SUPPORTED"
+ },
+ "lock_sha256": "f47e4f82597f76f4205a7a086848febe1a69a2ddcb2194e5488792e859e7bfcf",
+ "nested_learning_claim": "not established: no coupled arm (A4/A5/A6) was trained or evaluated",
+ "non_gating_variants_final": {
+  "A3_D1_refreshed_calibrators": {
+   "final_image_auroc": 0.9296782619887713,
+   "final_pixel_ap": 0.5759653213602504
+  },
+  "A3_S1_dinomaly_readout": {
+   "final_image_auroc": 0.9176180604224283,
+   "final_pixel_ap": 0.5242969948650904
+  },
+  "TH_theta_channel_under_P": {
+   "final_image_auroc": 0.9105765136817214,
+   "final_pixel_ap": 0.5381271260937756
+  }
+ },
+ "phase0_results_sha256": "1da1f0cbf1fa88c937e496d1871c34ec195c1e6d773784d51805d8ab9894340a",
+ "phase0_verdict_sha256": "5d2a76d785cc563c35d58ede48e4d69c698525bf4ecda0d4e3f1912e2ca2083a",
+ "phase1": "not executed",
+ "phase2": "not executed",
+ "schema": "sand_final_verdict_v1",
+ "stopped_at": "Phase 0 (gate G0)",
+ "utc": "2026-11-13T20:50:50Z",
+ "verdict": "FUSION_NOT_SUPPORTED"
+}

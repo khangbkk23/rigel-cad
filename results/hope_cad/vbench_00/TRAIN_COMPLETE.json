@@ -1,0 +1,99 @@
+{
+  "lock_sha256": "ae5ad29c62b05d06c6a76bbd85c5d2cdab790ba988c8cfcd6f7b94c0ec930a8c",
+  "final_sha256": "f05b8a3b592801f16fe461c100738088645677074f18481ccfade24ea3babed2",
+  "records": [
+    {
+      "stage": 1,
+      "category": "candle",
+      "seconds": 35.34390154800349,
+      "fit_last10": 0.13056382462382315,
+      "tail_last": 0.2527543902397156
+    },
+    {
+      "stage": 2,
+      "category": "capsules",
+      "seconds": 33.312444354000036,
+      "fit_last10": 0.13273899406194686,
+      "tail_last": 0.20353689789772034
+    },
+    {
+      "stage": 3,
+      "category": "cashew",
+      "seconds": 32.17198278599972,
+      "fit_last10": 0.10200092643499374,
+      "tail_last": 0.2001029998064041
+    },
+    {
+      "stage": 4,
+      "category": "chewinggum",
+      "seconds": 32.400216400004865,
+      "fit_last10": 0.11163670644164085,
+      "tail_last": 0.1822543442249298
+    },
+    {
+      "stage": 5,
+      "category": "fryum",
+      "seconds": 32.896661933998985,
+      "fit_last10": 0.1098969429731369,
+      "tail_last": 0.14583337306976318
+    },
+    {
+      "stage": 6,
+      "category": "macaroni1",
+      "seconds": 33.92773007299547,
+      "fit_last10": 0.10012315362691879,
+      "tail_last": 0.18193042278289795
+    },
+    {
+      "stage": 7,
+      "category": "macaroni2",
+      "seconds": 34.081075062997115,
+      "fit_last10": 0.10443074479699135,
+      "tail_last": 0.19659647345542908
+    },
+    {
+      "stage": 8,
+      "category": "pcb1",
+      "seconds": 34.50013009499526,
+      "fit_last10": 0.12868226394057275,
+      "tail_last": 0.19438189268112183
+    },
+    {
+      "stage": 9,
+      "category": "pcb2",
+      "seconds": 34.03521046900278,
+      "fit_last10": 0.1165164977312088,
+      "tail_last": 0.18739067018032074
+    },
+    {
+      "stage": 10,
+      "category": "pcb3",
+      "seconds": 34.061687237001024,
+      "fit_last10": 0.11802564263343811,
+      "tail_last": 0.2152755856513977
+    },
+    {
+      "stage": 11,
+      "category": "pcb4",
+      "seconds": 33.40364367500297,
+      "fit_last10": 0.11894289776682854,
+      "tail_last": 0.18710733950138092
+    },
+    {
+      "stage": 12,
+      "category": "pipe_fryum",
+      "seconds": 34.17538215199602,
+      "fit_last10": 0.10511156395077706,
+      "tail_last": 0.17577579617500305
+    }
+  ],
+  "update_seconds": 404.3100657859977,
+  "resource_at_seal": {
+    "wall_seconds": 431.75072114100476,
+    "gpu_phase_seconds": 0.0,
+    "phase_seconds": {},
+    "peak_cuda_allocated_bytes": 775178240,
+    "peak_rss_bytes": 2617438208,
+    "artifact_bytes": 40928340
+  }
+}

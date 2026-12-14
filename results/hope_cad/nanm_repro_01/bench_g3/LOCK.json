@@ -1,0 +1,85 @@
+{
+ "alpha": 0.05,
+ "bin_tol": 0.001,
+ "boot": [
+  2000,
+  20261120,
+  8192
+ ],
+ "caps": {
+  "cpu_s": 14400,
+  "disk": 30000000000,
+  "gpu_s": 5400
+ },
+ "delta_min": 0.005,
+ "prep_seal_sha256": "178eac17d78c67c75d1004a41b9c3cefbf15ad643362d0b98a78d6ac8906c0cb",
+ "published": {
+  "CADIC": {
+   "i_auroc": 0.891,
+   "p_aupr": 0.438
+  },
+  "ReplayCAD": {
+   "i_auroc": 0.903,
+   "p_aupr": 0.415
+  },
+  "UCAD": {
+   "i_auroc": 0.874,
+   "p_aupr": 0.3
+  }
+ },
+ "repro_note": "NANM-REPRO-01 run lock; protocol fields copied from the historical LOCK.json",
+ "repro_of_lock_sha256": "ff998675ee7cb9c14cf347d53b31fbfb233925396db37cf413eb6d470736e901",
+ "seeds": [
+  2711,
+  2712,
+  2713
+ ],
+ "sources": {
+  "protocols/task_bench_g3.md": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
+  "exps/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+  "exps/bench_g3/run.py": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
+  "exps/bench_g3/test_run.py": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+  "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+  "exps/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375"
+ },
+ "test_counts": {
+  "mpdd": {
+   "bracket_black": 79,
+   "bracket_brown": 77,
+   "bracket_white": 60,
+   "connector": 44,
+   "metal_plate": 97,
+   "tubes": 101
+  },
+  "visa": {
+   "candle": 200,
+   "capsules": 160,
+   "cashew": 150,
+   "chewinggum": 150,
+   "fryum": 150,
+   "macaroni1": 200,
+   "macaroni2": 200,
+   "pcb1": 200,
+   "pcb2": 200,
+   "pcb3": 201,
+   "pcb4": 201,
+   "pipe_fryum": 150
+  }
+ },
+ "test_manifest_sha256": {
+  "mpdd": "dab798046a0c70912f8ff28277bafd099b831edd60a82a9bc943b0be18dfaf8e",
+  "visa": "aab5fc93fb9d7deeadbeb17d46235c0cf4798c995d6b60ca7c445146a5f8c973"
+ },
+ "torch": "2.10.0+cu126"
+}

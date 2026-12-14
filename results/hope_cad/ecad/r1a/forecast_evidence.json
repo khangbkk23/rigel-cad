@@ -1,0 +1,50 @@
+{
+  "boundary_witness_784_query_reads": 10368,
+  "conservative_total_784_query_reads": 35568,
+  "fixed_reservations_seconds": 1920,
+  "forecast_admission_seconds": 6480,
+  "forecast_seconds": null,
+  "hard_total_seconds": 7200,
+  "illustrative_unmeasured_scenarios": [
+    {
+      "full_minutes_with_reservations_and_safety": 73.07000000000001,
+      "mean_nn_seconds": 0.02,
+      "mean_selection_seconds": 0.05
+    },
+    {
+      "full_minutes_with_reservations_and_safety": 99.32000000000001,
+      "mean_nn_seconds": 0.02,
+      "mean_selection_seconds": 0.1
+    },
+    {
+      "full_minutes_with_reservations_and_safety": 151.82000000000002,
+      "mean_nn_seconds": 0.02,
+      "mean_selection_seconds": 0.2
+    },
+    {
+      "full_minutes_with_reservations_and_safety": 204.32000000000002,
+      "mean_nn_seconds": 0.02,
+      "mean_selection_seconds": 0.3
+    }
+  ],
+  "measurement_status": "CUDA_RESOURCE_BLOCKED",
+  "missing_cells": [
+    "equal_descriptor_contcore",
+    "equal_descriptor_reservoir",
+    "equal_descriptor_cadic",
+    "equal_descriptor_p0",
+    "equal_descriptor_s4",
+    "equal_descriptor_r4",
+    "equal_byte_contcore",
+    "equal_byte_reservoir",
+    "equal_byte_cadic",
+    "equal_byte_p0",
+    "equal_byte_s4",
+    "equal_byte_r4"
+  ],
+  "normal_screen_admitted": false,
+  "saturated_safety_multiplier": 1.25,
+  "source_profile": "exps/ecad/r1/preflight_release/result.json",
+  "status": "BLOCKED_MISSING_SATURATED_COSTS",
+  "updates": 25200
+}

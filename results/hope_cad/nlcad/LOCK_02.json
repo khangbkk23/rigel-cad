@@ -1,0 +1,149 @@
+{
+ "arms": {
+  "F1": {
+   "checkpoints": {
+    "10": "815174228e9699c729ff394294a8664f823ba986431c627203e6410f47a7291d",
+    "11": "b2a5410adb33b0db8ab421120ed2d34f6b8a599b028274568460635196dbaed0",
+    "12": "e7828327939fb248b1aee4004127dc94d0891a9219f511a6a8ecb1ea5d716134",
+    "13": "b142dbae42705a1a32e95d939aa5aefb6745e2b01c323c119506e08620cb6fd8",
+    "14": "a0d000466dc61e821c2796f2ffef964eea1d705dbf661c422e355bbd9c02bf5f",
+    "15": "d46ed7462b9ff83dd919c65c981e040197d3fa215b44b23269419cb17492803e",
+    "7": "9d023aa44d90ab2fd64cdb335f9e85662d46c9f3ae3577efa849a933c007c171",
+    "8": "570218b012aaea660fb10db18b45f2e3a1e18718d3a93026da59befccc922a80",
+    "9": "49ffbc74ab4b5da1c60193b82d439e4011c11e182d7a5a51e36dea1097618c3e"
+   },
+   "config": {
+    "K": 32,
+    "arm": "F",
+    "base": "per_task",
+    "diagnostics": true,
+    "learn": false,
+    "lr_phi": 0.05,
+    "numerics": "D4prime_fp32core",
+    "outer": "normal",
+    "profile": {
+     "bottleneck.0": -1.017554325495997,
+     "decoder.0": -1.1021068586986444,
+     "decoder.1": -0.23857282352715126,
+     "decoder.2": 0.8065576076075889,
+     "decoder.3": 0.8293623149530993,
+     "decoder.4": 0.1162997814497691,
+     "decoder.5": 0.6178202223550338,
+     "decoder.6": 0.8993841097298799,
+     "decoder.7": 1.0016010304895033
+    },
+    "seed": 2711,
+    "start": 6,
+    "syn_diag": "Q2",
+    "syn_train": "Q3",
+    "wd_phi": 1e-05
+   },
+   "stage_d_lock_sha256": "fe910dcb9ed02bb925d867306fdba4d408c61436150ef509e4635f800874e31f",
+   "tag": "F1_per_task_seed2711_from6"
+  },
+  "N1": {
+   "checkpoints": {
+    "10": "320ca38b4959026a40c3efcb27e0aa0b13f475a06db57c1d0e322a64bcdc97e4",
+    "11": "c2fae38b43433e148cf0bf56c9b14e7913edd0aef62f36042f3d26732dd4911d",
+    "12": "d453fee9091d6a0d30451512aca4d098cc2945710903cdf46e78240092226716",
+    "13": "51738401b3cb6ffdc68bc746a1ed190cc96ecb62367f1a4c1cec246a680e48eb",
+    "14": "eb4d35a5fdc99c75e88403990d1874e814bc82dc3e83ed124b63563fa5984e18",
+    "15": "c615a7976501837d87d210abd210343b52e3b7f8a7c942acba0498790c6b9849",
+    "7": "88b1d7fcbe1965bcf7127b87f91e0b16fad734fbfd40e49554274222187ff3f5",
+    "8": "15facb3f4a7e5323a137d42acb833728c517209791d6bed1f12f3ccd0c0383c2",
+    "9": "124d2c4564ff3da6518fb0d0e248d62c0e5b738b54b3e72bdfc69969324770b8"
+   },
+   "config": {
+    "K": 32,
+    "arm": "N",
+    "base": "per_task",
+    "diagnostics": true,
+    "learn": true,
+    "lr_phi": 0.05,
+    "numerics": "D4prime_fp32core",
+    "outer": "normal",
+    "profile": null,
+    "seed": 2711,
+    "start": 6,
+    "syn_diag": "Q2",
+    "syn_train": "Q3",
+    "wd_phi": 1e-05
+   },
+   "stage_d_lock_sha256": "0e53f4706eba63aee3f79cd6ab99baaa6d9f1f97a4458e8bf28de94e14af994d",
+   "tag": "N1_per_task_seed2711_from6"
+  },
+  "RND": {
+   "checkpoints": {
+    "10": "c8818db9e1f7f7146cb6541a3714bb7303e2a02ca28d29e85491f1700b63b412",
+    "11": "0851ea720097eb55efd712ad4a2315327d4d5cb8d212c71699dec8468e14e46f",
+    "12": "6d3cb3efb80ddbc4cf60acb4b6153d78966852616ff90badb94ed9e44cab9dd3",
+    "13": "162b8587212ec0f77cdf00beb02af20ed288891b11ce8dd7f4df7ebd30dbeeda",
+    "14": "031179bcd6216f909f3104db558b99e32e71ddb0dbddc3f26a078064cc0ca0c2",
+    "15": "297098ad40e40665d0acd5c28737ec89f4115a8741f36b35b85b6501e33af0f3",
+    "7": "c76457104467a01ff720b98e0cdd8c84dc6d8e46d5571809381f46826526c2d2",
+    "8": "f6bd12d20ed171dd0a947fb377e84c8f18edd4d52eecdb6c94cda5e043b05987",
+    "9": "7f0fdab76b1d54f3022c23baf47dfac7f2ee241e72c3d9cc3b57fed1fafb97db"
+   },
+   "config": {
+    "K": 32,
+    "arm": "F",
+    "base": "per_task",
+    "diagnostics": true,
+    "learn": false,
+    "lr_phi": 0.05,
+    "numerics": "D4prime_fp32core",
+    "outer": "normal",
+    "profile": {
+     "bottleneck.0": -1.7424494362522776,
+     "decoder.0": 0.28974431728071354,
+     "decoder.1": 1.2360856489426992,
+     "decoder.2": -0.5903621472419026,
+     "decoder.3": 0.4252410303532952,
+     "decoder.4": 0.4411358058749697,
+     "decoder.5": -0.4143806122275234,
+     "decoder.6": 0.9649826661149407,
+     "decoder.7": -0.6099972728449148
+    },
+    "seed": 2711,
+    "start": 6,
+    "syn_diag": "Q2",
+    "syn_train": "Q3",
+    "wd_phi": 1e-05
+   },
+   "stage_d_lock_sha256": "8170bf0411aeed7f4b58fe2adaa4b547620e42ba05b985fde0c1ed9f3f4c675a",
+   "tag": "RND_per_task_seed2711_from6"
+  }
+ },
+ "identity_reference": {
+  "nlcad01_lock": "results/hope_cad/nlcad/stage_d/N_per_task_seed2711_from6/LOCK.json",
+  "sha256": "3ae7e79bfbe2038b146ca9e0e7a46fd85471d2b12c464b5981053c3fafe02e92"
+ },
+ "prereg_sha256": "bb3eb05021449afee12b09dc0d0f9842ab4a59881b9dde729ae42433998bd487",
+ "profiles": {
+  "F1": "be6a3db38de2dc7531551f29eb8a1f218706a08d2f564f6052a9d8e03f41994a",
+  "RND": "fdae6c79d2a5c00e6e51339653d73488f8a28faa54d492a4fc7ec4dfd77bf9a7"
+ },
+ "sources": {
+  "exps/dinomaly/analysis.py": "ba470d198954285d08db36310571a3f53a24e10e4c74abae6403d567f15291b1",
+  "exps/nlcad/analyze_02.py": "a049b376122fea9ec460ce271bbb30d8b4a0a2ec39e0e1675418974e738569e0",
+  "exps/nlcad/analyze_c.py": "febb9b389fe226fd1c8349ba14ee6f37ba7bf8ab4ce221d73677674e80018e94",
+  "exps/nlcad/bank.py": "b10ce1e2722a9b1431ffc483e21f8f0b3849d558b3a220e0cf4f3c9a1590a35c",
+  "exps/nlcad/chain_02.sh": "a56ce9e4604388a83dd901b7f4e4c14f3673ea47e02e224ddb7eb47648ebe820",
+  "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
+  "exps/nlcad/objectives.py": "5ff9761c428eb5c15495281fd9f1d899caf37f837b250b878a481c37c23bbdba",
+  "exps/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
+  "exps/nlcad/run_02.py": "6bbe3807649f403abd775d2641dcb79442a1f066eee2621fa32cf4ae8dbfd438",
+  "exps/nlcad/stage_d.py": "7f0b4c559040eff98826edcb81642e9e11b15ff372e1387cbc71d5970684274c",
+  "exps/nlcad/test_nlcad_02.py": "80e4e6a360d826d8c13c8d4b74f5868601ee43953e7f77b4509f98d8ac5c9e6e",
+  "exps/rh01b/analysis.py": "b19b2ef13ce4cfe95944af1ba4ac5ad485422df131ee712141c81db3f32678e1",
+  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21",
+  "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+  "exps/task_p/p2/metrics.py": "08df93fa18fb58fb8f975d15898e7f2add248e0574a81ba31b21840777c6362b"
+ },
+ "task": {
+  "protocols/task_nlcad_02_controller_penalty_revision.md": "5f09ed72e48506f3cdcaac875bf67c4b668b76a23637165288a1cf43a4549316",
+  "protocols/task_nlcad_02_controller_penalty_revision.v1_proposal.md": "21a01786a2bf46afdfc7bc7b3e8dbfaf9e052c35b36bfa9271c20cc7e6c02a63"
+ },
+ "utc": "2026-10-25T21:48:16.023668+00:00"
+}

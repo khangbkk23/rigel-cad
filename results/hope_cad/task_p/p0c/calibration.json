@@ -1,0 +1,113 @@
+{
+  "performed": true,
+  "helper_validation": {
+    "max_abs_difference_vs_frozen_scorer": 7.105427357601002e-15,
+    "min_distance_max_abs_difference": 0.0,
+    "bitwise_equal": false,
+    "repair_factor": 1.4210854715202004e-14
+  },
+  "proposal_oracle_5600": {
+    "bottle": {
+      "u_raw": 18.322437782597614,
+      "u_normalized": 0.8409176127089131
+    },
+    "carpet": {
+      "u_raw": 13.357706835878849,
+      "u_normalized": 0.7489275693920444
+    },
+    "hazelnut": {
+      "u_raw": 16.778109342598178,
+      "u_normalized": 1.8643838479931731
+    },
+    "macro_normalized": 1.1514096766980435,
+    "label": "proposal_oracle_5600"
+  },
+  "full_grid_oracle_274400": {
+    "bottle": {
+      "u_raw": 7.133490908274402,
+      "u_normalized": 0.3273951979558256
+    },
+    "carpet": {
+      "u_raw": 11.156522592419416,
+      "u_normalized": 0.6255136042936196
+    },
+    "hazelnut": {
+      "u_raw": 12.455212724290543,
+      "u_normalized": 1.3840234887210712
+    },
+    "macro_normalized": 0.7789774303235054,
+    "label": "full_grid_oracle_274400"
+  },
+  "offline_fps_2702": {
+    "bottle": {
+      "u_raw": 12.930989626296988,
+      "u_normalized": 0.593474353987833
+    },
+    "carpet": {
+      "u_raw": 13.828853161762718,
+      "u_normalized": 0.7753433664302326
+    },
+    "hazelnut": {
+      "u_raw": 14.397734445686012,
+      "u_normalized": 1.5998765415171126
+    },
+    "macro_normalized": 0.9895647539783927,
+    "label": "offline_fps_2702"
+  },
+  "causal_banks": {
+    "GRID16_GREEDY_REFERENCE": {
+      "bottle": {
+        "u_raw": 18.36837299744061,
+        "u_normalized": 0.8430258327865782
+      },
+      "carpet": {
+        "u_raw": 13.357706835878849,
+        "u_normalized": 0.7489275693920444
+      },
+      "hazelnut": {
+        "u_raw": 16.778109342598178,
+        "u_normalized": 1.8643838479931731
+      },
+      "macro_normalized": 1.1521124167239318,
+      "label": "causal_GRID16_GREEDY_REFERENCE"
+    },
+    "FULL784_GREEDY": {
+      "bottle": {
+        "u_raw": 12.809021093242942,
+        "u_normalized": 0.5878765460510075
+      },
+      "carpet": {
+        "u_raw": 14.302315755025024,
+        "u_normalized": 0.8018890298084379
+      },
+      "hazelnut": {
+        "u_raw": 14.23741059726511,
+        "u_normalized": 1.5820613522523046
+      },
+      "macro_normalized": 0.9906089760372501,
+      "label": "causal_FULL784_GREEDY"
+    },
+    "FULL784_RESERVOIR": {
+      "bottle": {
+        "u_raw": 10.346918170242631,
+        "u_normalized": 0.47487707857733313
+      },
+      "carpet": {
+        "u_raw": 13.14132075795294,
+        "u_normalized": 0.7367954346340003
+      },
+      "hazelnut": {
+        "u_raw": 15.136228506814234,
+        "u_normalized": 1.681938016459982
+      },
+      "macro_normalized": 0.9645368432237719,
+      "label": "causal_FULL784_RESERVOIR"
+    }
+  },
+  "reference_arm_macro_from_summary": 1.1521124167239318,
+  "fps_reference_benefit_vs_reference_arm": 0.14108663389615095,
+  "candidate_benefit_vs_fps_reference": -0.0010552336819387165,
+  "candidate_within_15pct_of_fps_reference": true,
+  "seconds": 207.92636374700032,
+  "notes": "all calibration banks are evaluator-only and were never read by a learner; the offline farthest-point bank uses the identical scorer and the 350 authorised update images"
+}

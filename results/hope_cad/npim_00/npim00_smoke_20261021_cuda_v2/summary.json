@@ -1,0 +1,256 @@
+{
+  "arms": {
+    "C1": {
+      "completed_events": 16,
+      "ledger": {
+        "counters": {
+          "completed_events": 16,
+          "pair_counts": [
+            0
+          ],
+          "pending_images": [
+            0
+          ],
+          "ready": [
+            true
+          ],
+          "update_counts": [
+            16
+          ],
+          "var_count": 0
+        },
+        "metadata_bytes": 469,
+        "note": "shared encoder checkpoint is reported separately and excluded from detector totals",
+        "online_tensor_bytes": 1420420,
+        "serialized_state_bytes": 1426329,
+        "shared_frozen_encoder_checkpoint_bytes": 343282995,
+        "tensor_bytes_by_group": {
+          "levels": 974980,
+          "projection": 445440,
+          "variance": 3072
+        },
+        "tensor_bytes_by_path": {
+          "levels[0].Skk": 84100,
+          "levels[0].Syk": 445440,
+          "levels[0].W": 445440,
+          "projection": 445440,
+          "variance": 3072
+        },
+        "tensor_subtotal_bytes": 1423492,
+        "total_persistent_detector_bytes": 1423961
+      },
+      "pair_counts": [
+        0
+      ],
+      "pending_images": [
+        0
+      ],
+      "ready": [
+        true
+      ],
+      "reload_check": null,
+      "state_hash": "81cbb36c311b3149ad605d7430fdddb34ac768d310806c0f9fd0588c4c5f9a60",
+      "update_counts": [
+        16
+      ]
+    },
+    "C2": {
+      "completed_events": 16,
+      "ledger": {
+        "counters": {
+          "completed_events": 16,
+          "pair_counts": [
+            0,
+            0,
+            0
+          ],
+          "pending_images": [
+            0,
+            0,
+            0
+          ],
+          "ready": [
+            true,
+            true,
+            true
+          ],
+          "update_counts": [
+            16,
+            16,
+            16
+          ],
+          "var_count": 0
+        },
+        "metadata_bytes": 1016,
+        "note": "shared encoder checkpoint is reported separately and excluded from detector totals",
+        "online_tensor_bytes": 1425408,
+        "serialized_state_bytes": 1432578,
+        "shared_frozen_encoder_checkpoint_bytes": 343282995,
+        "tensor_bytes_by_group": {
+          "levels": 1228800,
+          "projection": 196608,
+          "variance": 3072
+        },
+        "tensor_bytes_by_path": {
+          "levels[0].Skk": 16384,
+          "levels[0].Syk": 196608,
+          "levels[0].W": 196608,
+          "levels[1].Skk": 16384,
+          "levels[1].Syk": 196608,
+          "levels[1].W": 196608,
+          "levels[2].Skk": 16384,
+          "levels[2].Syk": 196608,
+          "levels[2].W": 196608,
+          "projection": 196608,
+          "variance": 3072
+        },
+        "tensor_subtotal_bytes": 1428480,
+        "total_persistent_detector_bytes": 1429496
+      },
+      "pair_counts": [
+        0,
+        0,
+        0
+      ],
+      "pending_images": [
+        0,
+        0,
+        0
+      ],
+      "ready": [
+        true,
+        true,
+        true
+      ],
+      "reload_check": null,
+      "state_hash": "2a4cacb575e4e9fc1d7cecc3068b83b97cb9fa966cf85f6e89544f5392a556da",
+      "update_counts": [
+        16,
+        16,
+        16
+      ]
+    },
+    "C3": {
+      "completed_events": 16,
+      "ledger": {
+        "counters": {
+          "completed_events": 16,
+          "pair_counts": [
+            0,
+            0,
+            12544
+          ],
+          "pending_images": [
+            0,
+            0,
+            16
+          ],
+          "ready": [
+            true,
+            true,
+            false
+          ],
+          "update_counts": [
+            16,
+            1,
+            0
+          ],
+          "var_count": 0
+        },
+        "metadata_bytes": 1026,
+        "note": "shared encoder checkpoint is reported separately and excluded from detector totals",
+        "online_tensor_bytes": 1425408,
+        "serialized_state_bytes": 1432578,
+        "shared_frozen_encoder_checkpoint_bytes": 343282995,
+        "tensor_bytes_by_group": {
+          "levels": 1228800,
+          "projection": 196608,
+          "variance": 3072
+        },
+        "tensor_bytes_by_path": {
+          "levels[0].Skk": 16384,
+          "levels[0].Syk": 196608,
+          "levels[0].W": 196608,
+          "levels[1].Skk": 16384,
+          "levels[1].Syk": 196608,
+          "levels[1].W": 196608,
+          "levels[2].Skk": 16384,
+          "levels[2].Syk": 196608,
+          "levels[2].W": 196608,
+          "projection": 196608,
+          "variance": 3072
+        },
+        "tensor_subtotal_bytes": 1428480,
+        "total_persistent_detector_bytes": 1429506
+      },
+      "pair_counts": [
+        0,
+        0,
+        12544
+      ],
+      "pending_images": [
+        0,
+        0,
+        16
+      ],
+      "ready": [
+        true,
+        true,
+        false
+      ],
+      "reload_check": null,
+      "state_hash": "7268de319dd1c40e2c2f823674d313680f88e6733f49a85a39f7a43a5d1ab0e4",
+      "update_counts": [
+        16,
+        1,
+        0
+      ]
+    }
+  },
+  "boundaries": [],
+  "boundary_summaries": {
+    "C1": {},
+    "C2": {},
+    "C3": {}
+  },
+  "decision": "NPIM_NORMAL_ONLY_SMOKE_COMPLETE",
+  "elapsed_seconds": 4.245315092000055,
+  "encoder": {
+    "images": 16,
+    "seconds_per_image": 0.13942216525003914,
+    "total_seconds": 2.2307546440006263
+  },
+  "experiment": "EXP-NPIM-00",
+  "gpu": {
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "peak_allocated_bytes": 398885888,
+    "peak_reserved_bytes": 452984832
+  },
+  "memory_update_seconds": {
+    "C1": {
+      "seconds_per_image": 0.016740002625112993,
+      "total_seconds": 0.2678400420018079
+    },
+    "C2": {
+      "seconds_per_image": 0.021225492500150267,
+      "total_seconds": 0.33960788000240427
+    },
+    "C3": {
+      "seconds_per_image": 0.01817718712493388,
+      "total_seconds": 0.2908349939989421
+    }
+  },
+  "notes": [
+    "No category ID, label, mask or task boundary was an inference input.",
+    "No anomaly image, anomaly label, mask, sealed payload or official-test path was opened.",
+    "Probe scores are normal-only telemetry, not anomaly metrics."
+  ],
+  "peak_rss_kib": 1444600,
+  "probe_encode_seconds": 1.0651482450002732,
+  "probe_images": 5,
+  "rng_fingerprint": "f884379a1d2d2d3a9d976c0e9de023e85998f0bae6aeedf8452967dbb90fac40",
+  "run_id": "npim00_smoke_20261021_cuda_v2",
+  "scope": "normal-only mechanics and telemetry; no anomaly efficacy claim",
+  "stage": "D normal-only writer pilot",
+  "writer_images": 16
+}

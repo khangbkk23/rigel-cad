@@ -1,0 +1,530 @@
+{
+ "int4_triangular": {
+  "capacity": 18672,
+  "per_stage": [
+   {
+    "task": "mvtec/bottle",
+    "replay_bitwise": true,
+    "n_keys": 1639,
+    "coreset": 1639,
+    "keys_per_task": [
+     1639
+    ]
+   },
+   {
+    "task": "mvtec/cable",
+    "replay_bitwise": true,
+    "n_keys": 3396,
+    "coreset": 1757,
+    "keys_per_task": [
+     1639,
+     1757
+    ]
+   },
+   {
+    "task": "mvtec/capsule",
+    "replay_bitwise": true,
+    "n_keys": 5113,
+    "coreset": 1717,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717
+    ]
+   },
+   {
+    "task": "mvtec/carpet",
+    "replay_bitwise": true,
+    "n_keys": 7309,
+    "coreset": 2196,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717,
+     2196
+    ]
+   },
+   {
+    "task": "mvtec/grid",
+    "replay_bitwise": true,
+    "n_keys": 9379,
+    "coreset": 2070,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717,
+     2196,
+     2070
+    ]
+   },
+   {
+    "task": "mvtec/hazelnut",
+    "replay_bitwise": true,
+    "n_keys": 12445,
+    "coreset": 3066,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717,
+     2196,
+     2070,
+     3066
+    ]
+   },
+   {
+    "task": "mvtec/leather",
+    "replay_bitwise": true,
+    "n_keys": 14366,
+    "coreset": 1921,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717,
+     2196,
+     2070,
+     3066,
+     1921
+    ]
+   },
+   {
+    "task": "mvtec/metal_nut",
+    "replay_bitwise": true,
+    "n_keys": 16091,
+    "coreset": 1725,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717,
+     2196,
+     2070,
+     3066,
+     1921,
+     1725
+    ]
+   },
+   {
+    "task": "mvtec/pill",
+    "replay_bitwise": true,
+    "n_keys": 18185,
+    "coreset": 2094,
+    "keys_per_task": [
+     1639,
+     1757,
+     1717,
+     2196,
+     2070,
+     3066,
+     1921,
+     1725,
+     2094
+    ]
+   },
+   {
+    "task": "mvtec/screw",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 2509,
+    "keys_per_task": [
+     1404,
+     1754,
+     1040,
+     2067,
+     2032,
+     3058,
+     1335,
+     1709,
+     1980,
+     2293
+    ]
+   },
+   {
+    "task": "mvtec/tile",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 1804,
+    "keys_per_task": [
+     1145,
+     1752,
+     808,
+     1755,
+     1886,
+     3050,
+     1030,
+     1703,
+     1732,
+     2009,
+     1802
+    ]
+   },
+   {
+    "task": "mvtec/toothbrush",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 471,
+    "keys_per_task": [
+     1090,
+     1752,
+     762,
+     1673,
+     1834,
+     3044,
+     962,
+     1701,
+     1665,
+     1928,
+     1802,
+     459
+    ]
+   },
+   {
+    "task": "mvtec/transistor",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 1670,
+    "keys_per_task": [
+     910,
+     1751,
+     615,
+     1375,
+     1618,
+     2995,
+     775,
+     1691,
+     1389,
+     1661,
+     1795,
+     452,
+     1645
+    ]
+   },
+   {
+    "task": "mvtec/wood",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 1937,
+    "keys_per_task": [
+     733,
+     1745,
+     494,
+     1083,
+     1350,
+     2820,
+     615,
+     1660,
+     1121,
+     1341,
+     1751,
+     447,
+     1584,
+     1928
+    ]
+   },
+   {
+    "task": "mvtec/zipper",
+    "replay_bitwise": true,
+    "n_keys": 18672,
+    "coreset": 1882,
+    "keys_per_task": [
+     695,
+     1741,
+     469,
+     1012,
+     1302,
+     2766,
+     576,
+     1645,
+     1071,
+     1279,
+     1722,
+     447,
+     1551,
+     1925,
+     471
+    ]
+   }
+  ],
+  "final_keep_fraction": {
+   "mvtec/bottle": 0.424039048200122,
+   "mvtec/cable": 0.9908935685828116,
+   "mvtec/capsule": 0.27315084449621435,
+   "mvtec/carpet": 0.46083788706739526,
+   "mvtec/grid": 0.6289855072463768,
+   "mvtec/hazelnut": 0.9021526418786693,
+   "mvtec/leather": 0.29984383133784487,
+   "mvtec/metal_nut": 0.9536231884057971,
+   "mvtec/pill": 0.5114613180515759,
+   "mvtec/screw": 0.5097648465524113,
+   "mvtec/tile": 0.9545454545454546,
+   "mvtec/toothbrush": 0.9490445859872612,
+   "mvtec/transistor": 0.9287425149700599,
+   "mvtec/wood": 0.9938048528652556,
+   "mvtec/zipper": 0.2502656748140276
+  },
+  "all_replay_bitwise": true,
+  "first_binding_stage": "mvtec/screw"
+ },
+ "fp16": {
+  "capacity": 3925,
+  "per_stage": [
+   {
+    "task": "mvtec/bottle",
+    "replay_bitwise": true,
+    "n_keys": 1639,
+    "coreset": 1639,
+    "keys_per_task": [
+     1639
+    ]
+   },
+   {
+    "task": "mvtec/cable",
+    "replay_bitwise": true,
+    "n_keys": 3396,
+    "coreset": 1757,
+    "keys_per_task": [
+     1639,
+     1757
+    ]
+   },
+   {
+    "task": "mvtec/capsule",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1717,
+    "keys_per_task": [
+     1293,
+     1757,
+     875
+    ]
+   },
+   {
+    "task": "mvtec/carpet",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 2196,
+    "keys_per_task": [
+     712,
+     1756,
+     512,
+     945
+    ]
+   },
+   {
+    "task": "mvtec/grid",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 2070,
+    "keys_per_task": [
+     484,
+     1750,
+     366,
+     561,
+     764
+    ]
+   },
+   {
+    "task": "mvtec/hazelnut",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 3066,
+    "keys_per_task": [
+     248,
+     1723,
+     195,
+     253,
+     327,
+     1179
+    ]
+   },
+   {
+    "task": "mvtec/leather",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1921,
+    "keys_per_task": [
+     235,
+     1722,
+     185,
+     232,
+     313,
+     1111,
+     127
+    ]
+   },
+   {
+    "task": "mvtec/metal_nut",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1725,
+    "keys_per_task": [
+     181,
+     1434,
+     154,
+     180,
+     249,
+     846,
+     97,
+     784
+    ]
+   },
+   {
+    "task": "mvtec/pill",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 2094,
+    "keys_per_task": [
+     170,
+     1351,
+     139,
+     170,
+     229,
+     808,
+     93,
+     724,
+     241
+    ]
+   },
+   {
+    "task": "mvtec/screw",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 2509,
+    "keys_per_task": [
+     157,
+     1257,
+     111,
+     156,
+     212,
+     730,
+     85,
+     674,
+     230,
+     313
+    ]
+   },
+   {
+    "task": "mvtec/tile",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1804,
+    "keys_per_task": [
+     141,
+     1114,
+     100,
+     140,
+     192,
+     654,
+     73,
+     595,
+     199,
+     291,
+     426
+    ]
+   },
+   {
+    "task": "mvtec/toothbrush",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 471,
+    "keys_per_task": [
+     135,
+     1032,
+     96,
+     130,
+     178,
+     603,
+     66,
+     545,
+     178,
+     264,
+     394,
+     304
+    ]
+   },
+   {
+    "task": "mvtec/transistor",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1670,
+    "keys_per_task": [
+     120,
+     908,
+     88,
+     109,
+     165,
+     538,
+     61,
+     482,
+     162,
+     235,
+     341,
+     263,
+     453
+    ]
+   },
+   {
+    "task": "mvtec/wood",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1937,
+    "keys_per_task": [
+     105,
+     754,
+     81,
+     93,
+     134,
+     460,
+     46,
+     395,
+     136,
+     210,
+     268,
+     230,
+     385,
+     628
+    ]
+   },
+   {
+    "task": "mvtec/zipper",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1882,
+    "keys_per_task": [
+     102,
+     745,
+     80,
+     89,
+     133,
+     452,
+     41,
+     389,
+     131,
+     207,
+     263,
+     228,
+     379,
+     608,
+     78
+    ]
+   }
+  ],
+  "final_keep_fraction": {
+   "mvtec/bottle": 0.06223306894447834,
+   "mvtec/cable": 0.42401821286283436,
+   "mvtec/capsule": 0.046592894583576,
+   "mvtec/carpet": 0.04052823315118397,
+   "mvtec/grid": 0.0642512077294686,
+   "mvtec/hazelnut": 0.14742335290280495,
+   "mvtec/leather": 0.021343050494534097,
+   "mvtec/metal_nut": 0.2255072463768116,
+   "mvtec/pill": 0.06255969436485195,
+   "mvtec/screw": 0.08250298923874054,
+   "mvtec/tile": 0.1457871396895787,
+   "mvtec/toothbrush": 0.4840764331210191,
+   "mvtec/transistor": 0.22694610778443114,
+   "mvtec/wood": 0.31388745482705216,
+   "mvtec/zipper": 0.04144527098831031
+  },
+  "all_replay_bitwise": true,
+  "first_binding_stage": "mvtec/capsule"
+ }
+}

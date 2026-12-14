@@ -1,0 +1,54 @@
+{
+ "int4_triangular": {
+  "trace_ratio": 1.133497767601501,
+  "rel_fro_moment": 0.19400831346901887,
+  "isotropic_share_of_change": 0.09383268906138809,
+  "rel_fro_W": 0.10636053847974504,
+  "per_task": {
+   "mpdd/bracket_black": {
+    "trace_ratio_task": 1.152057110584187
+   },
+   "mpdd/bracket_brown": {
+    "trace_ratio_task": 1.178943575934351
+   },
+   "mpdd/bracket_white": {
+    "trace_ratio_task": 1.092966159323962
+   },
+   "mpdd/connector": {
+    "trace_ratio_task": 1.0542695006209848
+   },
+   "mpdd/metal_plate": {
+    "trace_ratio_task": 1.1570472289093294
+   },
+   "mpdd/tubes": {
+    "trace_ratio_task": 1.1372174375215776
+   }
+  }
+ },
+ "fp16": {
+  "trace_ratio": 1.0108556412811747,
+  "rel_fro_moment": 0.1030520536825276,
+  "isotropic_share_of_change": 0.0021990975873802387,
+  "rel_fro_W": 0.029778629519472546,
+  "per_task": {
+   "mpdd/bracket_black": {
+    "trace_ratio_task": 0.9899989406470264
+   },
+   "mpdd/bracket_brown": {
+    "trace_ratio_task": 0.9628489297874133
+   },
+   "mpdd/bracket_white": {
+    "trace_ratio_task": 1.0329792108735016
+   },
+   "mpdd/connector": {
+    "trace_ratio_task": 1.0821408815678022
+   },
+   "mpdd/metal_plate": {
+    "trace_ratio_task": 1.008148704819002
+   },
+   "mpdd/tubes": {
+    "trace_ratio_task": 1.0273809170351784
+   }
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "budget": {
+  "cap_gpu_h": 3.0,
+  "preflight_iters": 110,
+  "stop_h": 3.4
+ },
+ "delta": 0.002,
+ "design": {
+  "anchor_construction": "targets = stage-start decoder outputs (both fused maps), eval mode, FP32, RNG forked, on that stage's Replay-24 members of that seed; training side = the replay rows' train-mode outputs in the same forward; per image mean over maps of 1 - cos(flattened map); summed over the batch's replay rows / their count (8); gradient not hard-mined",
+  "arms": {
+   "ANCHOR": {
+    "kind": "anchor",
+    "param": 1.0
+   },
+   "ID": "R15 trajectory (evaluated; 2711 = CL06B_ID)",
+   "REP-05": {
+    "kind": "rep",
+    "param": 0.5
+   }
+  },
+  "iters_per_stage": 667,
+  "labels_used": "none: normal images only",
+  "lambda": 1.0,
+  "lambda_rationale": "fixed a priori, no tuning: unit weight in the training loss's own units (global cosine distance per image), so the anchor term carries the same total weight as the reconstruction objective",
+  "new_runs": [
+   [
+    "ANCHOR",
+    2711
+   ],
+   [
+    "REP-05",
+    2712
+   ],
+   [
+    "ANCHOR",
+    2712
+   ],
+   [
+    "REP-05",
+    2713
+   ],
+   [
+    "ANCHOR",
+    2713
+   ]
+  ],
+  "numerics": "D4prime_fp32core",
+  "o6_exclude": {
+   "cable": [
+    68
+   ]
+  },
+  "o6_keep_mask": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "o6_n": 77,
+  "probe_every": 128,
+  "reused_runs": {
+   "ID_2711": "CL06B_ID_seed2711",
+   "REP-05_2711": "CL06B_REP-05_seed2711"
+  },
+  "seeds": [
+   2711,
+   2712,
+   2713
+  ],
+  "stage_seeds": {
+   "2711": {
+    "7": [
+     271107,
+     271157
+    ],
+    "8": [
+     271108,
+     271158
+    ],
+    "9": [
+     271109,
+     271159
+    ]
+   },
+   "2712": {
+    "7": [
+     271207,
+     271257
+    ],
+    "8": [
+     271208,
+     271258
+    ],
+    "9": [
+     271209,
+     271259
+    ]
+   },
+   "2713": {
+    "7": [
+     271307,
+     271357
+    ],
+    "8": [
+     271308,
+     271358
+    ],
+    "9": [
+     271309,
+     271359
+    ]
+   }
+  },
+  "stages": [
+   7,
+   8,
+   9
+  ],
+  "start_stage": 6
+ },
+ "r15_checkpoints": {
+  "2711": {
+   "6": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4",
+   "7": "47efd34b5fc65ade6720fdce02f8a611e15e0df60cb32cadac9dca595bdd1320",
+   "8": "cc40921c78411687a68bf30e197843f15070200b1d8b8e9cf36d67603e8d088c",
+   "9": "4f9b741f60847a909fb0ecc2b17f38f2e3074599ede0929d7a98dac33e377ab6"
+  },
+  "2712": {
+   "6": "dd1df712d12137c457202c37ca1faa7954da3cdcb40763a06dc6b1c6724e0f4a",
+   "7": "1cd52ac1a1ad7891a820fa3f43414d14fddd0921e30ac75a70c1e5f06ed747ff",
+   "8": "89dd9d49a917c16e46b13a876edf3138190a1dda591654ddb30c044cd1856533",
+   "9": "5f4f091b786ac142d0d3afe94b2ff8aadfa4c97c79303d5d0b4f22ad9adaaeb6"
+  },
+  "2713": {
+   "6": "280d9b6549751690e15a357cba173034003745ed5bcf13fd74c04d47a61aaef5",
+   "7": "c7b711666f074a9697e7c66e998106c0b6eaf4ba92fc2a139cb5f54aab116c29",
+   "8": "e58f4551f4cc9960c82405e46c5129162c73741f26250613f60a9e62ab900187",
+   "9": "4be2f567bd21d496fb80b47f893b962d95b3df913dc73cb9493baac23b94861d"
+  }
+ },
+ "reused_runs": {
+  "ID_2711": {
+   "BASE.json": "685016cce624565a3cecd60a26d65b5f9507e7277cf16c0a924612d5fdaed937",
+   "STAGE7.json": "5d05671596037588213dca2a1b691374c56b049760358d03a5ac8ff4b324b1b9",
+   "STAGE8.json": "2fdf79ddf9cc457a752476e272e6642897d5d07afc460a1a7533851805611da5",
+   "STAGE9.json": "26140c26a0b62f956e4534fab8cdc6e26e021325b49e5fd6ea74376fd85ae5e7",
+   "TRAIN.json": "249cfbb2a08044b49ddc4e29ad3e8204baa14f01b16e07bcb69ac9b9c025e0fc"
+  },
+  "REP-05_2711": {
+   "BASE.json": "685016cce624565a3cecd60a26d65b5f9507e7277cf16c0a924612d5fdaed937",
+   "STAGE7.json": "2c7e04dda824aa355cf8e571ef5c3ce2fd628f85b8a40a4f1ca2c7a262c60652",
+   "STAGE8.json": "74faf49d38db3da1daf1523cf6971534b09d2fbf3ff80bf637d0187b7629e40f",
+   "STAGE9.json": "a9d2f3d47f1b7075de731ba0f1d88f1188140b2716df7a5e2d5294fe5d6b87af",
+   "TRAIN.json": "b8850a3bb6ed8c7755d8c613a03422543f447916d105bed81c1a5f300524ce6d"
+  }
+ },
+ "rules": {
+  "EQUILIBRIUM_SHIFT_REJECTED": "acquisition prohibitive for ANCHOR (any R < 0.75), or S7(ANCHOR) and P(ANCHOR) <= 0.2 (reverts like REP-05: slope <= -0.8)",
+  "EQUILIBRIUM_SHIFT_SUPPORTED": "S7(ANCHOR) and P(ANCHOR) >= 0.5 and g_9(ANCHOR,k) < 0 for every seed and minR(ANCHOR) >= 0.90 (retained) and, if S7(REP-05), P(ANCHOR) - P(REP-05) >= 0.3",
+  "INCONCLUSIVE": "otherwise",
+  "NO_STAGE7_EFFECT": "not S7(ANCHOR) and not rejected: persistence is untestable at this anchor weight",
+  "acquisition": "R_a(s,k) as NLCAD-06B: (mean L(theta_{s-1}^ID) - mean L(theta_s^a)) / A_ID(s) on the 16 current-task normals of stage s; degenerate A_ID < 0.01: retained iff excess <= 0.001, prohibitive iff > 0.005. minR(a) = min over stages and seeds",
+  "descriptive": "tail (map p99) analogues, per category, within-stage probes, per-step gradient norms and attn.proj update energies, anchor values",
+  "endpoint": "O6' = the 06B O6 old normals of tasks 1-6 minus EXCLUDE (77 images; identical images and order for every seed). g_s(a,k) = M[L_s^{a,k} - L_s^{ID,k}] on O6' at the end of stage s (category macro); G_s(a) = mean over the three seeds; per-seed category-stratified image bootstrap for description",
+  "not_claimed": "native Pixel AP, Image AUROC, anomaly sensitivity, a learned slow level, any Level-3 claim",
+  "persistence": "P(a) = G_9(a) / G_7(a) (defined when S7(a)); P8(a) = G_8(a) / G_7(a). P = 1 + (arm-level reversion slope): P 0 = full reversion (slope -1), P 0.5 = slope -0.5",
+  "secondary_REP": "REP-05 reversion replicated iff S7(REP-05) and P(REP-05) <= 0.2; 'no stage-7 effect' iff not S7(REP-05); else 'partial'",
+  "shock_dependence": "shock stage iff the 50-step training-loss peak ratio >= 1.5 (R15 loss_curve_every50 for ID; reconstruction loss for ANCHOR). The washout falsifier 'benefit only in seeds where ID shocks' is evaluable only if some seed's ID has no stage-7 shock; otherwise reported as not evaluable, with g_7 against ID's stage-7 shock ratio (descriptive, n = 3)",
+  "stage7_effect": "S7(a) iff g_7(a,k) < 0 for every seed k and G_7(a) <= -DELTA (DELTA = 0.002)",
+  "stops": "integrity, numerical, resource only (parity, finite parameters at every probe, skip guard, operator tolerances, hashes, budget); efficacy never stops a run"
+ },
+ "shock_x": 1.5,
+ "sources": {
+  "protocols/task_nlcad_06c_equilibrium_anchor.md": "fac5a1babe2b663d4dca8dd495e8405b49aac4350f44e4be92ca8936d6612a2d",
+  "exps/dinomaly/common.py": "6eea1dcfcb5fde835b3e1a99786da5a66886a414a3189922218b0d499b1e5bb7",
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
+  "exps/nlcad/anchor_06c.py": "4b46f8fb2773d9f61b4b2798f0c2ad31af6b5dd118608d144e7ad52438c9adb9",
+  "exps/nlcad/chain_06c.sh": "7dbc5ca4069338252536dff02d4fc99b8e99f3ea9577e0f85b3df8750b5d8df5",
+  "exps/nlcad/closed_loop_06b.py": "04bc54cff90e6efbdb424cffb12ae9c0f459f131a28a90dbddcb3a8e7d4265e0",
+  "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/nlcad/forensic_06a.py": "e15bb7928b6b5d3153e09a5e0c7e835bbec464ec19aeaa3860aa0791d95ed276",
+  "exps/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
+  "exps/nlcad/test_anchor_06c.py": "d3d8b7a81e28139b34272ccb7cb446860a62326a9d4771b8ebaa6ad1cfcd1a98",
+  "exps/rh01/common.py": "a361854531e9350723f9d651155842d0b4d931890b64fab6b535b48a6de4069e",
+  "exps/rh01/numerics.py": "82ef6aa8d8fabce393d06c10f782fcc52485d729159c48f331185174d146ab1b",
+  "exps/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
+  "exps/rh01b/common.py": "cb78a7589498fd47b49cebf6025c7912e8e3e5a39ebbc07a90fc18265726b9de",
+  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+ },
+ "task": "protocols/task_nlcad_06c_equilibrium_anchor.md",
+ "utc": "2026-10-28T14:44:32.576597+00:00"
+}

@@ -1,0 +1,71 @@
+{
+  "data_access": {
+    "anomaly_images": false,
+    "anomaly_masks": false,
+    "consumed_dev_images_or_masks_read": false,
+    "consumed_dev_metadata_read": true,
+    "consumed_npim_dev_images": false,
+    "normal_features_extracted": false,
+    "note": "Only protocol/report metadata and directory inventories were read for authorization audit. P1 protocol metadata contains sealed identity names; no sealed payload/image/mask was opened, hashed or decoded.",
+    "sealed_identities_opened": false,
+    "sealed_identity_names_in_protocol_metadata": true,
+    "sealed_identity_payloads_opened": false,
+    "sealed_payloads_hashed_or_decoded": false
+  },
+  "decision": "NOT_TESTABLE_YET",
+  "evidence": {
+    "protocol_md_sha256": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+    "astra_prompt_sha256": "0503b310681bf9432f4ce3c6ed645387a85f29ad331b955ecaa99f47f5946420",
+    "cs_lrnsm_task_file_present": false,
+    "dtd_texture_categories_on_disk": 47,
+    "mvtc_categories_on_disk": 15,
+    "npim03_task_sha256": "2952418716d6b18680cb05f8ab0c78210ceedabfe344bf6a4f8fbbed98e8822c",
+    "p0c_protocol_sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+    "p1_authorization": "exposed development only; sealed confirmation forbidden",
+    "p1_categories": [
+      "bottle",
+      "carpet",
+      "hazelnut"
+    ],
+    "p1_exposure": "historical official-test and AD-01/02 exposure",
+    "p1_protocol_sha256": "11c1cc03b20cb1f79a6e8b7e472bb6f44758b43046b61043368ea11b4ce1e08f",
+    "p1_report_sha256": "563f8705a3db249f727ea1256a76b505710eaf48d60ec63beb80fa079dab4bc1",
+    "p1_sealed_rule": "identity names only; never open/hash/decode/extract/evaluate next-10 payloads",
+    "visa_categories_on_disk": 12,
+    "visa_split_csv_directory": true,
+    "visa_top_level_directories": 13
+  },
+  "hard_stop": "No legally/protocol-wise authorized fresh anomaly cohort containing at least one object and one texture category.",
+  "implementation": {
+    "arms_fitted": false,
+    "arms_implemented": false,
+    "byte_ledger_measured": false,
+    "features_extracted": false,
+    "old_score_drift_measured": false,
+    "per_category_results_measured": false,
+    "predictions_sealed": false,
+    "reason": "The hard stop precedes fitting; implementing untestable arms would not answer the question and could invite substitution of consumed data.",
+    "state_schema_defined": false,
+    "state_sha256": null
+  },
+  "next_action": "Do not implement A/B/C and do not substitute consumed MVTec DEV, VisA, DTD or sealed NPIM identities. Request a named fresh cohort authorization; if none exists, close CS-LRNSM-01 as NOT_TESTABLE_YET.",
+  "required_to_unblock": [
+    "User names and authorizes one fresh anomaly cohort with dataset root, categories, identities and native mask paths.",
+    "At least one object and one texture category, genuinely unexposed and not used for method selection.",
+    "A frozen normal-only fitting set and causal/retention update stream.",
+    "A selected size-matched control (C) and all A/B/C byte budgets fixed before any evaluation.",
+    "Prediction sealing before any mask/label/metric access; immutable manifests and hashes.",
+    "Explicit user approval of the endpoint, metrics, uncertainty and stop rules."
+  ],
+  "schema": "cs_lrnsm_01_authorization_gate_v1",
+  "status": "BLOCKED",
+  "task": "CS-LRNSM-01 \u2014 Compact-support score preservation under compression",
+  "why": [
+    "NPIM-01 protocol authorizes only exposed MVTec bottle/carpet/hazelnut DEV; its next identities are sealed and forbidden.",
+    "P1 report records historical exposure of all 15 MVTec AD official-test categories; no MVTec official-test category is fresh.",
+    "VisA preparation exposure is unauditable; VisA has no current authorization and cannot be treated as fresh.",
+    "DTD is texture-only and has no real anomaly masks; it cannot supply an object+texture anomaly cohort.",
+    "AD2 is absent locally and excluded by the v1-only instruction/authorization.",
+    "No CS-LRNSM task file or named fresh-cohort authorization exists; the prompt does not name a cohort."
+  ]
+}

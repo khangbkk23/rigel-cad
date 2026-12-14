@@ -1,0 +1,30 @@
+{
+ "R_AP": 1.007929051285737,
+ "R_AP_median": 1.01157403124384,
+ "R_AUROC": 0.9234674938229973,
+ "bottle": {
+  "C1": 0.8230906564341076,
+  "C4": 0.8285250554226936,
+  "F2": 0.8298640982079682
+ },
+ "categories_recovering_ge_0_75": 14,
+ "flags": [],
+ "lessons": [
+  "96 B/row PQ preserves anomaly ranking when the codebook matches the category distribution; the AM02/AM03 loss is a codebook-scope artifact, not a PQ rate limit. Next: a byte-accounted continual codebook design question (per-category/append-only codebooks cost 393,216 B each = ~4,000 PQ rows), not consolidation or NL."
+ ],
+ "lock_sha256": "0e837301be953e9811515ae8aabafcb55d679d5751fd3a52aebeede05132c837",
+ "macro_ap": {
+  "C1": 0.5060034492333157,
+  "C4": 0.3131102729499512,
+  "F2": 0.5089326058684082
+ },
+ "macro_auroc": {
+  "C1": 0.919417237091038,
+  "C4": 0.6225611589735162,
+  "F2": 0.9022890523706303
+ },
+ "median_nmse_reduction_nonbottle": 0.3045567190696435,
+ "results_sha256": "d8cae6b69ae6613b06adf67609d2776bbf5c0f43ccf85dcb74d5cebe02795158",
+ "spearman_recovery_vs_nmse_reduction": -0.5736263736263736,
+ "verdict": "DOMAIN_MISMATCH_PRIMARY"
+}

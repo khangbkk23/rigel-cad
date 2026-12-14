@@ -1,0 +1,12 @@
+{
+ "amendment": 6,
+ "post_eval_reporting_only": true,
+ "protocol_change": false,
+ "reason": "Made AFTER all real-anomaly cells were computed. analyze.py crashed (IndexError) because the locked near-best set was empty: the best-accuracy configuration fails the locked Image-AUROC constraint (>= max final Image AUROC - 0.010). Change: an empty set is reported as None for smallest_near_best / pareto_recommendation, plus the failed constraints per configuration. No rule, threshold, candidate set, metric or verdict rule changed; the crashed run wrote no output. common.verify_lock now accepts post-evaluation amendments only for analyze.py/common.py marked post_eval_reporting_only.",
+ "sources": {
+  "exps/nl_sgm_01a_c2dom/analyze.py": "dc107503effedd5d6c716a1a3c07782f7d1217caefe412880b1ef9b7eab14ba4",
+  "exps/nl_sgm_01a_c2dom/common.py": "ca5069a3b94b5ac200cf6a01a9cee4db37eebf3af90ce35297b0f14133657827"
+ },
+ "test_data_opened_before": true,
+ "utc": "2026-11-12T02:54:51Z"
+}

@@ -1,0 +1,18 @@
+{
+  "historical_final_audit_sha256": "85bcee22ba11f6cf390797a3eb4624d50f70c50962bc563953e816163fb9d252",
+  "historical_artifact_seals_unchanged": true,
+  "measurement_functions_ast_equal_after_rename": {
+    "stats": true,
+    "build": true,
+    "event_range": true,
+    "traced": true,
+    "run": true
+  },
+  "renamed_interface_verified": true,
+  "test_result": "25 passed,1 existing warning",
+  "preserved_unrelated_additions": [
+    "TRANSFER_README.md",
+    "scripts/download_transfer_data.sh",
+    "scripts/rerun_nar_full_15.py"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "configs": [
+  "prev",
+  "full",
+  "revert_proj",
+  "ACQ_a0.5",
+  "ACQ_a1",
+  "REP_a1",
+  "ORACLE_a1",
+  "RAND_a1_0",
+  "RAND_a1_1",
+  "RAND_a1_2",
+  "NORM_a1"
+ ],
+ "functional_tau": 0.97,
+ "gate": {
+  "FEASIBLE": "relevance AND >= 6 informative stages AND protective in >= 2/3 of informative stages",
+  "INCONCLUSIVE": "otherwise, including fewer than 6 informative stages",
+  "MECHANISM_REJECTED": "relevance fails at <= 1.2x random, OR in >= 2/3 of informative stages ACQ_a1 protection - max(mean RAND, NORM) < 0.05, OR in >= 2/3 of informative stages with ACQ_a1 protection >= 0.25 the acquisition retained < 0.5",
+  "definitions": {
+   "D_cfg": "mean over old_eval images of loss_cfg - loss_prev",
+   "acquisition_retained": "(L_prev - L_cfg) / (L_prev - L_full) on the current-task set",
+   "protection": "1 - D_cfg / D_full"
+  },
+  "informative_stage": "D_full > 0 with paired image-bootstrap 95% CI excluding 0 (old_eval global-cosine loss), AND revert_proj protection >= 0 (else the post-hoc edit is dominated by co-adaptation)",
+  "protective_stage": "ACQ_a1: protection >= 0.25 AND acquisition retained >= 0.75 AND protection - mean RAND >= 0.15 AND protection - NORM >= 0.10 AND acquisition retained >= NORM's - 0.05",
+  "relevance": "median over stages x layers of ACQ(tau .97) update-energy share ||dW U||^2/||dW||^2 >= 1.5 x its rank-matched random expectation r/768"
+ },
+ "labels_used": "none: normal images only; no anomaly mask, no Stage D output, no development AP",
+ "layers": [
+  "decoder.0.attn.proj",
+  "decoder.1.attn.proj",
+  "decoder.2.attn.proj",
+  "decoder.3.attn.proj",
+  "decoder.4.attn.proj",
+  "decoder.5.attn.proj",
+  "decoder.6.attn.proj",
+  "decoder.7.attn.proj"
+ ],
+ "seed": 2711,
+ "selection_note": "states = all nine NLCAD transitions (no selection); alpha in {0.5, 1} are fixed probes",
+ "sizes": {
+  "current": 16,
+  "eval_EVAL_heldout": "all DRF-01 held-out normals (20 per category)",
+  "eval_per_old_nonEVAL_task": 6,
+  "grad_batches": 4,
+  "mem_per_task": 24,
+  "oracle_per_old_task": 8,
+  "random_draws": 3
+ },
+ "source": "exps/nlcad/forensic_06a.py",
+ "source_sha256": "039249b8fa51eea7291088d74f44360eaab141fe1e2e7f59d16594d241bae239",
+ "states": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "subset_seed": 6061,
+ "task": "NLCAD-06A slow old-normal memory mechanism forensics (retrospective; CPU; no training)",
+ "taus": [
+  0.9,
+  0.97,
+  0.99
+ ],
+ "utc": "2026-10-28T00:12:37Z"
+}

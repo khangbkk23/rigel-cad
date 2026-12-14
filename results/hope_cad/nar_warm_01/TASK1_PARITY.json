@@ -1,0 +1,8 @@
+{
+  "adapter_bitwise": true,
+  "trace_equal": true,
+  "normal_before_equal": true,
+  "normal_after_equal": true,
+  "reference_sha256": "aa843a129d9cedffdf3d1d0f37435fb6763272ec4d86d0e670a033d665b70603",
+  "endpoint_digest": "9252a1e66b0770cba07dcdc3e28b98dac9b48f1bb3ed30851209c3a69d6b3eb2"
+}

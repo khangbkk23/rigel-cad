@@ -1,0 +1,15 @@
+{
+  "analysis_planned": "OPENBLAS_NUM_THREADS=4 python -u -m exps.task_p.p1_bootstrap_bounds",
+  "command_running": "python -u -m exps.task_p.p1_protocol run",
+  "commands_completed": [
+    "python -m pytest -q -p no:cacheprovider exps/task_p/test_p1.py",
+    "python -m pytest -q -p no:cacheprovider exps/task_p/test_p1.py exps/task_p/test_p0_normal_support.py",
+    "python -m exps.task_p.p1_protocol verify",
+    "python -m exps.task_p.p1_protocol design",
+    "python -m exps.task_p.p1_protocol prepare",
+    "OPENBLAS_NUM_THREADS=4 python -m pytest -q -p no:cacheprovider exps/task_p/test_p1_bootstrap_bounds.py"
+  ],
+  "failed_preflight": "first verify exited 1 on the pre-existing P0c analysis_code.txt metadata hash mismatch; exact error preserved in inherited_verification_stdout.txt; retry records precisely scoped known mismatch",
+  "independent_verification_planned": "OPENBLAS_NUM_THREADS=4 python -u -m exps.task_p.verify_p1",
+  "notes": "No actual experiment rerun; test reruns before lock followed implementation changes; analysis correction was synthetic and before the earliest completed evaluation cache."
+}

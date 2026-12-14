@@ -1,0 +1,2652 @@
+[
+  {
+    "event": 1,
+    "path": "bottle/train/good/044.png",
+    "role": "update"
+  },
+  {
+    "event": 2,
+    "path": "bottle/train/good/019.png",
+    "role": "update"
+  },
+  {
+    "event": 3,
+    "path": "bottle/train/good/093.png",
+    "role": "update"
+  },
+  {
+    "event": 4,
+    "path": "bottle/train/good/090.png",
+    "role": "update"
+  },
+  {
+    "event": 5,
+    "path": "bottle/train/good/071.png",
+    "role": "update"
+  },
+  {
+    "event": 6,
+    "path": "bottle/train/good/069.png",
+    "role": "update"
+  },
+  {
+    "event": 7,
+    "path": "bottle/train/good/037.png",
+    "role": "update"
+  },
+  {
+    "event": 8,
+    "path": "bottle/train/good/095.png",
+    "role": "update"
+  },
+  {
+    "event": 9,
+    "path": "bottle/train/good/053.png",
+    "role": "update"
+  },
+  {
+    "event": 10,
+    "path": "bottle/train/good/091.png",
+    "role": "update"
+  },
+  {
+    "event": 11,
+    "path": "bottle/train/good/081.png",
+    "role": "update"
+  },
+  {
+    "event": 12,
+    "path": "bottle/train/good/042.png",
+    "role": "update"
+  },
+  {
+    "event": 13,
+    "path": "bottle/train/good/080.png",
+    "role": "update"
+  },
+  {
+    "event": 14,
+    "path": "bottle/train/good/085.png",
+    "role": "update"
+  },
+  {
+    "event": 15,
+    "path": "bottle/train/good/074.png",
+    "role": "update"
+  },
+  {
+    "event": 16,
+    "path": "bottle/train/good/056.png",
+    "role": "update"
+  },
+  {
+    "event": 17,
+    "path": "bottle/train/good/076.png",
+    "role": "update"
+  },
+  {
+    "event": 18,
+    "path": "bottle/train/good/063.png",
+    "role": "update"
+  },
+  {
+    "event": 19,
+    "path": "bottle/train/good/082.png",
+    "role": "update"
+  },
+  {
+    "event": 20,
+    "path": "bottle/train/good/040.png",
+    "role": "update"
+  },
+  {
+    "event": 21,
+    "path": "bottle/train/good/026.png",
+    "role": "update"
+  },
+  {
+    "event": 22,
+    "path": "bottle/train/good/092.png",
+    "role": "update"
+  },
+  {
+    "event": 23,
+    "path": "bottle/train/good/057.png",
+    "role": "update"
+  },
+  {
+    "event": 24,
+    "path": "bottle/train/good/010.png",
+    "role": "update"
+  },
+  {
+    "event": 25,
+    "path": "bottle/train/good/016.png",
+    "role": "update"
+  },
+  {
+    "event": 26,
+    "path": "bottle/train/good/066.png",
+    "role": "update"
+  },
+  {
+    "event": 27,
+    "path": "bottle/train/good/089.png",
+    "role": "update"
+  },
+  {
+    "event": 28,
+    "path": "bottle/train/good/041.png",
+    "role": "update"
+  },
+  {
+    "event": 29,
+    "path": "bottle/train/good/097.png",
+    "role": "update"
+  },
+  {
+    "event": 30,
+    "path": "bottle/train/good/008.png",
+    "role": "update"
+  },
+  {
+    "event": 31,
+    "path": "bottle/train/good/031.png",
+    "role": "update"
+  },
+  {
+    "event": 32,
+    "path": "bottle/train/good/024.png",
+    "role": "update"
+  },
+  {
+    "event": 33,
+    "path": "bottle/train/good/035.png",
+    "role": "update"
+  },
+  {
+    "event": 34,
+    "path": "bottle/train/good/030.png",
+    "role": "update"
+  },
+  {
+    "event": 35,
+    "path": "bottle/train/good/065.png",
+    "role": "update"
+  },
+  {
+    "event": 36,
+    "path": "bottle/train/good/007.png",
+    "role": "update"
+  },
+  {
+    "event": 37,
+    "path": "bottle/train/good/098.png",
+    "role": "update"
+  },
+  {
+    "event": 38,
+    "path": "bottle/train/good/023.png",
+    "role": "update"
+  },
+  {
+    "event": 39,
+    "path": "bottle/train/good/020.png",
+    "role": "update"
+  },
+  {
+    "event": 40,
+    "path": "bottle/train/good/029.png",
+    "role": "update"
+  },
+  {
+    "event": 41,
+    "path": "bottle/train/good/078.png",
+    "role": "update"
+  },
+  {
+    "event": 42,
+    "path": "bottle/train/good/061.png",
+    "role": "update"
+  },
+  {
+    "event": 43,
+    "path": "bottle/train/good/094.png",
+    "role": "update"
+  },
+  {
+    "event": 44,
+    "path": "bottle/train/good/015.png",
+    "role": "update"
+  },
+  {
+    "event": 45,
+    "path": "bottle/train/good/004.png",
+    "role": "update"
+  },
+  {
+    "event": 46,
+    "path": "bottle/train/good/052.png",
+    "role": "update"
+  },
+  {
+    "event": 47,
+    "path": "bottle/train/good/059.png",
+    "role": "update"
+  },
+  {
+    "event": 48,
+    "path": "bottle/train/good/005.png",
+    "role": "update"
+  },
+  {
+    "event": 49,
+    "path": "bottle/train/good/054.png",
+    "role": "update"
+  },
+  {
+    "event": 50,
+    "path": "bottle/train/good/046.png",
+    "role": "update"
+  },
+  {
+    "event": 51,
+    "path": "bottle/train/good/003.png",
+    "role": "update"
+  },
+  {
+    "event": 52,
+    "path": "bottle/train/good/028.png",
+    "role": "update"
+  },
+  {
+    "event": 53,
+    "path": "bottle/train/good/002.png",
+    "role": "update"
+  },
+  {
+    "event": 54,
+    "path": "bottle/train/good/070.png",
+    "role": "update"
+  },
+  {
+    "event": 55,
+    "path": "bottle/train/good/006.png",
+    "role": "update"
+  },
+  {
+    "event": 56,
+    "path": "bottle/train/good/060.png",
+    "role": "update"
+  },
+  {
+    "event": 57,
+    "path": "bottle/train/good/049.png",
+    "role": "update"
+  },
+  {
+    "event": 58,
+    "path": "bottle/train/good/068.png",
+    "role": "update"
+  },
+  {
+    "event": 59,
+    "path": "bottle/train/good/055.png",
+    "role": "update"
+  },
+  {
+    "event": 60,
+    "path": "bottle/train/good/072.png",
+    "role": "update"
+  },
+  {
+    "event": 61,
+    "path": "bottle/train/good/079.png",
+    "role": "update"
+  },
+  {
+    "event": 62,
+    "path": "bottle/train/good/077.png",
+    "role": "update"
+  },
+  {
+    "event": 63,
+    "path": "bottle/train/good/045.png",
+    "role": "update"
+  },
+  {
+    "event": 64,
+    "path": "bottle/train/good/001.png",
+    "role": "update"
+  },
+  {
+    "event": 65,
+    "path": "bottle/train/good/032.png",
+    "role": "update"
+  },
+  {
+    "event": 66,
+    "path": "bottle/train/good/034.png",
+    "role": "update"
+  },
+  {
+    "event": 67,
+    "path": "bottle/train/good/011.png",
+    "role": "update"
+  },
+  {
+    "event": 68,
+    "path": "bottle/train/good/000.png",
+    "role": "update"
+  },
+  {
+    "event": 69,
+    "path": "bottle/train/good/022.png",
+    "role": "update"
+  },
+  {
+    "event": 70,
+    "path": "bottle/train/good/012.png",
+    "role": "update"
+  },
+  {
+    "event": 71,
+    "path": "bottle/train/good/087.png",
+    "role": "update"
+  },
+  {
+    "event": 72,
+    "path": "bottle/train/good/050.png",
+    "role": "update"
+  },
+  {
+    "event": 73,
+    "path": "bottle/train/good/025.png",
+    "role": "update"
+  },
+  {
+    "event": 74,
+    "path": "bottle/train/good/047.png",
+    "role": "update"
+  },
+  {
+    "event": 75,
+    "path": "bottle/train/good/036.png",
+    "role": "update"
+  },
+  {
+    "event": 76,
+    "path": "bottle/train/good/096.png",
+    "role": "update"
+  },
+  {
+    "event": 77,
+    "path": "bottle/train/good/009.png",
+    "role": "update"
+  },
+  {
+    "event": 78,
+    "path": "bottle/train/good/083.png",
+    "role": "update"
+  },
+  {
+    "event": 79,
+    "path": "bottle/train/good/062.png",
+    "role": "update"
+  },
+  {
+    "event": 80,
+    "path": "bottle/train/good/084.png",
+    "role": "update"
+  },
+  {
+    "event": 81,
+    "path": "bottle/train/good/018.png",
+    "role": "update"
+  },
+  {
+    "event": 82,
+    "path": "bottle/train/good/017.png",
+    "role": "update"
+  },
+  {
+    "event": 83,
+    "path": "bottle/train/good/075.png",
+    "role": "update"
+  },
+  {
+    "event": 84,
+    "path": "bottle/train/good/067.png",
+    "role": "update"
+  },
+  {
+    "event": 85,
+    "path": "bottle/train/good/013.png",
+    "role": "update"
+  },
+  {
+    "event": 86,
+    "path": "bottle/train/good/048.png",
+    "role": "update"
+  },
+  {
+    "event": 87,
+    "path": "bottle/train/good/039.png",
+    "role": "update"
+  },
+  {
+    "event": 88,
+    "path": "bottle/train/good/021.png",
+    "role": "update"
+  },
+  {
+    "event": 89,
+    "path": "bottle/train/good/064.png",
+    "role": "update"
+  },
+  {
+    "event": 90,
+    "path": "bottle/train/good/088.png",
+    "role": "update"
+  },
+  {
+    "event": 91,
+    "path": "bottle/train/good/038.png",
+    "role": "update"
+  },
+  {
+    "event": 92,
+    "path": "bottle/train/good/027.png",
+    "role": "update"
+  },
+  {
+    "event": 93,
+    "path": "bottle/train/good/014.png",
+    "role": "update"
+  },
+  {
+    "event": 94,
+    "path": "bottle/train/good/073.png",
+    "role": "update"
+  },
+  {
+    "event": 95,
+    "path": "bottle/train/good/033.png",
+    "role": "update"
+  },
+  {
+    "event": 96,
+    "path": "bottle/train/good/058.png",
+    "role": "update"
+  },
+  {
+    "event": 97,
+    "path": "bottle/train/good/086.png",
+    "role": "update"
+  },
+  {
+    "event": 98,
+    "path": "bottle/train/good/043.png",
+    "role": "update"
+  },
+  {
+    "event": 99,
+    "path": "bottle/train/good/099.png",
+    "role": "update"
+  },
+  {
+    "event": 100,
+    "path": "bottle/train/good/051.png",
+    "role": "update"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_large/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_small/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_large/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_small/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_large/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_small/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/contamination/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 100,
+    "path": "bottle/test/broken_large/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 101,
+    "path": "carpet/train/good/012.png",
+    "role": "update"
+  },
+  {
+    "event": 102,
+    "path": "carpet/train/good/042.png",
+    "role": "update"
+  },
+  {
+    "event": 103,
+    "path": "carpet/train/good/028.png",
+    "role": "update"
+  },
+  {
+    "event": 104,
+    "path": "carpet/train/good/068.png",
+    "role": "update"
+  },
+  {
+    "event": 105,
+    "path": "carpet/train/good/079.png",
+    "role": "update"
+  },
+  {
+    "event": 106,
+    "path": "carpet/train/good/089.png",
+    "role": "update"
+  },
+  {
+    "event": 107,
+    "path": "carpet/train/good/072.png",
+    "role": "update"
+  },
+  {
+    "event": 108,
+    "path": "carpet/train/good/061.png",
+    "role": "update"
+  },
+  {
+    "event": 109,
+    "path": "carpet/train/good/015.png",
+    "role": "update"
+  },
+  {
+    "event": 110,
+    "path": "carpet/train/good/088.png",
+    "role": "update"
+  },
+  {
+    "event": 111,
+    "path": "carpet/train/good/018.png",
+    "role": "update"
+  },
+  {
+    "event": 112,
+    "path": "carpet/train/good/099.png",
+    "role": "update"
+  },
+  {
+    "event": 113,
+    "path": "carpet/train/good/016.png",
+    "role": "update"
+  },
+  {
+    "event": 114,
+    "path": "carpet/train/good/008.png",
+    "role": "update"
+  },
+  {
+    "event": 115,
+    "path": "carpet/train/good/086.png",
+    "role": "update"
+  },
+  {
+    "event": 116,
+    "path": "carpet/train/good/029.png",
+    "role": "update"
+  },
+  {
+    "event": 117,
+    "path": "carpet/train/good/034.png",
+    "role": "update"
+  },
+  {
+    "event": 118,
+    "path": "carpet/train/good/000.png",
+    "role": "update"
+  },
+  {
+    "event": 119,
+    "path": "carpet/train/good/080.png",
+    "role": "update"
+  },
+  {
+    "event": 120,
+    "path": "carpet/train/good/074.png",
+    "role": "update"
+  },
+  {
+    "event": 121,
+    "path": "carpet/train/good/094.png",
+    "role": "update"
+  },
+  {
+    "event": 122,
+    "path": "carpet/train/good/083.png",
+    "role": "update"
+  },
+  {
+    "event": 123,
+    "path": "carpet/train/good/053.png",
+    "role": "update"
+  },
+  {
+    "event": 124,
+    "path": "carpet/train/good/052.png",
+    "role": "update"
+  },
+  {
+    "event": 125,
+    "path": "carpet/train/good/037.png",
+    "role": "update"
+  },
+  {
+    "event": 126,
+    "path": "carpet/train/good/021.png",
+    "role": "update"
+  },
+  {
+    "event": 127,
+    "path": "carpet/train/good/066.png",
+    "role": "update"
+  },
+  {
+    "event": 128,
+    "path": "carpet/train/good/035.png",
+    "role": "update"
+  },
+  {
+    "event": 129,
+    "path": "carpet/train/good/065.png",
+    "role": "update"
+  },
+  {
+    "event": 130,
+    "path": "carpet/train/good/075.png",
+    "role": "update"
+  },
+  {
+    "event": 131,
+    "path": "carpet/train/good/031.png",
+    "role": "update"
+  },
+  {
+    "event": 132,
+    "path": "carpet/train/good/005.png",
+    "role": "update"
+  },
+  {
+    "event": 133,
+    "path": "carpet/train/good/067.png",
+    "role": "update"
+  },
+  {
+    "event": 134,
+    "path": "carpet/train/good/063.png",
+    "role": "update"
+  },
+  {
+    "event": 135,
+    "path": "carpet/train/good/044.png",
+    "role": "update"
+  },
+  {
+    "event": 136,
+    "path": "carpet/train/good/059.png",
+    "role": "update"
+  },
+  {
+    "event": 137,
+    "path": "carpet/train/good/085.png",
+    "role": "update"
+  },
+  {
+    "event": 138,
+    "path": "carpet/train/good/069.png",
+    "role": "update"
+  },
+  {
+    "event": 139,
+    "path": "carpet/train/good/058.png",
+    "role": "update"
+  },
+  {
+    "event": 140,
+    "path": "carpet/train/good/048.png",
+    "role": "update"
+  },
+  {
+    "event": 141,
+    "path": "carpet/train/good/017.png",
+    "role": "update"
+  },
+  {
+    "event": 142,
+    "path": "carpet/train/good/087.png",
+    "role": "update"
+  },
+  {
+    "event": 143,
+    "path": "carpet/train/good/027.png",
+    "role": "update"
+  },
+  {
+    "event": 144,
+    "path": "carpet/train/good/043.png",
+    "role": "update"
+  },
+  {
+    "event": 145,
+    "path": "carpet/train/good/078.png",
+    "role": "update"
+  },
+  {
+    "event": 146,
+    "path": "carpet/train/good/014.png",
+    "role": "update"
+  },
+  {
+    "event": 147,
+    "path": "carpet/train/good/092.png",
+    "role": "update"
+  },
+  {
+    "event": 148,
+    "path": "carpet/train/good/023.png",
+    "role": "update"
+  },
+  {
+    "event": 149,
+    "path": "carpet/train/good/022.png",
+    "role": "update"
+  },
+  {
+    "event": 150,
+    "path": "carpet/train/good/030.png",
+    "role": "update"
+  },
+  {
+    "event": 151,
+    "path": "carpet/train/good/011.png",
+    "role": "update"
+  },
+  {
+    "event": 152,
+    "path": "carpet/train/good/076.png",
+    "role": "update"
+  },
+  {
+    "event": 153,
+    "path": "carpet/train/good/062.png",
+    "role": "update"
+  },
+  {
+    "event": 154,
+    "path": "carpet/train/good/010.png",
+    "role": "update"
+  },
+  {
+    "event": 155,
+    "path": "carpet/train/good/036.png",
+    "role": "update"
+  },
+  {
+    "event": 156,
+    "path": "carpet/train/good/050.png",
+    "role": "update"
+  },
+  {
+    "event": 157,
+    "path": "carpet/train/good/004.png",
+    "role": "update"
+  },
+  {
+    "event": 158,
+    "path": "carpet/train/good/091.png",
+    "role": "update"
+  },
+  {
+    "event": 159,
+    "path": "carpet/train/good/081.png",
+    "role": "update"
+  },
+  {
+    "event": 160,
+    "path": "carpet/train/good/006.png",
+    "role": "update"
+  },
+  {
+    "event": 161,
+    "path": "carpet/train/good/093.png",
+    "role": "update"
+  },
+  {
+    "event": 162,
+    "path": "carpet/train/good/039.png",
+    "role": "update"
+  },
+  {
+    "event": 163,
+    "path": "carpet/train/good/084.png",
+    "role": "update"
+  },
+  {
+    "event": 164,
+    "path": "carpet/train/good/077.png",
+    "role": "update"
+  },
+  {
+    "event": 165,
+    "path": "carpet/train/good/026.png",
+    "role": "update"
+  },
+  {
+    "event": 166,
+    "path": "carpet/train/good/020.png",
+    "role": "update"
+  },
+  {
+    "event": 167,
+    "path": "carpet/train/good/054.png",
+    "role": "update"
+  },
+  {
+    "event": 168,
+    "path": "carpet/train/good/051.png",
+    "role": "update"
+  },
+  {
+    "event": 169,
+    "path": "carpet/train/good/082.png",
+    "role": "update"
+  },
+  {
+    "event": 170,
+    "path": "carpet/train/good/071.png",
+    "role": "update"
+  },
+  {
+    "event": 171,
+    "path": "carpet/train/good/007.png",
+    "role": "update"
+  },
+  {
+    "event": 172,
+    "path": "carpet/train/good/064.png",
+    "role": "update"
+  },
+  {
+    "event": 173,
+    "path": "carpet/train/good/090.png",
+    "role": "update"
+  },
+  {
+    "event": 174,
+    "path": "carpet/train/good/060.png",
+    "role": "update"
+  },
+  {
+    "event": 175,
+    "path": "carpet/train/good/001.png",
+    "role": "update"
+  },
+  {
+    "event": 176,
+    "path": "carpet/train/good/032.png",
+    "role": "update"
+  },
+  {
+    "event": 177,
+    "path": "carpet/train/good/002.png",
+    "role": "update"
+  },
+  {
+    "event": 178,
+    "path": "carpet/train/good/013.png",
+    "role": "update"
+  },
+  {
+    "event": 179,
+    "path": "carpet/train/good/019.png",
+    "role": "update"
+  },
+  {
+    "event": 180,
+    "path": "carpet/train/good/045.png",
+    "role": "update"
+  },
+  {
+    "event": 181,
+    "path": "carpet/train/good/040.png",
+    "role": "update"
+  },
+  {
+    "event": 182,
+    "path": "carpet/train/good/056.png",
+    "role": "update"
+  },
+  {
+    "event": 183,
+    "path": "carpet/train/good/003.png",
+    "role": "update"
+  },
+  {
+    "event": 184,
+    "path": "carpet/train/good/033.png",
+    "role": "update"
+  },
+  {
+    "event": 185,
+    "path": "carpet/train/good/038.png",
+    "role": "update"
+  },
+  {
+    "event": 186,
+    "path": "carpet/train/good/097.png",
+    "role": "update"
+  },
+  {
+    "event": 187,
+    "path": "carpet/train/good/025.png",
+    "role": "update"
+  },
+  {
+    "event": 188,
+    "path": "carpet/train/good/096.png",
+    "role": "update"
+  },
+  {
+    "event": 189,
+    "path": "carpet/train/good/070.png",
+    "role": "update"
+  },
+  {
+    "event": 190,
+    "path": "carpet/train/good/046.png",
+    "role": "update"
+  },
+  {
+    "event": 191,
+    "path": "carpet/train/good/098.png",
+    "role": "update"
+  },
+  {
+    "event": 192,
+    "path": "carpet/train/good/055.png",
+    "role": "update"
+  },
+  {
+    "event": 193,
+    "path": "carpet/train/good/009.png",
+    "role": "update"
+  },
+  {
+    "event": 194,
+    "path": "carpet/train/good/073.png",
+    "role": "update"
+  },
+  {
+    "event": 195,
+    "path": "carpet/train/good/024.png",
+    "role": "update"
+  },
+  {
+    "event": 196,
+    "path": "carpet/train/good/047.png",
+    "role": "update"
+  },
+  {
+    "event": 197,
+    "path": "carpet/train/good/041.png",
+    "role": "update"
+  },
+  {
+    "event": 198,
+    "path": "carpet/train/good/057.png",
+    "role": "update"
+  },
+  {
+    "event": 199,
+    "path": "carpet/train/good/095.png",
+    "role": "update"
+  },
+  {
+    "event": 200,
+    "path": "carpet/train/good/049.png",
+    "role": "update"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_large/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_small/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_large/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_small/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_large/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_small/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/contamination/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "bottle/test/broken_large/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/color/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/cut/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/hole/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/metal_contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/thread/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/color/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/cut/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/hole/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/metal_contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 200,
+    "path": "carpet/test/thread/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 201,
+    "path": "hazelnut/train/good/042.png",
+    "role": "update"
+  },
+  {
+    "event": 202,
+    "path": "hazelnut/train/good/000.png",
+    "role": "update"
+  },
+  {
+    "event": 203,
+    "path": "hazelnut/train/good/013.png",
+    "role": "update"
+  },
+  {
+    "event": 204,
+    "path": "hazelnut/train/good/034.png",
+    "role": "update"
+  },
+  {
+    "event": 205,
+    "path": "hazelnut/train/good/007.png",
+    "role": "update"
+  },
+  {
+    "event": 206,
+    "path": "hazelnut/train/good/061.png",
+    "role": "update"
+  },
+  {
+    "event": 207,
+    "path": "hazelnut/train/good/098.png",
+    "role": "update"
+  },
+  {
+    "event": 208,
+    "path": "hazelnut/train/good/072.png",
+    "role": "update"
+  },
+  {
+    "event": 209,
+    "path": "hazelnut/train/good/009.png",
+    "role": "update"
+  },
+  {
+    "event": 210,
+    "path": "hazelnut/train/good/065.png",
+    "role": "update"
+  },
+  {
+    "event": 211,
+    "path": "hazelnut/train/good/030.png",
+    "role": "update"
+  },
+  {
+    "event": 212,
+    "path": "hazelnut/train/good/074.png",
+    "role": "update"
+  },
+  {
+    "event": 213,
+    "path": "hazelnut/train/good/031.png",
+    "role": "update"
+  },
+  {
+    "event": 214,
+    "path": "hazelnut/train/good/018.png",
+    "role": "update"
+  },
+  {
+    "event": 215,
+    "path": "hazelnut/train/good/026.png",
+    "role": "update"
+  },
+  {
+    "event": 216,
+    "path": "hazelnut/train/good/006.png",
+    "role": "update"
+  },
+  {
+    "event": 217,
+    "path": "hazelnut/train/good/094.png",
+    "role": "update"
+  },
+  {
+    "event": 218,
+    "path": "hazelnut/train/good/011.png",
+    "role": "update"
+  },
+  {
+    "event": 219,
+    "path": "hazelnut/train/good/064.png",
+    "role": "update"
+  },
+  {
+    "event": 220,
+    "path": "hazelnut/train/good/002.png",
+    "role": "update"
+  },
+  {
+    "event": 221,
+    "path": "hazelnut/train/good/096.png",
+    "role": "update"
+  },
+  {
+    "event": 222,
+    "path": "hazelnut/train/good/014.png",
+    "role": "update"
+  },
+  {
+    "event": 223,
+    "path": "hazelnut/train/good/040.png",
+    "role": "update"
+  },
+  {
+    "event": 224,
+    "path": "hazelnut/train/good/075.png",
+    "role": "update"
+  },
+  {
+    "event": 225,
+    "path": "hazelnut/train/good/052.png",
+    "role": "update"
+  },
+  {
+    "event": 226,
+    "path": "hazelnut/train/good/022.png",
+    "role": "update"
+  },
+  {
+    "event": 227,
+    "path": "hazelnut/train/good/043.png",
+    "role": "update"
+  },
+  {
+    "event": 228,
+    "path": "hazelnut/train/good/020.png",
+    "role": "update"
+  },
+  {
+    "event": 229,
+    "path": "hazelnut/train/good/048.png",
+    "role": "update"
+  },
+  {
+    "event": 230,
+    "path": "hazelnut/train/good/038.png",
+    "role": "update"
+  },
+  {
+    "event": 231,
+    "path": "hazelnut/train/good/091.png",
+    "role": "update"
+  },
+  {
+    "event": 232,
+    "path": "hazelnut/train/good/068.png",
+    "role": "update"
+  },
+  {
+    "event": 233,
+    "path": "hazelnut/train/good/008.png",
+    "role": "update"
+  },
+  {
+    "event": 234,
+    "path": "hazelnut/train/good/067.png",
+    "role": "update"
+  },
+  {
+    "event": 235,
+    "path": "hazelnut/train/good/080.png",
+    "role": "update"
+  },
+  {
+    "event": 236,
+    "path": "hazelnut/train/good/004.png",
+    "role": "update"
+  },
+  {
+    "event": 237,
+    "path": "hazelnut/train/good/060.png",
+    "role": "update"
+  },
+  {
+    "event": 238,
+    "path": "hazelnut/train/good/016.png",
+    "role": "update"
+  },
+  {
+    "event": 239,
+    "path": "hazelnut/train/good/010.png",
+    "role": "update"
+  },
+  {
+    "event": 240,
+    "path": "hazelnut/train/good/045.png",
+    "role": "update"
+  },
+  {
+    "event": 241,
+    "path": "hazelnut/train/good/057.png",
+    "role": "update"
+  },
+  {
+    "event": 242,
+    "path": "hazelnut/train/good/046.png",
+    "role": "update"
+  },
+  {
+    "event": 243,
+    "path": "hazelnut/train/good/044.png",
+    "role": "update"
+  },
+  {
+    "event": 244,
+    "path": "hazelnut/train/good/053.png",
+    "role": "update"
+  },
+  {
+    "event": 245,
+    "path": "hazelnut/train/good/015.png",
+    "role": "update"
+  },
+  {
+    "event": 246,
+    "path": "hazelnut/train/good/093.png",
+    "role": "update"
+  },
+  {
+    "event": 247,
+    "path": "hazelnut/train/good/029.png",
+    "role": "update"
+  },
+  {
+    "event": 248,
+    "path": "hazelnut/train/good/099.png",
+    "role": "update"
+  },
+  {
+    "event": 249,
+    "path": "hazelnut/train/good/032.png",
+    "role": "update"
+  },
+  {
+    "event": 250,
+    "path": "hazelnut/train/good/036.png",
+    "role": "update"
+  },
+  {
+    "event": 251,
+    "path": "hazelnut/train/good/024.png",
+    "role": "update"
+  },
+  {
+    "event": 252,
+    "path": "hazelnut/train/good/084.png",
+    "role": "update"
+  },
+  {
+    "event": 253,
+    "path": "hazelnut/train/good/079.png",
+    "role": "update"
+  },
+  {
+    "event": 254,
+    "path": "hazelnut/train/good/062.png",
+    "role": "update"
+  },
+  {
+    "event": 255,
+    "path": "hazelnut/train/good/005.png",
+    "role": "update"
+  },
+  {
+    "event": 256,
+    "path": "hazelnut/train/good/037.png",
+    "role": "update"
+  },
+  {
+    "event": 257,
+    "path": "hazelnut/train/good/069.png",
+    "role": "update"
+  },
+  {
+    "event": 258,
+    "path": "hazelnut/train/good/012.png",
+    "role": "update"
+  },
+  {
+    "event": 259,
+    "path": "hazelnut/train/good/077.png",
+    "role": "update"
+  },
+  {
+    "event": 260,
+    "path": "hazelnut/train/good/047.png",
+    "role": "update"
+  },
+  {
+    "event": 261,
+    "path": "hazelnut/train/good/025.png",
+    "role": "update"
+  },
+  {
+    "event": 262,
+    "path": "hazelnut/train/good/066.png",
+    "role": "update"
+  },
+  {
+    "event": 263,
+    "path": "hazelnut/train/good/097.png",
+    "role": "update"
+  },
+  {
+    "event": 264,
+    "path": "hazelnut/train/good/017.png",
+    "role": "update"
+  },
+  {
+    "event": 265,
+    "path": "hazelnut/train/good/063.png",
+    "role": "update"
+  },
+  {
+    "event": 266,
+    "path": "hazelnut/train/good/058.png",
+    "role": "update"
+  },
+  {
+    "event": 267,
+    "path": "hazelnut/train/good/035.png",
+    "role": "update"
+  },
+  {
+    "event": 268,
+    "path": "hazelnut/train/good/019.png",
+    "role": "update"
+  },
+  {
+    "event": 269,
+    "path": "hazelnut/train/good/050.png",
+    "role": "update"
+  },
+  {
+    "event": 270,
+    "path": "hazelnut/train/good/086.png",
+    "role": "update"
+  },
+  {
+    "event": 271,
+    "path": "hazelnut/train/good/023.png",
+    "role": "update"
+  },
+  {
+    "event": 272,
+    "path": "hazelnut/train/good/088.png",
+    "role": "update"
+  },
+  {
+    "event": 273,
+    "path": "hazelnut/train/good/028.png",
+    "role": "update"
+  },
+  {
+    "event": 274,
+    "path": "hazelnut/train/good/085.png",
+    "role": "update"
+  },
+  {
+    "event": 275,
+    "path": "hazelnut/train/good/059.png",
+    "role": "update"
+  },
+  {
+    "event": 276,
+    "path": "hazelnut/train/good/078.png",
+    "role": "update"
+  },
+  {
+    "event": 277,
+    "path": "hazelnut/train/good/003.png",
+    "role": "update"
+  },
+  {
+    "event": 278,
+    "path": "hazelnut/train/good/027.png",
+    "role": "update"
+  },
+  {
+    "event": 279,
+    "path": "hazelnut/train/good/087.png",
+    "role": "update"
+  },
+  {
+    "event": 280,
+    "path": "hazelnut/train/good/051.png",
+    "role": "update"
+  },
+  {
+    "event": 281,
+    "path": "hazelnut/train/good/070.png",
+    "role": "update"
+  },
+  {
+    "event": 282,
+    "path": "hazelnut/train/good/021.png",
+    "role": "update"
+  },
+  {
+    "event": 283,
+    "path": "hazelnut/train/good/083.png",
+    "role": "update"
+  },
+  {
+    "event": 284,
+    "path": "hazelnut/train/good/081.png",
+    "role": "update"
+  },
+  {
+    "event": 285,
+    "path": "hazelnut/train/good/055.png",
+    "role": "update"
+  },
+  {
+    "event": 286,
+    "path": "hazelnut/train/good/033.png",
+    "role": "update"
+  },
+  {
+    "event": 287,
+    "path": "hazelnut/train/good/092.png",
+    "role": "update"
+  },
+  {
+    "event": 288,
+    "path": "hazelnut/train/good/073.png",
+    "role": "update"
+  },
+  {
+    "event": 289,
+    "path": "hazelnut/train/good/049.png",
+    "role": "update"
+  },
+  {
+    "event": 290,
+    "path": "hazelnut/train/good/076.png",
+    "role": "update"
+  },
+  {
+    "event": 291,
+    "path": "hazelnut/train/good/089.png",
+    "role": "update"
+  },
+  {
+    "event": 292,
+    "path": "hazelnut/train/good/082.png",
+    "role": "update"
+  },
+  {
+    "event": 293,
+    "path": "hazelnut/train/good/090.png",
+    "role": "update"
+  },
+  {
+    "event": 294,
+    "path": "hazelnut/train/good/041.png",
+    "role": "update"
+  },
+  {
+    "event": 295,
+    "path": "hazelnut/train/good/071.png",
+    "role": "update"
+  },
+  {
+    "event": 296,
+    "path": "hazelnut/train/good/001.png",
+    "role": "update"
+  },
+  {
+    "event": 297,
+    "path": "hazelnut/train/good/054.png",
+    "role": "update"
+  },
+  {
+    "event": 298,
+    "path": "hazelnut/train/good/039.png",
+    "role": "update"
+  },
+  {
+    "event": 299,
+    "path": "hazelnut/train/good/095.png",
+    "role": "update"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/train/good/056.png",
+    "role": "update"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_large/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_small/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_large/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_small/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_large/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_small/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/contamination/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "bottle/test/broken_large/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/color/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/cut/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/hole/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/metal_contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/thread/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/color/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/cut/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/hole/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/metal_contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "carpet/test/thread/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/crack/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/cut/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/hole/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/print/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/crack/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/cut/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/hole/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/print/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/crack/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 300,
+    "path": "hazelnut/test/cut/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 301,
+    "path": "bottle/train/good/146.png",
+    "role": "update"
+  },
+  {
+    "event": 302,
+    "path": "bottle/train/good/142.png",
+    "role": "update"
+  },
+  {
+    "event": 303,
+    "path": "bottle/train/good/139.png",
+    "role": "update"
+  },
+  {
+    "event": 304,
+    "path": "bottle/train/good/115.png",
+    "role": "update"
+  },
+  {
+    "event": 305,
+    "path": "bottle/train/good/122.png",
+    "role": "update"
+  },
+  {
+    "event": 306,
+    "path": "bottle/train/good/134.png",
+    "role": "update"
+  },
+  {
+    "event": 307,
+    "path": "bottle/train/good/114.png",
+    "role": "update"
+  },
+  {
+    "event": 308,
+    "path": "bottle/train/good/108.png",
+    "role": "update"
+  },
+  {
+    "event": 309,
+    "path": "bottle/train/good/123.png",
+    "role": "update"
+  },
+  {
+    "event": 310,
+    "path": "bottle/train/good/113.png",
+    "role": "update"
+  },
+  {
+    "event": 311,
+    "path": "bottle/train/good/143.png",
+    "role": "update"
+  },
+  {
+    "event": 312,
+    "path": "bottle/train/good/105.png",
+    "role": "update"
+  },
+  {
+    "event": 313,
+    "path": "bottle/train/good/147.png",
+    "role": "update"
+  },
+  {
+    "event": 314,
+    "path": "bottle/train/good/104.png",
+    "role": "update"
+  },
+  {
+    "event": 315,
+    "path": "bottle/train/good/124.png",
+    "role": "update"
+  },
+  {
+    "event": 316,
+    "path": "bottle/train/good/109.png",
+    "role": "update"
+  },
+  {
+    "event": 317,
+    "path": "bottle/train/good/133.png",
+    "role": "update"
+  },
+  {
+    "event": 318,
+    "path": "bottle/train/good/103.png",
+    "role": "update"
+  },
+  {
+    "event": 319,
+    "path": "bottle/train/good/121.png",
+    "role": "update"
+  },
+  {
+    "event": 320,
+    "path": "bottle/train/good/137.png",
+    "role": "update"
+  },
+  {
+    "event": 321,
+    "path": "bottle/train/good/107.png",
+    "role": "update"
+  },
+  {
+    "event": 322,
+    "path": "bottle/train/good/110.png",
+    "role": "update"
+  },
+  {
+    "event": 323,
+    "path": "bottle/train/good/131.png",
+    "role": "update"
+  },
+  {
+    "event": 324,
+    "path": "bottle/train/good/135.png",
+    "role": "update"
+  },
+  {
+    "event": 325,
+    "path": "bottle/train/good/116.png",
+    "role": "update"
+  },
+  {
+    "event": 326,
+    "path": "bottle/train/good/129.png",
+    "role": "update"
+  },
+  {
+    "event": 327,
+    "path": "bottle/train/good/132.png",
+    "role": "update"
+  },
+  {
+    "event": 328,
+    "path": "bottle/train/good/130.png",
+    "role": "update"
+  },
+  {
+    "event": 329,
+    "path": "bottle/train/good/127.png",
+    "role": "update"
+  },
+  {
+    "event": 330,
+    "path": "bottle/train/good/141.png",
+    "role": "update"
+  },
+  {
+    "event": 331,
+    "path": "bottle/train/good/145.png",
+    "role": "update"
+  },
+  {
+    "event": 332,
+    "path": "bottle/train/good/112.png",
+    "role": "update"
+  },
+  {
+    "event": 333,
+    "path": "bottle/train/good/106.png",
+    "role": "update"
+  },
+  {
+    "event": 334,
+    "path": "bottle/train/good/136.png",
+    "role": "update"
+  },
+  {
+    "event": 335,
+    "path": "bottle/train/good/128.png",
+    "role": "update"
+  },
+  {
+    "event": 336,
+    "path": "bottle/train/good/101.png",
+    "role": "update"
+  },
+  {
+    "event": 337,
+    "path": "bottle/train/good/117.png",
+    "role": "update"
+  },
+  {
+    "event": 338,
+    "path": "bottle/train/good/119.png",
+    "role": "update"
+  },
+  {
+    "event": 339,
+    "path": "bottle/train/good/118.png",
+    "role": "update"
+  },
+  {
+    "event": 340,
+    "path": "bottle/train/good/100.png",
+    "role": "update"
+  },
+  {
+    "event": 341,
+    "path": "bottle/train/good/125.png",
+    "role": "update"
+  },
+  {
+    "event": 342,
+    "path": "bottle/train/good/111.png",
+    "role": "update"
+  },
+  {
+    "event": 343,
+    "path": "bottle/train/good/144.png",
+    "role": "update"
+  },
+  {
+    "event": 344,
+    "path": "bottle/train/good/126.png",
+    "role": "update"
+  },
+  {
+    "event": 345,
+    "path": "bottle/train/good/148.png",
+    "role": "update"
+  },
+  {
+    "event": 346,
+    "path": "bottle/train/good/120.png",
+    "role": "update"
+  },
+  {
+    "event": 347,
+    "path": "bottle/train/good/138.png",
+    "role": "update"
+  },
+  {
+    "event": 348,
+    "path": "bottle/train/good/149.png",
+    "role": "update"
+  },
+  {
+    "event": 349,
+    "path": "bottle/train/good/102.png",
+    "role": "update"
+  },
+  {
+    "event": 350,
+    "path": "bottle/train/good/140.png",
+    "role": "update"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_large/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_small/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_large/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_small/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_large/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_small/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/contamination/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "bottle/test/broken_large/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/color/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/cut/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/hole/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/metal_contamination/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/thread/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/color/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/cut/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/hole/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/metal_contamination/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "carpet/test/thread/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/003.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/004.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/005.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/006.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/007.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/008.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/good/009.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/crack/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/cut/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/hole/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/print/000.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/crack/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/cut/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/hole/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/print/001.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/crack/002.png",
+    "role": "evaluation"
+  },
+  {
+    "event": 350,
+    "path": "hazelnut/test/cut/002.png",
+    "role": "evaluation"
+  }
+]

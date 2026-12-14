@@ -1,0 +1,9 @@
+{
+ "chain_status": "exps/rh01/chain.sh stopped (bash PID killed) while J15 seed 2712 kept running.",
+ "change": "Protocol truncated to seeds 2711 and 2712: J15 seed 2712 (already running) completes; R15/J15 seed 2713 are not run. Seed 2712 is scored and analysed with the locked code. No source, configuration, threshold or rule changes.",
+ "consequence": "The preregistered final decision (\u00a76) requires three seeds and is NOT applied. Results are reported as descriptive two-seed estimates; the decision is returned to the user.",
+ "decided_by": "User, 2026-10-24, in session: 'D\u1eebng \u1edf 2 seed' (asked before the budget would be exceeded)",
+ "files": {},
+ "trigger": "Projected actual cost ~12.9 GPU-h > locked budget 12 GPU-h (failed J15 run 1.17 h; J15 ran 0.81 s/step vs 0.62 probed).",
+ "utc": "2026-10-24T17:50:32.889092+00:00"
+}

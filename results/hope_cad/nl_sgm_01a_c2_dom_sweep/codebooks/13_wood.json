@@ -1,0 +1,13 @@
+{
+ "category": "wood",
+ "codebook_sha256": "468c83b982997bff35b8bb90c267f92b286c269647d81205dff4aec2551fccdd",
+ "encode_seconds": 65.73846912384033,
+ "fit_pool_rows": 91728,
+ "fit_rows": 91728,
+ "fit_sample_gids_sha": "8e44ec235240fad89d4720b8f2f576614dd6dae77104a4c42804f75d6cbaac6f",
+ "fit_seconds": 708.2512400150299,
+ "peak_rss_gb": 3.0567245483398438,
+ "sel_nmse": 0.20098059934577225,
+ "sel_pool_rows": 92512,
+ "t": 13
+}

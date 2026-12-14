@@ -1,0 +1,84 @@
+{
+ "F1_rule": "phi_F1 = arithmetic mean of N1's recorded post-step phi over all slow events of stages 7-15; arm F (learn=False), same slow-event machinery; retrospective fixed-profile diagnostic",
+ "N1_config": {
+  "K": 32,
+  "arm": "N",
+  "base": "per_task",
+  "diagnostics": true,
+  "learn": true,
+  "lr_phi": 0.05,
+  "numerics": "D4prime_fp32core",
+  "outer": "normal",
+  "profile": null,
+  "seed": 2711,
+  "start": 6,
+  "syn_diag": "Q2",
+  "syn_train": "Q3",
+  "wd_phi": 1e-05
+ },
+ "RND_rule": {
+  "draw": "torch.randn(9, float64, Generator(seed)), centred",
+  "label": "single random control, not a statistical noise estimate",
+  "scale": "bisection so that ||c*tanh(phi) - mean|| equals F1's (|diff| < 1e-9)",
+  "seed": 4242
+ },
+ "bounds": "exactly three training runs; lambda=0 not launched; no automatic follow-up",
+ "identity_reference": {
+  "nlcad01_lock": "results/hope_cad/nlcad/stage_d/N_per_task_seed2711_from6/LOCK.json",
+  "sha256": "3ae7e79bfbe2038b146ca9e0e7a46fd85471d2b12c464b5981053c3fafe02e92"
+ },
+ "lambda": 1e-05,
+ "primary": "final (stage 15) macro native Pixel AP (R_D), N1 - identity",
+ "reading": "one seed, descriptive; no fixed effect-size threshold; 'modest consistent positive' = N1-ID final macro > 0 and pooled > 0 and stage 7-15 trajectory mean > 0 and N1-RND final macro > 0; justifies another validation round, not confirmation",
+ "secondary": [
+  "pooled AP",
+  "per-category AP and forgetting (shared acquisition checkpoints)",
+  "stage 7-15 macro trajectory and its mean",
+  "Image AUROC",
+  "R_P1",
+  "N1-F1, N1-RND, F1-RND"
+ ],
+ "sources": {
+  "exps/dinomaly/analysis.py": "ba470d198954285d08db36310571a3f53a24e10e4c74abae6403d567f15291b1",
+  "exps/nlcad/analyze_02.py": "a049b376122fea9ec460ce271bbb30d8b4a0a2ec39e0e1675418974e738569e0",
+  "exps/nlcad/analyze_c.py": "febb9b389fe226fd1c8349ba14ee6f37ba7bf8ab4ce221d73677674e80018e94",
+  "exps/nlcad/bank.py": "b10ce1e2722a9b1431ffc483e21f8f0b3849d558b3a220e0cf4f3c9a1590a35c",
+  "exps/nlcad/chain_02.sh": "a56ce9e4604388a83dd901b7f4e4c14f3673ea47e02e224ddb7eb47648ebe820",
+  "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
+  "exps/nlcad/objectives.py": "5ff9761c428eb5c15495281fd9f1d899caf37f837b250b878a481c37c23bbdba",
+  "exps/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
+  "exps/nlcad/run_02.py": "6bbe3807649f403abd775d2641dcb79442a1f066eee2621fa32cf4ae8dbfd438",
+  "exps/nlcad/stage_d.py": "7f0b4c559040eff98826edcb81642e9e11b15ff372e1387cbc71d5970684274c",
+  "exps/nlcad/test_nlcad_02.py": "80e4e6a360d826d8c13c8d4b74f5868601ee43953e7f77b4509f98d8ac5c9e6e",
+  "exps/rh01b/analysis.py": "b19b2ef13ce4cfe95944af1ba4ac5ad485422df131ee712141c81db3f32678e1",
+  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21",
+  "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+  "exps/task_p/p2/metrics.py": "08df93fa18fb58fb8f975d15898e7f2add248e0574a81ba31b21840777c6362b"
+ },
+ "stage_c_N_config": {
+  "K": 32,
+  "arm": "N",
+  "base": "per_task",
+  "diagnostics": true,
+  "learn": true,
+  "lr_phi": 0.05,
+  "numerics": "D4prime_fp32core",
+  "outer": "normal",
+  "profile": null,
+  "seed": 2711,
+  "start": 6,
+  "syn_diag": "Q2",
+  "syn_train": "Q3",
+  "wd_phi": 0.001
+ },
+ "start_checkpoint": {
+  "path": "results/hope_cad/rh01b/runs/R15_seed2711/stage6_hazelnut.pt",
+  "sha256": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4"
+ },
+ "task": {
+  "protocols/task_nlcad_02_controller_penalty_revision.md": "5f09ed72e48506f3cdcaac875bf67c4b668b76a23637165288a1cf43a4549316",
+  "protocols/task_nlcad_02_controller_penalty_revision.v1_proposal.md": "21a01786a2bf46afdfc7bc7b3e8dbfaf9e052c35b36bfa9271c20cc7e6c02a63"
+ },
+ "utc": "2026-10-25T08:27:13.886722+00:00"
+}

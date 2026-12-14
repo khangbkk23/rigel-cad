@@ -1,0 +1,78 @@
+{
+ "any_consistent": {
+  "cable": [
+   "B",
+   "D"
+  ],
+  "capsule": [
+   "B"
+  ],
+  "grid": [
+   "B"
+  ],
+  "hazelnut": [
+   "B",
+   "D"
+  ],
+  "metal_nut": [
+   "B",
+   "D"
+  ],
+  "pill": [
+   "B",
+   "D"
+  ],
+  "screw": [
+   "B"
+  ],
+  "transistor": [
+   "B",
+   "D"
+  ]
+ },
+ "high_forgetting_set": [
+  "cable",
+  "capsule",
+  "grid",
+  "hazelnut",
+  "metal_nut",
+  "pill",
+  "screw",
+  "transistor"
+ ],
+ "label": "NATIVE_FORGETTING_MECHANISM_IDENTIFIED_DESCRIPTIVE",
+ "lock_sha256": "c5ba42e284e617ad746d09da101cde62ae84d8a1c465757a548d2ec93d7db1d1",
+ "primary_consistent": {
+  "cable": [
+   "B"
+  ],
+  "capsule": [
+   "B"
+  ],
+  "grid": [
+   "B"
+  ],
+  "hazelnut": [
+   "B"
+  ],
+  "metal_nut": [
+   "B"
+  ],
+  "pill": [
+   "B"
+  ],
+  "screw": [
+   "B"
+  ],
+  "transistor": [
+   "B"
+  ]
+ },
+ "rule": {
+  "INTEGRITY_OR_RESOURCE_BLOCKED": "audit or parity failure, or missing cells",
+  "MECHANISM_STILL_UNRESOLVED": "otherwise",
+  "MIXED_MECHANISMS_IDENTIFIED_DESCRIPTIVE": "not the above, and >= 75% of high-forgetting categories carry at least one of A-D with seed consistency >= 2/3",
+  "NATIVE_FORGETTING_MECHANISM_IDENTIFIED_DESCRIPTIVE": ">= 75% of high-forgetting categories (ID arm) carry the same single primary signature (A or B) with seed consistency >= 2/3"
+ },
+ "utc": "2026-11-05T17:33:20Z"
+}

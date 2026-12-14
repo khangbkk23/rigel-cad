@@ -1,0 +1,94 @@
+{
+  "schema": "scrc_p1_lite_00_engineering_amendment_v1",
+  "id": "ENGINEERING_AMENDMENT_02",
+  "utc": "2026-11-16T06:30:17Z",
+  "labels_opened_before": false,
+  "test_features_opened_before": false,
+  "protocol_change": false,
+  "prereg_sections_changed": [],
+  "implements": "protocols/plans/scrc_p1_lite_00_prereg_amendment_01.json (PV1 C2-DOM check, option E1-a)",
+  "changes": [
+    {
+      "id": "EA2-1",
+      "file": "protocol.py",
+      "what": "verify_c2dom_code_sources(): canonical C2-DOM verify_lock rules restricted to the 19 non-result sources; the 7 result files are never opened"
+    },
+    {
+      "id": "EA2-2",
+      "file": "protocol.py",
+      "what": "verify_engineering_lock() applies files_sha256 of ENGINEERING_AMENDMENT_02+ in order (01 is hashed inside the lock)"
+    },
+    {
+      "id": "EA2-3",
+      "file": "score.py",
+      "what": "PV1 calls verify_c2dom_code_sources() instead of D.verify_lock(); smoke-only skip (EA1-6) removed"
+    },
+    {
+      "id": "EA2-4",
+      "file": "test_p1_lite.py",
+      "what": "U10 smoke runs the real PV1 (no skip)"
+    }
+  ],
+  "resolves": [
+    "E1"
+  ],
+  "phase_S_runnable_as_amended": true,
+  "files_sha256": {
+    "exps/scrc_p1_lite_00/protocol.py": "1c35d01eb20d6b99995dba00bf86273f9613bc0cf7253f2c537b7dc7f675930d",
+    "exps/scrc_p1_lite_00/score.py": "cfd7e0a69c9a2c69ead70e1704e7b9fb9185f46e079e66c9e8e32571d888ceaf",
+    "exps/scrc_p1_lite_00/test_p1_lite.py": "5dd4225e153f6b9a1a818905b96bd6a5159c460a767b2a61113d6b143a1a813b",
+    "protocols/plans/scrc_p1_lite_00_prereg_amendment_01.json": "c24266eb74fd0b56823d10246ed7c493e4f293c1644688f0f89be3355b023a11"
+  },
+  "tests": {
+    "log": "results/hope_cad/scrc_p1_lite_00/logs/pytest_e1fix_20261116T062330Z.log",
+    "log_sha256": "e8995a9fb467ab8471709eddee302c44c77195fe4477b2481e90fbfdc7fe8e17",
+    "summary": "10 passed in 377.83s",
+    "records": {
+      "U1": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U1_20261116T062334Z.json",
+        "sha256": "a697e573f679dfa92463fec5ae0fa0a8d0f7ca400a36c50efc288d3cf6a824bf"
+      },
+      "U2": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U2_20261116T062402Z.json",
+        "sha256": "a35a40421f8203a50a3098784582b91102fe18346ce46577da8a77f30c3c6154"
+      },
+      "U3": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U3_20261116T062408Z.json",
+        "sha256": "57f40e8a1495f7213c4eac9e810e0269bcd860d4495b06f5e31bf3bb478afa68"
+      },
+      "U4": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U4_20261116T062417Z.json",
+        "sha256": "7826ae6f71c68ec4a562542c80554a16b235ed4d4981058163282956bd1371ee"
+      },
+      "U5": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U5_20261116T062417Z.json",
+        "sha256": "6d4be44a66b7afda6bbbcd39d0b6ff2c68dc30957fcd72678d2bb907f7291717"
+      },
+      "U6": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U6_20261116T062421Z.json",
+        "sha256": "b2cc2af9b407147227daa1cce45f5fa7a3ea339f45cdde87ab370045068a2f15"
+      },
+      "U7": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U7_20261116T062439Z.json",
+        "sha256": "ea031b0d58853b3db294f55552a28263e1682385eaee8cfc577d886f4cec0498"
+      },
+      "U8": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U8_20261116T062441Z.json",
+        "sha256": "feca46d616c01708230ddf49bb9370ab56146407bdfd094f67159e7d67100125"
+      },
+      "U9": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U9_20261116T062441Z.json",
+        "sha256": "f80015bbd1922f428db6eac8eb24b42c8b097af97067cbbe160b2d3f4c5b058c"
+      },
+      "U10_SMOKE": {
+        "record": "results/hope_cad/scrc_p1_lite_00/tests/U10_SMOKE_20261116T062949Z.json",
+        "sha256": "4245810f7f5734499ca1f8aa3bf006eb96c9c2fdd026b1798f1597607ca8520d"
+      }
+    }
+  },
+  "gpu_ledger_A3": {
+    "total_s": 13.683340072631836,
+    "runs": 4,
+    "cap_s": 72.0
+  }
+}

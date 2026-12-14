@@ -1,0 +1,5 @@
+{
+ "events": 60,
+ "mismatches": 0,
+ "what": "normal-query identities recomputed from CPU-reproduced inner batches vs the R3 recorder's stored ones"
+}

@@ -1,0 +1,836 @@
+{
+ "registration": {
+  "protocols/task_nl03_pressure_00_registration.md": "e11aa2f8c54065dd505f23a3c93e1b9cb34d6ebf98422c538ace73cf24350be1"
+ },
+ "task": {
+  "protocols/task_nl03_pressure_00.md": "0c08dacc2c0dbd91678036d6c9655d4fe4c0b38f7bcd4ed0c3d39ebd8762e7da"
+ },
+ "code": {
+  "exps/nl03_pressure_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/nl03_pressure_00/core.py": "1fdd8d7886b8abbdd080d6d7270c47281af7c2b1a21c5799df4923ae7f39da15",
+  "exps/nl03_pressure_00/evaluate.py": "54225bd92cba86ec7e3a3041d35baaddcfe36a51d2b7d535150c0ac2ddc19ef1",
+  "exps/nl03_pressure_00/run.py": "c8d9d89469d850267b98cb77ebe582aec1a5cbd6ade7d10add0fdf02217ed496",
+  "exps/nl03_pressure_00/summary.py": "7e0cd8eeb46667f1f7a1b2001a6e2a3ea3d98c1f696f0a2815fe263c0f79aa1c",
+  "exps/nl03_pressure_00/test_core.py": "adfefc95243acd5faba9ae44c2035b8d66243c64a3e85ad746fe94ac342c76c0"
+ },
+ "eval01_code": {
+  "exps/nanm_eval_01/common.py": "a83f94cd13291bd89515b0f2a20b72a18bf79bab16a9f13f7936ca7fe623dc50",
+  "exps/nanm_eval_01/arms.py": "de1449fdc2097d2c3b95ef4c7166eb38b42ca5ca9a699bda0ac11dcbb247bc26",
+  "exps/nanm_eval_01/metrics.py": "05b75168edcba1daa6f186b98c963356d0f755cf25afcc62aa956c8b78a41c59",
+  "exps/nanm_eval_01/mvtec.py": "4a5b9df9bfeaa083b2f82878dd1d4af8cb69baed6f9ae0b8c55fc79a535f998f"
+ },
+ "canonical_sources": {
+  "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
+  "exps/bench_g3/run.py": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
+  "exps/bench_g3/metrics_split.py": "5be4771a27b380d2a3adbc822e373d43292a075d2ba0dccd0f4aea2015a0383a",
+  "exps/bench_g3/test_run.py": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
+  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+  "exps/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+  "exps/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+  "exps/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/nanm_repro_01/run.py": "87268cd07a40d80b218be7bcd52a45d74441e126548d6e5720dcebad0cd2e09b",
+  "protocols/task_bench_g3.md": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
+  "protocols/task_bench_g3_amendment_a1.md": "a318ae80df9695457d9c25c881d7c6807df2d143403985a9ea5e6aaaceae89a3",
+  "protocols/task_bench_g3_amendment_a2.md": "f1e397b2b1872c421bcdc576d081a5d2eac0ce549f0e8234634c44f2d2887f29",
+  "protocols/task_nanm_repro_01.md": "825ea6790132aa629f0e9b4b9be98070fd15eb7f1d7fd94ce41fa66662780490"
+ },
+ "eval01_lock_sha256": "1063be5a693706a7fc09966dcca241d3351871a2489a031d2c7ffa249a5a00b8",
+ "a1_lock_sha256": "65ac88c903a763a7a77d144965ff0e70a615b6905e99c8a162c09f43153c1416",
+ "tests_sha256": "20858c0238bff62513c43faf59b23c8b5b2428eda4c40abb0ba326ceb1c7ed66",
+ "plan": [
+  {
+   "stream": "visa",
+   "tier": 1,
+   "cell": "a|2711",
+   "arms": {
+    "U": [
+     "U",
+     null
+    ],
+    "Q@4": [
+     "Q",
+     4194304
+    ],
+    "E@4": [
+     "E",
+     4194304
+    ],
+    "E4@4": [
+     "E4",
+     4194304
+    ],
+    "F@4": [
+     "F",
+     4194304
+    ],
+    "G@4": [
+     "G",
+     4194304
+    ],
+    "FIFO@4": [
+     "FIFO",
+     4194304
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "G@8": [
+     "G",
+     8388608
+    ],
+    "FIFO@8": [
+     "FIFO",
+     8388608
+    ],
+    "Q@16": [
+     "Q",
+     16777216
+    ],
+    "E@16": [
+     "E",
+     16777216
+    ],
+    "E4@16": [
+     "E4",
+     16777216
+    ],
+    "F@16": [
+     "F",
+     16777216
+    ],
+    "G@16": [
+     "G",
+     16777216
+    ],
+    "FIFO@16": [
+     "FIFO",
+     16777216
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 1,
+   "cell": "a|2711",
+   "arms": {
+    "U": [
+     "U",
+     null
+    ],
+    "Q@4": [
+     "Q",
+     4194304
+    ],
+    "E@4": [
+     "E",
+     4194304
+    ],
+    "E4@4": [
+     "E4",
+     4194304
+    ],
+    "F@4": [
+     "F",
+     4194304
+    ],
+    "G@4": [
+     "G",
+     4194304
+    ],
+    "FIFO@4": [
+     "FIFO",
+     4194304
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "G@8": [
+     "G",
+     8388608
+    ],
+    "FIFO@8": [
+     "FIFO",
+     8388608
+    ],
+    "Q@16": [
+     "Q",
+     16777216
+    ],
+    "E@16": [
+     "E",
+     16777216
+    ],
+    "E4@16": [
+     "E4",
+     16777216
+    ],
+    "F@16": [
+     "F",
+     16777216
+    ],
+    "G@16": [
+     "G",
+     16777216
+    ],
+    "FIFO@16": [
+     "FIFO",
+     16777216
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "b|2711",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "c|2711",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "a|2712",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "b|2712",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "c|2712",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "a|2713",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "b|2713",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "visa",
+   "tier": 2,
+   "cell": "c|2713",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "b|2711",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "c|2711",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "a|2712",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "b|2712",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "c|2712",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "a|2713",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "b|2713",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  },
+  {
+   "stream": "s33",
+   "tier": 2,
+   "cell": "c|2713",
+   "arms": {
+    "E@8": [
+     "E",
+     8388608
+    ],
+    "Q@8": [
+     "Q",
+     8388608
+    ],
+    "F@8": [
+     "F",
+     8388608
+    ],
+    "E4@8": [
+     "E4",
+     8388608
+    ]
+   }
+  }
+ ],
+ "smoke": {
+  "stream": "mpdd",
+  "tier": 0,
+  "cell": "a|2711",
+  "arms": {
+   "U": [
+    "U",
+    null
+   ],
+   "Q@4": [
+    "Q",
+    4194304
+   ],
+   "E@4": [
+    "E",
+    4194304
+   ],
+   "E4@4": [
+    "E4",
+    4194304
+   ],
+   "F@4": [
+    "F",
+    4194304
+   ],
+   "G@4": [
+    "G",
+    4194304
+   ],
+   "FIFO@4": [
+    "FIFO",
+    4194304
+   ]
+  }
+ },
+ "orders": {
+  "visa": {
+   "a": [
+    "visa/candle",
+    "visa/capsules",
+    "visa/cashew",
+    "visa/chewinggum",
+    "visa/fryum",
+    "visa/macaroni1",
+    "visa/macaroni2",
+    "visa/pcb1",
+    "visa/pcb2",
+    "visa/pcb3",
+    "visa/pcb4",
+    "visa/pipe_fryum"
+   ],
+   "b": [
+    "visa/pipe_fryum",
+    "visa/pcb4",
+    "visa/pcb3",
+    "visa/pcb2",
+    "visa/pcb1",
+    "visa/macaroni2",
+    "visa/macaroni1",
+    "visa/fryum",
+    "visa/chewinggum",
+    "visa/cashew",
+    "visa/capsules",
+    "visa/candle"
+   ],
+   "c": [
+    "visa/capsules",
+    "visa/macaroni2",
+    "visa/fryum",
+    "visa/pipe_fryum",
+    "visa/chewinggum",
+    "visa/pcb4",
+    "visa/candle",
+    "visa/macaroni1",
+    "visa/pcb2",
+    "visa/pcb3",
+    "visa/pcb1",
+    "visa/cashew"
+   ]
+  },
+  "s33": {
+   "a": [
+    "mvtec/bottle",
+    "mvtec/cable",
+    "mvtec/capsule",
+    "mvtec/carpet",
+    "mvtec/grid",
+    "mvtec/hazelnut",
+    "mvtec/leather",
+    "mvtec/metal_nut",
+    "mvtec/pill",
+    "mvtec/screw",
+    "mvtec/tile",
+    "mvtec/toothbrush",
+    "mvtec/transistor",
+    "mvtec/wood",
+    "mvtec/zipper",
+    "visa/candle",
+    "visa/capsules",
+    "visa/cashew",
+    "visa/chewinggum",
+    "visa/fryum",
+    "visa/macaroni1",
+    "visa/macaroni2",
+    "visa/pcb1",
+    "visa/pcb2",
+    "visa/pcb3",
+    "visa/pcb4",
+    "visa/pipe_fryum",
+    "mpdd/bracket_black",
+    "mpdd/bracket_brown",
+    "mpdd/bracket_white",
+    "mpdd/connector",
+    "mpdd/metal_plate",
+    "mpdd/tubes"
+   ],
+   "b": [
+    "mpdd/tubes",
+    "mpdd/metal_plate",
+    "mpdd/connector",
+    "mpdd/bracket_white",
+    "mpdd/bracket_brown",
+    "mpdd/bracket_black",
+    "visa/pipe_fryum",
+    "visa/pcb4",
+    "visa/pcb3",
+    "visa/pcb2",
+    "visa/pcb1",
+    "visa/macaroni2",
+    "visa/macaroni1",
+    "visa/fryum",
+    "visa/chewinggum",
+    "visa/cashew",
+    "visa/capsules",
+    "visa/candle",
+    "mvtec/zipper",
+    "mvtec/wood",
+    "mvtec/transistor",
+    "mvtec/toothbrush",
+    "mvtec/tile",
+    "mvtec/screw",
+    "mvtec/pill",
+    "mvtec/metal_nut",
+    "mvtec/leather",
+    "mvtec/hazelnut",
+    "mvtec/grid",
+    "mvtec/carpet",
+    "mvtec/capsule",
+    "mvtec/cable",
+    "mvtec/bottle"
+   ],
+   "c": [
+    "mvtec/tile",
+    "mvtec/metal_nut",
+    "mvtec/hazelnut",
+    "mvtec/screw",
+    "visa/chewinggum",
+    "visa/pipe_fryum",
+    "mpdd/metal_plate",
+    "mvtec/toothbrush",
+    "visa/pcb2",
+    "mvtec/carpet",
+    "visa/pcb3",
+    "mvtec/wood",
+    "mpdd/bracket_black",
+    "visa/macaroni2",
+    "visa/pcb1",
+    "mvtec/bottle",
+    "visa/fryum",
+    "visa/capsules",
+    "mpdd/connector",
+    "mvtec/leather",
+    "mpdd/bracket_brown",
+    "mvtec/grid",
+    "mpdd/tubes",
+    "visa/candle",
+    "visa/macaroni1",
+    "mvtec/transistor",
+    "mvtec/capsule",
+    "mvtec/pill",
+    "visa/pcb4",
+    "mvtec/cable",
+    "mpdd/bracket_white",
+    "visa/cashew",
+    "mvtec/zipper"
+   ]
+  },
+  "mpdd": {
+   "a": [
+    "mpdd/bracket_black",
+    "mpdd/bracket_brown",
+    "mpdd/bracket_white",
+    "mpdd/connector",
+    "mpdd/metal_plate",
+    "mpdd/tubes"
+   ],
+   "b": [
+    "mpdd/tubes",
+    "mpdd/metal_plate",
+    "mpdd/connector",
+    "mpdd/bracket_white",
+    "mpdd/bracket_brown",
+    "mpdd/bracket_black"
+   ],
+   "c": [
+    "mpdd/metal_plate",
+    "mpdd/connector",
+    "mpdd/bracket_black",
+    "mpdd/bracket_brown",
+    "mpdd/tubes",
+    "mpdd/bracket_white"
+   ]
+  }
+ },
+ "caps": {
+  "Q@4": 1194,
+  "Q@8": 3925,
+  "Q@16": 9386,
+  "E@4": 1194,
+  "E@8": 3925,
+  "E@16": 9386,
+  "E4@4": 1194,
+  "E4@8": 3925,
+  "E4@16": 9386,
+  "F@4": 2730,
+  "F@8": 5461,
+  "F@16": 10922,
+  "G@4": 1192,
+  "G@8": 3923,
+  "G@16": 9384,
+  "FIFO@4": 1194,
+  "FIFO@8": 3925,
+  "FIFO@16": 9386
+ },
+ "budget": {
+  "gpu_wall_hours": 6.0,
+  "k_new_bytes": 30000000000,
+  "rss_bytes": 10200547328,
+  "d_free_min": 32212254720
+ },
+ "storage": {
+  "D_free": 295519645696,
+  "E_free": 207156654080,
+  "K_free": 209706520576,
+  "VHDX": 199127728128,
+  "time": "2026-11-24T07:30:53"
+ },
+ "time": "2026-11-24T07:30:53",
+ "git_head": "448de206c984dd3dbed68b94da4cead9aea005d2",
+ "exposure": "all MPDD / VisA / MVTec AD metrics are EXPOSED-DEV; diagnostic only"
+}

@@ -1,0 +1,110 @@
+{
+  "step": "S2",
+  "sources": {
+    "exps/cmsb/step.py": "a29f0c4bef463abbd2c6f43191df78f79369207f507f0454f1445d500ceac51b",
+    "exps/cmsb/cms.py": "24350fa55ee9dc8eaf1c63814e6c7a7c0be3688c92fdddf14ecf3a69642e4d07",
+    "exps/cmsb/dev.py": "b3b07a9638d8a0ea32996536b3c3dcc9538c61356e8f772d639b4180fb1d52e3",
+    "exps/cmsb/test_cms.py": "fd37fafb2c12a2e40d994f20e43b7e6becf69e4fa6ef375f18e6468023ba8652",
+    "exps/hope_s_01/run.py": "56be38c56095b1444203267e4b0f1a7eec0b020b5bc41e51843cc6df97c955d7",
+    "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+    "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "protocols/task_cms_bounded_00.md": "cbf77cd014dff151daedf6bcf8340324c475a25e97f457e1b9e43bc268659e37"
+  },
+  "seeds": [
+    2711,
+    2712
+  ],
+  "gate": {
+    "gain": 0.005,
+    "ci_lower": 0.0,
+    "same_sign_seeds": true,
+    "devr_drop": 0.01,
+    "fm_increase": 0.005,
+    "adapter_bytes": 6291456,
+    "replay_bytes": 25165824,
+    "passes": 2
+  },
+  "reference": "F_last",
+  "candidate": {
+    "CMS2R": {
+      "levels": [
+        {
+          "name": "fast",
+          "period": 1,
+          "reset_each_task": true,
+          "lr": 0.002,
+          "replay": false
+        },
+        {
+          "name": "slow",
+          "period": 10,
+          "reset_each_task": false,
+          "lr": 0.002,
+          "replay": true
+        }
+      ],
+      "gamma": 2.1,
+      "rank": 8,
+      "steps": 300,
+      "slow_warmup": 20,
+      "replay_bytes": 25165824,
+      "replay_every": 1
+    }
+  },
+  "controls": {
+    "SINGLE_R": {
+      "levels": [
+        {
+          "name": "single",
+          "period": 1,
+          "reset_each_task": false,
+          "lr": 0.002,
+          "replay": true
+        }
+      ],
+      "gamma": 2.1,
+      "rank": 8,
+      "steps": 300,
+      "slow_warmup": 20,
+      "replay_bytes": 25165824,
+      "replay_every": 1
+    }
+  },
+  "caps": {
+    "wall_seconds": 12600,
+    "gpu_seconds": 10800,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 600000000
+  },
+  "dev_cache_sha256": {
+    "devs_candle.pt": "bcfad641ee81d1d04d6c91db282049e7e0f81b31c992d41ebe7b275113ea98e4",
+    "devr_candle.pt": "c1e201958652c37c5f45d12825c5ca5f49e24a12ada8768e504478e2e8f2e077",
+    "devs_capsules.pt": "b3aba963ee670811351affcf26205d80ab9abadab789d0d13e13dc1e01269b4b",
+    "devr_capsules.pt": "71facfb96dcc7d9d8b84b9bbe5074fc5c13eeac958611ea09ce58c4b0e50d79a",
+    "devs_cashew.pt": "1e6258e858a230c9a7afa5d388086384112ac265419112a556c4ff766e5afe13",
+    "devr_cashew.pt": "495ec786c768e3cf9b75d25dbfd8aaa0008854ef009972ede17d0dc3bf3ab2a7",
+    "devs_chewinggum.pt": "1189dd75c5d26487c01f836d047e6f3dd751a4cd7904aace30364d33fb4e4d09",
+    "devr_chewinggum.pt": "54c3bf30e28a0e66374966ee818e626bc244c4e8de45f899fa525aa144ac0944",
+    "devs_fryum.pt": "3968207ed168064711f8a2ee880ae7d3d453e437ba008602b8181348e45a5be9",
+    "devr_fryum.pt": "34e6e8df7c53c03c0a65965bd9117dcad37fd8d28c87ab079745e35a92c51390",
+    "devs_macaroni1.pt": "cd3893710718af08cee803912a8219a5d65bf8894e55c4b40af00c1c14c6d55d",
+    "devr_macaroni1.pt": "7bb3ac5f1336a9470aa73c528df66067ab22d63f3caf61a10a66b0c1d63a97c9",
+    "devs_macaroni2.pt": "1c683b67216b8dd3bf724a992f8232ce197ad51f3a9d4801ce0dc75373d87e5b",
+    "devr_macaroni2.pt": "28f2ad8958c29809c578f2385ec13126f6ecae155f4cc6c4b6f21110dd74a07c",
+    "devs_pcb1.pt": "ac8b80d64443498e405366aeb31d3673fbd93eb005387b24268ee897d13682bf",
+    "devr_pcb1.pt": "40b2e85fd629b2521663374e8049648286276a066a5eeffc46036106cf1add48",
+    "devs_pcb2.pt": "59413892095b0657720c84fc75b2876ff96c5ff58f4c1778160d017aab03f285",
+    "devr_pcb2.pt": "b2319cb422acc9f163738d945101fa65c03f7b378398d8753955e59f1457b05b",
+    "devs_pcb3.pt": "9b9ac714f71bace520c2a0fc05fd44caf514901be67d6f0358ef4e68e677e2ef",
+    "devr_pcb3.pt": "e169ffae34af7509e48c98dd1803533d1b7ecef43939fb64929934f30444e604",
+    "devs_pcb4.pt": "8731c51a80d0d3617596cf3bfb4f736623994a5f257dccffe49f6c58dafdf132",
+    "devr_pcb4.pt": "be3c76cf068cfe3ca6cc31d0ea30d34f1c617dd61a9dea3b1807b15ba56a2dd2",
+    "devs_pipe_fryum.pt": "f99981ebfef7262a3cae31c18dad39cd794ed50c0fc6bcddea0bff9356517d31",
+    "devr_pipe_fryum.pt": "b6ca911968aa171c7b7e6d9f550f2b60fe2fee274b479dd4b12d23d506d76a0f"
+  },
+  "s0_result_sha256": "74b3982a4db8c6bb29729a38825630b3a0e43682149fb2fcb8f3627e53e1cb6a",
+  "train_lock_sha256": "ae5ad29c62b05d06c6a76bbd85c5d2cdab790ba988c8cfcd6f7b94c0ec930a8c",
+  "torch": "2.10.0+cu126"
+}

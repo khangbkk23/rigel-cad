@@ -1,0 +1,54 @@
+{
+ "cells": {
+  "2711|leather": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 124
+  },
+  "2711|metal_nut": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 115
+  },
+  "2711|pill": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 167
+  },
+  "2712|leather": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 124
+  },
+  "2712|metal_nut": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 115
+  },
+  "2712|pill": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 167
+  },
+  "2713|leather": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 124
+  },
+  "2713|metal_nut": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 115
+  },
+  "2713|pill": {
+   "max_abs_image": 0.0,
+   "max_abs_map": 0.0,
+   "n": 167
+  }
+ },
+ "pass": true,
+ "tolerance": 0.001,
+ "tolerance_source": "M1_PARITY (same oracle rule)",
+ "utc": "2026-11-05T01:32:02Z",
+ "worst_abs": 0.0
+}

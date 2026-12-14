@@ -1,0 +1,61 @@
+{
+ "schema": "nar_acq_01_v1",
+ "sources": {
+  "exps/nar_acq_01/run.py": "e62429f97d1810a7452d49c4a1205b5a4b6e1f6bdfb10b5c7234e2d29376bafe",
+  "exps/nar_acq_01/test_run.py": "b6a53d1dc004d1a60ee67dd4bfc679aa981a44dbbf18ea70c9a151451db72ba9",
+  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+  "exps/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+  "exps/nar_pilot_00/run.py": "28a0bd71f725d11c6263ed2e8968b21db0814afd6a88e728d78745e9e013921f",
+  "exps/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2"
+ },
+ "inputs": {
+  "results/hope_cad/nar_full_15/nested/stage15.pt": "1c22c545fa33dc8d42fb03f0c108e1294f56edbc843bfcac5a29cf14a94e0d0f",
+  "results/hope_cad/nar_warm_01/stage15.pt": "97c88c5f2b2a9cb39f84f9d115c6954d3d508360bc55f0ea87f8ecea3f5a645d",
+  "results/hope_cad/nar_full_15/BASE.pt": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31"
+ },
+ "train_feature_manifest_sha256": {
+  "results/hope_cad/nar_full_15/features/bottle_train.pt": "a76da8ac339110f2f8727855388d777b547cc5062fe0f82cb6fbfcaf1d5eab02",
+  "results/hope_cad/nar_full_15/features/cable_train.pt": "f11e0be836d9d56dd037ce79625671e3c604f1c37b55e6f25655a05a03e221be",
+  "results/hope_cad/nar_full_15/features/capsule_train.pt": "4f9dea0e8c88231568b3f2a540be8aebc219a8b5b700e9f193dbdef78eb9241e",
+  "results/hope_cad/nar_full_15/features/carpet_train.pt": "f1cd9cbecd409fd36c5cb9a1c9f2d6269c98587e4a22f1ea7c6793beb116d2ea",
+  "results/hope_cad/nar_full_15/features/grid_train.pt": "01a97e4a2b8132801f7840f317ff5ad2c967a50787b8fe62f20f96da4d0607aa",
+  "results/hope_cad/nar_full_15/features/hazelnut_train.pt": "d49686b78178bf6df4bb9ccc425f5f62a5cd27607f0d85d9fabc301b41c6be2f",
+  "results/hope_cad/nar_full_15/features/leather_train.pt": "3521906e94302d64c6cf52656b599bc0b9df7d8f43b01d2c101937c64148798e",
+  "results/hope_cad/nar_full_15/features/metal_nut_train.pt": "df7bc04f7e1f52de995172fc5936695af398532fc146813fba2b2c0dc1ac0e14",
+  "results/hope_cad/nar_full_15/features/pill_train.pt": "986d16080655e401ef7e06318b8ee1b4b1f3f29355f95f611f5919dac55761b7",
+  "results/hope_cad/nar_full_15/features/screw_train.pt": "20bb346d29f07ff942a43747c42c4887bb74bb7e86eebfd283140193b1a2e26f",
+  "results/hope_cad/nar_full_15/features/tile_train.pt": "b0ff045a2abac5e089888f5a4b73ea51c960959f0d83bf9b6afb554ec38d0934",
+  "results/hope_cad/nar_full_15/features/toothbrush_train.pt": "560766325f60e01ad8a27a942b86fdd51c1f27b9b9da4667883ea4afae4385a4",
+  "results/hope_cad/nar_full_15/features/transistor_train.pt": "7cf8bcbaba5bd9dee78610de54abe128662521653952cf66c40b358e86c33edf",
+  "results/hope_cad/nar_full_15/features/wood_train.pt": "a2382c0299c337313fefe14dc78c4f76656ffb1facd18a40ed6af24786cbd4f8",
+  "results/hope_cad/nar_full_15/features/zipper_train.pt": "eb41118056061d3cb97569c3bf37f540b17550ea108042c00d6d1e9c46041148"
+ },
+ "rule": {
+  "MIN_CATS": 8,
+  "AGG": "final own-win < 0.5 and median foreign/own normal residual ratio < 1.25",
+  "AGG_win": 0.5,
+  "AGG_ratio": 1.25,
+  "OBJ": "cos(grad global, grad patch-mean) < 0.5 or cos(grad global, grad top-1%) < 0.3; and low/high input-norm quintile residual ratio >= 1.5",
+  "OBJ_cos_mean": 0.5,
+  "OBJ_cos_tail": 0.3,
+  "OBJ_norm_ratio": 1.5,
+  "CAP": "endpoint/base global-gradient norm >= 0.25 and (tangent share / random-subspace share >= 5 [unfinished] or <= 2 [rank-restricted])",
+  "CAP_gnorm": 0.25,
+  "CAP_tan_hi": 5.0,
+  "CAP_tan_lo": 2.0,
+  "WEAK": [
+   "screw",
+   "transistor",
+   "zipper"
+  ]
+ },
+ "caps": {
+  "gpu_s": 900.0,
+  "cuda_bytes": 5368709120,
+  "rss_bytes": 8500000000.0
+ },
+ "n_eval": 8,
+ "utc": "2026-11-17T23:42:58Z"
+}

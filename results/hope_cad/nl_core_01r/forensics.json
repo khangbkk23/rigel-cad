@@ -1,0 +1,369 @@
+{
+  "artifact_audit": {
+    "designed_order_topology_cells_per_policy": 6,
+    "independent_seed_draws_per_policy": 3,
+    "per_policy": {
+      "delta_rule": {
+        "orders": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "records": 18,
+        "seeds": [
+          3,
+          11,
+          29
+        ],
+        "topologies": [
+          "conflict",
+          "orthogonal",
+          "overlap"
+        ]
+      },
+      "fixed_target": {
+        "orders": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "records": 18,
+        "seeds": [
+          3,
+          11,
+          29
+        ],
+        "topologies": [
+          "conflict",
+          "orthogonal",
+          "overlap"
+        ]
+      },
+      "nonnested": {
+        "orders": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "records": 18,
+        "seeds": [
+          3,
+          11,
+          29
+        ],
+        "topologies": [
+          "conflict",
+          "orthogonal",
+          "overlap"
+        ]
+      },
+      "self_frozen": {
+        "orders": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "records": 18,
+        "seeds": [
+          3,
+          11,
+          29
+        ],
+        "topologies": [
+          "conflict",
+          "orthogonal",
+          "overlap"
+        ]
+      },
+      "self_learned": {
+        "orders": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "records": 18,
+        "seeds": [
+          3,
+          11,
+          29
+        ],
+        "topologies": [
+          "conflict",
+          "orthogonal",
+          "overlap"
+        ]
+      }
+    },
+    "total_records": 90
+  },
+  "checkpoint": {
+    "event_equal": true,
+    "generator_equal": true,
+    "memory_equal": true,
+    "slow_count_equal": true
+  },
+  "factorization": {
+    "max_abs_error": 2.220446049250313e-16,
+    "relative_error": 8.077616750595071e-17
+  },
+  "noncollinear": {
+    "finite": true,
+    "generator_norm": 0.006583252086101125,
+    "key": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_generator_prediction_error": 9.627715291671279e-17,
+    "spectral_radius": 0.995,
+    "target_norm": 0.005701262609851172,
+    "value": [
+      0.8,
+      0.6,
+      0.0,
+      0.0
+    ]
+  },
+  "stationary": {
+    "0.8": {
+      "analytic_generator_norm": 0.003291634150982147,
+      "c": 0.8,
+      "checkpoints": [
+        {
+          "event": 1,
+          "generator_norm": 2.0,
+          "memory_norm": 0.08000000000000002,
+          "post_loss": 0.2592,
+          "target_norm": 0.8
+        },
+        {
+          "event": 2501,
+          "generator_norm": 0.07550684625189502,
+          "memory_norm": 5.9601914162219645e-05,
+          "post_loss": 6.481999509806114e-12,
+          "target_norm": 6.320246953877091e-05
+        },
+        {
+          "event": 5000,
+          "generator_norm": 0.0032916341509820835,
+          "memory_norm": 4.7296811077390514e-09,
+          "post_loss": 3.471851946843214e-20,
+          "target_norm": 4.9931901947490904e-09
+        }
+      ],
+      "events": 5000,
+      "finite": true,
+      "max_generator_prediction_error": 3.642919299551295e-17,
+      "observed_generator_norm": 0.0032916341509820835,
+      "observed_target_norm": 4.9931901947490904e-09,
+      "slow_updates": 1250,
+      "theory": {
+        "alpha": 0.995,
+        "c": 0.8,
+        "eigenvalues": [
+          0.985,
+          0.995,
+          0.995,
+          0.995
+        ],
+        "eta": 0.05,
+        "fixed_point_scalar": 0.0,
+        "lambda_parallel": 0.985,
+        "lambda_perp": 0.995,
+        "neutral": false,
+        "nonzero_fixed_subspace": false,
+        "spectral_radius": 0.995,
+        "stable": true
+      }
+    },
+    "1.0": {
+      "analytic_generator_norm": 0.0038008517262797825,
+      "c": 1.0,
+      "checkpoints": [
+        {
+          "event": 1,
+          "generator_norm": 2.0,
+          "memory_norm": 0.1,
+          "post_loss": 0.405,
+          "target_norm": 1.0
+        },
+        {
+          "event": 2501,
+          "generator_norm": 0.08718774829389406,
+          "memory_norm": 0.04011057647510312,
+          "post_loss": 6.066681335336602e-06,
+          "target_norm": 0.04359387414694703
+        },
+        {
+          "event": 5000,
+          "generator_norm": 0.0038008517262797096,
+          "memory_norm": 0.0017511604904529804,
+          "post_loss": 1.1140075741675757e-08,
+          "target_norm": 0.0019004258631398548
+        }
+      ],
+      "events": 5000,
+      "finite": true,
+      "max_generator_prediction_error": 3.642919299551295e-17,
+      "observed_generator_norm": 0.0038008517262797096,
+      "observed_target_norm": 0.0019004258631398548,
+      "slow_updates": 1250,
+      "theory": {
+        "alpha": 0.995,
+        "c": 1.0,
+        "eigenvalues": [
+          0.995,
+          0.995,
+          0.995,
+          0.995
+        ],
+        "eta": 0.05,
+        "fixed_point_scalar": 0.0,
+        "lambda_parallel": 0.995,
+        "lambda_perp": 0.995,
+        "neutral": false,
+        "nonzero_fixed_subspace": false,
+        "spectral_radius": 0.995,
+        "stable": true
+      }
+    },
+    "1.1": {
+      "analytic_generator_norm": 1.0000054174130175,
+      "c": 1.1,
+      "checkpoints": [
+        {
+          "event": 1,
+          "generator_norm": 2.0,
+          "memory_norm": 0.11000000000000001,
+          "post_loss": 0.4900500000000001,
+          "target_norm": 1.1
+        },
+        {
+          "event": 2501,
+          "generator_norm": 1.0028465872651806,
+          "memory_norm": 0.9999999999999996,
+          "post_loss": 0.005000000000000053,
+          "target_norm": 1.1
+        },
+        {
+          "event": 5000,
+          "generator_norm": 1.0000054174130175,
+          "memory_norm": 0.9999999999999996,
+          "post_loss": 0.005000000000000053,
+          "target_norm": 1.1
+        }
+      ],
+      "events": 5000,
+      "finite": true,
+      "max_generator_prediction_error": 3.642919299551295e-17,
+      "observed_generator_norm": 1.0000054174130175,
+      "observed_target_norm": 1.1,
+      "slow_updates": 1250,
+      "theory": {
+        "alpha": 0.995,
+        "c": 1.1,
+        "eigenvalues": [
+          1.0,
+          0.995,
+          0.995,
+          0.995
+        ],
+        "eta": 0.05,
+        "fixed_point_scalar": null,
+        "lambda_parallel": 1.0,
+        "lambda_perp": 0.995,
+        "neutral": true,
+        "nonzero_fixed_subspace": true,
+        "spectral_radius": 1.0,
+        "stable": false
+      }
+    },
+    "1.2": {
+      "analytic_generator_norm": 510.0082432481834,
+      "c": 1.2,
+      "checkpoints": [
+        {
+          "event": 1,
+          "generator_norm": 2.0,
+          "memory_norm": 0.12,
+          "post_loss": 0.5832,
+          "target_norm": 1.2
+        },
+        {
+          "event": 2501,
+          "generator_norm": 22.58348831591886,
+          "memory_norm": 24.346038902620094,
+          "post_loss": 3.792245893538581,
+          "target_norm": 27.100034506661096
+        },
+        {
+          "event": 5000,
+          "generator_norm": 510.00824324827727,
+          "memory_norm": 549.0049694150719,
+          "post_loss": 1984.8101277325468,
+          "target_norm": 612.009891885186
+        }
+      ],
+      "events": 5000,
+      "finite": true,
+      "max_generator_prediction_error": 9.384848453919403e-11,
+      "observed_generator_norm": 510.00824324827727,
+      "observed_target_norm": 612.009891885186,
+      "slow_updates": 1250,
+      "theory": {
+        "alpha": 0.995,
+        "c": 1.2,
+        "eigenvalues": [
+          1.005,
+          0.995,
+          0.995,
+          0.995
+        ],
+        "eta": 0.05,
+        "fixed_point_scalar": 0.0,
+        "lambda_parallel": 1.005,
+        "lambda_perp": 0.995,
+        "neutral": false,
+        "nonzero_fixed_subspace": false,
+        "spectral_radius": 1.005,
+        "stable": false
+      }
+    }
+  }
+}

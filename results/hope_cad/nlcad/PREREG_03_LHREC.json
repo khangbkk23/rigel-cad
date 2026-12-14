@@ -1,0 +1,46 @@
+{
+ "analysis": {
+  "a_agreement": "per 32-period: centred cosine of sum of 4 TBPTT-8 window credits vs K32 credit and vs one-step credit at the period end; K64/K128 vs the matching TBPTT-8 sums",
+  "b_decomposition": "one-step = <g_post, D>; first order = <g_pre, D>; curvature = difference; shares per LR phase",
+  "c_objective": "centred cosine and global sign agreement of J_q vs held-out credits, per credit type",
+  "d_task_dependence": "per-stage mean centred TBPTT-8 direction (period sums); cross-stage cosine; same for one-step",
+  "e_overhead": "stage seconds vs RH-01b R15 seed 2712 stage seconds (GPU alone)"
+ },
+ "go_no_go": {
+  "computed_on": "32-periods starting at iteration >= 100 (16 of 20 per stage; the Phase 2 design skips the warm-up periods); all-period values are reported as secondary",
+  "differs_a": "median centred cosine(TBPTT-8 period sum, one-step at period end) < 0.5",
+  "differs_b": "median curvature share of the one-step global signal > 0.5",
+  "differs_d": "mean cross-stage cosine of TBPTT-8 < mean cross-stage cosine of one-step - 0.1",
+  "go": "stable and (differs_a or differs_b or differs_d)",
+  "stable": "median centred cosine between TBPTT-8 credits of consecutive 32-periods within a stage > 0"
+ },
+ "held_per_category": 5,
+ "integrity": "every stage state bitwise equal to the stored RH-01b R15 checkpoint (hard stop)",
+ "lambda_LH": "1e-5 * median|TBPTT-8 period-sum credit| / median|one-step credit| (block level, a = 1)",
+ "outer": "global cosine, BF16 autocast, FP32-core, micro 8, dropout 0",
+ "phase2": "not launched automatically; requires the user's go after this analysis",
+ "pre_every": 32,
+ "query_generator_seed": "seed*1000 + 800 + stage",
+ "sources": {
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
+  "exps/nlcad/chain_03.sh": "3cab23ae1c3c962e747ee68fb632577d63a559836128ecfe6c055db8f2056c9b",
+  "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/nlcad/lhrec.py": "ec19a1203d55478c23223a00c1599dd1508f526d6c49719eb7e91c9f40432e36",
+  "exps/nlcad/lhrec_analyze.py": "790c3274b0b1b709f7e6b2cdf986e6a06872ac920383c2336bef703462837b31",
+  "exps/nlcad/test_lhrec.py": "1363a83341cd770a6dcbc66be84e3ecf696945b56584a424279886d936cffe52",
+  "exps/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
+  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+ },
+ "task": {
+  "protocols/task_nlcad_03_long_horizon_slow_signal.md": "b9860002fe03c6ff48a08f8a8a6d34c7592fe8d6161581e4561a9cf666d51d7f"
+ },
+ "trajectory": "identity: locked train_stage_guarded, RH-01b R15 seed 2711 stages 7-15 from its task-6 checkpoint",
+ "utc": "2026-10-25T13:50:32.115897+00:00",
+ "windows": [
+  8,
+  32,
+  64,
+  128
+ ]
+}

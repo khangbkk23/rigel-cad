@@ -1,0 +1,198 @@
+{
+  "sources": [
+    {
+      "key": "replay_metric",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/util/metric.py",
+      "blob_sha": "bda92917f435b256dadf618aac1f79ff52fc5ab5"
+    },
+    {
+      "key": "replay_config",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/configs/invad/invad_mvtec.py",
+      "blob_sha": "87f780b5a601f9d28e66dfd11c6783f4b561bc63"
+    },
+    {
+      "key": "official0",
+      "url": "https://github.com/jiaq-liu/UCAD/blob/main/patchcore/metrics.py",
+      "blob_sha": "2bc75a379f958f0e1223fefe1c29f6a672f9b2f4"
+    },
+    {
+      "key": "official1",
+      "url": "https://github.com/jiaq-liu/UCAD/blob/main/patchcore/datasets/mvtec.py",
+      "blob_sha": "f593e90be5bbfbbf76277b4056f9a8b5eaa1d29e"
+    },
+    {
+      "key": "official2",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/trainer/invad_trainer.py",
+      "blob_sha": "a3921dfdba8d211f50d6717883649d21b78c241f"
+    },
+    {
+      "key": "official3",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/data/ad_dataset.py",
+      "blob_sha": "4a7d8c30cf0916d39cca21f90cfe7e26644794c3"
+    },
+    {
+      "key": "code_more0",
+      "url": "https://github.com/jiaq-liu/UCAD/blob/main/run_ucad.py",
+      "blob_sha": "1a23d05e51b7ca0cdf555e60b959961676b09586"
+    },
+    {
+      "key": "code_more1",
+      "url": "https://github.com/jiaq-liu/UCAD/blob/main/patchcore/common.py",
+      "blob_sha": "c40a82ae3e2f35eb5335d7a8cb67b8292cf26930"
+    },
+    {
+      "key": "code_more2",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/configs/__base__/cfg_dataset_default.py",
+      "blob_sha": "6ff93b24b71576e259699ea92a9e1494fe0db83a"
+    },
+    {
+      "key": "readme_more0",
+      "url": "https://github.com/jiaq-liu/UCAD/blob/main/README.md",
+      "blob_sha": "5e8247d576b4396edde8a5392b03eb49cfb7f75b"
+    },
+    {
+      "key": "readme_more1",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/run_mvtec.sh",
+      "blob_sha": "502170381696f6089a14cf81bac8b0cbf42a8db6"
+    },
+    {
+      "key": "readme_more2",
+      "url": "https://github.com/HULEI7/ReplayCAD/blob/master/README.md",
+      "blob_sha": "79e80a4a093d7678c14cc1d0aba2942f8094b9a3"
+    }
+  ],
+  "revisions": {
+    "ReplayCAD": "acc619597c3d14aa35f20f42ac2ed9d1c012678b",
+    "UCAD": "c7f075eb902c1847e27dd81aabfd87ddb4278b41",
+    "CADIC": "arXiv2511.08634v1; official repository not identified"
+  },
+  "tables": {
+    "UCAD": {
+      "url": "https://arxiv.org/html/2401.01010v1",
+      "tables": "1 and 2, Ours",
+      "image": [
+        1,
+        0.751,
+        0.866,
+        0.965,
+        0.944,
+        0.994,
+        1,
+        0.988,
+        0.894,
+        0.739,
+        0.998,
+        1,
+        0.874,
+        0.995,
+        0.938
+      ],
+      "pixel": [
+        0.752,
+        0.29,
+        0.349,
+        0.622,
+        0.187,
+        0.506,
+        0.333,
+        0.775,
+        0.634,
+        0.214,
+        0.549,
+        0.298,
+        0.398,
+        0.535,
+        0.398
+      ],
+      "macro_image": 0.93,
+      "macro_pixel": 0.456
+    },
+    "ReplayCAD": {
+      "url": "https://arxiv.org/html/2505.06603v1",
+      "tables": "1 macro;9 per class",
+      "image": [
+        0.99,
+        0.957,
+        0.747,
+        0.98,
+        0.927,
+        0.985,
+        0.974,
+        0.995,
+        0.944,
+        0.795,
+        0.999,
+        0.981,
+        0.957,
+        0.984,
+        0.997
+      ],
+      "pixel": [
+        0.71,
+        0.369,
+        0.337,
+        0.652,
+        0.338,
+        0.635,
+        0.587,
+        0.656,
+        0.698,
+        0.329,
+        0.531,
+        0.576,
+        0.605,
+        0.5,
+        0.539
+      ],
+      "macro_image": 0.948,
+      "macro_pixel": 0.537
+    },
+    "CADIC": {
+      "url": "https://arxiv.org/html/2511.08634v1",
+      "tables": "I and II, CADIC(Ours)",
+      "image": [
+        1,
+        0.982,
+        0.877,
+        0.996,
+        0.983,
+        0.994,
+        1,
+        1,
+        0.942,
+        0.906,
+        0.995,
+        0.954,
+        0.968,
+        0.994,
+        0.99
+      ],
+      "pixel": [
+        0.79,
+        0.485,
+        0.506,
+        0.753,
+        0.276,
+        0.749,
+        0.191,
+        0.88,
+        0.81,
+        0.328,
+        0.609,
+        0.527,
+        0.65,
+        0.686,
+        0.517
+      ],
+      "macro_image": 0.972,
+      "macro_pixel": 0.584
+    }
+  },
+  "classification": "PUBLISHED_REFERENCE_ONLY; reported scores verified, efficacy/protocol equality not independently verified",
+  "notes": [
+    "Original UCAD capsule I-AUROC=.866; ReplayCAD Table9 reprints .868. Original used here.",
+    "CADIC prose mislabels .584 as pixel AUROC; metric definition/table II indicate P-AUPR.",
+    "FM not pooled across papers: released recipes differ from NAR boundary semantics.",
+    "Owner steering: no baseline reruns; CADIC is optional unverified reference."
+  ]
+}

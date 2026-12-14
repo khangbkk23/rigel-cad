@@ -1,0 +1,219 @@
+{
+  "status": "P0_NO_GO",
+  "macro": {
+    "FROZEN_FIRST": {
+      "normalized_risk": 1.6795678650570398,
+      "ci95": [
+        1.6648748236823185,
+        1.6956698108119421
+      ]
+    },
+    "RESERVOIR": {
+      "normalized_risk": 1.1832335721316296,
+      "ci95": [
+        1.1701359059941512,
+        1.1963213517525346
+      ]
+    },
+    "STREAM_GREEDY": {
+      "normalized_risk": 1.149342915453741,
+      "ci95": [
+        1.136059327324464,
+        1.1629034792435955
+      ]
+    },
+    "WITNESS_PROTECTED": {
+      "normalized_risk": 1.150403438480414,
+      "ci95": [
+        1.1371516375214155,
+        1.1638363557494589
+      ]
+    }
+  },
+  "per_category": {
+    "bottle": {
+      "FROZEN_FIRST": {
+        "raw_risk": 19.098538901746963,
+        "normalized_risk": 0.8765371688007146,
+        "ci95": [
+          0.8703388558296306,
+          0.8822411004103768
+        ]
+      },
+      "RESERVOIR": {
+        "raw_risk": 18.570841012294302,
+        "normalized_risk": 0.8523182054348502,
+        "ci95": [
+          0.8447069027602364,
+          0.8598139901160452
+        ]
+      },
+      "STREAM_GREEDY": {
+        "raw_risk": 18.341152584286988,
+        "normalized_risk": 0.8417765380629338,
+        "ci95": [
+          0.8332160900299941,
+          0.8500023525293843
+        ]
+      },
+      "WITNESS_PROTECTED": {
+        "raw_risk": 18.41047459709619,
+        "normalized_risk": 0.8449581071429535,
+        "ci95": [
+          0.8373376062239026,
+          0.8523353526443839
+        ]
+      }
+    },
+    "carpet": {
+      "FROZEN_FIRST": {
+        "raw_risk": 28.483986976379946,
+        "normalized_risk": 1.5970138733330974,
+        "ci95": [
+          1.573715022198663,
+          1.6288898542142605
+        ]
+      },
+      "RESERVOIR": {
+        "raw_risk": 13.610831629080263,
+        "normalized_risk": 0.7631195365054418,
+        "ci95": [
+          0.7438601345881541,
+          0.7861936328164485
+        ]
+      },
+      "STREAM_GREEDY": {
+        "raw_risk": 13.195005977030444,
+        "normalized_risk": 0.7398054079123476,
+        "ci95": [
+          0.7212794599485776,
+          0.7616508269082475
+        ]
+      },
+      "WITNESS_PROTECTED": {
+        "raw_risk": 13.195005977030444,
+        "normalized_risk": 0.7398054079123476,
+        "ci95": [
+          0.7212794599485776,
+          0.7616508269082475
+        ]
+      }
+    },
+    "hazelnut": {
+      "FROZEN_FIRST": {
+        "raw_risk": 23.08452203210806,
+        "normalized_risk": 2.565152553037307,
+        "ci95": [
+          2.529355339252227,
+          2.6017773151184254
+        ]
+      },
+      "RESERVOIR": {
+        "raw_risk": 17.40697105784906,
+        "normalized_risk": 1.934262974454597,
+        "ci95": [
+          1.9011027473224074,
+          1.9659274341784594
+        ]
+      },
+      "STREAM_GREEDY": {
+        "raw_risk": 16.796674425562024,
+        "normalized_risk": 1.866446800385941,
+        "ci95": [
+          1.8323671264532906,
+          1.8992822948037051
+        ]
+      },
+      "WITNESS_PROTECTED": {
+        "raw_risk": 16.796674425562024,
+        "normalized_risk": 1.866446800385941,
+        "ci95": [
+          1.8323671264532906,
+          1.8992822948037051
+        ]
+      }
+    }
+  },
+  "primary_relative_gain": -0.0009227211586844142,
+  "primary_gain_ci95": [
+    -0.001318991790444607,
+    -0.0005991007328418563
+  ],
+  "retention": {
+    "bottle_100_200": {
+      "relative_deterioration": 0.006805990442706911,
+      "ci95": [
+        0.005424202215761664,
+        0.008181375579917327
+      ]
+    },
+    "bottle_100_300": {
+      "relative_deterioration": -0.026941791452581243,
+      "ci95": [
+        -0.032540482361981884,
+        -0.022037821968115635
+      ]
+    },
+    "carpet_200_300": {
+      "relative_deterioration": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "acquisition": {
+    "carpet": {
+      "event": 200,
+      "relative_gain": 0.536757056237518,
+      "ci95": [
+        0.5230681489095976,
+        0.5484281843069369
+      ]
+    },
+    "hazelnut": {
+      "event": 300,
+      "relative_gain": 0.2723837035828739,
+      "ci95": [
+        0.25954705489218755,
+        0.2842135108011791
+      ]
+    }
+  },
+  "gates": {
+    "valid_execution": true,
+    "final_gain_at_least_5pct": false,
+    "gain_ci_lower_above_zero": false,
+    "retention_within_20pct": true,
+    "acquisition_at_least_10pct_each": true,
+    "per_category_within_10pct_greedy": true,
+    "actual_witness_constraint_effect": true,
+    "synthetic_guard_off_and_causal_tests": true
+  },
+  "valid_denominators": true,
+  "guard_effect_attempts": 2964,
+  "nonzero_witness_cost_proposals": 37163,
+  "per_category_final_gain": {
+    "bottle": {
+      "relative_gain": -0.003779588686732671,
+      "ci95": [
+        -0.005430949808823415,
+        -0.0024422493871504693
+      ]
+    },
+    "carpet": {
+      "relative_gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "hazelnut": {
+      "relative_gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

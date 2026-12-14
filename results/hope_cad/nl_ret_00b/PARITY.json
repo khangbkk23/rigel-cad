@@ -1,0 +1,192 @@
+{
+ "canonical_abs_diff": 1.1102230246251565e-16,
+ "canonical_exact_ap_toothbrush_ID_fin": 0.49601947507459493,
+ "cells": [
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.5628687880157058,
+   "ap_streaming": 0.5628687880157058,
+   "arm": "ID",
+   "category": "screw",
+   "rss_gib": 1.2679023742675781,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 2.7755575615628914e-17,
+   "ap_sealed": 0.15565163260474554,
+   "ap_streaming": 0.15565163260474557,
+   "arm": "ID",
+   "category": "screw",
+   "rss_gib": 1.2679023742675781,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.5679609920871215,
+   "ap_streaming": 0.5679609920871215,
+   "arm": "FS_B",
+   "category": "screw",
+   "rss_gib": 1.2679023742675781,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.11084187569745639,
+   "ap_streaming": 0.11084187569745639,
+   "arm": "FS_B",
+   "category": "screw",
+   "rss_gib": 1.2679023742675781,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.7260190293461509,
+   "ap_streaming": 0.7260190293461509,
+   "arm": "ID",
+   "category": "cable",
+   "rss_gib": 1.3325538635253906,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 5.551115123125783e-17,
+   "ap_sealed": 0.44696799063074266,
+   "ap_streaming": 0.4469679906307427,
+   "arm": "ID",
+   "category": "cable",
+   "rss_gib": 1.3033409118652344,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.7260190293461509,
+   "ap_streaming": 0.7260190293461509,
+   "arm": "FS_B",
+   "category": "cable",
+   "rss_gib": 1.3325538635253906,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 5.551115123125783e-17,
+   "ap_sealed": 0.44391885575265,
+   "ap_streaming": 0.44391885575264994,
+   "arm": "FS_B",
+   "category": "cable",
+   "rss_gib": 1.3033409118652344,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 1.1102230246251565e-16,
+   "ap_sealed": 0.5874133539031245,
+   "ap_streaming": 0.5874133539031244,
+   "arm": "ID",
+   "category": "transistor",
+   "rss_gib": 1.1446762084960938,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.45418243385674995,
+   "ap_streaming": 0.45418243385674995,
+   "arm": "ID",
+   "category": "transistor",
+   "rss_gib": 1.1446762084960938,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.5853192543989093,
+   "ap_streaming": 0.5853192543989093,
+   "arm": "FS_B",
+   "category": "transistor",
+   "rss_gib": 1.1446952819824219,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 5.551115123125783e-17,
+   "ap_sealed": 0.45317182011147344,
+   "ap_streaming": 0.4531718201114735,
+   "arm": "FS_B",
+   "category": "transistor",
+   "rss_gib": 1.1446952819824219,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.4723397886913029,
+   "ap_streaming": 0.4723397886913029,
+   "arm": "ID",
+   "category": "grid",
+   "rss_gib": 0.9609184265136719,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 5.551115123125783e-17,
+   "ap_sealed": 0.31507847069090106,
+   "ap_streaming": 0.315078470690901,
+   "arm": "ID",
+   "category": "grid",
+   "rss_gib": 0.9609184265136719,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.4723397886913029,
+   "ap_streaming": 0.4723397886913029,
+   "arm": "FS_B",
+   "category": "grid",
+   "rss_gib": 0.9609184265136719,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.4119641127884471,
+   "ap_streaming": 0.4119641127884471,
+   "arm": "FS_B",
+   "category": "grid",
+   "rss_gib": 0.9609184265136719,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.8428649255217145,
+   "ap_streaming": 0.8428649255217145,
+   "arm": "ID",
+   "category": "bottle",
+   "rss_gib": 0.8943061828613281,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 1.1102230246251565e-16,
+   "ap_sealed": 0.8645817553198774,
+   "ap_streaming": 0.8645817553198775,
+   "arm": "ID",
+   "category": "bottle",
+   "rss_gib": 0.8943061828613281,
+   "which": "fin"
+  },
+  {
+   "abs_diff": 0.0,
+   "ap_sealed": 0.8428649255217145,
+   "ap_streaming": 0.8428649255217145,
+   "arm": "FS_B",
+   "category": "bottle",
+   "rss_gib": 0.8943061828613281,
+   "which": "acq"
+  },
+  {
+   "abs_diff": 2.220446049250313e-16,
+   "ap_sealed": 0.8588786391393105,
+   "ap_streaming": 0.8588786391393103,
+   "arm": "FS_B",
+   "category": "bottle",
+   "rss_gib": 0.8943061828613281,
+   "which": "fin"
+  }
+ ],
+ "pass": true,
+ "peak_rss_gib": 2.261871337890625,
+ "streaming_toothbrush_ID_fin": 0.4960194750745948,
+ "tolerance": 1e-06,
+ "utc": "2026-11-05T16:36:44Z",
+ "worst_abs_vs_sealed": 2.220446049250313e-16
+}

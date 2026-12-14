@@ -1,0 +1,746 @@
+{
+ "mpdd|A0b|s2711|0|bracket_black": {
+  "ap224": 0.1857662149317938,
+  "ap_native_binned": 0.18562841415405273,
+  "i_auroc": 0.8590425531914894,
+  "i_auroc_mapmax": 0.9122340425531915
+ },
+ "mpdd|A0b|s2711|1|bracket_black": {
+  "ap224": 0.21037786948756096,
+  "ap_native_binned": 0.2100987583398819,
+  "i_auroc": 0.8683510638297872,
+  "i_auroc_mapmax": 0.9049202127659575
+ },
+ "mpdd|A0b|s2711|1|bracket_brown": {
+  "ap224": 0.2885560460598765,
+  "ap_native_binned": 0.28982970118522644,
+  "i_auroc": 0.9570135746606334,
+  "i_auroc_mapmax": 0.9072398190045248
+ },
+ "mpdd|A0b|s2711|2|bracket_black": {
+  "ap224": 0.2188262295963563,
+  "ap_native_binned": 0.21857629716396332,
+  "i_auroc": 0.8670212765957447,
+  "i_auroc_mapmax": 0.9049202127659575
+ },
+ "mpdd|A0b|s2711|2|bracket_brown": {
+  "ap224": 0.29800067070768965,
+  "ap_native_binned": 0.2993934750556946,
+  "i_auroc": 0.9502262443438914,
+  "i_auroc_mapmax": 0.8996983408748114
+ },
+ "mpdd|A0b|s2711|2|bracket_white": {
+  "ap224": 0.06326671694806152,
+  "ap_native_binned": 0.0629240944981575,
+  "i_auroc": 0.9988888888888889,
+  "i_auroc_mapmax": 0.9922222222222222
+ },
+ "mpdd|A0b|s2711|3|bracket_black": {
+  "ap224": 0.21909323556914675,
+  "ap_native_binned": 0.21884238719940186,
+  "i_auroc": 0.8663563829787234,
+  "i_auroc_mapmax": 0.90625
+ },
+ "mpdd|A0b|s2711|3|bracket_brown": {
+  "ap224": 0.3060483889848724,
+  "ap_native_binned": 0.3074653446674347,
+  "i_auroc": 0.9381598793363499,
+  "i_auroc_mapmax": 0.8914027149321266
+ },
+ "mpdd|A0b|s2711|3|bracket_white": {
+  "ap224": 0.06338967954335926,
+  "ap_native_binned": 0.06304503977298737,
+  "i_auroc": 0.9977777777777778,
+  "i_auroc_mapmax": 0.9911111111111112
+ },
+ "mpdd|A0b|s2711|3|connector": {
+  "ap224": 0.700941570193631,
+  "ap_native_binned": 0.7010033130645752,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2711|4|bracket_black": {
+  "ap224": 0.21991611549719497,
+  "ap_native_binned": 0.21962761878967285,
+  "i_auroc": 0.8670212765957447,
+  "i_auroc_mapmax": 0.90625
+ },
+ "mpdd|A0b|s2711|4|bracket_brown": {
+  "ap224": 0.3060549406786398,
+  "ap_native_binned": 0.30747190117836,
+  "i_auroc": 0.9381598793363499,
+  "i_auroc_mapmax": 0.8914027149321266
+ },
+ "mpdd|A0b|s2711|4|bracket_white": {
+  "ap224": 0.06818723134303872,
+  "ap_native_binned": 0.06724141538143158,
+  "i_auroc": 0.9977777777777778,
+  "i_auroc_mapmax": 0.9911111111111112
+ },
+ "mpdd|A0b|s2711|4|connector": {
+  "ap224": 0.7030114087911258,
+  "ap_native_binned": 0.7030763030052185,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2711|4|metal_plate": {
+  "ap224": 0.8589048046133773,
+  "ap_native_binned": 0.8588415384292603,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2711|5|bracket_black": {
+  "ap224": 0.2088129611630327,
+  "ap_native": 0.2081680220610625,
+  "ap_native_binned": 0.20807725191116333,
+  "i_auroc": 0.8670212765957447,
+  "i_auroc_mapmax": 0.90625
+ },
+ "mpdd|A0b|s2711|5|bracket_brown": {
+  "ap224": 0.3060549406786398,
+  "ap_native": 0.3075959884799375,
+  "ap_native_binned": 0.30747190117836,
+  "i_auroc": 0.9381598793363499,
+  "i_auroc_mapmax": 0.8914027149321266
+ },
+ "mpdd|A0b|s2711|5|bracket_white": {
+  "ap224": 0.06818727647336698,
+  "ap_native": 0.06723301004888438,
+  "ap_native_binned": 0.06724146753549576,
+  "i_auroc": 0.9977777777777778,
+  "i_auroc_mapmax": 0.9911111111111112
+ },
+ "mpdd|A0b|s2711|5|connector": {
+  "ap224": 0.7030117722033895,
+  "ap_native": 0.7032101217411637,
+  "ap_native_binned": 0.7030766606330872,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2711|5|metal_plate": {
+  "ap224": 0.8588704348303398,
+  "ap_native": 0.8588717147535517,
+  "ap_native_binned": 0.8588073253631592,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2711|5|tubes": {
+  "ap224": 0.759082752418833,
+  "ap_native": 0.7592294193091941,
+  "ap_native_binned": 0.7591236233711243,
+  "i_auroc": 0.9655797101449275,
+  "i_auroc_mapmax": 0.9882246376811594
+ },
+ "mpdd|A0b|s2712|5|bracket_black": {
+  "ap224": 0.20932906379460958,
+  "ap_native": 0.20875975889913076,
+  "i_auroc": 0.860372340425532,
+  "i_auroc_mapmax": 0.9275265957446808
+ },
+ "mpdd|A0b|s2712|5|bracket_brown": {
+  "ap224": 0.3188547354904468,
+  "ap_native": 0.31972932004652194,
+  "i_auroc": 0.969079939668175,
+  "i_auroc_mapmax": 0.9524886877828054
+ },
+ "mpdd|A0b|s2712|5|bracket_white": {
+  "ap224": 0.07772730304223607,
+  "ap_native": 0.07656388467080301,
+  "i_auroc": 0.9966666666666667,
+  "i_auroc_mapmax": 0.9922222222222222
+ },
+ "mpdd|A0b|s2712|5|connector": {
+  "ap224": 0.6884580010078117,
+  "ap_native": 0.6885910884338561,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 0.9952380952380953
+ },
+ "mpdd|A0b|s2712|5|metal_plate": {
+  "ap224": 0.8580084681135232,
+  "ap_native": 0.8580068448043693,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2712|5|tubes": {
+  "ap224": 0.752452065402483,
+  "ap_native": 0.7529348161944549,
+  "i_auroc": 0.9610507246376813,
+  "i_auroc_mapmax": 0.9769021739130435
+ },
+ "mpdd|A0b|s2713|5|bracket_black": {
+  "ap224": 0.18385672883355833,
+  "ap_native": 0.18398317239575387,
+  "i_auroc": 0.8131648936170212,
+  "i_auroc_mapmax": 0.8224734042553191
+ },
+ "mpdd|A0b|s2713|5|bracket_brown": {
+  "ap224": 0.29811253432406615,
+  "ap_native": 0.2990680372771888,
+  "i_auroc": 0.9524886877828054,
+  "i_auroc_mapmax": 0.9087481146304676
+ },
+ "mpdd|A0b|s2713|5|bracket_white": {
+  "ap224": 0.034286325309501584,
+  "ap_native": 0.033753493278262485,
+  "i_auroc": 0.99,
+  "i_auroc_mapmax": 0.9922222222222221
+ },
+ "mpdd|A0b|s2713|5|connector": {
+  "ap224": 0.7037668430292583,
+  "ap_native": 0.704017478290924,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2713|5|metal_plate": {
+  "ap224": 0.853867281465659,
+  "ap_native": 0.8538574084757218,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|A0b|s2713|5|tubes": {
+  "ap224": 0.7494387555471598,
+  "ap_native": 0.7495920918178728,
+  "i_auroc": 0.9660326086956522,
+  "i_auroc_mapmax": 0.9836956521739131
+ },
+ "mpdd|E-full|0|bracket_black": {
+  "ap224": 0.18331932030016582,
+  "ap_native_binned": 0.18348988890647888,
+  "i_auroc": 0.8464095744680851,
+  "i_auroc_mapmax": 0.839095744680851
+ },
+ "mpdd|E-full|1|bracket_black": {
+  "ap224": 0.18808666203526753,
+  "ap_native_binned": 0.18827474117279053,
+  "i_auroc": 0.8430851063829787,
+  "i_auroc_mapmax": 0.839095744680851
+ },
+ "mpdd|E-full|1|bracket_brown": {
+  "ap224": 0.3564424264806697,
+  "ap_native_binned": 0.3580189049243927,
+  "i_auroc": 0.9419306184012066,
+  "i_auroc_mapmax": 0.947209653092006
+ },
+ "mpdd|E-full|2|bracket_black": {
+  "ap224": 0.18942969086457986,
+  "ap_native_binned": 0.18976181745529175,
+  "i_auroc": 0.8430851063829787,
+  "i_auroc_mapmax": 0.839095744680851
+ },
+ "mpdd|E-full|2|bracket_brown": {
+  "ap224": 0.3563932042575578,
+  "ap_native_binned": 0.35798633098602295,
+  "i_auroc": 0.9419306184012066,
+  "i_auroc_mapmax": 0.947209653092006
+ },
+ "mpdd|E-full|2|bracket_white": {
+  "ap224": 0.04889143956858659,
+  "ap_native_binned": 0.048103779554367065,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|3|bracket_black": {
+  "ap224": 0.18962451774281616,
+  "ap_native_binned": 0.18995678424835205,
+  "i_auroc": 0.8430851063829787,
+  "i_auroc_mapmax": 0.839095744680851
+ },
+ "mpdd|E-full|3|bracket_brown": {
+  "ap224": 0.3565021083931847,
+  "ap_native_binned": 0.3581010699272156,
+  "i_auroc": 0.9419306184012066,
+  "i_auroc_mapmax": 0.947209653092006
+ },
+ "mpdd|E-full|3|bracket_white": {
+  "ap224": 0.049007868353773534,
+  "ap_native_binned": 0.04822171479463577,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|3|connector": {
+  "ap224": 0.7323009194987368,
+  "ap_native_binned": 0.7322192192077637,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|4|bracket_black": {
+  "ap224": 0.18958162036125353,
+  "ap_native_binned": 0.18980199098587036,
+  "i_auroc": 0.8424202127659574,
+  "i_auroc_mapmax": 0.839095744680851
+ },
+ "mpdd|E-full|4|bracket_brown": {
+  "ap224": 0.3565021083931847,
+  "ap_native_binned": 0.3581010699272156,
+  "i_auroc": 0.9419306184012066,
+  "i_auroc_mapmax": 0.947209653092006
+ },
+ "mpdd|E-full|4|bracket_white": {
+  "ap224": 0.050341698287217865,
+  "ap_native_binned": 0.049434058368206024,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|4|connector": {
+  "ap224": 0.7341633248095787,
+  "ap_native_binned": 0.7340588569641113,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|4|metal_plate": {
+  "ap224": 0.8641695870919697,
+  "ap_native_binned": 0.8641571998596191,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|5|bracket_black": {
+  "ap224": 0.18676243132402803,
+  "ap_native": 0.1868317745833035,
+  "ap_native_binned": 0.18676792085170746,
+  "i_auroc": 0.8417553191489361,
+  "i_auroc_mapmax": 0.839095744680851
+ },
+ "mpdd|E-full|5|bracket_brown": {
+  "ap224": 0.3565021083931847,
+  "ap_native": 0.35820071850593255,
+  "ap_native_binned": 0.3581010699272156,
+  "i_auroc": 0.9419306184012066,
+  "i_auroc_mapmax": 0.947209653092006
+ },
+ "mpdd|E-full|5|bracket_white": {
+  "ap224": 0.050341698287217865,
+  "ap_native": 0.049432646087101545,
+  "ap_native_binned": 0.049434058368206024,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|5|connector": {
+  "ap224": 0.7344195629851551,
+  "ap_native": 0.7342815316628488,
+  "ap_native_binned": 0.7341966032981873,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|5|metal_plate": {
+  "ap224": 0.8641093337303763,
+  "ap_native": 0.8641469764433917,
+  "ap_native_binned": 0.8640970587730408,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|E-full|5|tubes": {
+  "ap224": 0.7659993012966836,
+  "ap_native": 0.7662696640071673,
+  "ap_native_binned": 0.7661891579627991,
+  "i_auroc": 0.9483695652173914,
+  "i_auroc_mapmax": 0.9660326086956522
+ },
+ "mpdd|G1b|s2711|0|bracket_black": {
+  "ap224": 0.1667000073516087,
+  "ap_native_binned": 0.16765473783016205,
+  "i_auroc": 0.8264627659574468,
+  "i_auroc_mapmax": 0.8371010638297872
+ },
+ "mpdd|G1b|s2711|1|bracket_black": {
+  "ap224": 0.1730296469295473,
+  "ap_native_binned": 0.17375901341438293,
+  "i_auroc": 0.8291223404255319,
+  "i_auroc_mapmax": 0.8317819148936171
+ },
+ "mpdd|G1b|s2711|1|bracket_brown": {
+  "ap224": 0.2977989205507961,
+  "ap_native_binned": 0.29899173974990845,
+  "i_auroc": 0.8996983408748115,
+  "i_auroc_mapmax": 0.9110105580693816
+ },
+ "mpdd|G1b|s2711|2|bracket_black": {
+  "ap224": 0.17640134500140453,
+  "ap_native_binned": 0.17709864675998688,
+  "i_auroc": 0.8264627659574468,
+  "i_auroc_mapmax": 0.8344414893617021
+ },
+ "mpdd|G1b|s2711|2|bracket_brown": {
+  "ap224": 0.30026931678170127,
+  "ap_native_binned": 0.301586389541626,
+  "i_auroc": 0.9034690799396682,
+  "i_auroc_mapmax": 0.9155354449472096
+ },
+ "mpdd|G1b|s2711|2|bracket_white": {
+  "ap224": 0.08054180186097853,
+  "ap_native_binned": 0.0800371989607811,
+  "i_auroc": 0.97,
+  "i_auroc_mapmax": 0.97
+ },
+ "mpdd|G1b|s2711|3|bracket_black": {
+  "ap224": 0.17452393637362446,
+  "ap_native_binned": 0.17511515319347382,
+  "i_auroc": 0.8311170212765957,
+  "i_auroc_mapmax": 0.8284574468085106
+ },
+ "mpdd|G1b|s2711|3|bracket_brown": {
+  "ap224": 0.2878215452487195,
+  "ap_native_binned": 0.28912827372550964,
+  "i_auroc": 0.9057315233785822,
+  "i_auroc_mapmax": 0.9177978883861236
+ },
+ "mpdd|G1b|s2711|3|bracket_white": {
+  "ap224": 0.08150834296838061,
+  "ap_native_binned": 0.08156231790781021,
+  "i_auroc": 0.9766666666666667,
+  "i_auroc_mapmax": 0.9744444444444444
+ },
+ "mpdd|G1b|s2711|3|connector": {
+  "ap224": 0.7266490929812812,
+  "ap_native_binned": 0.7267448902130127,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2711|4|bracket_black": {
+  "ap224": 0.1705444735859662,
+  "ap_native_binned": 0.17116767168045044,
+  "i_auroc": 0.8297872340425532,
+  "i_auroc_mapmax": 0.8238031914893618
+ },
+ "mpdd|G1b|s2711|4|bracket_brown": {
+  "ap224": 0.29254069133561794,
+  "ap_native_binned": 0.2938937246799469,
+  "i_auroc": 0.9049773755656109,
+  "i_auroc_mapmax": 0.9208144796380091
+ },
+ "mpdd|G1b|s2711|4|bracket_white": {
+  "ap224": 0.0928164983118836,
+  "ap_native_binned": 0.09273292869329453,
+  "i_auroc": 0.9666666666666667,
+  "i_auroc_mapmax": 0.951111111111111
+ },
+ "mpdd|G1b|s2711|4|connector": {
+  "ap224": 0.7267321914806201,
+  "ap_native_binned": 0.7267911434173584,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2711|4|metal_plate": {
+  "ap224": 0.8954543617116044,
+  "ap_native_binned": 0.8953900933265686,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2711|5|bracket_black": {
+  "ap224": 0.16785915514908673,
+  "ap_native": 0.16851230157549274,
+  "ap_native_binned": 0.16842932999134064,
+  "i_auroc": 0.8284574468085106,
+  "i_auroc_mapmax": 0.8224734042553192
+ },
+ "mpdd|G1b|s2711|5|bracket_brown": {
+  "ap224": 0.3006157806021399,
+  "ap_native": 0.30210313947864775,
+  "ap_native_binned": 0.3019956946372986,
+  "i_auroc": 0.9072398190045249,
+  "i_auroc_mapmax": 0.9200603318250377
+ },
+ "mpdd|G1b|s2711|5|bracket_white": {
+  "ap224": 0.09416173565818106,
+  "ap_native": 0.09357613328413371,
+  "ap_native_binned": 0.09355667978525162,
+  "i_auroc": 0.9711111111111111,
+  "i_auroc_mapmax": 0.9466666666666668
+ },
+ "mpdd|G1b|s2711|5|connector": {
+  "ap224": 0.7206270173125691,
+  "ap_native": 0.7207341798033648,
+  "ap_native_binned": 0.7206117510795593,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2711|5|metal_plate": {
+  "ap224": 0.8902746008047102,
+  "ap_native": 0.8902583293146091,
+  "ap_native_binned": 0.8902056217193604,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2711|5|tubes": {
+  "ap224": 0.7617866719408561,
+  "ap_native": 0.7618112752614464,
+  "ap_native_binned": 0.7616892457008362,
+  "i_auroc": 0.9144021739130436,
+  "i_auroc_mapmax": 0.9501811594202899
+ },
+ "mpdd|G1b|s2712|5|bracket_black": {
+  "ap224": 0.17788331575695576,
+  "ap_native": 0.17827360261090935,
+  "i_auroc": 0.8577127659574468,
+  "i_auroc_mapmax": 0.90625
+ },
+ "mpdd|G1b|s2712|5|bracket_brown": {
+  "ap224": 0.32565297692852324,
+  "ap_native": 0.32674222696390615,
+  "i_auroc": 0.9464555052790347,
+  "i_auroc_mapmax": 0.9441930618401206
+ },
+ "mpdd|G1b|s2712|5|bracket_white": {
+  "ap224": 0.0969207451132379,
+  "ap_native": 0.09687398487199951,
+  "i_auroc": 0.9433333333333334,
+  "i_auroc_mapmax": 0.9611111111111111
+ },
+ "mpdd|G1b|s2712|5|connector": {
+  "ap224": 0.7179755223256935,
+  "ap_native": 0.7179798405998294,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2712|5|metal_plate": {
+  "ap224": 0.886721377601311,
+  "ap_native": 0.886695355948732,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2712|5|tubes": {
+  "ap224": 0.7537919006887273,
+  "ap_native": 0.7539815685300336,
+  "i_auroc": 0.9316123188405798,
+  "i_auroc_mapmax": 0.9583333333333334
+ },
+ "mpdd|G1b|s2713|5|bracket_black": {
+  "ap224": 0.16336667382619668,
+  "ap_native": 0.16366448100106162,
+  "i_auroc": 0.8716755319148937,
+  "i_auroc_mapmax": 0.848404255319149
+ },
+ "mpdd|G1b|s2713|5|bracket_brown": {
+  "ap224": 0.29759243202516605,
+  "ap_native": 0.29902631711981525,
+  "i_auroc": 0.9102564102564102,
+  "i_auroc_mapmax": 0.9200603318250378
+ },
+ "mpdd|G1b|s2713|5|bracket_white": {
+  "ap224": 0.07720429323200478,
+  "ap_native": 0.07531788494161402,
+  "i_auroc": 0.9511111111111111,
+  "i_auroc_mapmax": 0.9333333333333333
+ },
+ "mpdd|G1b|s2713|5|connector": {
+  "ap224": 0.7464857812605219,
+  "ap_native": 0.7465410684225521,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 0.9952380952380953
+ },
+ "mpdd|G1b|s2713|5|metal_plate": {
+  "ap224": 0.892084408154489,
+  "ap_native": 0.8920604707568603,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G1b|s2713|5|tubes": {
+  "ap224": 0.7580962444915212,
+  "ap_native": 0.7581393018236756,
+  "i_auroc": 0.9266304347826088,
+  "i_auroc_mapmax": 0.9696557971014492
+ },
+ "mpdd|G3|s2711|0|bracket_black": {
+  "ap224": 0.1730538919063409,
+  "ap_native_binned": 0.17350047826766968,
+  "i_auroc": 0.8271276595744681,
+  "i_auroc_mapmax": 0.8371010638297872
+ },
+ "mpdd|G3|s2711|1|bracket_black": {
+  "ap224": 0.17810183216890293,
+  "ap_native_binned": 0.17853796482086182,
+  "i_auroc": 0.8271276595744681,
+  "i_auroc_mapmax": 0.8357712765957447
+ },
+ "mpdd|G3|s2711|1|bracket_brown": {
+  "ap224": 0.3336211212036371,
+  "ap_native_binned": 0.3347545862197876,
+  "i_auroc": 0.9034690799396682,
+  "i_auroc_mapmax": 0.920814479638009
+ },
+ "mpdd|G3|s2711|2|bracket_black": {
+  "ap224": 0.18249700282800052,
+  "ap_native_binned": 0.18274880945682526,
+  "i_auroc": 0.8311170212765957,
+  "i_auroc_mapmax": 0.8377659574468085
+ },
+ "mpdd|G3|s2711|2|bracket_brown": {
+  "ap224": 0.33600933824958495,
+  "ap_native_binned": 0.33719122409820557,
+  "i_auroc": 0.9072398190045249,
+  "i_auroc_mapmax": 0.9276018099547512
+ },
+ "mpdd|G3|s2711|2|bracket_white": {
+  "ap224": 0.09985725464006996,
+  "ap_native_binned": 0.0990668386220932,
+  "i_auroc": 0.9622222222222222,
+  "i_auroc_mapmax": 0.9522222222222222
+ },
+ "mpdd|G3|s2711|3|bracket_black": {
+  "ap224": 0.18186690405745845,
+  "ap_native_binned": 0.1822306215763092,
+  "i_auroc": 0.8364361702127661,
+  "i_auroc_mapmax": 0.831781914893617
+ },
+ "mpdd|G3|s2711|3|bracket_brown": {
+  "ap224": 0.3309790430755003,
+  "ap_native_binned": 0.3321805000305176,
+  "i_auroc": 0.9087481146304676,
+  "i_auroc_mapmax": 0.9313725490196079
+ },
+ "mpdd|G3|s2711|3|bracket_white": {
+  "ap224": 0.09776611849535062,
+  "ap_native_binned": 0.09705616533756256,
+  "i_auroc": 0.9666666666666667,
+  "i_auroc_mapmax": 0.9566666666666668
+ },
+ "mpdd|G3|s2711|3|connector": {
+  "ap224": 0.7225771411137052,
+  "ap_native_binned": 0.7224188446998596,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2711|4|bracket_black": {
+  "ap224": 0.17997616355827648,
+  "ap_native_binned": 0.1803022027015686,
+  "i_auroc": 0.8404255319148937,
+  "i_auroc_mapmax": 0.8337765957446807
+ },
+ "mpdd|G3|s2711|4|bracket_brown": {
+  "ap224": 0.33299985959395656,
+  "ap_native_binned": 0.3342382311820984,
+  "i_auroc": 0.9087481146304676,
+  "i_auroc_mapmax": 0.9306184012066365
+ },
+ "mpdd|G3|s2711|4|bracket_white": {
+  "ap224": 0.10734443802099275,
+  "ap_native_binned": 0.10605987161397934,
+  "i_auroc": 0.961111111111111,
+  "i_auroc_mapmax": 0.9433333333333334
+ },
+ "mpdd|G3|s2711|4|connector": {
+  "ap224": 0.723359803231895,
+  "ap_native_binned": 0.7231805324554443,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2711|4|metal_plate": {
+  "ap224": 0.8924547100751463,
+  "ap_native_binned": 0.8923911452293396,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2711|5|bracket_black": {
+  "ap224": 0.17091355866538432,
+  "ap_native": 0.17113962505770977,
+  "ap_native_binned": 0.17108647525310516,
+  "i_auroc": 0.8371010638297873,
+  "i_auroc_mapmax": 0.8324468085106382
+ },
+ "mpdd|G3|s2711|5|bracket_brown": {
+  "ap224": 0.33817671499399987,
+  "ap_native": 0.3395639963040665,
+  "ap_native_binned": 0.33943378925323486,
+  "i_auroc": 0.9079939668174961,
+  "i_auroc_mapmax": 0.9298642533936652
+ },
+ "mpdd|G3|s2711|5|bracket_white": {
+  "ap224": 0.11037438126289648,
+  "ap_native": 0.10915696698380699,
+  "ap_native_binned": 0.10913027077913284,
+  "i_auroc": 0.9622222222222221,
+  "i_auroc_mapmax": 0.9444444444444444
+ },
+ "mpdd|G3|s2711|5|connector": {
+  "ap224": 0.7201067388343942,
+  "ap_native": 0.7200165258969784,
+  "ap_native_binned": 0.7198913097381592,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2711|5|metal_plate": {
+  "ap224": 0.890703338649863,
+  "ap_native": 0.8906850115261953,
+  "ap_native_binned": 0.8906398415565491,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2711|5|tubes": {
+  "ap224": 0.7720563816547286,
+  "ap_native": 0.7720927601608596,
+  "ap_native_binned": 0.7719939947128296,
+  "i_auroc": 0.9302536231884059,
+  "i_auroc_mapmax": 0.9642210144927537
+ },
+ "mpdd|G3|s2712|5|bracket_black": {
+  "ap224": 0.17869832013712036,
+  "ap_native": 0.17887798423204077,
+  "i_auroc": 0.8656914893617021,
+  "i_auroc_mapmax": 0.9155585106382979
+ },
+ "mpdd|G3|s2712|5|bracket_brown": {
+  "ap224": 0.36138310565268833,
+  "ap_native": 0.3622528869307563,
+  "i_auroc": 0.9509803921568627,
+  "i_auroc_mapmax": 0.9547511312217194
+ },
+ "mpdd|G3|s2712|5|bracket_white": {
+  "ap224": 0.11506475286040617,
+  "ap_native": 0.11391695854902519,
+  "i_auroc": 0.9366666666666668,
+  "i_auroc_mapmax": 0.9644444444444444
+ },
+ "mpdd|G3|s2712|5|connector": {
+  "ap224": 0.7167349529710344,
+  "ap_native": 0.7167624236145332,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2712|5|metal_plate": {
+  "ap224": 0.8875518673998495,
+  "ap_native": 0.8875226345921639,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2712|5|tubes": {
+  "ap224": 0.7660946277383333,
+  "ap_native": 0.7662025535231426,
+  "i_auroc": 0.9429347826086957,
+  "i_auroc_mapmax": 0.9705615942028986
+ },
+ "mpdd|G3|s2713|5|bracket_black": {
+  "ap224": 0.16602160675402872,
+  "ap_native": 0.16651263785089002,
+  "i_auroc": 0.8543882978723405,
+  "i_auroc_mapmax": 0.8537234042553191
+ },
+ "mpdd|G3|s2713|5|bracket_brown": {
+  "ap224": 0.3286742755159446,
+  "ap_native": 0.33021002033760655,
+  "i_auroc": 0.920814479638009,
+  "i_auroc_mapmax": 0.9374057315233786
+ },
+ "mpdd|G3|s2713|5|bracket_white": {
+  "ap224": 0.07250370034640671,
+  "ap_native": 0.07058553522601674,
+  "i_auroc": 0.9444444444444444,
+  "i_auroc_mapmax": 0.9333333333333333
+ },
+ "mpdd|G3|s2713|5|connector": {
+  "ap224": 0.7354684377901125,
+  "ap_native": 0.7354824137434562,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 0.9976190476190476
+ },
+ "mpdd|G3|s2713|5|metal_plate": {
+  "ap224": 0.9001932513787105,
+  "ap_native": 0.9001707307556951,
+  "i_auroc": 1.0,
+  "i_auroc_mapmax": 1.0
+ },
+ "mpdd|G3|s2713|5|tubes": {
+  "ap224": 0.7648011259130798,
+  "ap_native": 0.764707817721275,
+  "i_auroc": 0.9447463768115942,
+  "i_auroc_mapmax": 0.9714673913043479
+ }
+}

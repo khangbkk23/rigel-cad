@@ -1,0 +1,69 @@
+{
+ "created_utc": "2026-10-23T01:29:23.850826+00:00",
+ "per_group": {
+  "FULL784_GREEDY__bottle@200": {
+   "abs": 2.0250467969162855e-12,
+   "rel": 9.017235079679486e-13,
+   "ok": true
+  },
+  "FULL784_GREEDY__bottle@300": {
+   "abs": 2.0250467969162855e-12,
+   "rel": 9.017235079679486e-13,
+   "ok": true
+  },
+  "FULL784_GREEDY__carpet@300": {
+   "abs": 9.85878045867139e-13,
+   "rel": 1.7889027505376234e-13,
+   "ok": true
+  },
+  "FULL784_GREEDY__hazelnut@350": {
+   "abs": 8.446576771348191e-13,
+   "rel": 1.307657860806746e-13,
+   "ok": true
+  },
+  "FULL784_GREEDY__bottle@350": {
+   "abs": 2.0250467969162855e-12,
+   "rel": 9.017235079679486e-13,
+   "ok": true
+  },
+  "FULL784_GREEDY__carpet@350": {
+   "abs": 9.85878045867139e-13,
+   "rel": 1.7889027505376234e-13,
+   "ok": true
+  },
+  "FULL784_RESERVOIR__bottle@200": {
+   "abs": 1.731059739995544e-12,
+   "rel": 8.565714994007833e-13,
+   "ok": true
+  },
+  "FULL784_RESERVOIR__bottle@300": {
+   "abs": 7.643885524544203e-13,
+   "rel": 8.565714994007833e-13,
+   "ok": true
+  },
+  "FULL784_RESERVOIR__carpet@300": {
+   "abs": 1.1004530620084552e-12,
+   "rel": 1.9188670835301628e-13,
+   "ok": true
+  },
+  "FULL784_RESERVOIR__hazelnut@350": {
+   "abs": 6.448175327022909e-13,
+   "rel": 7.627718706755835e-14,
+   "ok": true
+  },
+  "FULL784_RESERVOIR__bottle@350": {
+   "abs": 7.864819906444609e-13,
+   "rel": 1.0177650490754312e-12,
+   "ok": true
+  },
+  "FULL784_RESERVOIR__carpet@350": {
+   "abs": 1.1004530620084552e-12,
+   "rel": 1.9188670835301628e-13,
+   "ok": true
+  }
+ },
+ "worst_rel": 1.0177650490754312e-12,
+ "atol": 1e-09,
+ "rtol": 1e-11,
+ "passed": true
+}

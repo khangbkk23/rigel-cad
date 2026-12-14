@@ -1,0 +1,315 @@
+{
+  "no_probe_reads": true,
+  "preflight_events": 12,
+  "first_admitted_training_path": "bottle/train/good/044.png",
+  "measurements": {
+    "GRID16_GREEDY_REFERENCE": {
+      "events": 12,
+      "mean_update_seconds": 0.010259868249969864,
+      "max_update_seconds": 0.015770954999879905,
+      "ledger": {
+        "tensor_bytes": 8370448,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1476,
+        "charged_persistent_bytes": 8386832,
+        "descriptor_slots": 2702,
+        "occupied": 1600,
+        "witness_slots": 0,
+        "witness_occupied": 0,
+        "read_only_descriptor_bytes": 4915200
+      },
+      "occupancy": 1600
+    },
+    "FULL784_GREEDY": {
+      "events": 12,
+      "mean_update_seconds": 0.1364635705000031,
+      "max_update_seconds": 0.3782517849999749,
+      "ledger": {
+        "tensor_bytes": 8370448,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1468,
+        "charged_persistent_bytes": 8386832,
+        "descriptor_slots": 2702,
+        "occupied": 2702,
+        "witness_slots": 0,
+        "witness_occupied": 0,
+        "read_only_descriptor_bytes": 8300544
+      },
+      "occupancy": 2702
+    },
+    "FULL784_RESERVOIR": {
+      "events": 12,
+      "mean_update_seconds": 0.016920515333292013,
+      "max_update_seconds": 0.023492517999784468,
+      "ledger": {
+        "tensor_bytes": 8370336,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1179,
+        "charged_persistent_bytes": 8386720,
+        "descriptor_slots": 2716,
+        "occupied": 2716,
+        "witness_slots": 0,
+        "witness_occupied": 0,
+        "read_only_descriptor_bytes": 8343552
+      },
+      "occupancy": 2716
+    }
+  },
+  "projected_update_seconds": 57.275383929142734,
+  "threefold_plus_120s_seconds": 291.8261517874282,
+  "peak_rss_bytes": 566657024,
+  "access_log": [
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/044.png",
+      "event": 1,
+      "positions": 784,
+      "selected_sha256": "55efcb9c4f945d1192a31c2b9901e1ed4e627a3fecdf1195840358375e7a6dfc"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/019.png",
+      "event": 2,
+      "positions": 784,
+      "selected_sha256": "1527e67161bd01bbc31f949ede46e8a17b4d90cb7ae63fb9d843928fa9916281"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/093.png",
+      "event": 3,
+      "positions": 784,
+      "selected_sha256": "1828131183f6a4568165a2101d5ef82d7661198c81eb3e6fd3071bb1d93a1345"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/090.png",
+      "event": 4,
+      "positions": 784,
+      "selected_sha256": "1f95f54f9a93988e6f1874c1cec735bb954db5ce6d48c3f75c84688703c5713d"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/071.png",
+      "event": 5,
+      "positions": 784,
+      "selected_sha256": "79b0a24a11a314de59be0a0ef0f8ab066780e6f2b436bcf7cdf9ea2923507d7b"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/069.png",
+      "event": 6,
+      "positions": 784,
+      "selected_sha256": "be5e0690c833169aa60759e392050cbeab06c317a2c0c5c74d2a37383ea34408"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/037.png",
+      "event": 7,
+      "positions": 784,
+      "selected_sha256": "fe4160ea0b68ba06c376ab99fd18079e93dbc5b91e27e59f7cf387d48016af11"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/095.png",
+      "event": 8,
+      "positions": 784,
+      "selected_sha256": "852d342b60c93a78b03af03780f29fafc67d6afeb309286422a765f3ff9ffd30"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/053.png",
+      "event": 9,
+      "positions": 784,
+      "selected_sha256": "b44e8f7982ce6451ae677af3ef81326e97dcf6e2a3655e756bd32f699641a73a"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/091.png",
+      "event": 10,
+      "positions": 784,
+      "selected_sha256": "c2588106a339dd7ac813c4e14af4ad7da645f870465f24664850955f608a94c8"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/081.png",
+      "event": 11,
+      "positions": 784,
+      "selected_sha256": "6faccd6439e7602975cddbd880382f010f75455ee89935d2776556f497e64b54"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/042.png",
+      "event": 12,
+      "positions": 784,
+      "selected_sha256": "2ca2d5b423f131376ee132cc5da38f086b5c12b25ef99d942cf649a93113523f"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/044.png",
+      "event": 1,
+      "positions": 784,
+      "selected_sha256": "55efcb9c4f945d1192a31c2b9901e1ed4e627a3fecdf1195840358375e7a6dfc"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/019.png",
+      "event": 2,
+      "positions": 784,
+      "selected_sha256": "1527e67161bd01bbc31f949ede46e8a17b4d90cb7ae63fb9d843928fa9916281"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/093.png",
+      "event": 3,
+      "positions": 784,
+      "selected_sha256": "1828131183f6a4568165a2101d5ef82d7661198c81eb3e6fd3071bb1d93a1345"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/090.png",
+      "event": 4,
+      "positions": 784,
+      "selected_sha256": "1f95f54f9a93988e6f1874c1cec735bb954db5ce6d48c3f75c84688703c5713d"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/071.png",
+      "event": 5,
+      "positions": 784,
+      "selected_sha256": "79b0a24a11a314de59be0a0ef0f8ab066780e6f2b436bcf7cdf9ea2923507d7b"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/069.png",
+      "event": 6,
+      "positions": 784,
+      "selected_sha256": "be5e0690c833169aa60759e392050cbeab06c317a2c0c5c74d2a37383ea34408"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/037.png",
+      "event": 7,
+      "positions": 784,
+      "selected_sha256": "fe4160ea0b68ba06c376ab99fd18079e93dbc5b91e27e59f7cf387d48016af11"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/095.png",
+      "event": 8,
+      "positions": 784,
+      "selected_sha256": "852d342b60c93a78b03af03780f29fafc67d6afeb309286422a765f3ff9ffd30"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/053.png",
+      "event": 9,
+      "positions": 784,
+      "selected_sha256": "b44e8f7982ce6451ae677af3ef81326e97dcf6e2a3655e756bd32f699641a73a"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/091.png",
+      "event": 10,
+      "positions": 784,
+      "selected_sha256": "c2588106a339dd7ac813c4e14af4ad7da645f870465f24664850955f608a94c8"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/081.png",
+      "event": 11,
+      "positions": 784,
+      "selected_sha256": "6faccd6439e7602975cddbd880382f010f75455ee89935d2776556f497e64b54"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/042.png",
+      "event": 12,
+      "positions": 784,
+      "selected_sha256": "2ca2d5b423f131376ee132cc5da38f086b5c12b25ef99d942cf649a93113523f"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/044.png",
+      "event": 1,
+      "positions": 784,
+      "selected_sha256": "55efcb9c4f945d1192a31c2b9901e1ed4e627a3fecdf1195840358375e7a6dfc"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/019.png",
+      "event": 2,
+      "positions": 784,
+      "selected_sha256": "1527e67161bd01bbc31f949ede46e8a17b4d90cb7ae63fb9d843928fa9916281"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/093.png",
+      "event": 3,
+      "positions": 784,
+      "selected_sha256": "1828131183f6a4568165a2101d5ef82d7661198c81eb3e6fd3071bb1d93a1345"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/090.png",
+      "event": 4,
+      "positions": 784,
+      "selected_sha256": "1f95f54f9a93988e6f1874c1cec735bb954db5ce6d48c3f75c84688703c5713d"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/071.png",
+      "event": 5,
+      "positions": 784,
+      "selected_sha256": "79b0a24a11a314de59be0a0ef0f8ab066780e6f2b436bcf7cdf9ea2923507d7b"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/069.png",
+      "event": 6,
+      "positions": 784,
+      "selected_sha256": "be5e0690c833169aa60759e392050cbeab06c317a2c0c5c74d2a37383ea34408"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/037.png",
+      "event": 7,
+      "positions": 784,
+      "selected_sha256": "fe4160ea0b68ba06c376ab99fd18079e93dbc5b91e27e59f7cf387d48016af11"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/095.png",
+      "event": 8,
+      "positions": 784,
+      "selected_sha256": "852d342b60c93a78b03af03780f29fafc67d6afeb309286422a765f3ff9ffd30"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/053.png",
+      "event": 9,
+      "positions": 784,
+      "selected_sha256": "b44e8f7982ce6451ae677af3ef81326e97dcf6e2a3655e756bd32f699641a73a"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/091.png",
+      "event": 10,
+      "positions": 784,
+      "selected_sha256": "c2588106a339dd7ac813c4e14af4ad7da645f870465f24664850955f608a94c8"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/081.png",
+      "event": 11,
+      "positions": 784,
+      "selected_sha256": "6faccd6439e7602975cddbd880382f010f75455ee89935d2776556f497e64b54"
+    },
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/042.png",
+      "event": 12,
+      "positions": 784,
+      "selected_sha256": "2ca2d5b423f131376ee132cc5da38f086b5c12b25ef99d942cf649a93113523f"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "budget": {
+  "gpu_hours": 4,
+  "vram_mib": 2560
+ },
+ "cells_by_kind": {
+  "calm": 74,
+  "nn64": 81,
+  "ntm": 21,
+  "p2": 459
+ },
+ "peak_vram_mib": 2041.9521484375,
+ "projection": {
+  "ap_s": 3513.6126457348087,
+  "calm_s": 243.9298911201331,
+  "extract_s": 79.78536802501253,
+  "nn64_s": 1504.3339358997218,
+  "p2_s": 5136.083398617384,
+  "total_gpu_hours": 2.9104847887214054
+ },
+ "timings": {
+  "ap_cell_family": 1.8444160869998996,
+  "calm_per_image": 0.010301093375005621,
+  "extract_per_image": 0.12088692125001899,
+  "nn64_per_image": 0.05803757468748927,
+  "p2_per_cell16": 0.559486208999715
+ },
+ "within_2x_budget": true
+}

@@ -1,0 +1,242 @@
+{
+ "verdict": "EVAL01_ADDITIONAL_CONTROLS_REQUIRED",
+ "blockers": [
+  "EVAL01_DATA_GO_REQUIRED: mvtec (G3 token extraction), realiad (download + extraction)"
+ ],
+ "tier_A_cad_efficacy": "NOT_EVALUABLE_2_OF_4_DATASETS",
+ "tier_B_two_component": "TIER_B_NOT_DEMONSTRATED",
+ "tier_C_nl_specific": "NL_MECHANISM_UNIDENTIFIABLE",
+ "nl_specific_claim": "NL_SPECIFIC_ADVANTAGE_NOT_ESTABLISHED",
+ "gates_per_dataset": {
+  "mpdd": {
+   "tierA": {
+    "strongest_ap": "A2",
+    "strongest_auroc": "A1",
+    "delta_ap": 0.010947893063227354,
+    "ci95_ap": [
+     0.006885723676532507,
+     0.016119549050927162
+    ],
+    "delta_auroc": -0.02182796129948139,
+    "ci95_auroc": [
+     -0.03822942450642586,
+     -0.007875564508140087
+    ],
+    "worst_task_ap_delta": -0.036990776658058167,
+    "worst_task_auroc_delta": -0.035555555555555673,
+    "seeds_delta_ap": {
+     "2711": 0.010947893063227354,
+     "2712": 0.010837146391471264,
+     "2713": 0.005486972630023956
+    },
+    "provisional_pass": false
+   },
+   "tierB": {
+    "B_i_fast_N0_minus_N2": 0.32326758947844314,
+    "B_i_pass": true,
+    "B_ii_N0_minus_N1": 0.0010811549921830865,
+    "B_ii_N0_minus_N1_ci95": [
+     -0.0015832424396649003,
+     0.0035588189493864775
+    ],
+    "B_ii_N0_minus_N4": 0.004256786157687542,
+    "B_ii_N0_minus_N4_ci95": [
+     -0.001763434731401503,
+     0.009472737088799477
+    ],
+    "B_ii_pass": false,
+    "B_iii_N0_minus_best_flat": 0.010947893063227354,
+    "B_iii_ci95": [
+     0.006885723676532507,
+     0.016119549050927162
+    ],
+    "B_iii_pass": true,
+    "B_iv_caps_positive": 4,
+    "B_iv_caps_feasible": 4,
+    "B_iv_pass": true,
+    "interaction_final": 0.0006103245541453917,
+    "interaction_ci95": [
+     -0.0022479426115751266,
+     0.0033877145033329725
+    ],
+    "provisional_pass": false
+   }
+  },
+  "visa": {
+   "tierA": {
+    "strongest_ap": "A2",
+    "strongest_auroc": "A2",
+    "delta_ap": 0.013321903844674465,
+    "ci95_ap": [
+     0.008632265962660313,
+     0.017552778124809265
+    ],
+    "delta_auroc": 0.006801746424642485,
+    "ci95_auroc": [
+     0.004875631537288427,
+     0.008939245715737343
+    ],
+    "worst_task_ap_delta": -0.017091810703277588,
+    "worst_task_auroc_delta": 0.0013999999999999568,
+    "seeds_delta_ap": {
+     "2711": 0.013321903844674465,
+     "2712": 0.014179480572541592,
+     "2713": 0.012929490456978443
+    },
+    "provisional_pass": true
+   },
+   "tierB": {
+    "B_i_fast_N0_minus_N2": 0.3238425101638617,
+    "B_i_pass": true,
+    "B_ii_N0_minus_N1": 0.018035002052783966,
+    "B_ii_N0_minus_N1_ci95": [
+     0.013272503390908241,
+     0.021570589393377304
+    ],
+    "B_ii_N0_minus_N4": 0.0015669800341129303,
+    "B_ii_N0_minus_N4_ci95": [
+     -0.0007546573760919273,
+     0.0045336163602769375
+    ],
+    "B_ii_pass": false,
+    "B_iii_N0_minus_best_flat": 0.013321903844674465,
+    "B_iii_ci95": [
+     0.008632265962660313,
+     0.017552778124809265
+    ],
+    "B_iii_pass": true,
+    "B_iv_caps_positive": 4,
+    "B_iv_caps_feasible": 4,
+    "B_iv_pass": true,
+    "interaction_final": -0.03742562994981806,
+    "interaction_ci95": [
+     -0.04525887593626976,
+     -0.02901005744934082
+    ],
+    "provisional_pass": false
+   }
+  }
+ },
+ "stageA": {
+  "mpdd": {
+   "grid_parity": {
+    "mpdd|a|2711": true,
+    "mpdd|a|2712": true,
+    "mpdd|a|2713": true
+   },
+   "metric_parity": {
+    "n_compared": 414,
+    "n_mismatch": 0,
+    "mismatches": [],
+    "pass": true
+   },
+   "binned_validation": {
+    "max_abs_by_arm": {
+     "a|2711|N0": 0.00013020705083161,
+     "a|2711|A1": 0.0001334611080765491,
+     "a|2711|A2": 0.00012242872380552328,
+     "a|2711|B1": 0.00013595875354255327,
+     "a|2711|N1": 0.0001251066889291219,
+     "a|2711|N2": 0.0001033426189031017,
+     "a|2711|N3": 0.00012353469098091985,
+     "a|2711|N4": 0.00014474345880521877,
+     "a|2712|N0": 0.00013411054995804417,
+     "a|2712|A1": 0.00013473190843493743,
+     "a|2712|A2": 0.00013255294495273517,
+     "a|2712|B1": 0.0001443707848257647,
+     "a|2712|N1": 0.00012991568380282814,
+     "a|2712|N2": 0.00010268909249433467,
+     "a|2712|N3": 0.00013455731743128307,
+     "a|2712|N4": 0.0001522207417332666,
+     "a|2713|N0": 0.00013067242952191638,
+     "a|2713|A1": 0.0001343668140257881,
+     "a|2713|A2": 0.00012908922409626822,
+     "a|2713|B1": 0.0001427769910328225,
+     "a|2713|N1": 0.0001247394425042403,
+     "a|2713|N2": 0.0001093394445106366,
+     "a|2713|N3": 0.00012844638433751054,
+     "a|2713|N4": 0.00014432706395461903
+    },
+    "max_abs": 0.0001522207417332666,
+    "pass": true
+   }
+  },
+  "visa": {
+   "grid_parity": {
+    "visa|a|2711": true,
+    "visa|a|2712": true,
+    "visa|a|2713": true
+   },
+   "metric_parity": {
+    "n_compared": 1260,
+    "n_mismatch": 0,
+    "mismatches": [],
+    "pass": true
+   },
+   "binned_validation": {
+    "max_abs_by_arm": {
+     "a|2711|N0": 0.00011976810267788629,
+     "a|2711|A1": 0.00014638258881871646,
+     "a|2711|A2": 0.00012763545082727923,
+     "a|2711|B1": 0.0001474991184761132,
+     "a|2711|N1": 0.00014561909546206842,
+     "a|2711|N2": 0.0002638773028913466,
+     "a|2711|N3": 0.0001593646492132894,
+     "a|2711|N4": 0.0001373096454797551,
+     "a|2712|N0": 0.00011796659780183294,
+     "a|2712|A1": 0.00014907055054846907,
+     "a|2712|A2": 0.00012553217979027753,
+     "a|2712|B1": 0.00014940997517143284,
+     "a|2712|N1": 0.00014144463452026024,
+     "a|2712|N2": 0.0002536315029161851,
+     "a|2712|N3": 0.0001637382121429387,
+     "a|2712|N4": 0.00013909388108035436,
+     "a|2713|N0": 0.00011689833051137244,
+     "a|2713|A1": 0.0001557472889687217,
+     "a|2713|A2": 0.0001253471881028645,
+     "a|2713|B1": 0.00015637631813503194,
+     "a|2713|N1": 0.00014688795895567708,
+     "a|2713|N2": 0.00026650326065524865,
+     "a|2713|N3": 0.00016197477893709067,
+     "a|2713|N4": 0.00013911049451031943
+    },
+    "max_abs": 0.00026650326065524865,
+    "pass": true
+   }
+  }
+ },
+ "tests": {
+  "command": "pytest -q -s -p no:cacheprovider exps/nanm_eval_01/test_eval.py",
+  "summary": "12 passed in 41.83s",
+  "pass": true,
+  "tests": [
+   "cap_ratio reproduces bench_g3 c_sizes (G3@C, A0@C)",
+   "a0b_like_sizes reproduces canonical A0b; ratio_sizes reproduces 1 %",
+   "cap infeasibility rules",
+   "orders are permutations",
+   "refresh schedule and final catch-up",
+   "binned_ap_rows == oracle binned_ap",
+   "bootstrap weights deterministic",
+   "byte ledger = BENCH-G3 bytes",
+   "stage W (G3, G1b) bitwise == stored stage W (MPDD s2711, all stages)",
+   "MPDD N0/A1/A2 grids bitwise == stored REPRO grids; stage-0 identities of N1-N4/B5; N3 constant",
+   "k-centre prefix determinism (extension)",
+   "metrics parity on stored grid vs REPRO CELLS (pre-existing)"
+  ]
+ },
+ "measured_datasets": [
+  "visa",
+  "mpdd"
+ ],
+ "margins": {
+  "A_ap": 0.01,
+  "A_au": -0.005,
+  "A_worst": -0.05,
+  "B_fast": 0.01,
+  "B_slow": 0.005,
+  "B_flat": 0.005
+ },
+ "seconds": 29.126606225967407,
+ "selected_confirmation_untouched": true,
+ "mvtec_ad2_untouched": true
+}

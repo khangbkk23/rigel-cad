@@ -1,0 +1,170 @@
+{
+ "int4_triangular": {
+  "capacity": 18672,
+  "per_stage": [
+   {
+    "task": "mpdd/bracket_black",
+    "replay_bitwise": true,
+    "n_keys": 2266,
+    "coreset": 2266,
+    "keys_per_task": [
+     2266
+    ]
+   },
+   {
+    "task": "mpdd/bracket_brown",
+    "replay_bitwise": true,
+    "n_keys": 3717,
+    "coreset": 1451,
+    "keys_per_task": [
+     2266,
+     1451
+    ]
+   },
+   {
+    "task": "mpdd/bracket_white",
+    "replay_bitwise": true,
+    "n_keys": 4580,
+    "coreset": 863,
+    "keys_per_task": [
+     2266,
+     1451,
+     863
+    ]
+   },
+   {
+    "task": "mpdd/connector",
+    "replay_bitwise": true,
+    "n_keys": 5584,
+    "coreset": 1004,
+    "keys_per_task": [
+     2266,
+     1451,
+     863,
+     1004
+    ]
+   },
+   {
+    "task": "mpdd/metal_plate",
+    "replay_bitwise": true,
+    "n_keys": 6008,
+    "coreset": 424,
+    "keys_per_task": [
+     2266,
+     1451,
+     863,
+     1004,
+     424
+    ]
+   },
+   {
+    "task": "mpdd/tubes",
+    "replay_bitwise": true,
+    "n_keys": 6965,
+    "coreset": 957,
+    "keys_per_task": [
+     2266,
+     1451,
+     863,
+     1004,
+     424,
+     957
+    ]
+   }
+  ],
+  "final_keep_fraction": {
+   "mpdd/bracket_black": 1.0,
+   "mpdd/bracket_brown": 1.0,
+   "mpdd/bracket_white": 1.0,
+   "mpdd/connector": 1.0,
+   "mpdd/metal_plate": 1.0,
+   "mpdd/tubes": 1.0
+  },
+  "all_replay_bitwise": true,
+  "first_binding_stage": null
+ },
+ "fp16": {
+  "capacity": 3925,
+  "per_stage": [
+   {
+    "task": "mpdd/bracket_black",
+    "replay_bitwise": true,
+    "n_keys": 2266,
+    "coreset": 2266,
+    "keys_per_task": [
+     2266
+    ]
+   },
+   {
+    "task": "mpdd/bracket_brown",
+    "replay_bitwise": true,
+    "n_keys": 3717,
+    "coreset": 1451,
+    "keys_per_task": [
+     2266,
+     1451
+    ]
+   },
+   {
+    "task": "mpdd/bracket_white",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 863,
+    "keys_per_task": [
+     2088,
+     1153,
+     684
+    ]
+   },
+   {
+    "task": "mpdd/connector",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 1004,
+    "keys_per_task": [
+     1937,
+     660,
+     518,
+     810
+    ]
+   },
+   {
+    "task": "mpdd/metal_plate",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 424,
+    "keys_per_task": [
+     1749,
+     544,
+     451,
+     766,
+     415
+    ]
+   },
+   {
+    "task": "mpdd/tubes",
+    "replay_bitwise": true,
+    "n_keys": 3925,
+    "coreset": 957,
+    "keys_per_task": [
+     1375,
+     415,
+     329,
+     569,
+     405,
+     832
+    ]
+   }
+  ],
+  "final_keep_fraction": {
+   "mpdd/bracket_black": 0.6067961165048543,
+   "mpdd/bracket_brown": 0.28600964851826327,
+   "mpdd/bracket_white": 0.38122827346465815,
+   "mpdd/connector": 0.5667330677290837,
+   "mpdd/metal_plate": 0.9551886792452831,
+   "mpdd/tubes": 0.8693834900731452
+  },
+  "all_replay_bitwise": true,
+  "first_binding_stage": "mpdd/bracket_white"
+ }
+}

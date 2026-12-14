@@ -1,0 +1,1444 @@
+{
+ "gate1": {
+  "checkpoint": {
+   "equal": true,
+   "locked": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "path": "./checkpoints/dinov2/dinov2_vitb14_reg4_pretrain.pth",
+   "sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+  },
+  "data": {
+   "mpdd": {
+    "bracket_black": true,
+    "bracket_brown": true,
+    "bracket_white": true,
+    "connector": true,
+    "metal_plate": true,
+    "tubes": true
+   },
+   "visa": {
+    "candle": true,
+    "capsules": true,
+    "cashew": true,
+    "chewinggum": true,
+    "fryum": true,
+    "macaroni1": true,
+    "macaroni2": true,
+    "pcb1": true,
+    "pcb2": true,
+    "pcb3": true,
+    "pcb4": true,
+    "pipe_fryum": true
+   }
+  },
+  "env": {
+   "cuda": "12.6",
+   "cudnn": 91002,
+   "driver": "560.94",
+   "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+   "hist_lock_torch": [
+    "2.10.0+cu126",
+    "2.10.0+cu126"
+   ],
+   "python": "3.11.17",
+   "torch": "2.10.0+cu126"
+  },
+  "pass": true,
+  "source_sha256": {
+   "exps/bench_g3/metrics_split.py": "5be4771a27b380d2a3adbc822e373d43292a075d2ba0dccd0f4aea2015a0383a",
+   "exps/bench_g3/run.py": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
+   "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+   "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+   "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+   "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+   "exps/nanm_repro_01/run.py": "87268cd07a40d80b218be7bcd52a45d74441e126548d6e5720dcebad0cd2e09b",
+   "exps/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+   "nanm/checkpoint.py": "d892b0e09caebb51ce92dd3427c4a77570cc6d9d5e64d33daf19066093cfc501",
+   "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8"
+  },
+  "sources_vs_hist_locks": {
+   "n": 24,
+   "n_equal": 24,
+   "rows": {
+    "protocols/task_bench_g3.md": {
+     "equal": true,
+     "hist": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
+     "new": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206"
+    },
+    "protocols/task_vbench_00.md": {
+     "equal": true,
+     "hist": "89744190d7d74e8725dec052e215caecc020e9ce5484dedb4ccb1a59086ad7d6",
+     "new": "89744190d7d74e8725dec052e215caecc020e9ce5484dedb4ccb1a59086ad7d6"
+    },
+    "exps/bench_aud_00/run.py": {
+     "equal": true,
+     "hist": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+     "new": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce"
+    },
+    "exps/bench_g3/run.py": {
+     "equal": true,
+     "hist": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
+     "new": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94"
+    },
+    "exps/bench_g3/test_run.py": {
+     "equal": true,
+     "hist": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
+     "new": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291"
+    },
+    "exps/cadfinal/common.py": {
+     "equal": true,
+     "hist": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+     "new": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74"
+    },
+    "exps/cadfinal/metrics.py": {
+     "equal": true,
+     "hist": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+     "new": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e"
+    },
+    "exps/calm02/data.py": {
+     "equal": true,
+     "hist": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+     "new": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934"
+    },
+    "exps/calm02/native.py": {
+     "equal": true,
+     "hist": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+     "new": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98"
+    },
+    "exps/dinomaly/encoder.py": {
+     "equal": true,
+     "hist": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+     "new": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357"
+    },
+    "exps/hope_s_01/run.py": {
+     "equal": true,
+     "hist": "56be38c56095b1444203267e4b0f1a7eec0b020b5bc41e51843cc6df97c955d7",
+     "new": "56be38c56095b1444203267e4b0f1a7eec0b020b5bc41e51843cc6df97c955d7"
+    },
+    "exps/nanm_r0/audit.py": {
+     "equal": true,
+     "hist": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+     "new": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2"
+    },
+    "exps/nanm_r1/run.py": {
+     "equal": true,
+     "hist": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+     "new": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf"
+    },
+    "exps/nanm_r2/run.py": {
+     "equal": true,
+     "hist": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+     "new": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376"
+    },
+    "exps/nanm_r2b/run.py": {
+     "equal": true,
+     "hist": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+     "new": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6"
+    },
+    "exps/nar_b14_01/run.py": {
+     "equal": true,
+     "hist": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+     "new": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426"
+    },
+    "exps/nar_lite_01/run.py": {
+     "equal": true,
+     "hist": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+     "new": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615"
+    },
+    "exps/nar_pilot_00/core.py": {
+     "equal": true,
+     "hist": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+     "new": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34"
+    },
+    "exps/nar_pilot_00/detector.py": {
+     "equal": true,
+     "hist": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+     "new": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545"
+    },
+    "exps/nar_pilot_00/full.py": {
+     "equal": true,
+     "hist": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+     "new": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03"
+    },
+    "exps/nar_warm_01/run.py": {
+     "equal": true,
+     "hist": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+     "new": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f"
+    },
+    "exps/tcs_00/run.py": {
+     "equal": true,
+     "hist": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+     "new": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216"
+    },
+    "exps/vbench_00/run.py": {
+     "equal": true,
+     "hist": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+     "new": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375"
+    },
+    "exps/vbench_00/test_run.py": {
+     "equal": true,
+     "hist": "a48ee1dcf8503645a0be6410421ff796cf66f3fbd08f814ac4f9b35c87850dd7",
+     "new": "a48ee1dcf8503645a0be6410421ff796cf66f3fbd08f814ac4f9b35c87850dd7"
+    }
+   }
+  }
+ },
+ "gate2_tierA_mpdd_prefix": {
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "pass": true,
+  "results": {
+   "2711": {
+    "bracket_black": {
+     "S": true,
+     "kc": true,
+     "keys": true,
+     "n": true
+    },
+    "bracket_brown": {
+     "S": true,
+     "kc": true,
+     "keys": true,
+     "n": true
+    },
+    "stage0": {
+     "W": true,
+     "cond": true,
+     "score_bracket_black": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 44688
+     }
+    },
+    "stage1": {
+     "W": true,
+     "cond": true,
+     "score_bracket_black": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 44688
+     },
+     "score_bracket_brown": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 29008
+     }
+    }
+   },
+   "2712": {
+    "bracket_black": {
+     "S": true,
+     "kc": true,
+     "keys": true,
+     "n": true
+    },
+    "bracket_brown": {
+     "S": true,
+     "kc": true,
+     "keys": true,
+     "n": true
+    },
+    "stage0": {
+     "W": true,
+     "cond": true,
+     "score_bracket_black": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 44688
+     }
+    },
+    "stage1": {
+     "W": true,
+     "cond": true,
+     "score_bracket_black": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 44688
+     },
+     "score_bracket_brown": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 29008
+     }
+    }
+   },
+   "2713": {
+    "bracket_black": {
+     "S": true,
+     "kc": true,
+     "keys": true,
+     "n": true
+    },
+    "bracket_brown": {
+     "S": true,
+     "kc": true,
+     "keys": true,
+     "n": true
+    },
+    "stage0": {
+     "W": true,
+     "cond": true,
+     "score_bracket_black": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 44688
+     }
+    },
+    "stage1": {
+     "W": true,
+     "cond": true,
+     "score_bracket_black": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 44688
+     },
+     "score_bracket_brown": {
+      "equal": true,
+      "max_abs": 0.0,
+      "n": 29008
+     }
+    }
+   }
+  },
+  "tasks": [
+   "bracket_black",
+   "bracket_brown"
+  ]
+ },
+ "gate4_tierA_full_streams": {
+  "pass": true,
+  "results": {
+   "mpdd|s2711": {
+    "W_equal": 6,
+    "max_abs_diff": 0.0,
+    "n_score_cells": 21,
+    "n_tasks": 6,
+    "scores_equal": 21,
+    "states_equal": 6
+   },
+   "mpdd|s2712": {
+    "W_equal": 6,
+    "max_abs_diff": 0.0,
+    "n_score_cells": 21,
+    "n_tasks": 6,
+    "scores_equal": 21,
+    "states_equal": 6
+   },
+   "mpdd|s2713": {
+    "W_equal": 6,
+    "max_abs_diff": 0.0,
+    "n_score_cells": 21,
+    "n_tasks": 6,
+    "scores_equal": 21,
+    "states_equal": 6
+   },
+   "visa|s2711": {
+    "W_equal": 12,
+    "max_abs_diff": 0.0,
+    "n_score_cells": 78,
+    "n_tasks": 12,
+    "scores_equal": 78,
+    "states_equal": 12
+   },
+   "visa|s2712": {
+    "W_equal": 12,
+    "max_abs_diff": 0.0,
+    "n_score_cells": 78,
+    "n_tasks": 12,
+    "scores_equal": 78,
+    "states_equal": 12
+   },
+   "visa|s2713": {
+    "W_equal": 12,
+    "max_abs_diff": 0.0,
+    "n_score_cells": 78,
+    "n_tasks": 12,
+    "scores_equal": 78,
+    "states_equal": 12
+   }
+  },
+  "seconds": 1751.7564005610002
+ },
+ "gate5_metrics": {
+  "mpdd": {
+   "decisions_hist": {
+    "G3-A0b": {
+     "ci95": {
+      "hi": 0.025772035354748403,
+      "lo": 0.0069963457683722185
+     },
+     "delta_by_seed": {
+      "2711": 0.01639110158930379,
+      "2712": 0.020158288065421026,
+      "2713": 0.023899579016536
+     },
+     "delta_seed2711": 0.01639110158930379,
+     "holm_adjusted_lower": 0.0069963457683722185,
+     "holm_rejected": true,
+     "label": "CONFIRMED",
+     "p_boot": 0.002,
+     "p_holm": 0.002
+    },
+    "G3-G1b": {
+     "ci95": {
+      "hi": 0.016111288902660153,
+      "lo": 0.006624151362727086
+     },
+     "delta_by_seed": {
+      "2711": 0.010943254535320357,
+      "2712": 0.010831476986041977,
+      "2713": 0.00548660526156014
+     },
+     "delta_seed2711": 0.010943254535320357,
+     "holm_adjusted_lower": 0.0061624714794257735,
+     "holm_rejected": true,
+     "label": "CONFIRMED",
+     "p_boot": 0.0,
+     "p_holm": 0.0
+    }
+   },
+   "decisions_new": {
+    "G3-A0b": {
+     "ci95": {
+      "hi": 0.025772035354748403,
+      "lo": 0.0069963457683722185
+     },
+     "delta_by_seed": {
+      "2711": 0.01639110158930379,
+      "2712": 0.020158288065421026,
+      "2713": 0.023899579016536
+     },
+     "delta_seed2711": 0.01639110158930379,
+     "holm_adjusted_lower": 0.0069963457683722185,
+     "holm_rejected": true,
+     "label": "CONFIRMED",
+     "p_boot": 0.002,
+     "p_holm": 0.002
+    },
+    "G3-G1b": {
+     "ci95": {
+      "hi": 0.016111288902660153,
+      "lo": 0.006624151362727086
+     },
+     "delta_by_seed": {
+      "2711": 0.010943254535320357,
+      "2712": 0.010831476986041977,
+      "2713": 0.00548660526156014
+     },
+     "delta_seed2711": 0.010943254535320357,
+     "holm_adjusted_lower": 0.0061624714794257735,
+     "holm_rejected": true,
+     "label": "CONFIRMED",
+     "p_boot": 0.0,
+     "p_holm": 0.0
+    }
+   },
+   "macro": {
+    "mpdd|A0b|s2711": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.4840033562946003,
+      "new": 0.4840033562946003
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.4840513793989656,
+      "new": 0.4840513793989656
+     },
+     "ap_native_binned": {
+      "diff": 0.0,
+      "hist": 0.4839663716653983,
+      "new": 0.4839663716653983
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9614231073091334,
+      "new": 0.9614231073091334
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9628314106207329,
+      "new": 0.9628314106207329
+     }
+    },
+    "mpdd|A0b|s2712": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.4841382728085184,
+      "new": 0.4841382728085184
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.48409761884152264,
+      "new": 0.48409761884152264
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9645282785663426,
+      "new": 0.9645282785663426
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9740629624834746,
+      "new": 0.9740629624834746
+     }
+    },
+    "mpdd|A0b|s2713": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.47055474475153386,
+      "new": 0.47055474475153386
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.47071194692262064,
+      "new": 0.47071194692262064
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9536143650159131,
+      "new": 0.9536143650159131
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9511898988803202,
+      "new": 0.9511898988803202
+     }
+    },
+    "mpdd|E-full": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.4930224060027742,
+      "new": 0.4930224060027742
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.49319388521495755,
+      "new": 0.49319388521495755
+     },
+     "ap_native_binned": {
+      "diff": 0.0,
+      "hist": 0.49313097819685936,
+      "new": 0.49313097819685936
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.955342583794589,
+      "new": 0.955342583794589
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9587230010780848,
+      "new": 0.9587230010780848
+     }
+    },
+    "mpdd|G1b|s2711": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.4892208269112572,
+      "new": 0.4892208269112572
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.489499226452949,
+      "new": 0.489499226452949
+     },
+     "ap_native_binned": {
+      "diff": 0.0,
+      "hist": 0.4894147204856078,
+      "new": 0.4894147204856078
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9368684251395317,
+      "new": 0.9368684251395317
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9398969270278856,
+      "new": 0.9398969270278856
+     }
+    },
+    "mpdd|G1b|s2712": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.4931576397357414,
+      "new": 0.4931576397357414
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.4934244299209017,
+      "new": 0.4934244299209017
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9465189872350658,
+      "new": 0.9465189872350658
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9616479177140941,
+      "new": 0.9616479177140941
+     }
+    },
+    "mpdd|G1b|s2713": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.48913830549831666,
+      "new": 0.48913830549831666
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.4891249206775965,
+      "new": 0.4891249206775965
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9432789146775039,
+      "new": 0.9432789146775039
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9444486354695107,
+      "new": 0.9444486354695107
+     }
+    },
+    "mpdd|G3|s2711": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.500388519010211,
+      "new": 0.500388519010211
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.5004424809882694,
+      "new": 0.5004424809882694
+     },
+     "ap_native_binned": {
+      "diff": 0.0,
+      "hist": 0.5003626135488352,
+      "new": 0.5003626135488352
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.939595146009652,
+      "new": 0.939595146009652
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9451627534735837,
+      "new": 0.9451627534735837
+     }
+    },
+    "mpdd|G3|s2712": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.5042546044599053,
+      "new": 0.5042546044599053
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.5042559069069437,
+      "new": 0.5042559069069437
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.9493788884656545,
+      "new": 0.9493788884656545
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9675526134178933,
+      "new": 0.9675526134178933
+     }
+    },
+    "mpdd|G3|s2713": {
+     "ap224": {
+      "diff": 0.0,
+      "hist": 0.4946103996163805,
+      "new": 0.4946103996163805
+     },
+     "ap_native": {
+      "diff": 0.0,
+      "hist": 0.49461152593915664,
+      "new": 0.49461152593915664
+     },
+     "i_auroc": {
+      "diff": 0.0,
+      "hist": 0.944065599794398,
+      "new": 0.944065599794398
+     },
+     "i_auroc_mapmax": {
+      "diff": 0.0,
+      "hist": 0.9489248180059043,
+      "new": 0.9489248180059043
+     }
+    }
+   },
+   "max_abs_macro_diff": 0.0
+  },
+  "visa": {
+   "decisions_new": {
+    "G3-A0b": {
+     "ci95": {
+      "hi": 0.04139022021554412,
+      "lo": 0.030877337030445536
+     },
+     "delta_by_seed": {
+      "2711": 0.03605347957853827,
+      "2712": 0.03468171461599545,
+      "2713": 0.03599436756511726
+     },
+     "delta_seed2711": 0.03605347957853827,
+     "holm_adjusted_lower": 0.030051513718596313,
+     "holm_rejected": true,
+     "label": "EXPOSED_CONFIRMED",
+     "p_boot": 0.0,
+     "p_holm": 0.0
+    },
+    "G3-G1b": {
+     "ci95": {
+      "hi": 0.017598681896924952,
+      "lo": 0.008911015558987875
+     },
+     "delta_by_seed": {
+      "2711": 0.013324999943166993,
+      "2712": 0.014181961982990376,
+      "2713": 0.0129336497324829
+     },
+     "delta_seed2711": 0.013324999943166993,
+     "holm_adjusted_lower": 0.008911015558987875,
+     "holm_rejected": true,
+     "label": "EXPOSED_CONFIRMED",
+     "p_boot": 0.0,
+     "p_holm": 0.0
+    }
+   },
+   "hist": null,
+   "macro": {
+    "visa|A0@C|s2711": {
+     "ap224": 0.44694564086888516,
+     "ap_native": 0.44602374675238005,
+     "ap_native_binned": 0.44592983461916447,
+     "i_auroc": 0.944373212321232,
+     "i_auroc_mapmax": 0.9539505500550054
+    },
+    "visa|A0@C|s2712": {
+     "ap224": 0.44796529180417316,
+     "ap_native": 0.44720383889361187,
+     "i_auroc": 0.9427049504950494,
+     "i_auroc_mapmax": 0.9507534378437844
+    },
+    "visa|A0@C|s2713": {
+     "ap224": 0.44856632200646646,
+     "ap_native": 0.44775628469588086,
+     "i_auroc": 0.9492990924092409,
+     "i_auroc_mapmax": 0.9590832783278326
+    },
+    "visa|A0b|s2711": {
+     "ap224": 0.4514172963934393,
+     "ap_native": 0.45052938369817214,
+     "ap_native_binned": 0.45043850628038246,
+     "i_auroc": 0.9491144389438945,
+     "i_auroc_mapmax": 0.9588009075907591
+    },
+    "visa|A0b|s2712": {
+     "ap224": 0.4509849250019617,
+     "ap_native": 0.4501469988295897,
+     "i_auroc": 0.949215401540154,
+     "i_auroc_mapmax": 0.9605687568756877
+    },
+    "visa|A0b|s2713": {
+     "ap224": 0.45231440548999813,
+     "ap_native": 0.4514310519545963,
+     "i_auroc": 0.9522125687568758,
+     "i_auroc_mapmax": 0.9594262926292628
+    },
+    "visa|E-full": {
+     "ap224": 0.45354188110756627,
+     "ap_native": 0.4527472739601662,
+     "ap_native_binned": 0.4526733426998059,
+     "i_auroc": 0.9464998074807481,
+     "i_auroc_mapmax": 0.9609358085808584
+    },
+    "visa|G1b|s2711": {
+     "ap224": 0.47430144526081913,
+     "ap_native": 0.4732578633335434,
+     "ap_native_binned": 0.4731773150463899,
+     "i_auroc": 0.9652423267326732,
+     "i_auroc_mapmax": 0.9722778877887789
+    },
+    "visa|G1b|s2712": {
+     "ap224": 0.47165184395226367,
+     "ap_native": 0.47064675146259477,
+     "i_auroc": 0.9637965071507151,
+     "i_auroc_mapmax": 0.973333910891089
+    },
+    "visa|G1b|s2713": {
+     "ap224": 0.4754806985035253,
+     "ap_native": 0.4744917697872307,
+     "i_auroc": 0.9649459570957095,
+     "i_auroc_mapmax": 0.9712646864686469
+    },
+    "visa|G3@C|s2711": {
+     "ap224": 0.4857789581295262,
+     "ap_native": 0.48479048811630604,
+     "ap_native_binned": 0.4847056431074937,
+     "i_auroc": 0.9674181793179318,
+     "i_auroc_mapmax": 0.9735090209020902
+    },
+    "visa|G3@C|s2712": {
+     "ap224": 0.48310712337802336,
+     "ap_native": 0.482200387067945,
+     "i_auroc": 0.9645718646864686,
+     "i_auroc_mapmax": 0.9712967546754675
+    },
+    "visa|G3@C|s2713": {
+     "ap224": 0.4874522028080994,
+     "ap_native": 0.4865301534547506,
+     "i_auroc": 0.9697328657865786,
+     "i_auroc_mapmax": 0.9745430418041804
+    },
+    "visa|G3|s2711": {
+     "ap224": 0.4875294493703212,
+     "ap_native": 0.4865828632767104,
+     "ap_native_binned": 0.48649921889106434,
+     "i_auroc": 0.9720440731573157,
+     "i_auroc_mapmax": 0.9774414741474148
+    },
+    "visa|G3|s2712": {
+     "ap224": 0.4857901502997671,
+     "ap_native": 0.48482871344558515,
+     "i_auroc": 0.9717513751375138,
+     "i_auroc_mapmax": 0.9783128162816283
+    },
+    "visa|G3|s2713": {
+     "ap224": 0.4883632288326422,
+     "ap_native": 0.4874254195197136,
+     "i_auroc": 0.9712253300330033,
+     "i_auroc_mapmax": 0.9757359735973598
+    }
+   }
+  }
+ },
+ "mpdd_custody": {
+  "all_equal": true,
+  "n": 1628,
+  "n_equal": 1628
+ },
+ "tierH_mpdd_train_tokens": {
+  "n": 6,
+  "n_equal": 6,
+  "rows": {
+   "mpdd_bracket_black_train.pt": {
+    "equal": true,
+    "hist": "ec3cf520055d5e226605ef3b200f2696e7618faaeed0ddcb9a40d3d635b4ca7c",
+    "new": "ec3cf520055d5e226605ef3b200f2696e7618faaeed0ddcb9a40d3d635b4ca7c"
+   },
+   "mpdd_bracket_brown_train.pt": {
+    "equal": true,
+    "hist": "0cb9f6fef950c12c847d2fef3fc5dd7aa89f1a89f581aab640271ebc199adb69",
+    "new": "0cb9f6fef950c12c847d2fef3fc5dd7aa89f1a89f581aab640271ebc199adb69"
+   },
+   "mpdd_bracket_white_train.pt": {
+    "equal": true,
+    "hist": "f8c7ee075b8f14445eaf01f0da34296cd7cfdf3362d4d0120945dd9273187ed7",
+    "new": "f8c7ee075b8f14445eaf01f0da34296cd7cfdf3362d4d0120945dd9273187ed7"
+   },
+   "mpdd_connector_train.pt": {
+    "equal": true,
+    "hist": "93bcb1295e6b6f88782d116307f1db3c78ebb441535bd954268cff22906bf317",
+    "new": "93bcb1295e6b6f88782d116307f1db3c78ebb441535bd954268cff22906bf317"
+   },
+   "mpdd_metal_plate_train.pt": {
+    "equal": true,
+    "hist": "b30f2f26aa2b3bfdab79c496faa28dfa7d4d2f33167cfbe8dbda3821d0e0713d",
+    "new": "b30f2f26aa2b3bfdab79c496faa28dfa7d4d2f33167cfbe8dbda3821d0e0713d"
+   },
+   "mpdd_tubes_train.pt": {
+    "equal": true,
+    "hist": "f864bdbc0a8d4e1d67ea50ee00d943d1cf538f567030c57cf6fe6524f3299ad6",
+    "new": "f864bdbc0a8d4e1d67ea50ee00d943d1cf538f567030c57cf6fe6524f3299ad6"
+   }
+  }
+ },
+ "tierH_normal_mpdd": {
+  "bytes_equal": true,
+  "files": {
+   "n": 21,
+   "n_equal": 21,
+   "rows": {
+    "mpdd_s2711_bracket_black.pt": {
+     "equal": true,
+     "hist": "cb0ce3f9fe186be6465b2d6a05a14d0b165abc2fdd3a8a038066b9d31bfcb630",
+     "new": "cb0ce3f9fe186be6465b2d6a05a14d0b165abc2fdd3a8a038066b9d31bfcb630"
+    },
+    "mpdd_s2711_bracket_brown.pt": {
+     "equal": true,
+     "hist": "4cad5d0eb0dda06f68ebaae15b72105a8e74482be3d20da5b98b530513e9e996",
+     "new": "4cad5d0eb0dda06f68ebaae15b72105a8e74482be3d20da5b98b530513e9e996"
+    },
+    "mpdd_s2711_bracket_white.pt": {
+     "equal": true,
+     "hist": "dfe0b57320f715239abf1d4d04f2b29a726e35cbcc57f06c0ae3138018024c12",
+     "new": "dfe0b57320f715239abf1d4d04f2b29a726e35cbcc57f06c0ae3138018024c12"
+    },
+    "mpdd_s2711_connector.pt": {
+     "equal": true,
+     "hist": "1264616b4c5c33255bbf4c627e7f622aee5f2197740a22d92ec1888d69e002f3",
+     "new": "1264616b4c5c33255bbf4c627e7f622aee5f2197740a22d92ec1888d69e002f3"
+    },
+    "mpdd_s2711_metal_plate.pt": {
+     "equal": true,
+     "hist": "ff4348b56c3d832f3516fce2eacffbc75dcdab75c3de409bf51cf85db5f68589",
+     "new": "ff4348b56c3d832f3516fce2eacffbc75dcdab75c3de409bf51cf85db5f68589"
+    },
+    "mpdd_s2711_stage.pt": {
+     "equal": true,
+     "hist": "aa082ac1aa05e81804c903ea0a5bf50a1f57b245ee21656c7850adf20fb972c2",
+     "new": "aa082ac1aa05e81804c903ea0a5bf50a1f57b245ee21656c7850adf20fb972c2"
+    },
+    "mpdd_s2711_tubes.pt": {
+     "equal": true,
+     "hist": "3cc7e329d976e2493204cc2017c383c7150f82779d16e47829c3ed86a5ba5744",
+     "new": "3cc7e329d976e2493204cc2017c383c7150f82779d16e47829c3ed86a5ba5744"
+    },
+    "mpdd_s2712_bracket_black.pt": {
+     "equal": true,
+     "hist": "c2e8aa20b1d09d1c78e0617576d42b5548623a96b8cc3fd63051311ee2f4c94a",
+     "new": "c2e8aa20b1d09d1c78e0617576d42b5548623a96b8cc3fd63051311ee2f4c94a"
+    },
+    "mpdd_s2712_bracket_brown.pt": {
+     "equal": true,
+     "hist": "8e79698ed41ae38f5923f1740faeeb4f4d2f1cdf771cab9fae978509b19fac6e",
+     "new": "8e79698ed41ae38f5923f1740faeeb4f4d2f1cdf771cab9fae978509b19fac6e"
+    },
+    "mpdd_s2712_bracket_white.pt": {
+     "equal": true,
+     "hist": "ecb53084b4e6009c3cc864d36ad37ac3c7d2437539de5bb16a2cd24b4b002127",
+     "new": "ecb53084b4e6009c3cc864d36ad37ac3c7d2437539de5bb16a2cd24b4b002127"
+    },
+    "mpdd_s2712_connector.pt": {
+     "equal": true,
+     "hist": "66253c3d430d6b5d0a51808bcdd62987e366d5a630b4ced599d5a3d3a69d098e",
+     "new": "66253c3d430d6b5d0a51808bcdd62987e366d5a630b4ced599d5a3d3a69d098e"
+    },
+    "mpdd_s2712_metal_plate.pt": {
+     "equal": true,
+     "hist": "053975e17a41d8ea912196a34e87c63dc4564464450c79593f79daf7dc679015",
+     "new": "053975e17a41d8ea912196a34e87c63dc4564464450c79593f79daf7dc679015"
+    },
+    "mpdd_s2712_stage.pt": {
+     "equal": true,
+     "hist": "994600193a7ffc3c0dbeebf60c9d40318129b1f2e70b1243bd0a07b06ae351a2",
+     "new": "994600193a7ffc3c0dbeebf60c9d40318129b1f2e70b1243bd0a07b06ae351a2"
+    },
+    "mpdd_s2712_tubes.pt": {
+     "equal": true,
+     "hist": "5821acbb54516fc46a1d5c385e6cb9966f0ff83769362a6b56292003a3193eb9",
+     "new": "5821acbb54516fc46a1d5c385e6cb9966f0ff83769362a6b56292003a3193eb9"
+    },
+    "mpdd_s2713_bracket_black.pt": {
+     "equal": true,
+     "hist": "b9f54ec7bddec6e924109a46708f190e6d3d399ed6f0efa3108010c0d1987040",
+     "new": "b9f54ec7bddec6e924109a46708f190e6d3d399ed6f0efa3108010c0d1987040"
+    },
+    "mpdd_s2713_bracket_brown.pt": {
+     "equal": true,
+     "hist": "37cb1648304c3a8319cbb488e1568024c24a131c5aaa7655ca2085a451e5c37d",
+     "new": "37cb1648304c3a8319cbb488e1568024c24a131c5aaa7655ca2085a451e5c37d"
+    },
+    "mpdd_s2713_bracket_white.pt": {
+     "equal": true,
+     "hist": "ab1e51468bcb223b3d6abc96a69543bf9149674a42b36644a11c1086b39bd513",
+     "new": "ab1e51468bcb223b3d6abc96a69543bf9149674a42b36644a11c1086b39bd513"
+    },
+    "mpdd_s2713_connector.pt": {
+     "equal": true,
+     "hist": "d4157bbfcc12bf852fff0612dd87c7e7c4d435345809ddba7aae7802bb2a4c00",
+     "new": "d4157bbfcc12bf852fff0612dd87c7e7c4d435345809ddba7aae7802bb2a4c00"
+    },
+    "mpdd_s2713_metal_plate.pt": {
+     "equal": true,
+     "hist": "29e18fc132578b2727aa846ded8e7e27c46cc0642fe78fc69ca1477c36614252",
+     "new": "29e18fc132578b2727aa846ded8e7e27c46cc0642fe78fc69ca1477c36614252"
+    },
+    "mpdd_s2713_stage.pt": {
+     "equal": true,
+     "hist": "9fd3309945d63435ad8f86bd1b1d45327ebe882554196a1a82f22244c98dfa2a",
+     "new": "9fd3309945d63435ad8f86bd1b1d45327ebe882554196a1a82f22244c98dfa2a"
+    },
+    "mpdd_s2713_tubes.pt": {
+     "equal": true,
+     "hist": "8fc61560625089daa9cfab257807d16a81cf36a9ba3856aeb8aaa2f5717791e6",
+     "new": "8fc61560625089daa9cfab257807d16a81cf36a9ba3856aeb8aaa2f5717791e6"
+    }
+   }
+  },
+  "seconds": 63.95275394800046,
+  "sizes_equal": true
+ },
+ "tierH_normal_visa": {
+  "bytes_equal": true,
+  "files": {
+   "n": 39,
+   "n_equal": 39,
+   "rows": {
+    "visa_s2711_candle.pt": {
+     "equal": true,
+     "hist": "b84fdfb05293e3657c48afc0f00c1e7eebde7eebfcf0877939b10b3e910edcdd",
+     "new": "b84fdfb05293e3657c48afc0f00c1e7eebde7eebfcf0877939b10b3e910edcdd"
+    },
+    "visa_s2711_capsules.pt": {
+     "equal": true,
+     "hist": "5d1576d19471b6ebc7954f28e50d1b1950bd986ecfd72da0111d63edb19f0358",
+     "new": "5d1576d19471b6ebc7954f28e50d1b1950bd986ecfd72da0111d63edb19f0358"
+    },
+    "visa_s2711_cashew.pt": {
+     "equal": true,
+     "hist": "dbec447ca3988cee66b709c1bd4a9706c60109a0c6585252a2a16f7883c3a117",
+     "new": "dbec447ca3988cee66b709c1bd4a9706c60109a0c6585252a2a16f7883c3a117"
+    },
+    "visa_s2711_chewinggum.pt": {
+     "equal": true,
+     "hist": "ba53761105a793be71a13d208b45d4b5e4dcb8407b1d5e3bc7928ccdca4783a7",
+     "new": "ba53761105a793be71a13d208b45d4b5e4dcb8407b1d5e3bc7928ccdca4783a7"
+    },
+    "visa_s2711_fryum.pt": {
+     "equal": true,
+     "hist": "a0c5f5c831230ca076e3452f8c64214fe736a13b6bbf35cf9c38786faba68e86",
+     "new": "a0c5f5c831230ca076e3452f8c64214fe736a13b6bbf35cf9c38786faba68e86"
+    },
+    "visa_s2711_macaroni1.pt": {
+     "equal": true,
+     "hist": "444db31f90b4c5cf8527d41f66e85224b740471aa529b80811df979dbc8e4c25",
+     "new": "444db31f90b4c5cf8527d41f66e85224b740471aa529b80811df979dbc8e4c25"
+    },
+    "visa_s2711_macaroni2.pt": {
+     "equal": true,
+     "hist": "a17d730cb5b2e244dcf832a06a0c4d6abb8169a146ebf590d46d9ca976769812",
+     "new": "a17d730cb5b2e244dcf832a06a0c4d6abb8169a146ebf590d46d9ca976769812"
+    },
+    "visa_s2711_pcb1.pt": {
+     "equal": true,
+     "hist": "5f3ec3effe0418165bc56887548e75c3fc952b9d721f96cb8b5ecb59f0dfe25c",
+     "new": "5f3ec3effe0418165bc56887548e75c3fc952b9d721f96cb8b5ecb59f0dfe25c"
+    },
+    "visa_s2711_pcb2.pt": {
+     "equal": true,
+     "hist": "3d65a48a282552627fabc13bc512f5f66bc9573a15038f8e071e1db48264a809",
+     "new": "3d65a48a282552627fabc13bc512f5f66bc9573a15038f8e071e1db48264a809"
+    },
+    "visa_s2711_pcb3.pt": {
+     "equal": true,
+     "hist": "9a38679f05e0a2ceb51a3bb93a0df9a44ae57f0e455250a320ac979a5b1e324a",
+     "new": "9a38679f05e0a2ceb51a3bb93a0df9a44ae57f0e455250a320ac979a5b1e324a"
+    },
+    "visa_s2711_pcb4.pt": {
+     "equal": true,
+     "hist": "5204762841caed445557070ee99dcaa251a8d473ccf94b2c1c739f04a30ada27",
+     "new": "5204762841caed445557070ee99dcaa251a8d473ccf94b2c1c739f04a30ada27"
+    },
+    "visa_s2711_pipe_fryum.pt": {
+     "equal": true,
+     "hist": "3623c87d79d662e69ab450a3ee1eacc852af7349ef64f3d5ac73824dfc59303d",
+     "new": "3623c87d79d662e69ab450a3ee1eacc852af7349ef64f3d5ac73824dfc59303d"
+    },
+    "visa_s2711_stage.pt": {
+     "equal": true,
+     "hist": "f888e2897d549e046df7de720327f29b04a5df4dc645eefa2b6e7d204af7f1fd",
+     "new": "f888e2897d549e046df7de720327f29b04a5df4dc645eefa2b6e7d204af7f1fd"
+    },
+    "visa_s2712_candle.pt": {
+     "equal": true,
+     "hist": "386b2a342d35374229aa89f3b968d4732e49b1c86f4c6d2b29f431c97c15c1f5",
+     "new": "386b2a342d35374229aa89f3b968d4732e49b1c86f4c6d2b29f431c97c15c1f5"
+    },
+    "visa_s2712_capsules.pt": {
+     "equal": true,
+     "hist": "b7b3ad6b5b4f29452b26638b560cefae67fd5f2d4a4dc5eea7a476a0d2111a8c",
+     "new": "b7b3ad6b5b4f29452b26638b560cefae67fd5f2d4a4dc5eea7a476a0d2111a8c"
+    },
+    "visa_s2712_cashew.pt": {
+     "equal": true,
+     "hist": "9cedeec5483129b6a7770e48420ea039317519af23c00089290229f80219a57a",
+     "new": "9cedeec5483129b6a7770e48420ea039317519af23c00089290229f80219a57a"
+    },
+    "visa_s2712_chewinggum.pt": {
+     "equal": true,
+     "hist": "9db49a4a09b5a7e324701818088a4769ee42e0b5f9d4d0f6018c6cfc8f341adf",
+     "new": "9db49a4a09b5a7e324701818088a4769ee42e0b5f9d4d0f6018c6cfc8f341adf"
+    },
+    "visa_s2712_fryum.pt": {
+     "equal": true,
+     "hist": "fcba815e73202c09a29a99db0c268e0e434c99a07b9caf91efd128b21619dec6",
+     "new": "fcba815e73202c09a29a99db0c268e0e434c99a07b9caf91efd128b21619dec6"
+    },
+    "visa_s2712_macaroni1.pt": {
+     "equal": true,
+     "hist": "13253a21fa3923b3627c4b213dcba4c76b472997abe65d5f8d3e6139cdf9c16b",
+     "new": "13253a21fa3923b3627c4b213dcba4c76b472997abe65d5f8d3e6139cdf9c16b"
+    },
+    "visa_s2712_macaroni2.pt": {
+     "equal": true,
+     "hist": "3adb544dc6e9ac0dd09e21ba60dd4af24cb782554ee2955ecbfd70cb72184ff1",
+     "new": "3adb544dc6e9ac0dd09e21ba60dd4af24cb782554ee2955ecbfd70cb72184ff1"
+    },
+    "visa_s2712_pcb1.pt": {
+     "equal": true,
+     "hist": "d251f8345ffea1e105b3f4d8ff86e5adf51d827bb441dccc1c7a283859cc38d9",
+     "new": "d251f8345ffea1e105b3f4d8ff86e5adf51d827bb441dccc1c7a283859cc38d9"
+    },
+    "visa_s2712_pcb2.pt": {
+     "equal": true,
+     "hist": "0d55a73cd42077a2387209d11963b1363d1856f8a053579ba4a134621a7ff9c6",
+     "new": "0d55a73cd42077a2387209d11963b1363d1856f8a053579ba4a134621a7ff9c6"
+    },
+    "visa_s2712_pcb3.pt": {
+     "equal": true,
+     "hist": "eb4f06b1b890888d8b0674a7f521cab24752826fccbe10c02d41cfea1875d2eb",
+     "new": "eb4f06b1b890888d8b0674a7f521cab24752826fccbe10c02d41cfea1875d2eb"
+    },
+    "visa_s2712_pcb4.pt": {
+     "equal": true,
+     "hist": "a92525676fc3cc7a1f7d8b5b8d3fee65df1c9bc9ad6c604b2f646989ad4672ff",
+     "new": "a92525676fc3cc7a1f7d8b5b8d3fee65df1c9bc9ad6c604b2f646989ad4672ff"
+    },
+    "visa_s2712_pipe_fryum.pt": {
+     "equal": true,
+     "hist": "dbb235e20478a09dbea9d3e1c4f39cb2d19e1fba8b3d4f0974cf33587f4a162b",
+     "new": "dbb235e20478a09dbea9d3e1c4f39cb2d19e1fba8b3d4f0974cf33587f4a162b"
+    },
+    "visa_s2712_stage.pt": {
+     "equal": true,
+     "hist": "212e4dcd2a1d91ea27d8c3b1cd349ee17ee8da2324dd773e324dabe1bce6a62d",
+     "new": "212e4dcd2a1d91ea27d8c3b1cd349ee17ee8da2324dd773e324dabe1bce6a62d"
+    },
+    "visa_s2713_candle.pt": {
+     "equal": true,
+     "hist": "0bd8f6cb523a85e006af882081ff0ad1a849f6388d5cb23e7c8e5c4b58c62141",
+     "new": "0bd8f6cb523a85e006af882081ff0ad1a849f6388d5cb23e7c8e5c4b58c62141"
+    },
+    "visa_s2713_capsules.pt": {
+     "equal": true,
+     "hist": "a363681760a033aa32b34e24f29cfd3849a90d87ba6bbabda9d10854bfa27500",
+     "new": "a363681760a033aa32b34e24f29cfd3849a90d87ba6bbabda9d10854bfa27500"
+    },
+    "visa_s2713_cashew.pt": {
+     "equal": true,
+     "hist": "571242cd1f2d0a56df1fd9b3e43ad871e8bac9afc73b552b5d6031ade5b687f8",
+     "new": "571242cd1f2d0a56df1fd9b3e43ad871e8bac9afc73b552b5d6031ade5b687f8"
+    },
+    "visa_s2713_chewinggum.pt": {
+     "equal": true,
+     "hist": "6aa0f22b162db32141ce8b3dbe78d8cce357b303e47ec0364248167b5732ee25",
+     "new": "6aa0f22b162db32141ce8b3dbe78d8cce357b303e47ec0364248167b5732ee25"
+    },
+    "visa_s2713_fryum.pt": {
+     "equal": true,
+     "hist": "613727a439ddd7ef8d2f910e578302d348312a3cb5a1d0784cdc9bf33b1d87e9",
+     "new": "613727a439ddd7ef8d2f910e578302d348312a3cb5a1d0784cdc9bf33b1d87e9"
+    },
+    "visa_s2713_macaroni1.pt": {
+     "equal": true,
+     "hist": "0d8b0123b6c1d385dcc50edba4f5cbf3e65958ae7956e97874f925cbda0ecddc",
+     "new": "0d8b0123b6c1d385dcc50edba4f5cbf3e65958ae7956e97874f925cbda0ecddc"
+    },
+    "visa_s2713_macaroni2.pt": {
+     "equal": true,
+     "hist": "b29fcf4c3244c3e9e3021d443575df99de240e38b8aafd52a94809b8c5608eb8",
+     "new": "b29fcf4c3244c3e9e3021d443575df99de240e38b8aafd52a94809b8c5608eb8"
+    },
+    "visa_s2713_pcb1.pt": {
+     "equal": true,
+     "hist": "a82237d8412f6b921835e7e928d844106de0aeb5abc771873d7960f47717c63d",
+     "new": "a82237d8412f6b921835e7e928d844106de0aeb5abc771873d7960f47717c63d"
+    },
+    "visa_s2713_pcb2.pt": {
+     "equal": true,
+     "hist": "906b1f2fd7c8693b4b57223120f879ffabf06769433555fce3a4667654cfbc64",
+     "new": "906b1f2fd7c8693b4b57223120f879ffabf06769433555fce3a4667654cfbc64"
+    },
+    "visa_s2713_pcb3.pt": {
+     "equal": true,
+     "hist": "c65857ee8a11b50d742389403c9b7a67846b7fe3db5f8a4bfb0f010962f14bbe",
+     "new": "c65857ee8a11b50d742389403c9b7a67846b7fe3db5f8a4bfb0f010962f14bbe"
+    },
+    "visa_s2713_pcb4.pt": {
+     "equal": true,
+     "hist": "ef74358929b5b9b86089d9d8c4af9ca278d9213ca6ece7698ab9f45cef6211b2",
+     "new": "ef74358929b5b9b86089d9d8c4af9ca278d9213ca6ece7698ab9f45cef6211b2"
+    },
+    "visa_s2713_pipe_fryum.pt": {
+     "equal": true,
+     "hist": "986f85754c7339c2dd5bee9159a2f0552737e28daf3a01c061e861d6e11a04f2",
+     "new": "986f85754c7339c2dd5bee9159a2f0552737e28daf3a01c061e861d6e11a04f2"
+    },
+    "visa_s2713_stage.pt": {
+     "equal": true,
+     "hist": "21052658592c9c9e4958ee34b88ebf5d1ac95c93b55e2c3992eb6a94f387d819",
+     "new": "21052658592c9c9e4958ee34b88ebf5d1ac95c93b55e2c3992eb6a94f387d819"
+    }
+   }
+  },
+  "seconds": 1142.546989972001,
+  "sizes_equal": true
+ },
+ "tierH_scores": {
+  "n": 18,
+  "n_equal": 18,
+  "rows": {
+   "mpdd_bracket_black.pt": {
+    "equal": true,
+    "hist": "c94a24f1811cd73ed1e5c1c83426ac44b870d92d2ca6e08d8c2dcdb0f7a3bdb3",
+    "new": "c94a24f1811cd73ed1e5c1c83426ac44b870d92d2ca6e08d8c2dcdb0f7a3bdb3"
+   },
+   "mpdd_bracket_brown.pt": {
+    "equal": true,
+    "hist": "b8dbf12ff24745d29f32b3ba23a3498b921cc8d876b385bc4159eaf77af068c9",
+    "new": "b8dbf12ff24745d29f32b3ba23a3498b921cc8d876b385bc4159eaf77af068c9"
+   },
+   "mpdd_bracket_white.pt": {
+    "equal": true,
+    "hist": "83ae152b74be3f7e1a91c3b62789fce4473ceb0a7827b343e6591a466a943f6c",
+    "new": "83ae152b74be3f7e1a91c3b62789fce4473ceb0a7827b343e6591a466a943f6c"
+   },
+   "mpdd_connector.pt": {
+    "equal": true,
+    "hist": "b2f1bcfaa4af239204de4cdc1550390743664c2a833ff9ca834ef16d3a80b2b7",
+    "new": "b2f1bcfaa4af239204de4cdc1550390743664c2a833ff9ca834ef16d3a80b2b7"
+   },
+   "mpdd_metal_plate.pt": {
+    "equal": true,
+    "hist": "498cca9c44f87f0cf296d3f419c87c1469c66ad8114de283a97b17f5a99a6f80",
+    "new": "498cca9c44f87f0cf296d3f419c87c1469c66ad8114de283a97b17f5a99a6f80"
+   },
+   "mpdd_tubes.pt": {
+    "equal": true,
+    "hist": "ebd2b25130eef1f96c322ab1ae26faaa69e8375fc528504373f8cb17aa21cb56",
+    "new": "ebd2b25130eef1f96c322ab1ae26faaa69e8375fc528504373f8cb17aa21cb56"
+   },
+   "visa_candle.pt": {
+    "equal": true,
+    "hist": "8ea1d942114e9e3ea6ee95b91027f3b7349546f2bd9f6739bd6e03525902d0a9",
+    "new": "8ea1d942114e9e3ea6ee95b91027f3b7349546f2bd9f6739bd6e03525902d0a9"
+   },
+   "visa_capsules.pt": {
+    "equal": true,
+    "hist": "1fee5fc4d00dea75613738a36c3a30c2d0386289e939755925597bfffe14243f",
+    "new": "1fee5fc4d00dea75613738a36c3a30c2d0386289e939755925597bfffe14243f"
+   },
+   "visa_cashew.pt": {
+    "equal": true,
+    "hist": "ed301aa4591bb006119a87fd104edc48b1f00b640e343329b1e7d5792812c401",
+    "new": "ed301aa4591bb006119a87fd104edc48b1f00b640e343329b1e7d5792812c401"
+   },
+   "visa_chewinggum.pt": {
+    "equal": true,
+    "hist": "5e75b0ac82a35dbd68daef6a214df760bf82ae4752e8cf476f3cbde871b6229e",
+    "new": "5e75b0ac82a35dbd68daef6a214df760bf82ae4752e8cf476f3cbde871b6229e"
+   },
+   "visa_fryum.pt": {
+    "equal": true,
+    "hist": "0fab837bae0f43f07aebc8f21370b6f80b9323fdd8b150058b4510e17858b347",
+    "new": "0fab837bae0f43f07aebc8f21370b6f80b9323fdd8b150058b4510e17858b347"
+   },
+   "visa_macaroni1.pt": {
+    "equal": true,
+    "hist": "44992edacd41392410509338d3990a81f39beb8f227a417118501002fc40367c",
+    "new": "44992edacd41392410509338d3990a81f39beb8f227a417118501002fc40367c"
+   },
+   "visa_macaroni2.pt": {
+    "equal": true,
+    "hist": "28a3727061bc58be17266abc68232bd45e0fbc82234388fa1cccf39ccf4cb631",
+    "new": "28a3727061bc58be17266abc68232bd45e0fbc82234388fa1cccf39ccf4cb631"
+   },
+   "visa_pcb1.pt": {
+    "equal": true,
+    "hist": "00a32b45fb38373c3706716f78ef7649dcbced8f13f0d6f47dc1a7eeb1192cfc",
+    "new": "00a32b45fb38373c3706716f78ef7649dcbced8f13f0d6f47dc1a7eeb1192cfc"
+   },
+   "visa_pcb2.pt": {
+    "equal": true,
+    "hist": "737760fbb845926cb74a372656dfe2df40f4401b21a41d49a4c868bc6591e82b",
+    "new": "737760fbb845926cb74a372656dfe2df40f4401b21a41d49a4c868bc6591e82b"
+   },
+   "visa_pcb3.pt": {
+    "equal": true,
+    "hist": "eae9f2517792b6090738791bd51871eca770aee9d96962905c68c6a7596b4c1c",
+    "new": "eae9f2517792b6090738791bd51871eca770aee9d96962905c68c6a7596b4c1c"
+   },
+   "visa_pcb4.pt": {
+    "equal": true,
+    "hist": "b4588be9b873f07a6d444914e61b4f8ac69980c44826c872b3f9c0f4390f0954",
+    "new": "b4588be9b873f07a6d444914e61b4f8ac69980c44826c872b3f9c0f4390f0954"
+   },
+   "visa_pipe_fryum.pt": {
+    "equal": true,
+    "hist": "7997efd5569112ab1cbd990884e29d3ec4c8271f62fc5bcb2d4cbc14f252b3e3",
+    "new": "7997efd5569112ab1cbd990884e29d3ec4c8271f62fc5bcb2d4cbc14f252b3e3"
+   }
+  },
+  "seconds": 7243.882801224001
+ },
+ "tierH_test_tokens": {
+  "n": 18,
+  "n_equal": 18,
+  "rows": {
+   "mpdd_bracket_black_test.pt": {
+    "equal": true,
+    "hist": "4593d45cd07712bc09cfd3c144826927fbb8d8b297585b9d3802eb3c685ff780",
+    "new": "4593d45cd07712bc09cfd3c144826927fbb8d8b297585b9d3802eb3c685ff780"
+   },
+   "mpdd_bracket_brown_test.pt": {
+    "equal": true,
+    "hist": "d99359527311b514ba61fabffb5dbe4c781a7d3542a7aa91c51fe0769c655910",
+    "new": "d99359527311b514ba61fabffb5dbe4c781a7d3542a7aa91c51fe0769c655910"
+   },
+   "mpdd_bracket_white_test.pt": {
+    "equal": true,
+    "hist": "b2856854cf023bc28b18814ae0c5cd7357d8256146a0fbdaa25c38ec4277118a",
+    "new": "b2856854cf023bc28b18814ae0c5cd7357d8256146a0fbdaa25c38ec4277118a"
+   },
+   "mpdd_connector_test.pt": {
+    "equal": true,
+    "hist": "a4e2327e2923eb62ad1cb2125d686e0353c8c29bbf3fc9ff58dd2d41d50931b9",
+    "new": "a4e2327e2923eb62ad1cb2125d686e0353c8c29bbf3fc9ff58dd2d41d50931b9"
+   },
+   "mpdd_metal_plate_test.pt": {
+    "equal": true,
+    "hist": "424e4d95e3dade1c094cf391b28ee58c2f03dd214192b4dd197e9a9071a1f370",
+    "new": "424e4d95e3dade1c094cf391b28ee58c2f03dd214192b4dd197e9a9071a1f370"
+   },
+   "mpdd_tubes_test.pt": {
+    "equal": true,
+    "hist": "4456f71f368ba3e2451446a5270c9cecb4340201c592cab670464b0157a46faf",
+    "new": "4456f71f368ba3e2451446a5270c9cecb4340201c592cab670464b0157a46faf"
+   },
+   "visa_candle_test.pt": {
+    "equal": true,
+    "hist": "3e1523fadb7200906ac483a2a409d5eea445f1056abacc74f936b487cb0fbf1c",
+    "new": "3e1523fadb7200906ac483a2a409d5eea445f1056abacc74f936b487cb0fbf1c"
+   },
+   "visa_capsules_test.pt": {
+    "equal": true,
+    "hist": "39b60ae9ad68fcb95d05f927bd77b8e7425939f3a98d38bb5298ac8774503b7f",
+    "new": "39b60ae9ad68fcb95d05f927bd77b8e7425939f3a98d38bb5298ac8774503b7f"
+   },
+   "visa_cashew_test.pt": {
+    "equal": true,
+    "hist": "8593a2b682d81c3c9e5795423ae34ed3f10c29f866f3c3e8f30129fd2112321b",
+    "new": "8593a2b682d81c3c9e5795423ae34ed3f10c29f866f3c3e8f30129fd2112321b"
+   },
+   "visa_chewinggum_test.pt": {
+    "equal": true,
+    "hist": "a86f147e36b2cbbe4c937b9998ba2864b522ba0019ae83545bba269dce0754e0",
+    "new": "a86f147e36b2cbbe4c937b9998ba2864b522ba0019ae83545bba269dce0754e0"
+   },
+   "visa_fryum_test.pt": {
+    "equal": true,
+    "hist": "b4309dffdd80c0f2bc8fee51f2eff21706fa733995f56a20689297d93d5e5cc9",
+    "new": "b4309dffdd80c0f2bc8fee51f2eff21706fa733995f56a20689297d93d5e5cc9"
+   },
+   "visa_macaroni1_test.pt": {
+    "equal": true,
+    "hist": "60230d294aefa7afe21b1bdbb0fa916ec0cb8cb885c6d7846075551108df5c8f",
+    "new": "60230d294aefa7afe21b1bdbb0fa916ec0cb8cb885c6d7846075551108df5c8f"
+   },
+   "visa_macaroni2_test.pt": {
+    "equal": true,
+    "hist": "0448ce0f055acddd4418d8dc2c4e3cf9dbbb6f9dec5e8ec05e2d8b3e77d928b3",
+    "new": "0448ce0f055acddd4418d8dc2c4e3cf9dbbb6f9dec5e8ec05e2d8b3e77d928b3"
+   },
+   "visa_pcb1_test.pt": {
+    "equal": true,
+    "hist": "f371a762849662fc0938018edb2d5b510d12316cb4aee8ebbb594e65f04c235b",
+    "new": "f371a762849662fc0938018edb2d5b510d12316cb4aee8ebbb594e65f04c235b"
+   },
+   "visa_pcb2_test.pt": {
+    "equal": true,
+    "hist": "ab5833a4589bee69efb3389386903c31fd2d85fd03423db8d8dce624f33b3fb9",
+    "new": "ab5833a4589bee69efb3389386903c31fd2d85fd03423db8d8dce624f33b3fb9"
+   },
+   "visa_pcb3_test.pt": {
+    "equal": true,
+    "hist": "c85e9e9d63696c67eb0ee840bf472e0fac2450a94e4163f92e2c87f9bc016ed1",
+    "new": "c85e9e9d63696c67eb0ee840bf472e0fac2450a94e4163f92e2c87f9bc016ed1"
+   },
+   "visa_pcb4_test.pt": {
+    "equal": true,
+    "hist": "fd4b131c56db2a6c62f77492810f7e4dfba112bf70b25e63e0e088f698ad3316",
+    "new": "fd4b131c56db2a6c62f77492810f7e4dfba112bf70b25e63e0e088f698ad3316"
+   },
+   "visa_pipe_fryum_test.pt": {
+    "equal": true,
+    "hist": "a31401faad55cc1bcaf906244eef4e39d9e6b571edf91737513fa791c901479b",
+    "new": "a31401faad55cc1bcaf906244eef4e39d9e6b571edf91737513fa791c901479b"
+   }
+  }
+ },
+ "tierH_visa_train_tokens": {
+  "n": 12,
+  "n_equal": 12,
+  "rows": {
+   "candle": {
+    "equal": true,
+    "hist": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+    "new": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd"
+   },
+   "capsules": {
+    "equal": true,
+    "hist": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c",
+    "new": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c"
+   },
+   "cashew": {
+    "equal": true,
+    "hist": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+    "new": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035"
+   },
+   "chewinggum": {
+    "equal": true,
+    "hist": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+    "new": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916"
+   },
+   "fryum": {
+    "equal": true,
+    "hist": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+    "new": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014"
+   },
+   "macaroni1": {
+    "equal": true,
+    "hist": "a81ce5c9134301cc169d2001aeae5cfa48e5d10dfbd5d9f293450183469896e2",
+    "new": "a81ce5c9134301cc169d2001aeae5cfa48e5d10dfbd5d9f293450183469896e2"
+   },
+   "macaroni2": {
+    "equal": true,
+    "hist": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+    "new": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf"
+   },
+   "pcb1": {
+    "equal": true,
+    "hist": "55a8c58ac49cbbd1132f1a80c801859d89bf0f3895b96dc16c806b28ea06facc",
+    "new": "55a8c58ac49cbbd1132f1a80c801859d89bf0f3895b96dc16c806b28ea06facc"
+   },
+   "pcb2": {
+    "equal": true,
+    "hist": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac",
+    "new": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac"
+   },
+   "pcb3": {
+    "equal": true,
+    "hist": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+    "new": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607"
+   },
+   "pcb4": {
+    "equal": true,
+    "hist": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94",
+    "new": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94"
+   },
+   "pipe_fryum": {
+    "equal": true,
+    "hist": "8bf64b6e71d20aba347fed4e47e08e859974ef6bf72b2c416c1b985c8b0f3afa",
+    "new": "8bf64b6e71d20aba347fed4e47e08e859974ef6bf72b2c416c1b985c8b0f3afa"
+   }
+  }
+ }
+}

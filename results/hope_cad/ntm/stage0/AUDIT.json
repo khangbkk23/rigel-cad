@@ -1,0 +1,6 @@
+{
+  "bank_reproduces_calm02a_max_abs": 0.0,
+  "max_abs_ap_vs_sklearn": 1.1102230246251565e-16,
+  "max_abs_auroc_vs_sklearn": 1.1102230246251565e-16,
+  "pass": true
+}

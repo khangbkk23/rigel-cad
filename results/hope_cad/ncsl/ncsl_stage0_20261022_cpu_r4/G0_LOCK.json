@@ -1,0 +1,67 @@
+{
+  "anomaly_access": false,
+  "arms": [
+    "A",
+    "B-uniform",
+    "B-adaptive",
+    "C-fixedS",
+    "C-NCSL"
+  ],
+  "cache_checks": {
+    "cache_files": {
+      "bottle": {
+        "bytes": 503408225,
+        "path": "results/hope_cad/frozen_features_v1/clean/bottle_train.pt",
+        "rows": 209,
+        "sha256": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3"
+      },
+      "carpet": {
+        "bytes": 674421025,
+        "path": "results/hope_cad/frozen_features_v1/clean/carpet_train.pt",
+        "rows": 280,
+        "sha256": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179"
+      },
+      "hazelnut": {
+        "bytes": 941779823,
+        "path": "results/hope_cad/frozen_features_v1/clean/hazelnut_train.pt",
+        "rows": 391,
+        "sha256": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180"
+      }
+    },
+    "checked_rows": 409,
+    "path_and_content_match": true,
+    "witness_rows": 59,
+    "writer_rows": 350
+  },
+  "cache_sha256": {
+    "clean/bottle_train.pt": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+    "clean/carpet_train.pt": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+    "clean/hazelnut_train.pt": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180"
+  },
+  "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "config_hash": "a5692b22a27c6d658578911dcb1fbdc29e7f75b8df0163ee41490de7758304bb",
+  "environment": {
+    "cuda": false,
+    "python": "3.11.17",
+    "torch": "2.10.0+cu126"
+  },
+  "epochs": 4,
+  "fit_split": "image-level deterministic 80/20 within causal prefix",
+  "init": "U seeded QR nonzero (0.1), V=0",
+  "lr": 0.05,
+  "metric": "W=I+UV^T, dim=768, rank=32",
+  "preservation": "hard bounded distortion only",
+  "protocol_sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+  "reselect_every": 2,
+  "schema": "ncsl_stage0_g0_v1",
+  "seed": 20261022,
+  "source_canonical_digest": "060579457d344992eef159b1d4f1a86c34dd9283b97b70d3c3a386006b0f4dcc",
+  "source_hashes": {
+    "PROTOCOL.md": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+    "exps/ncsl/core.py": "7e211f9a3fe33d149a276eadc47cb0538ecd7a37cb2f072e9ef3a3216c2cbd21",
+    "exps/ncsl/protocol.py": "16e64063f5c17647ad2a00abc94c6598759ccee6a5f61b4f5fc6ecb35e81a56d",
+    "exps/ncsl/run_stage0.py": "c251c954066810d5839012c987a6523ab1ab54edda973499511d2d8038d5b3b7"
+  },
+  "spectral_bound": 0.25,
+  "tau": 0.001
+}

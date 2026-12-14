@@ -1,0 +1,201 @@
+{
+ "caveat": "open loop: counterfactual lam values are first-order predictions, not runs",
+ "decomposition": {
+  "frac_block_events_l2_dominates": 0.7919753086419753,
+  "median_abs_l2": 2.6929331494222767e-05,
+  "median_abs_signal": 5.271836590830173e-06,
+  "reconstruction_max_abs": 8.131516293641283e-20,
+  "recorded_sign_agreement_with_pooled_mean": 0.5172839506172839,
+  "signal_sign_agreement_with_pooled_mean": 0.7253086419753086
+ },
+ "events": 180,
+ "replay_counterfactual": [
+  {
+   "a_after_event": {
+    "100": {
+     "bottleneck.0": 0.6412,
+     "decoder.0": 0.6365,
+     "decoder.1": 0.9323,
+     "decoder.2": 1.1962,
+     "decoder.3": 1.1956,
+     "decoder.4": 0.8592,
+     "decoder.5": 1.1515,
+     "decoder.6": 1.1882,
+     "decoder.7": 1.1994
+    },
+    "180": {
+     "bottleneck.0": 0.6292,
+     "decoder.0": 0.6228,
+     "decoder.1": 0.9714,
+     "decoder.2": 1.2043,
+     "decoder.3": 1.2044,
+     "decoder.4": 0.818,
+     "decoder.5": 1.1516,
+     "decoder.6": 1.194,
+     "decoder.7": 1.2045
+    },
+    "20": {
+     "bottleneck.0": 0.739,
+     "decoder.0": 0.7402,
+     "decoder.1": 0.8863,
+     "decoder.2": 1.1459,
+     "decoder.3": 1.1418,
+     "decoder.4": 0.9594,
+     "decoder.5": 1.1031,
+     "decoder.6": 1.1359,
+     "decoder.7": 1.1485
+    },
+    "60": {
+     "bottleneck.0": 0.6419,
+     "decoder.0": 0.6399,
+     "decoder.1": 0.9555,
+     "decoder.2": 1.1765,
+     "decoder.3": 1.1743,
+     "decoder.4": 0.9152,
+     "decoder.5": 1.1407,
+     "decoder.6": 1.173,
+     "decoder.7": 1.1829
+    }
+   },
+   "lam": 0.0,
+   "max_abs_a_minus_1": 0.37918991749147635,
+   "phi_end": [
+    -1.5712787675675635,
+    -1.7978044893158769,
+    0.3495281226444549,
+    1.8985428529100017,
+    1.9016129288190855,
+    -0.1613633903761518,
+    1.1788247184223664,
+    1.6681731767754877,
+    1.904362351898912
+   ],
+   "saturated_blocks_end": 3
+  },
+  {
+   "a_after_event": {
+    "100": {
+     "bottleneck.0": 0.7559,
+     "decoder.0": 0.7613,
+     "decoder.1": 0.9724,
+     "decoder.2": 1.1278,
+     "decoder.3": 1.1406,
+     "decoder.4": 0.9148,
+     "decoder.5": 1.0432,
+     "decoder.6": 1.1105,
+     "decoder.7": 1.1734
+    },
+    "180": {
+     "bottleneck.0": 0.8051,
+     "decoder.0": 0.7936,
+     "decoder.1": 0.9894,
+     "decoder.2": 1.0961,
+     "decoder.3": 1.1322,
+     "decoder.4": 0.9478,
+     "decoder.5": 1.0028,
+     "decoder.6": 1.0772,
+     "decoder.7": 1.1558
+    },
+    "20": {
+     "bottleneck.0": 0.7712,
+     "decoder.0": 0.7718,
+     "decoder.1": 0.9458,
+     "decoder.2": 1.1287,
+     "decoder.3": 1.1273,
+     "decoder.4": 0.9339,
+     "decoder.5": 1.0567,
+     "decoder.6": 1.1167,
+     "decoder.7": 1.1479
+    },
+    "60": {
+     "bottleneck.0": 0.7021,
+     "decoder.0": 0.7055,
+     "decoder.1": 0.9928,
+     "decoder.2": 1.1315,
+     "decoder.3": 1.1399,
+     "decoder.4": 0.9224,
+     "decoder.5": 1.0795,
+     "decoder.6": 1.1437,
+     "decoder.7": 1.1827
+    }
+   },
+   "lam": 1e-05,
+   "max_abs_a_minus_1": 0.2999143701151774,
+   "phi_end": [
+    -0.686343684565213,
+    -0.753594101964609,
+    -0.00074315652155397,
+    0.303717892005911,
+    0.4097229534234927,
+    -0.12535581983823657,
+    0.03791601671594947,
+    0.2494041802188643,
+    0.4817365604922549
+   ],
+   "saturated_blocks_end": 0
+  }
+ ],
+ "replay_launched": {
+  "a_after_event": {
+   "100": {
+    "bottleneck.0": 0.9989,
+    "decoder.0": 1.0005,
+    "decoder.1": 1.0029,
+    "decoder.2": 0.9992,
+    "decoder.3": 0.9975,
+    "decoder.4": 1.0023,
+    "decoder.5": 0.9988,
+    "decoder.6": 0.9987,
+    "decoder.7": 1.0012
+   },
+   "180": {
+    "bottleneck.0": 0.9988,
+    "decoder.0": 1.0012,
+    "decoder.1": 1.0003,
+    "decoder.2": 1.0016,
+    "decoder.3": 0.9999,
+    "decoder.4": 1.0006,
+    "decoder.5": 1.001,
+    "decoder.6": 0.9994,
+    "decoder.7": 0.9971
+   },
+   "20": {
+    "bottleneck.0": 0.9977,
+    "decoder.0": 1.0014,
+    "decoder.1": 0.9969,
+    "decoder.2": 1.0001,
+    "decoder.3": 1.0008,
+    "decoder.4": 0.9998,
+    "decoder.5": 1.0012,
+    "decoder.6": 1.0014,
+    "decoder.7": 1.0007
+   },
+   "60": {
+    "bottleneck.0": 1.0006,
+    "decoder.0": 0.9877,
+    "decoder.1": 1.0029,
+    "decoder.2": 0.9967,
+    "decoder.3": 0.9973,
+    "decoder.4": 1.0015,
+    "decoder.5": 1.0004,
+    "decoder.6": 1.0029,
+    "decoder.7": 1.0101
+   }
+  },
+  "lam": 0.001,
+  "max_abs_a_minus_1": 0.06299026174821809,
+  "phi_end": [
+   -0.004016100366624583,
+   0.0030281429769928635,
+   0.0002802745237075043,
+   0.004178287779667363,
+   -0.0006903911901506811,
+   0.0013119015819672384,
+   0.002411364214322653,
+   -0.0022030991753609723,
+   -0.008880176437678716
+  ],
+  "saturated_blocks_end": 0
+ },
+ "run": "N_per_task_seed2711_from6"
+}

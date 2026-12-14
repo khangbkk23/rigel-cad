@@ -1,0 +1,19 @@
+{
+ "change": "exps/rh01/run.py: train_stage_guarded = verbatim copy of locked exps.dinomaly.run.train_stage plus a skip-step guard: on a non-finite loss or gradient norm, gradients are discarded, no optimizer update, scheduler still advances, the skip is recorded; >10 skips in total or 3 consecutive stops the run. Used for every RH-01 training stage from now on (R15 seeds 2712/2713 stages 2-15, J15 all seeds). Loss summaries use nanmean. exps/rh01/test_rh01.py: GPU equivalence test (guarded == locked on finite data) and guard test.",
+ "decided_by": "User, 2026-10-24, in session: option 'A: Skip-step guard (Recommended)'",
+ "diagnosis": "All 15 cached feature files finite with comparable ranges; failing batch (exact sampler replay) contains 16 ordinary normals. Most likely a BF16 (deviation D4) numerical event; not reproduced.",
+ "files": {
+  "exps/rh01/run.py": {
+   "amended_sha256": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
+   "locked_sha256": "02e2485864e9644cf7a7cfeb10cf60d502f695788e45040b9cfa6c2384e13b78"
+  },
+  "exps/rh01/test_rh01.py": {
+   "amended_sha256": "9e312961d3ad937769b78053e401f29e12019e8a2fe5c7ecfbf6b07b4e5c70cf",
+   "locked_sha256": "bc2368fc4ac88a8e15afda170c19956466d4c5d32ea550875fb1db90e816d017"
+  }
+ },
+ "matching_argument": "R15 seed 2711 (completed with the locked function) had no non-finite loss in any of its 9,338 steps (the locked function requires it) and finite held-out statistics after its last step, so the guard would never have fired: its result is identical to what the guarded function would have produced. Arms remain matched. No configuration, threshold, budget, order or decision rule changes.",
+ "rerun": "J15 seed 2711 from scratch (empty run directory; failure log preserved); the locked chain then continues unchanged.",
+ "trigger": "Stop rule: J15 seed 2711 raised 'non-finite loss at iteration 6778' (logs/train_J15_2711_FAIL1.log, sha256 5ba57cb0ea2b765bfb62e2dd3a5baa3467d2128665616e0efb055daafa51ab54). No scoring, metric or development read had occurred.",
+ "utc": "2026-10-24T13:23:18.848228+00:00"
+}

@@ -1,0 +1,33 @@
+{
+ "control_bytes": 65001984,
+ "control_sizes": [
+  4394,
+  2653,
+  2197,
+  2221,
+  2197,
+  4394,
+  4394,
+  4426,
+  4402,
+  4418,
+  4426,
+  2197
+ ],
+ "files": {
+  "visa_candle.pt": "1b9b9a5734d7feb52ce0c4d56b7c75ba847800d92dcd96a1608ef81a0d289f5f",
+  "visa_capsules.pt": "f0ac7373c83b987261800bf10fe7a05e2bc30b3f7963d589673f787b141c9703",
+  "visa_cashew.pt": "a4a801e15690f64895b69d269376475caac22d7983d4ed32095e26e3e86f75fd",
+  "visa_chewinggum.pt": "782a77dbdf02b4cd968fcd74a5f79761c728d322181cbf1210a4186ad2b2a3f5",
+  "visa_fryum.pt": "bf2d808056a603d9bc9e1edabe6f4f2b5c9da5406c7b7090c0a54185982b049c",
+  "visa_macaroni1.pt": "d3ac21b9d095873847fc192b26eacc065ba2a3f1e307c48595497f95a29e37ee",
+  "visa_macaroni2.pt": "9e6522b331e83c0469be3dfd13197e3d2cc63b596f92225ebe2d16d994dbe5c4",
+  "visa_pcb1.pt": "f3403b6fe5a11e4eb504f761a38029e114553890f7ddd06622f705bfcfe5f6e6",
+  "visa_pcb2.pt": "34523efb5171de7a4d5fa2aecc1e80e51ce0e3c8a3972dc24b5c54de7c85b60d",
+  "visa_pcb3.pt": "c2609d2f5908867f74fcb487b1a42090894c8cc258c99a4a05a6afc1dea1be62",
+  "visa_pcb4.pt": "dfa84ecdb5487d3e01e957a53e9b522575a106cab9767120081d811a445b680b",
+  "visa_pipe_fryum.pt": "bf8a05e85ad19f22fdcc88339552843ae1a1a87b2aef21daa56b3fdf81d7db78"
+ },
+ "memory_bytes": 62638080,
+ "r1_distance_parity_max_abs": 0.0006080865859985352
+}

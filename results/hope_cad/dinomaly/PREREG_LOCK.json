@@ -1,0 +1,20 @@
+{
+ "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+ "locked_utc": "2026-10-23T17:36:27.147834+00:00",
+ "preflight": {
+  "PREFLIGHT.json": "38168553088110aa7598056fd21bba03a9c60a83dffe154e605487c1ef2e4d55",
+  "PREFLIGHT_2.json": "ac0fd2385fb047d13c181ab60fdeaa1d8f147bfb5917614dd9cd324f15a0ee14"
+ },
+ "protocol_sha256": "8faefd2b89d7ba57ba767bacb077e4fa08e1eb03818a6766ce98993477085be3",
+ "sources": {
+  "protocols/task_drf_01_dinomaly_reconstruction_feasibility.md": "31efca3a1c5a26ae2c0700808e564f6a4d5a7a4148cb24e9d74b25a6186fd904",
+  "exps/dinomaly/analysis.py": "ba470d198954285d08db36310571a3f53a24e10e4c74abae6403d567f15291b1",
+  "exps/dinomaly/common.py": "6eea1dcfcb5fde835b3e1a99786da5a66886a414a3189922218b0d499b1e5bb7",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
+  "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+  "exps/task_p/p2/metrics.py": "08df93fa18fb58fb8f975d15898e7f2add248e0574a81ba31b21840777c6362b"
+ }
+}

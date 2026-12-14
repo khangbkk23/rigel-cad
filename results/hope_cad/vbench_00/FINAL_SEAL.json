@@ -1,0 +1,25 @@
+{
+  "lock_sha256": "ae5ad29c62b05d06c6a76bbd85c5d2cdab790ba988c8cfcd6f7b94c0ec930a8c",
+  "files": {
+    "CELLS.json": "3b809eb51e415708a36a7f1ed816f409eb7960486d9af3c7b29dc3cfee4f97be",
+    "FIDELITY.json": "bb987de65cd14acc59df454a42c0363a81b8f27ce3b805a2a669716a9c04dd27",
+    "final.pt": "f05b8a3b592801f16fe461c100738088645677074f18481ccfade24ea3babed2",
+    "LOCK.json": "ae5ad29c62b05d06c6a76bbd85c5d2cdab790ba988c8cfcd6f7b94c0ec930a8c",
+    "RESULT.json": "e6049e231b1a204ab079991dc77010a0314a1d35e2b619a7697da90fd9793b12",
+    "scores_candle.pt": "71ce7654ad30870a65152243923585e951292945f83b379944c8923cc5dc963a",
+    "scores_capsules.pt": "3582fac48ef8f913e13c5bd1b6e6c23e8ca5fd0bbaea5cc194918ab6ad82f668",
+    "scores_cashew.pt": "ca8a8e95f8cb223c767b0798d5e65a62afb135c04f0199c183b88f5724cfab45",
+    "scores_chewinggum.pt": "5bd2d78b58b5a647f76977acbf5e405a2a7bf0eeb58ad4481022fc672fbfe2e6",
+    "SCORES_COMPLETE.json": "6974c0fe4991b248adb9d62cceb1240f0c121843ef6b8b0b9b89756fb13cae6d",
+    "scores_fryum.pt": "16f044a4a1a574124482b26c712bd84e6688f956eb2e714cf892b3c5b1d930bd",
+    "scores_macaroni1.pt": "1752df84c0e0ca618ce146b7ada58af605a2aa9ea21efdc093002e18e4b2b0e7",
+    "scores_macaroni2.pt": "d29f4430fbbf0b46d5fbe6b4e78b5d9f2c5fcb9f6ac56db32c31b128e00f0e10",
+    "scores_pcb1.pt": "655355aae2f15b682b0f02f3ed127cce0ae1e470a623cfde7637734e6e5d01c0",
+    "scores_pcb2.pt": "af387f2f91b20b4f6daa838ed71e4f32eed5a0441a6c34aec4730554cd4c76a6",
+    "scores_pcb3.pt": "306d64b0cb192b0d4785aeb349d5923ab997055a4ba43aa68643a751b5e46192",
+    "scores_pcb4.pt": "bffbe6708563311792c15a33f1a55dd922f7dea13a6f992a7cc8dc20033d788d",
+    "scores_pipe_fryum.pt": "56c36613aafd34d4b88ee33448dc553ce28b1975cff3a8f692ae5552839c09e5",
+    "STARTED.json": "70167d11156c6057ef6e4e41fd9fa2985b2568450b3e8f6b26cea8073c48ed15",
+    "TRAIN_COMPLETE.json": "376464ffd54403e25e1ff2d8fef31f43ed431f4486aea3e8f7361191eda6b202"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "sources": {
+    "exps/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+    "exps/nar_b14_01/test_run.py": "eb5c3e827c8395c0bf40811d2d8ecdbbd206e04a6a3a708487cfedcbb844a237",
+    "exps/nar_patch_01/run.py": "eb0ef4730cdfd7cbf608136be2284df5ec62d716e926aaa50e7e0953d4ed82bf",
+    "exps/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/nar_pilot_00/cost.py": "3ef1f4fef964dfe32b482b88fe5dc3d60cacadecaabcdc605b501f40f1d3bbfa",
+    "exps/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+    "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+    "protocols/task_nar_b14_01.md": "cc7fe9bced0e949df12c5c672037e1985d70863121dfe93e5bed45d4ad5cbaab"
+  },
+  "historical_sources": {
+    "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+    "exps/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "exps/nar_pilot_00/run.py": "28a0bd71f725d11c6263ed2e8968b21db0814afd6a88e728d78745e9e013921f",
+    "exps/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
+    "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+    "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+    "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+    "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a",
+    "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
+    "protocols/plans/nar_full_15_protocol.md": "b9e036339ce0d1e2b698f6494b9933a04ecf44a4c13bc3eb12fb8c996b29c209"
+  },
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "encoder": "checkpoints/dinov2/dinov2_vitb14_reg4_pretrain.pth",
+  "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "inputs": {
+    "bottle": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/bottle_train.pt",
+        "sha256": "c307d402a40131df2473af1ab9489e5a7e5331cdc8018d48a82bdb27b7a5c5c4",
+        "metadata_sha256": "7d1a4de1020bf2d97d8046dc919efb1c6d3bf13e244f6cfbbd7162d5476eb0b6",
+        "n": 209
+      }
+    },
+    "cable": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/cable_train.pt",
+        "sha256": "05d8a7c660f86731de53c3991408eab7aeb34940e55e059f28538726774daccf",
+        "metadata_sha256": "030a196ca58648bc65cce301a3b0b789da64e241af4accbf7368d104cfa8bd70",
+        "n": 224
+      }
+    },
+    "capsule": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/capsule_train.pt",
+        "sha256": "0dd53393f7ce782361d749f9becf860536426a41520f113e1474ce7a18b2432f",
+        "metadata_sha256": "ef0909873a641f5dc1575e2690ee89d7c322a994db6b5c6198fff890e9c3915e",
+        "n": 219
+      }
+    },
+    "carpet": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/carpet_train.pt",
+        "sha256": "ce7aba72d15b24598bebec7cd825bf2eec8866093373bb126bfb6b7c538251dc",
+        "metadata_sha256": "15fcca8a7952af6a0f945c20db39761001a342871e36602c26807bbc5460a273",
+        "n": 280
+      }
+    },
+    "grid": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/grid_train.pt",
+        "sha256": "790e9533a0f8bd600748ce3e5005aefdc8f7e0957e54f77ad1612e246ff01089",
+        "metadata_sha256": "d00f705ba1380f0c882281fe64f484018d285f5d865c5470b7b5520138fd0d48",
+        "n": 264
+      }
+    },
+    "hazelnut": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/hazelnut_train.pt",
+        "sha256": "226d2b2ee176be2d8a85716ce0f029e89cfde1ca8a7e84660e55bb4b08421555",
+        "metadata_sha256": "7f61a35e8a66cb7205a6382e9507dbe7bf478cba21f8d9bf26b583643c1e16c9",
+        "n": 391
+      }
+    },
+    "leather": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/leather_train.pt",
+        "sha256": "c20013a14cc5946dd0a554c295d91ec614a5833639195b84ab7562a4f7f5b1f3",
+        "metadata_sha256": "7441fdae66ab7b8556559c951163ed65b62c3e57017c01381c20ad94cd315b14",
+        "n": 245
+      }
+    },
+    "metal_nut": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/metal_nut_train.pt",
+        "sha256": "19c2aa36525bf8a50e22f0579bd3c976c74d4fc1603b69fe840a81544e065229",
+        "metadata_sha256": "3d18222883fe700878ea2b51f7ca60743e7b7b4304778bfc1ee180d608acf68e",
+        "n": 220
+      }
+    },
+    "pill": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/pill_train.pt",
+        "sha256": "dc1faac978fb1f81aff80e6a534cce37bb8f408ecfdf8d453c27022a2bc756d3",
+        "metadata_sha256": "2ed4317a246c5d3519cd28a5ca43cfb63ff9a1bf7f2a04c9fd31c63bf773add2",
+        "n": 267
+      }
+    },
+    "screw": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/screw_train.pt",
+        "sha256": "12d72914769613811934bcc019e6e2232983351e1c4ab26874dd89a61c93c068",
+        "metadata_sha256": "8cf14b65725618795a15564e7546599a7f335feeead0e85261647f91be18c72d",
+        "n": 320
+      }
+    },
+    "tile": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/tile_train.pt",
+        "sha256": "33f69c33218128df625f62281817a6591d3161fbfb8878df523d1eb97a1caf89",
+        "metadata_sha256": "b2ba6d438130b749687b732fca86a9b82f232efef5052edaf07a657d1d337f37",
+        "n": 230
+      }
+    },
+    "toothbrush": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/toothbrush_train.pt",
+        "sha256": "03ad2f629a780316312a284466f5497df377ba8a94d098eed61d5d74ebb31e32",
+        "metadata_sha256": "5afeec329efaacf886d1a7fc66644f7e12578630874ab73308bea7f913a922c3",
+        "n": 60
+      }
+    },
+    "transistor": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/transistor_train.pt",
+        "sha256": "8669694b1c3525803b9d3b59bc6d319682f46dade59581d790216a55e7cae838",
+        "metadata_sha256": "4baf783ad637d060aa79b55fa224e0ddbe1eca5c3e81c3e7c83d39edc915b000",
+        "n": 213
+      }
+    },
+    "wood": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/wood_train.pt",
+        "sha256": "ea25c3014db7e2d02c298b668171702296ec48d55dd44f70ba82d5518a10f00d",
+        "metadata_sha256": "bf80a5cb196c3369f6fb996a20c4ad85d5741b57cb1b40184efed5573d6ef9ba",
+        "n": 247
+      }
+    },
+    "zipper": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/zipper_train.pt",
+        "sha256": "41f56c6c9b0a32b65462b32a4ecc3c45da0c4970320947e659d2ccb6bc97b261",
+        "metadata_sha256": "900561960bac9e436ef4995318213514d1b5d2e419f50c39fc287fc22148defa",
+        "n": 240
+      }
+    }
+  },
+  "cfg": {
+    "rank": 8,
+    "steps": 300,
+    "lr": 0.002,
+    "final_ratio": 0.1,
+    "warmup": 20,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0001,
+    "eps": 1e-10,
+    "clip": 0.1,
+    "m": 10,
+    "eta_lam": 0.2,
+    "lam_max": 2.0794415416798357,
+    "beta": 0.5
+  },
+  "seed": 2711,
+  "order": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "caps": {
+    "wall_seconds": 3600,
+    "gpu_seconds": 2700,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 700000000
+  },
+  "feature_cap_bytes": 14000000000,
+  "arm": "warm_patch_b14",
+  "reference_result_sha256": "7b24a63c986992dea4f9c17b048419fadd4a9697fa696cb33d425c1a5c34eda3",
+  "gate": {
+    "comparison": "B14 warm+patch minus B8 warm+patch (NAR-PATCH-01)",
+    "ap_delta": 0.01,
+    "ci_lower": 0,
+    "image_tolerance": 0.01,
+    "acquisition_tolerance": 0.01,
+    "fm_tolerance": 0.01,
+    "bootstrap_seed": 20261117,
+    "bootstrap_B": 2000
+  },
+  "torch": "2.10.0+cu126",
+  "cuda_build": "12.6"
+}

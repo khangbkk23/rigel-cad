@@ -1,0 +1,150 @@
+{
+ "images": 800,
+ "results": {
+  "J15_2711_final/bf16": {
+   "den_min": 1.953125,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -38.75,
+   "rows": 60595200
+  },
+  "J15_2711_final/fp32": {
+   "den_min": 2.9704294204711914,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -38.606048583984375,
+   "rows": 60595200
+  },
+  "R15_2711_final/bf16": {
+   "den_min": 0.47265625,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -30.25,
+   "rows": 60595200
+  },
+  "R15_2711_final/fp32": {
+   "den_min": 0.5717120170593262,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -31.051780700683594,
+   "rows": 60595200
+  },
+  "R15_2711_stage8/bf16": {
+   "den_min": 1.4375,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -27.125,
+   "rows": 60595200
+  },
+  "R15_2711_stage8/fp32": {
+   "den_min": 1.451136589050293,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -27.22511100769043,
+   "rows": 60595200
+  },
+  "R15_2712_final/bf16": {
+   "den_min": 0.734375,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -27.875,
+   "rows": 60595200
+  },
+  "R15_2712_final/fp32": {
+   "den_min": 1.0640332698822021,
+   "den_zero": 0,
+   "nonfinite_out": 0,
+   "per_block_phi_q_zero": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "phi_q_zero_rows": 0,
+   "q_raw_min": -28.127981185913086,
+   "rows": 60595200
+  }
+ },
+ "train_mode_dropout": true
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "event": 100,
+      "bitwise_state_equal": true
+    },
+    {
+      "event": 200,
+      "bitwise_state_equal": true
+    },
+    {
+      "event": 300,
+      "bitwise_state_equal": true
+    },
+    {
+      "event": 350,
+      "bitwise_state_equal": true
+    }
+  ]
+}

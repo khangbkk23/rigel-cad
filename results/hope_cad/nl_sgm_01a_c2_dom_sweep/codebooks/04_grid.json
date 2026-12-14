@@ -1,0 +1,13 @@
+{
+ "category": "grid",
+ "codebook_sha256": "cb9875c39c907a869d9957d40788b208308d7bf751d31d1657ed8ddafe618f56",
+ "encode_seconds": 46.01945233345032,
+ "fit_pool_rows": 98784,
+ "fit_rows": 98784,
+ "fit_sample_gids_sha": "ea26fe9c3a1e106c04f8e58ec475764ff1c42bc26d47b864a6b6e948ebafb047",
+ "fit_seconds": 277.7459681034088,
+ "peak_rss_gb": 3.037212371826172,
+ "sel_nmse": 0.1741224684802642,
+ "sel_pool_rows": 98784,
+ "t": 4
+}

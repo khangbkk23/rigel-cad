@@ -1,0 +1,7 @@
+{
+  "reason": "profile.py shadowed stdlib profile under pytest prepend imports; corrected filename and source validation only after measurement completed",
+  "old_source_sha256": "43907763e2acbc6898bf6da633c5998646969e4d740a8b9252dbbe0a26d7bde5",
+  "new_source_sha256": "eff02e6d27de65765f11fa2353add06bf56a7971dcf708b86221f9edba6f161a",
+  "profile_lock_sha256": "263b7ce5e058bca5f66a8957308ddc684daab22288466659517e154e89cea485",
+  "unchanged": "All run(), traced(), build(), numeric operations, workloads and measurement results; no GPU rerun"
+}

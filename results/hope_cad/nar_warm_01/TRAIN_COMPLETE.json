@@ -1,0 +1,48 @@
+{
+  "lock_sha256": "4161317d00aa0a07b23d55b02e2750dbd30881785ef0e15e6c99cb56d74fdd1c",
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "checkpoints": {
+    "stage01.pt": "5c55f295ab9c34f3f7e14d7570b8e6dc6c31855d9d64f17e86d757a76442c367",
+    "stage02.pt": "2226bd526af65c9a126580360f434884c9ae96cfec68f8c3de1eb8000e42dbf6",
+    "stage03.pt": "f1cf901d9e12069ab8db3c3970425477a9032a622d76993714cebdf2fd6511af",
+    "stage04.pt": "6a05d916604f0f353abd1bae71d4fb11a25269587ad57c3aea2673bd032e011c",
+    "stage05.pt": "5509f83fc2a08d091c4f1e32c5b0483524eae66986f9fd9a8d00a096999f2870",
+    "stage06.pt": "547bd700b44e1324156128de9189ac8c12d816a35e98bb9a1c9bf3bcca58640c",
+    "stage07.pt": "c39206ce7c6b92de03d06a4ebadb808ddce490e8c676633d59f4a1e9c72ac628",
+    "stage08.pt": "a1435dfb3a384528b1a7af808796ed13e6943f7377ff48a831ccaa072629c5a8",
+    "stage09.pt": "f6a6989a275bcf4782e3d6501832b1cb18bc23c902ad50b2ed3fa72d93e16341",
+    "stage10.pt": "dc0f012f6bf2b2f82d1a3f1660be4289c5760925d6768b55a70bac5caee753ff",
+    "stage11.pt": "bca147f08b40d1804421e9c74a818cb6e357681e4bd725fcda0d82d51088cb54",
+    "stage12.pt": "16e4bd525bc9719e9c427cc9a1d519d570f0e4b5fbaa057c50f0521de17c1d4b",
+    "stage13.pt": "80bb77386f40c7b623ac9c268c83b3c766e68c79265506de1531cfe8a3b787dc",
+    "stage14.pt": "5b2753a496cb0a8e25bdb5d6250459b34e21883b8fd97e0747e1383d866e45ef",
+    "stage15.pt": "97c88c5f2b2a9cb39f84f9d115c6954d3d508360bc55f0ea87f8ecea3f5a645d"
+  },
+  "records": {
+    "stage01.json": "6e6f34ac6fa9551c68e68b13a69454a9c8c84bd7ca38d8018325ce77e318ead5",
+    "stage02.json": "687daa8cb04fe1c69935642ba9a354ff6e3acf482cc688a72e3031d167d18f18",
+    "stage03.json": "beb1f52e0e69367cdc501b54627240f3f5ca3fe78d1511e4e134a5f251a64565",
+    "stage04.json": "0738bcc74d8235ac670a975dc69f87b8940d00deda6113698291e7006b606fcb",
+    "stage05.json": "84bd2f75a2c7ac0eeb3fd86104beca89f7a1efd06f7d657267cf160c796c548c",
+    "stage06.json": "82eff23b1162e4936bc1069b8e08ed98d6fbf066d6a55296b04f4ff47067b006",
+    "stage07.json": "8cec69af956930e123bbde661b3a3790cffea31ea1e3ede705f8c6c8c2dccab3",
+    "stage08.json": "af3e26f4523a8709891d0aedc1e2c8ba8ae02d2ecaddf7bd4e3b852b347cbade",
+    "stage09.json": "80b61a9fc844b1d03ebecaa79a125bae7fcc6d24df7557a4bc15afb174e563b2",
+    "stage10.json": "c6ef372b2e7b73ce5975c58a2bfc5a92ffb83863fe91a6f3be6ef69615e117da",
+    "stage11.json": "f0054deb61c8024b7f0ff928703a6da5c2a17d98b29ba800544af33111ba79e1",
+    "stage12.json": "dd67bbe4febb14e4cee4e9c7110887c245bdda8de86b87e1a1e7e7a8f113ce53",
+    "stage13.json": "b15ae48e2026a5f86f7c090d0e99b8958e78fae30243f8db1934ac2e46e46820",
+    "stage14.json": "d5f255ccc053a17ae95774c415c68237adaa9b47ed4342b8b899879edde83c35",
+    "stage15.json": "2b3727fef5ca53edb299bc65fc2e7c748247c23fc8ebe75e26eb90afe268c7bc"
+  },
+  "task1_parity_sha256": "fc9ae9bc2cd432b9b99d503e94652e09c45fc3d4f28280c8d3b6fc2e9304d42f",
+  "update_seconds": 596.5946610380779,
+  "resource_at_seal": {
+    "wall_seconds": 685.24502626498,
+    "gpu_phase_seconds": 0.0,
+    "phase_seconds": {},
+    "peak_cuda_allocated_bytes": 761923584,
+    "peak_rss_bytes": 4398612480,
+    "artifact_bytes": 460618785
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "amendment": {
+    "parent": "results/hope_cad/nlcad/PREREG_05A_R1.json",
+    "reason": "reuse one decoder and CPU optimizer snapshots for counterfactual branches to stay within the 2.6-GiB cap; branch semantics and protocol unchanged"
+  },
+  "bank_manifest": {
+    "path": "results/hope_cad/nlcad/BANK_seed2711.json",
+    "sha256": "86850be8a1f06c76f93e6126a5e17830641638b3cb35f451522fdb856b67e022"
+  },
+  "config": {
+    "K": 32,
+    "audit_B": "category-balanced legal historical replay hosts; 8 hosts/category maximum; top 64 backgrounds",
+    "counterfactual_events": [
+      [
+        7,
+        319
+      ],
+      [
+        8,
+        319
+      ],
+      [
+        9,
+        319
+      ]
+    ],
+    "counterfactual_horizon": 1,
+    "counterfactual_phi_norm": 0.15,
+    "fallback": "clean counterpart excluded from B and reported separately if evaluated",
+    "final": 9,
+    "identity_feedback": false,
+    "n_neg": 64,
+    "q2_event_iters": [
+      319,
+      639
+    ],
+    "seed": 2711,
+    "start": 6,
+    "tag": "RETENTION_CREDIT_RH01b_R15_seed2711_stage7_9",
+    "tau": 0.05
+  },
+  "gpu_policy": "one recorder job only; no S1/LH-REC/Stage-D/NLCAD-05B",
+  "labels": "no real anomaly labels or Stage-D native AP",
+  "parent_sha256": "4c42ade04050058db12237a56cbb1d6e696c6e9397efb230cf8277bb0d1b3c90",
+  "preflight_sha256": "65673decf10e8e731c9a96b49b70d2da55fc383b938bb37aefe8365d15c4abf9",
+  "sources": {
+    "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+    "exps/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
+    "exps/nlcad/objectives.py": "5ff9761c428eb5c15495281fd9f1d899caf37f837b250b878a481c37c23bbdba",
+    "exps/nlcad/objectives_s.py": "6f4fa5bd944f290bae062d2faf71ac198070bf3575e934761d82796310deeb52",
+    "exps/nlcad/retention_credit.py": "f4a72f523c4d075b67bad6b296c9736a44927c7ccfc03ae550b05e0afb2bb3ad"
+  },
+  "start_checkpoint": {
+    "path": "results/hope_cad/rh01b/runs/R15_seed2711/stage6_hazelnut.pt",
+    "sha256": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4"
+  },
+  "task": {
+    "protocols/task_nlcad_05a_retention_credit.md": "b8ed4665fe9692cfe4930eeca7cb421fb81c41fa147bec04b62113e8a8d5d179"
+  },
+  "utc": "2026-10-27T15:55:00.434999+00:00"
+}

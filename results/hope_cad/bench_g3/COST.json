@@ -1,0 +1,257 @@
+{
+ "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "encoder_bytes": 144806400,
+ "mpdd": {
+  "inference_batch1": {
+   "A0b": {
+    "encoder": {
+     "mean_ms": 26.113099359790795,
+     "p50_ms": 25.637432496296242,
+     "p95_ms": 28.77887904905947
+    },
+    "end_to_end": {
+     "mean_ms": 85.82269450358581,
+     "p50_ms": 84.73929451429285,
+     "p95_ms": 92.97170682111755
+    },
+    "memory_keys": 5758,
+    "peak_cuda_bytes_above_encoder": 80131584,
+    "retrieval_and_readout": {
+     "mean_ms": 16.3243672210956,
+     "p50_ms": 16.30797998222988,
+     "p95_ms": 17.801567798596807
+    }
+   },
+   "G3": {
+    "encoder": {
+     "mean_ms": 27.94073234021198,
+     "p50_ms": 27.5222920026863,
+     "p95_ms": 31.163991897483356
+    },
+    "end_to_end": {
+     "mean_ms": 88.33062870020512,
+     "p50_ms": 87.5504685100168,
+     "p95_ms": 95.70967150793876
+    },
+    "memory_keys": 4221,
+    "peak_cuda_bytes_above_encoder": 60737024,
+    "retrieval_and_readout": {
+     "mean_ms": 15.900587498908862,
+     "p50_ms": 15.912962990114465,
+     "p95_ms": 19.730152445845306
+    }
+   }
+  },
+  "latency_images": "bracket_black train/good EVAL role, first 50 (3 warm-up)",
+  "update_per_task": {
+   "bracket_black": {
+    "geometry_s": 0.05373256898019463,
+    "kcentre_s": 3.099117167002987,
+    "residual_stats_s": 0.18035236801370047,
+    "total_s": 3.334977409016574,
+    "union_keys": 1372,
+    "union_rebuild_s": 0.0017753050196915865
+   },
+   "bracket_brown": {
+    "geometry_s": 0.05097865700372495,
+    "kcentre_s": 1.2495332900143694,
+    "residual_stats_s": 0.06584286998258904,
+    "total_s": 1.3683928240207024,
+    "union_keys": 2243,
+    "union_rebuild_s": 0.002038007020018995
+   },
+   "bracket_white": {
+    "geometry_s": 0.04760460898978636,
+    "kcentre_s": 0.41800650701043196,
+    "residual_stats_s": 0.03125168400583789,
+    "total_s": 0.49933003101614304,
+    "union_keys": 2761,
+    "union_rebuild_s": 0.0024672310100868344
+   },
+   "connector": {
+    "geometry_s": 0.05712596600642428,
+    "kcentre_s": 0.6119968379789498,
+    "residual_stats_s": 0.03634547401452437,
+    "total_s": 0.7081331749795936,
+    "union_keys": 3373,
+    "union_rebuild_s": 0.002664896979695186
+   },
+   "metal_plate": {
+    "geometry_s": 0.03936952800722793,
+    "kcentre_s": 0.0884558750258293,
+    "residual_stats_s": 0.01933130799443461,
+    "total_s": 0.15012164402287453,
+    "union_keys": 3640,
+    "union_rebuild_s": 0.0029649329953826964
+   },
+   "tubes": {
+    "geometry_s": 0.053937848017085344,
+    "kcentre_s": 0.5409927679866087,
+    "residual_stats_s": 0.03080417399178259,
+    "total_s": 0.6289470499905292,
+    "union_keys": 4221,
+    "union_rebuild_s": 0.003212259995052591
+   }
+  },
+  "update_total": {
+   "geometry_s": 0.3027491770044435,
+   "kcentre_s": 6.008102445019176,
+   "residual_stats_s": 0.36392787800286897,
+   "total_s": 6.689902133046417,
+   "union_rebuild_s": 0.015122633019927889
+  },
+  "whitened_cache_bytes_fp16": 6483456,
+  "whitened_cache_bytes_fp32": 12966912
+ },
+ "note": "lite bf16 encoder for latency (R2b cost method); benchmark tokens use the fp32 encoder",
+ "visa": {
+  "inference_batch1": {
+   "A0b": {
+    "encoder": {
+     "mean_ms": 16.512153560761362,
+     "p50_ms": 16.052143488195725,
+     "p95_ms": 19.53626159374835
+    },
+    "end_to_end": {
+     "mean_ms": 69.61052661819849,
+     "p50_ms": 68.07150150416419,
+     "p95_ms": 75.22550154099008
+    },
+    "memory_keys": 42317,
+    "peak_cuda_bytes_above_encoder": 528142336,
+    "retrieval_and_readout": {
+     "mean_ms": 29.74237355752848,
+     "p50_ms": 28.735532992868684,
+     "p95_ms": 33.904843695927404
+    }
+   },
+   "G3": {
+    "encoder": {
+     "mean_ms": 16.12517917586956,
+     "p50_ms": 16.113976496853866,
+     "p95_ms": 16.631012746074703
+    },
+    "end_to_end": {
+     "mean_ms": 61.363069457001984,
+     "p50_ms": 60.72131497785449,
+     "p95_ms": 66.04314480355242
+    },
+    "memory_keys": 40780,
+    "peak_cuda_bytes_above_encoder": 509607936,
+    "retrieval_and_readout": {
+     "mean_ms": 28.8682508218335,
+     "p50_ms": 28.700837487122044,
+     "p95_ms": 32.0789445846458
+    }
+   }
+  },
+  "latency_images": "candle train/good EVAL role, first 50 (3 warm-up)",
+  "update_per_task": {
+   "candle": {
+    "geometry_s": 0.05341505698743276,
+    "kcentre_s": 27.641297878988553,
+    "residual_stats_s": 0.8479740800103173,
+    "total_s": 28.54578417900484,
+    "union_keys": 4234,
+    "union_rebuild_s": 0.0030971630185376853
+   },
+   "capsules": {
+    "geometry_s": 0.04347663701628335,
+    "kcentre_s": 10.224890793993836,
+    "residual_stats_s": 0.34335740900132805,
+    "total_s": 10.61583833800978,
+    "union_keys": 6790,
+    "union_rebuild_s": 0.004113497998332605
+   },
+   "cashew": {
+    "geometry_s": 0.04334376601036638,
+    "kcentre_s": 7.13137120497413,
+    "residual_stats_s": 0.24400585400871933,
+    "total_s": 7.423870058992179,
+    "union_keys": 8907,
+    "union_rebuild_s": 0.005149233998963609
+   },
+   "chewinggum": {
+    "geometry_s": 0.048835611989488825,
+    "kcentre_s": 7.322326830995735,
+    "residual_stats_s": 0.24672395800007507,
+    "total_s": 7.6237513789965305,
+    "union_keys": 11048,
+    "union_rebuild_s": 0.0058649780112318695
+   },
+   "fryum": {
+    "geometry_s": 0.03994482400594279,
+    "kcentre_s": 7.144781027018325,
+    "residual_stats_s": 0.24394229298923165,
+    "total_s": 7.436622108012671,
+    "union_keys": 13165,
+    "union_rebuild_s": 0.00795396399917081
+   },
+   "macaroni1": {
+    "geometry_s": 0.06771856299019419,
+    "kcentre_s": 28.0421836769965,
+    "residual_stats_s": 0.8591352670046035,
+    "total_s": 28.980428784998367,
+    "union_keys": 17399,
+    "union_rebuild_s": 0.01139127800706774
+   },
+   "macaroni2": {
+    "geometry_s": 0.04703573300503194,
+    "kcentre_s": 27.861337473994354,
+    "residual_stats_s": 0.8469846869993489,
+    "total_s": 28.770825398998568,
+    "union_keys": 21633,
+    "union_rebuild_s": 0.015467504999833182
+   },
+   "pcb1": {
+    "geometry_s": 0.038852978992508724,
+    "kcentre_s": 28.156074760016054,
+    "residual_stats_s": 0.8656507149862591,
+    "total_s": 29.078356067009736,
+    "union_keys": 25898,
+    "union_rebuild_s": 0.017777613014914095
+   },
+   "pcb2": {
+    "geometry_s": 0.04290667499299161,
+    "kcentre_s": 27.838590489991475,
+    "residual_stats_s": 0.8529719240032136,
+    "total_s": 28.755104307987494,
+    "union_keys": 30140,
+    "union_rebuild_s": 0.020635218999814242
+   },
+   "pcb3": {
+    "geometry_s": 0.039377768989652395,
+    "kcentre_s": 28.016216046002228,
+    "residual_stats_s": 0.8616717169934418,
+    "total_s": 28.93950774197583,
+    "union_keys": 34398,
+    "union_rebuild_s": 0.022242209990508854
+   },
+   "pcb4": {
+    "geometry_s": 0.06043458299245685,
+    "kcentre_s": 28.153638938005315,
+    "residual_stats_s": 0.8644061599916313,
+    "total_s": 29.103205841995077,
+    "union_keys": 38663,
+    "union_rebuild_s": 0.02472616100567393
+   },
+   "pipe_fryum": {
+    "geometry_s": 0.06573151200427674,
+    "kcentre_s": 7.061764722020598,
+    "residual_stats_s": 0.24614061097963713,
+    "total_s": 7.398771585023496,
+    "union_keys": 40780,
+    "union_rebuild_s": 0.025134740018984303
+   }
+  },
+  "update_total": {
+   "geometry_s": 0.5910737099766266,
+   "kcentre_s": 234.5944738429971,
+   "residual_stats_s": 7.322964674967807,
+   "total_s": 242.67206579100457,
+   "union_rebuild_s": 0.16355356306303293
+  },
+  "whitened_cache_bytes_fp16": 62638080,
+  "whitened_cache_bytes_fp32": 125276160
+ }
+}

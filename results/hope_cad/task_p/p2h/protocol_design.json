@@ -1,0 +1,161 @@
+{
+  "D16_user_corrigendum": {
+    "L": 14,
+    "W": 14
+  },
+  "G1b_timeout_s": 1800,
+  "G2_reserved_GiB": 4.5,
+  "G2_time_ratio": 10.0,
+  "G2_timeout_s": 600,
+  "G2_windows": 3,
+  "G3_max_GPU_hours": 6,
+  "G3_seeds": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110
+  ],
+  "G3_untouched": true,
+  "arms": [
+    "E",
+    "zero_memory",
+    "candidate",
+    "immediate_protection",
+    "extra_replay",
+    "short_credit",
+    "reset_memory",
+    "collapsed_clock",
+    "single_memory_16",
+    "M4_only_16",
+    "M16_only_16",
+    "disabled_guard",
+    "norm_matched_random",
+    "post_onset_only",
+    "deployed_ablation",
+    "relaxed_cap"
+  ],
+  "benefit_orientation": "reference_excess - candidate_excess",
+  "canonical_source_sha256": {
+    "PROTOCOL.md": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+    "protocols/current_task_p2.md": "433c8830749264a45422abd604f4768a2aa3f0437cf83162e84446eb55a00a8a",
+    "protocols/current_task_p2d.md": "11e416a7ff30368cb032cff4d18291c1318881a9a8ebe8ce8df337c827a8ce81",
+    "protocols/current_task_p2e.md": "2685a227aa5f1892e758c214083ca56878f47ebd80b13b08d5de7c0715497487",
+    "protocols/current_task_p2f.md": "971b8d55a07c2f94e56ccf99a04b1f9c6040a87952451d794ccf90aad05c8064",
+    "exps/task_p/p1_bootstrap_bounds.py": "036e3de8ccf7d0fc1be8dfa6ce988a094fa7a7169b0fffa5d8326b29d296d8e3",
+    "exps/task_p/p1_data.py": "aaeaf57e07e225ff69a57bf13f46650494abbefa8e25677956bfe6cb1408b12a",
+    "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "exps/task_p/p2/REFERENCES.md": "98d8dc90f80c3424440a53be12f6b3a2953a213cb2c5b74ea367e7c077a9a789",
+    "exps/task_p/p2/__init__.py": "b7c38221b8986de391a2dba2ec25de056bf4646a58470ce4003afa6ab6f92523",
+    "exps/task_p/p2/analyze.py": "fed5b40a1deda478fc3b61265f4df8bcd4e1316c770707a441950e31b809e312",
+    "exps/task_p/p2/data.py": "23877fe7957637aa3adee08865673c27f5d6f75c76b5a8727a971148afc59347",
+    "exps/task_p/p2/experiment.py": "f0da26c01227ec6ee834685503c56c4263e7d087c759ae195d23a0f19111ae25",
+    "exps/task_p/p2/metrics.py": "08df93fa18fb58fb8f975d15898e7f2add248e0574a81ba31b21840777c6362b",
+    "exps/task_p/p2/model.py": "e00d75e1f955af3d722035db2693061745da48f39058f6bc24aabd68f38ba01e",
+    "exps/task_p/p2/preflight.py": "3d5494a8ac442edc59808bfe5894ec25450d317814f90af2b1cce2a26dac7094",
+    "exps/task_p/p2/test_mechanics.py": "7be4bcf611698a92b75eb33beaf32489bafef9603c7075daa5104e3c63347827",
+    "exps/task_p/p2/verify.py": "1005a8597121e76917a67fdc459d3967d1a4415649a6793b3c31307f6fec27aa",
+    "exps/task_p/p2d/__init__.py": "23fbb148da1e4d9e18d0ea36f86dae9fc403ae5445e5f2c57f71887dee91509a",
+    "exps/task_p/p2d/analyze.py": "8a4757d46d798f8323b939d02e549459270cac20aeee3817d197bf54fb2c1b97",
+    "exps/task_p/p2d/data.py": "ad6220fbd0982735854c11c5cc4a7d683e7ba3c655c336f76fa95176863ae96e",
+    "exps/task_p/p2d/experiment.py": "606d5fc3847d858cd88dd0495d3a26f73de6cbc07175a0c2fd7aa6c014b877df",
+    "exps/task_p/p2d/model.py": "8e96833c02cbd25a8f02c2213c7f4a36dc92701b2681705f44e944d7023ac81a",
+    "exps/task_p/p2d/preflight.py": "f30d612791996dc2149bc6c68f8cb1c9050ed7c231de5c2d06ab8dab3fd56df9",
+    "exps/task_p/p2d/test_mechanics.py": "d948ff35edb5db579ac033011d4b2a1e3b78826acbba42602e33570515b013b0",
+    "exps/task_p/p2d/verify.py": "67c7aa016deb8450675fcb726c4b8841403edbc467ed5b2e166da19429324310",
+    "exps/task_p/p2e/analysis.py": "251ca45cc211e7c2ce4cc6d6c553ed8255ea1660ad02dff23b15e923fc8b7d8f",
+    "exps/task_p/p2e/data.py": "187145d522bb39aab91540adcadf6d7f660a7bb51d73c6f9999975eed3b6e541",
+    "exps/task_p/p2e/model.py": "c7c2c9802c55c54bfe06107ed9e442cf9d7d33a6b733411339c283a13b8ee55e",
+    "exps/task_p/p2e/pipeline.py": "d1be32cf717d9d2c451af9b3737c7b73de0baa8a149c0dd35657a495580c1ebe",
+    "exps/task_p/p2e/stage_a.py": "40e535e5e0ace02ccbe11d16798864d6aba6ba520bffd3cfef855e204b19a630",
+    "exps/task_p/p2e/test_mechanics.py": "93965cb0ebe985d9b4e9defb12464d4499aca0c9b0ba2de1e05a67ee5d534aba",
+    "exps/task_p/p2e/verify.py": "966f5bb8a7aa373d80dfe9983e6c2321e31ebad1b4c94c7c3be21e32803e8418",
+    "exps/task_p/p2f/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exps/task_p/p2f/analysis.py": "9c494b60dd649cb1eaf00a3720d8baba7f80f5d80640d48d7a1c4d00778f3f48",
+    "exps/task_p/p2f/data.py": "ba12610b65f055993b28e427365203c2b041268583ce1b9892fa07a6f7f59946",
+    "exps/task_p/p2f/model.py": "4bcd226369a7a731d897137b4259278db966de3c1a47fcfdffa2e26bb8eee11b",
+    "exps/task_p/p2f/pipeline.py": "926f48b0e35832783fcac3dd60633068c0d883d526dd7725b01704c816d011ef",
+    "exps/task_p/p2f/stage_a.py": "93f44957a25691cbf8e1170bd752c30d7efb9b6f4cf402f6d038c1ef61c57ade",
+    "exps/task_p/p2f/test_mechanics.py": "3060f6fba9020476a612388931a2c6b13ec3b86b06b9fb3f2d0539fdb52f49fc",
+    "exps/task_p/p2f/verify.py": "13ea116f829ff0fd4920762ab2950b5c1edd17a1586b1f5ce908180253677e0b"
+  },
+  "engineering_seeds": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910
+  ],
+  "historical_protocol_sha256": {
+    "p2": "be3a0fa0a351f4acf0e087667090d25b3257e5b5cfccc5dac8b0daa3b1ea0fa2",
+    "p2d": "182601095371de52627e8a8e2bae26299a3573f5bcf7a63a88f07c762e44d94b",
+    "p2e": "18ea5eb104b6cdccce1e89073f3b509d84a583bf37f6ac83212bd5c5fbb6fb75",
+    "p2f": "d2bc36f298ef32fc219ec3c2448dd84bce5b95b0073198648a659ae4dd0fe0d5"
+  },
+  "implementation_policy": "engineering sources created after DL; actual sources frozen at EL; no scientific rule changes",
+  "mathematics_protocol_sha256": "7cd6ca6c817778c9723351f31e49e345a818bde596674a3be4a7ded9669877ae",
+  "model": {
+    "channels": 768,
+    "hidden": 128,
+    "latent": 64,
+    "side": 28
+  },
+  "regimes_LPMW_endpoint": {
+    "C": [
+      8,
+      8,
+      8,
+      8,
+      80
+    ],
+    "D16": [
+      14,
+      8,
+      8,
+      14,
+      86
+    ],
+    "D32": [
+      32,
+      8,
+      8,
+      0,
+      104
+    ],
+    "D8": [
+      8,
+      8,
+      8,
+      8,
+      80
+    ],
+    "R": [
+      8,
+      8,
+      56,
+      8,
+      128
+    ]
+  },
+  "report_sha256": {
+    "protocols/reports/task_p_p2f_independent_audit.md": "648b015d24a95345cd3720dd28b3e11653f3a6e88328bdc724dd8305c643edaf",
+    "protocols/reports/task_p_p2f_stage_a_corrigendum.md": "55dc3554c04803f1ebe8d49faa2c78d8360539505156f97bdd72273a30a634f7",
+    "protocols/reports/task_p_p2g_independent_architecture_review.md": "9f7b18ab9f6539cf52d78db10f2e367bdd6965b1ec9f079d2c40ea4c500fb54a",
+    "protocols/reports/task_p_p2g_research_architecture_decision.md": "cb59624cfacbe40f73add3e9acdffaf5d8544c2f98112e3d71b30228e81c47cc",
+    "protocols/reports/task_p_p2g_revision_final_review.md": "768b612ae269f836d0172727da59f7bff8673e05435008bf7f457585214c18d0",
+    "protocols/reports/task_p_p2g_revision_final_v3.md": "a0a0d4bfd26e3a0251d1457488467d82017273c901e142d5b835b9483b456bf6",
+    "protocols/reports/task_p_p2g_revision_r1_r15.md": "7274e5b876f5878a51e3bcb7c25062760b6c231b0c53615bac0c03a1d489b1ac"
+  },
+  "schema": "p2h_design_v1",
+  "synthetic_only": true
+}

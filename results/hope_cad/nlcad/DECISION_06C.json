@@ -1,0 +1,51 @@
+{
+ "analysis_sha256": "764c8dc44a4ded5658665feca194046663a3b297350ea3f8274e94bd2a9a52a7",
+ "detail": {
+  "G": {
+   "ANCHOR": {
+    "7": 0.012084625744157368,
+    "8": 0.023139905156912624,
+    "9": 0.02707132368727967
+   },
+   "REP-05": {
+    "7": -0.002166278825865851,
+    "8": 0.0007573463850551182,
+    "9": -0.0007546104490756991
+   }
+  },
+  "P": {
+   "ANCHOR": null,
+   "REP-05": null
+  },
+  "P8": {
+   "ANCHOR": null,
+   "REP-05": null
+  },
+  "S7": {
+   "ANCHOR": false,
+   "REP-05": false
+  },
+  "anchor_g9_all_negative": false,
+  "anchor_prohibitive": false,
+  "anchor_retained": true
+ },
+ "label": "NO_STAGE7_EFFECT",
+ "prereg_sha256": "b500a7ba8ca06341f4c933f16f00a31088e6ff122490b8ff504841996e294d80",
+ "rules": {
+  "EQUILIBRIUM_SHIFT_REJECTED": "acquisition prohibitive for ANCHOR (any R < 0.75), or S7(ANCHOR) and P(ANCHOR) <= 0.2 (reverts like REP-05: slope <= -0.8)",
+  "EQUILIBRIUM_SHIFT_SUPPORTED": "S7(ANCHOR) and P(ANCHOR) >= 0.5 and g_9(ANCHOR,k) < 0 for every seed and minR(ANCHOR) >= 0.90 (retained) and, if S7(REP-05), P(ANCHOR) - P(REP-05) >= 0.3",
+  "INCONCLUSIVE": "otherwise",
+  "NO_STAGE7_EFFECT": "not S7(ANCHOR) and not rejected: persistence is untestable at this anchor weight",
+  "acquisition": "R_a(s,k) as NLCAD-06B: (mean L(theta_{s-1}^ID) - mean L(theta_s^a)) / A_ID(s) on the 16 current-task normals of stage s; degenerate A_ID < 0.01: retained iff excess <= 0.001, prohibitive iff > 0.005. minR(a) = min over stages and seeds",
+  "descriptive": "tail (map p99) analogues, per category, within-stage probes, per-step gradient norms and attn.proj update energies, anchor values",
+  "endpoint": "O6' = the 06B O6 old normals of tasks 1-6 minus EXCLUDE (77 images; identical images and order for every seed). g_s(a,k) = M[L_s^{a,k} - L_s^{ID,k}] on O6' at the end of stage s (category macro); G_s(a) = mean over the three seeds; per-seed category-stratified image bootstrap for description",
+  "not_claimed": "native Pixel AP, Image AUROC, anomaly sensitivity, a learned slow level, any Level-3 claim",
+  "persistence": "P(a) = G_9(a) / G_7(a) (defined when S7(a)); P8(a) = G_8(a) / G_7(a). P = 1 + (arm-level reversion slope): P 0 = full reversion (slope -1), P 0.5 = slope -0.5",
+  "secondary_REP": "REP-05 reversion replicated iff S7(REP-05) and P(REP-05) <= 0.2; 'no stage-7 effect' iff not S7(REP-05); else 'partial'",
+  "shock_dependence": "shock stage iff the 50-step training-loss peak ratio >= 1.5 (R15 loss_curve_every50 for ID; reconstruction loss for ANCHOR). The washout falsifier 'benefit only in seeds where ID shocks' is evaluable only if some seed's ID has no stage-7 shock; otherwise reported as not evaluable, with g_7 against ID's stage-7 shock ratio (descriptive, n = 3)",
+  "stage7_effect": "S7(a) iff g_7(a,k) < 0 for every seed k and G_7(a) <= -DELTA (DELTA = 0.002)",
+  "stops": "integrity, numerical, resource only (parity, finite parameters at every probe, skip guard, operator tolerances, hashes, budget); efficacy never stops a run"
+ },
+ "secondary_REP": "REP-05 no stage-7 effect",
+ "utc": "2026-10-29T07:19:49.724369+00:00"
+}

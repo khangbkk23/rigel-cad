@@ -1,0 +1,20 @@
+{
+  "amended_utc": "2026-10-21T16:18:29Z",
+  "amendment_id": "CSG00-AMEND-R2",
+  "change": "normalise the executed boundary list to a {str(boundary): entry} mapping before applying the pre-registered decision bands; accept both list and dict inputs",
+  "decision_bands_changed": false,
+  "failed_command": "python -m exps.csg00.run seal",
+  "failure_location": "exps/csg00/run.py::decide",
+  "formula_changed": false,
+  "new_run_id": "csg00_g0g2_20261021_r3",
+  "no_anomaly_attestation": "No anomaly, mask, label, consumed DEV or sealed identity was read.",
+  "original_lock_sha256": "2f76fc6b6814b75b8dc834fd9969cbcc02d38e6720a9c8733c595013fcd429da",
+  "original_run_id": "csg00_g0g2_20261021_r2",
+  "parameters_changed": [],
+  "preserved_artifacts": "the complete run-2 CPU and CUDA artifacts are preserved unchanged",
+  "rationale": "Post-hoc orchestration/parser only. decide() is not used during feature loading, fitting, scoring or bootstrap; the numerical artifacts are unaffected. No band, threshold, endpoint or arm was changed.",
+  "reproduction_plan": "Rerun the canonical CPU and CUDA experiments under the new lock and compare every state file and score artifact byte-for-byte with run 2.",
+  "schema": "csg00_g0_amendment_v1",
+  "scientific_protocol_changed": false,
+  "trigger": "The seal step failed after both CPU and CUDA G2 runs completed: decide() indexed metrics['boundaries'] with a string, but the executed artifact stores boundaries as a list. TypeError: list indices must be integers or slices, not str."
+}

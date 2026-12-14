@@ -1,0 +1,59 @@
+{
+ "conditions": {
+  "beats_cn": true,
+  "delta_ci": true,
+  "integrity": true,
+  "no_cat_harm": true,
+  "seeds": true,
+  "tails": true
+ },
+ "final_delta_cn": {
+  "ci95": [
+   0.005524085012074421,
+   0.017061463337270197
+  ],
+  "delta": 0.010822005653932876,
+  "per_seed": [
+   0.017097190881303237,
+   0.010872256461214147,
+   0.004496569619281243
+  ]
+ },
+ "final_delta_id": {
+  "ci95": [
+   0.0020451089031487115,
+   0.013001897686728228
+  ],
+  "delta": 0.0072002445538756525,
+  "per_seed": [
+   0.010932220497977374,
+   0.006755800030663006,
+   0.003912713132986578
+  ]
+ },
+ "forgetting": {
+  "FS_B-CN": {
+   "ci95": [
+    -0.005124811422694037,
+    0.004813696617964485
+   ],
+   "delta_macro_F": 0.00041428469633061904
+  },
+  "FS_B-ID": {
+   "ci95": [
+    -0.003433936490114008,
+    0.006519932094790517
+   ],
+   "delta_macro_F": 0.0021714294756479124
+  }
+ },
+ "label": "FIXED_Q2_REAL_TRANSFER_SUPPORTED_EXPLORATORY",
+ "max_tail_ratio": 1.0938046467687401,
+ "metrics": "4e3039d9b53fc2b7b01858dcc3bbcecc1cc8132aa6de56acf22c5ca529a9e9df",
+ "scope": "completed stage-15 stream (MVTec, exploratory)",
+ "utc": "2026-11-05T13:37:56Z",
+ "worst_category_final": [
+  -0.01530844021443839,
+  "cable"
+ ]
+}

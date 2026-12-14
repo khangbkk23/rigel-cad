@@ -1,0 +1,131 @@
+{
+ "checkpoint_sha256": "ef21543c14f0759bdb94626564b2132932cfe5b5179642dddab3d8ce9beaa258",
+ "lock_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+ "macro_image_auroc": 0.890729357009475,
+ "macro_pixel_ap": 0.5468602565015102,
+ "per_category": {
+  "bottle": {
+   "anomalous_image_score_mean": 0.5391077399253845,
+   "good_image_score_mean": 0.06875337660312653,
+   "good_image_score_q99": 0.11859875917434692,
+   "image_auroc": 0.9968253968253968,
+   "map_max": 1.5589463710784912,
+   "map_min": 0.0013319419231265783,
+   "map_std": 0.08713583648204803,
+   "n": 83,
+   "n_anomalous": 63,
+   "pixel_ap": 0.777078850624473
+  },
+  "cable": {
+   "anomalous_image_score_mean": 0.2592204511165619,
+   "good_image_score_mean": 0.1552155613899231,
+   "good_image_score_q99": 0.19624042510986328,
+   "image_auroc": 0.9351574212893553,
+   "map_max": 1.2198492288589478,
+   "map_min": 0.007165819406509399,
+   "map_std": 0.03903406485915184,
+   "n": 150,
+   "n_anomalous": 92,
+   "pixel_ap": 0.2438575615638732
+  },
+  "capsule": {
+   "anomalous_image_score_mean": 0.13820582628250122,
+   "good_image_score_mean": 0.11039689183235168,
+   "good_image_score_q99": 0.24383313953876495,
+   "image_auroc": 0.6773035500598324,
+   "map_max": 0.40262994170188904,
+   "map_min": 0.0028924806974828243,
+   "map_std": 0.02421838417649269,
+   "n": 132,
+   "n_anomalous": 109,
+   "pixel_ap": 0.23802385909279075
+  },
+  "carpet": {
+   "anomalous_image_score_mean": 0.679155707359314,
+   "good_image_score_mean": 0.12530368566513062,
+   "good_image_score_q99": 0.22773808240890503,
+   "image_auroc": 0.9851524879614767,
+   "map_max": 1.5022082328796387,
+   "map_min": 0.008958132937550545,
+   "map_std": 0.08724897354841232,
+   "n": 117,
+   "n_anomalous": 89,
+   "pixel_ap": 0.7424598250892206
+  },
+  "grid": {
+   "anomalous_image_score_mean": 0.6166578531265259,
+   "good_image_score_mean": 0.16492319107055664,
+   "good_image_score_q99": 0.2109706550836563,
+   "image_auroc": 0.9741019214703425,
+   "map_max": 1.5293787717819214,
+   "map_min": 0.01449428778141737,
+   "map_std": 0.07908549159765244,
+   "n": 78,
+   "n_anomalous": 57,
+   "pixel_ap": 0.33670983399070736
+  },
+  "hazelnut": {
+   "anomalous_image_score_mean": 0.40395399928092957,
+   "good_image_score_mean": 0.2065512239933014,
+   "good_image_score_q99": 0.2731119990348816,
+   "image_auroc": 0.9875,
+   "map_max": 1.4739950895309448,
+   "map_min": 0.007707337848842144,
+   "map_std": 0.07004517316818237,
+   "n": 110,
+   "n_anomalous": 70,
+   "pixel_ap": 0.6703618482955885
+  },
+  "leather": {
+   "anomalous_image_score_mean": 0.3291468024253845,
+   "good_image_score_mean": 0.13560816645622253,
+   "good_image_score_q99": 0.16742932796478271,
+   "image_auroc": 1.0,
+   "map_max": 1.3631324768066406,
+   "map_min": 0.009620157070457935,
+   "map_std": 0.05235156789422035,
+   "n": 124,
+   "n_anomalous": 92,
+   "pixel_ap": 0.5659897580560239
+  },
+  "metal_nut": {
+   "anomalous_image_score_mean": 0.27720606327056885,
+   "good_image_score_mean": 0.11635539680719376,
+   "good_image_score_q99": 0.149183988571167,
+   "image_auroc": 0.9853372434017594,
+   "map_max": 1.444572925567627,
+   "map_min": 0.002628261223435402,
+   "map_std": 0.053610969334840775,
+   "n": 115,
+   "n_anomalous": 93,
+   "pixel_ap": 0.8355012947755135
+  },
+  "pill": {
+   "anomalous_image_score_mean": 0.17817237973213196,
+   "good_image_score_mean": 0.05760945379734039,
+   "good_image_score_q99": 0.07713175565004349,
+   "image_auroc": 0.9664484451718494,
+   "map_max": 1.4278539419174194,
+   "map_min": 0.002094592433422804,
+   "map_std": 0.042863938957452774,
+   "n": 167,
+   "n_anomalous": 141,
+   "pixel_ap": 0.779910527565063
+  },
+  "screw": {
+   "anomalous_image_score_mean": 0.08056453615427017,
+   "good_image_score_mean": 0.08229812979698181,
+   "good_image_score_q99": 0.11416994035243988,
+   "image_auroc": 0.3994671039147366,
+   "map_max": 0.24837163090705872,
+   "map_min": 0.002120752353221178,
+   "map_std": 0.017213130369782448,
+   "n": 160,
+   "n_anomalous": 119,
+   "pixel_ap": 0.2787092059618482
+  }
+ },
+ "seconds": 116.00933167501353,
+ "stage": 10,
+ "utc": "2026-11-06T19:18:58.068796+00:00"
+}

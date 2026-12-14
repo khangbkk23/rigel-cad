@@ -1,0 +1,416 @@
+{
+ "custody_pass": true,
+ "design": [
+  "visa/macaroni2",
+  "visa/capsules",
+  "visa/cashew",
+  "visa/pcb3"
+ ],
+ "files": {
+  "mpdd/connector": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/bench_g3/features/mpdd_connector_train.pt",
+   "group": "SELECTED",
+   "hash_seconds": 1.3,
+   "json_sha256": "93bcb1295e6b6f88782d116307f1db3c78ebb441535bd954268cff22906bf317",
+   "n_train_images": 128,
+   "roles": {
+    "EVAL": [
+     "connector/train/good/015.png",
+     "connector/train/good/041.png",
+     "connector/train/good/012.png",
+     "connector/train/good/047.png",
+     "connector/train/good/058.png",
+     "connector/train/good/017.png",
+     "connector/train/good/007.png",
+     "connector/train/good/099.png"
+    ],
+    "FEEDBACK": [
+     "connector/train/good/045.png",
+     "connector/train/good/116.png",
+     "connector/train/good/025.png",
+     "connector/train/good/065.png"
+    ],
+    "FIT": [
+     "connector/train/good/048.png",
+     "connector/train/good/028.png",
+     "connector/train/good/052.png",
+     "connector/train/good/033.png",
+     "connector/train/good/019.png",
+     "connector/train/good/098.png",
+     "connector/train/good/122.png",
+     "connector/train/good/085.png",
+     "connector/train/good/115.png",
+     "connector/train/good/053.png",
+     "connector/train/good/062.png",
+     "connector/train/good/013.png",
+     "connector/train/good/073.png",
+     "connector/train/good/125.png",
+     "connector/train/good/056.png",
+     "connector/train/good/106.png"
+    ]
+   },
+   "sha256": "93bcb1295e6b6f88782d116307f1db3c78ebb441535bd954268cff22906bf317"
+  },
+  "mpdd/tubes": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/bench_g3/features/mpdd_tubes_train.pt",
+   "group": "SELECTED",
+   "hash_seconds": 1.1,
+   "json_sha256": "f864bdbc0a8d4e1d67ea50ee00d943d1cf538f567030c57cf6fe6524f3299ad6",
+   "n_train_images": 122,
+   "roles": {
+    "EVAL": [
+     "tubes/train/good/023.png",
+     "tubes/train/good/010.png",
+     "tubes/train/good/071.png",
+     "tubes/train/good/019.png",
+     "tubes/train/good/016.png",
+     "tubes/train/good/037.png",
+     "tubes/train/good/012.png",
+     "tubes/train/good/066.png"
+    ],
+    "FEEDBACK": [
+     "tubes/train/good/089.png",
+     "tubes/train/good/018.png",
+     "tubes/train/good/034.png",
+     "tubes/train/good/024.png"
+    ],
+    "FIT": [
+     "tubes/train/good/022.png",
+     "tubes/train/good/006.png",
+     "tubes/train/good/076.png",
+     "tubes/train/good/074.png",
+     "tubes/train/good/035.png",
+     "tubes/train/good/120.png",
+     "tubes/train/good/054.png",
+     "tubes/train/good/045.png",
+     "tubes/train/good/109.png",
+     "tubes/train/good/036.png",
+     "tubes/train/good/051.png",
+     "tubes/train/good/004.png",
+     "tubes/train/good/116.png",
+     "tubes/train/good/115.png",
+     "tubes/train/good/108.png",
+     "tubes/train/good/033.png"
+    ]
+   },
+   "sha256": "f864bdbc0a8d4e1d67ea50ee00d943d1cf538f567030c57cf6fe6524f3299ad6"
+  },
+  "visa/candle": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/candle_train.pt",
+   "group": "SELECTED",
+   "hash_seconds": 8.7,
+   "json_sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+   "n_train_images": 900,
+   "roles": {
+    "EVAL": [
+     "candle/Data/Images/Normal/0147.JPG",
+     "candle/Data/Images/Normal/0212.JPG",
+     "candle/Data/Images/Normal/0006.JPG",
+     "candle/Data/Images/Normal/0572.JPG",
+     "candle/Data/Images/Normal/0947.JPG",
+     "candle/Data/Images/Normal/0870.JPG",
+     "candle/Data/Images/Normal/0054.JPG",
+     "candle/Data/Images/Normal/0315.JPG"
+    ],
+    "FEEDBACK": [
+     "candle/Data/Images/Normal/0081.JPG",
+     "candle/Data/Images/Normal/0143.JPG",
+     "candle/Data/Images/Normal/0238.JPG",
+     "candle/Data/Images/Normal/0431.JPG"
+    ],
+    "FIT": [
+     "candle/Data/Images/Normal/0593.JPG",
+     "candle/Data/Images/Normal/0913.JPG",
+     "candle/Data/Images/Normal/0437.JPG",
+     "candle/Data/Images/Normal/0259.JPG",
+     "candle/Data/Images/Normal/0093.JPG",
+     "candle/Data/Images/Normal/0202.JPG",
+     "candle/Data/Images/Normal/0855.JPG",
+     "candle/Data/Images/Normal/0831.JPG",
+     "candle/Data/Images/Normal/0406.JPG",
+     "candle/Data/Images/Normal/0284.JPG",
+     "candle/Data/Images/Normal/0121.JPG",
+     "candle/Data/Images/Normal/0990.JPG",
+     "candle/Data/Images/Normal/0493.JPG",
+     "candle/Data/Images/Normal/0611.JPG",
+     "candle/Data/Images/Normal/0392.JPG",
+     "candle/Data/Images/Normal/0565.JPG"
+    ]
+   },
+   "sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd"
+  },
+  "visa/capsules": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/capsules_train.pt",
+   "group": "DESIGN",
+   "hash_seconds": 5.3,
+   "json_sha256": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c",
+   "n_train_images": 542,
+   "roles": {
+    "EVAL": [
+     "capsules/Data/Images/Normal/404.JPG",
+     "capsules/Data/Images/Normal/373.JPG",
+     "capsules/Data/Images/Normal/003.JPG",
+     "capsules/Data/Images/Normal/368.JPG",
+     "capsules/Data/Images/Normal/135.JPG",
+     "capsules/Data/Images/Normal/131.JPG",
+     "capsules/Data/Images/Normal/593.JPG",
+     "capsules/Data/Images/Normal/227.JPG"
+    ],
+    "FEEDBACK": [
+     "capsules/Data/Images/Normal/581.JPG",
+     "capsules/Data/Images/Normal/432.JPG",
+     "capsules/Data/Images/Normal/167.JPG",
+     "capsules/Data/Images/Normal/516.JPG"
+    ],
+    "FIT": [
+     "capsules/Data/Images/Normal/527.JPG",
+     "capsules/Data/Images/Normal/243.JPG",
+     "capsules/Data/Images/Normal/549.JPG",
+     "capsules/Data/Images/Normal/392.JPG",
+     "capsules/Data/Images/Normal/511.JPG",
+     "capsules/Data/Images/Normal/503.JPG",
+     "capsules/Data/Images/Normal/075.JPG",
+     "capsules/Data/Images/Normal/495.JPG",
+     "capsules/Data/Images/Normal/229.JPG",
+     "capsules/Data/Images/Normal/127.JPG",
+     "capsules/Data/Images/Normal/281.JPG",
+     "capsules/Data/Images/Normal/534.JPG",
+     "capsules/Data/Images/Normal/556.JPG",
+     "capsules/Data/Images/Normal/228.JPG",
+     "capsules/Data/Images/Normal/004.JPG",
+     "capsules/Data/Images/Normal/171.JPG"
+    ]
+   },
+   "sha256": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c"
+  },
+  "visa/cashew": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/cashew_train.pt",
+   "group": "DESIGN",
+   "hash_seconds": 4.2,
+   "json_sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+   "n_train_images": 450,
+   "roles": {
+    "EVAL": [
+     "cashew/Data/Images/Normal/258.JPG",
+     "cashew/Data/Images/Normal/321.JPG",
+     "cashew/Data/Images/Normal/331.JPG",
+     "cashew/Data/Images/Normal/165.JPG",
+     "cashew/Data/Images/Normal/124.JPG",
+     "cashew/Data/Images/Normal/119.JPG",
+     "cashew/Data/Images/Normal/361.JPG",
+     "cashew/Data/Images/Normal/189.JPG"
+    ],
+    "FEEDBACK": [
+     "cashew/Data/Images/Normal/489.JPG",
+     "cashew/Data/Images/Normal/102.JPG",
+     "cashew/Data/Images/Normal/294.JPG",
+     "cashew/Data/Images/Normal/225.JPG"
+    ],
+    "FIT": [
+     "cashew/Data/Images/Normal/406.JPG",
+     "cashew/Data/Images/Normal/275.JPG",
+     "cashew/Data/Images/Normal/366.JPG",
+     "cashew/Data/Images/Normal/404.JPG",
+     "cashew/Data/Images/Normal/198.JPG",
+     "cashew/Data/Images/Normal/062.JPG",
+     "cashew/Data/Images/Normal/442.JPG",
+     "cashew/Data/Images/Normal/237.JPG",
+     "cashew/Data/Images/Normal/009.JPG",
+     "cashew/Data/Images/Normal/433.JPG",
+     "cashew/Data/Images/Normal/042.JPG",
+     "cashew/Data/Images/Normal/100.JPG",
+     "cashew/Data/Images/Normal/403.JPG",
+     "cashew/Data/Images/Normal/178.JPG",
+     "cashew/Data/Images/Normal/086.JPG",
+     "cashew/Data/Images/Normal/171.JPG"
+    ]
+   },
+   "sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035"
+  },
+  "visa/macaroni2": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/macaroni2_train.pt",
+   "group": "DESIGN",
+   "hash_seconds": 8.9,
+   "json_sha256": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+   "n_train_images": 900,
+   "roles": {
+    "EVAL": [
+     "macaroni2/Data/Images/Normal/0602.JPG",
+     "macaroni2/Data/Images/Normal/0663.JPG",
+     "macaroni2/Data/Images/Normal/0595.JPG",
+     "macaroni2/Data/Images/Normal/0430.JPG",
+     "macaroni2/Data/Images/Normal/0726.JPG",
+     "macaroni2/Data/Images/Normal/0292.JPG",
+     "macaroni2/Data/Images/Normal/0397.JPG",
+     "macaroni2/Data/Images/Normal/0628.JPG"
+    ],
+    "FEEDBACK": [
+     "macaroni2/Data/Images/Normal/0093.JPG",
+     "macaroni2/Data/Images/Normal/0044.JPG",
+     "macaroni2/Data/Images/Normal/0321.JPG",
+     "macaroni2/Data/Images/Normal/0860.JPG"
+    ],
+    "FIT": [
+     "macaroni2/Data/Images/Normal/0005.JPG",
+     "macaroni2/Data/Images/Normal/0993.JPG",
+     "macaroni2/Data/Images/Normal/0059.JPG",
+     "macaroni2/Data/Images/Normal/0594.JPG",
+     "macaroni2/Data/Images/Normal/0934.JPG",
+     "macaroni2/Data/Images/Normal/0180.JPG",
+     "macaroni2/Data/Images/Normal/0315.JPG",
+     "macaroni2/Data/Images/Normal/0177.JPG",
+     "macaroni2/Data/Images/Normal/0493.JPG",
+     "macaroni2/Data/Images/Normal/0736.JPG",
+     "macaroni2/Data/Images/Normal/0982.JPG",
+     "macaroni2/Data/Images/Normal/0798.JPG",
+     "macaroni2/Data/Images/Normal/0040.JPG",
+     "macaroni2/Data/Images/Normal/0368.JPG",
+     "macaroni2/Data/Images/Normal/0348.JPG",
+     "macaroni2/Data/Images/Normal/0523.JPG"
+    ]
+   },
+   "sha256": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf"
+  },
+  "visa/pcb2": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb2_train.pt",
+   "group": "SELECTED",
+   "hash_seconds": 9.1,
+   "json_sha256": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac",
+   "n_train_images": 901,
+   "roles": {
+    "EVAL": [
+     "pcb2/Data/Images/Normal/0241.JPG",
+     "pcb2/Data/Images/Normal/0681.JPG",
+     "pcb2/Data/Images/Normal/0809.JPG",
+     "pcb2/Data/Images/Normal/0378.JPG",
+     "pcb2/Data/Images/Normal/0910.JPG",
+     "pcb2/Data/Images/Normal/0217.JPG",
+     "pcb2/Data/Images/Normal/0646.JPG",
+     "pcb2/Data/Images/Normal/0675.JPG"
+    ],
+    "FEEDBACK": [
+     "pcb2/Data/Images/Normal/0872.JPG",
+     "pcb2/Data/Images/Normal/0960.JPG",
+     "pcb2/Data/Images/Normal/0408.JPG",
+     "pcb2/Data/Images/Normal/0147.JPG"
+    ],
+    "FIT": [
+     "pcb2/Data/Images/Normal/0229.JPG",
+     "pcb2/Data/Images/Normal/0428.JPG",
+     "pcb2/Data/Images/Normal/0729.JPG",
+     "pcb2/Data/Images/Normal/0322.JPG",
+     "pcb2/Data/Images/Normal/0282.JPG",
+     "pcb2/Data/Images/Normal/0708.JPG",
+     "pcb2/Data/Images/Normal/0594.JPG",
+     "pcb2/Data/Images/Normal/0985.JPG",
+     "pcb2/Data/Images/Normal/0418.JPG",
+     "pcb2/Data/Images/Normal/0119.JPG",
+     "pcb2/Data/Images/Normal/0855.JPG",
+     "pcb2/Data/Images/Normal/0948.JPG",
+     "pcb2/Data/Images/Normal/0256.JPG",
+     "pcb2/Data/Images/Normal/0942.JPG",
+     "pcb2/Data/Images/Normal/0876.JPG",
+     "pcb2/Data/Images/Normal/0766.JPG"
+    ]
+   },
+   "sha256": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac"
+  },
+  "visa/pcb3": {
+   "equal": true,
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb3_train.pt",
+   "group": "DESIGN",
+   "hash_seconds": 8.9,
+   "json_sha256": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+   "n_train_images": 905,
+   "roles": {
+    "EVAL": [
+     "pcb3/Data/Images/Normal/0238.JPG",
+     "pcb3/Data/Images/Normal/0663.JPG",
+     "pcb3/Data/Images/Normal/0338.JPG",
+     "pcb3/Data/Images/Normal/0299.JPG",
+     "pcb3/Data/Images/Normal/0894.JPG",
+     "pcb3/Data/Images/Normal/0941.JPG",
+     "pcb3/Data/Images/Normal/0063.JPG",
+     "pcb3/Data/Images/Normal/0669.JPG"
+    ],
+    "FEEDBACK": [
+     "pcb3/Data/Images/Normal/0452.JPG",
+     "pcb3/Data/Images/Normal/0327.JPG",
+     "pcb3/Data/Images/Normal/0707.JPG",
+     "pcb3/Data/Images/Normal/0217.JPG"
+    ],
+    "FIT": [
+     "pcb3/Data/Images/Normal/0788.JPG",
+     "pcb3/Data/Images/Normal/0291.JPG",
+     "pcb3/Data/Images/Normal/0746.JPG",
+     "pcb3/Data/Images/Normal/0212.JPG",
+     "pcb3/Data/Images/Normal/0335.JPG",
+     "pcb3/Data/Images/Normal/0492.JPG",
+     "pcb3/Data/Images/Normal/0856.JPG",
+     "pcb3/Data/Images/Normal/0555.JPG",
+     "pcb3/Data/Images/Normal/0886.JPG",
+     "pcb3/Data/Images/Normal/0918.JPG",
+     "pcb3/Data/Images/Normal/0151.JPG",
+     "pcb3/Data/Images/Normal/0040.JPG",
+     "pcb3/Data/Images/Normal/0149.JPG",
+     "pcb3/Data/Images/Normal/0194.JPG",
+     "pcb3/Data/Images/Normal/0053.JPG",
+     "pcb3/Data/Images/Normal/0252.JPG"
+    ]
+   },
+   "sha256": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607"
+  }
+ },
+ "g3_repro": {
+  "gate2": true,
+  "gate4": true,
+  "scores_hist_equal": "18/18"
+ },
+ "git_head": "6c85597e2b9114396d55420d7eb259dc8e922eb9",
+ "git_status": "?? exps/nanm_nl_01_d/\n",
+ "nanm_g3_sha256": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
+ "oracle_lock_sha256": "ff998675ee7cb9c14cf347d53b31fbfb233925396db37cf413eb6d470736e901",
+ "pass": true,
+ "ranked": [
+  "visa/candle",
+  "mpdd/connector",
+  "mpdd/tubes",
+  "visa/pcb2",
+  "visa/macaroni2",
+  "visa/capsules",
+  "visa/cashew",
+  "visa/pcb3",
+  "mpdd/bracket_black",
+  "visa/fryum",
+  "mpdd/bracket_brown",
+  "visa/macaroni1",
+  "visa/pcb1",
+  "mpdd/metal_plate",
+  "visa/chewinggum",
+  "visa/pcb4",
+  "mpdd/bracket_white",
+  "visa/pipe_fryum"
+ ],
+ "roles_problems": [],
+ "selected": [
+  "visa/candle",
+  "mpdd/connector",
+  "mpdd/tubes",
+  "visa/pcb2"
+ ],
+ "storage_before": {
+  "D_free": 315786522624,
+  "E_free": 211825246208,
+  "K_free": 237146136576,
+  "VHDX": 178860851200,
+  "time": "2026-11-22T07:29:08"
+ },
+ "storage_ok": true
+}

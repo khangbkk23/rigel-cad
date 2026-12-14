@@ -1,0 +1,944 @@
+{
+  "task": "NL-RET-00",
+  "status": "FORENSIC_COMPLETE_NO_SHADOW",
+  "inputs": {
+    "R15_DECISION_SHA256": "ac37a06445c4968f9f93629ee6f3222f25865f9acfd9f7e5c23104aaffa16a30",
+    "G1_FORENSICS_SHA256": "df8ee067f9fe4a4c15d3fe6c8d486bc2525e850894e49d89c1b87ae76fb3d01e",
+    "M4_METRICS_SHA256": "4e3039d9b53fc2b7b01858dcc3bbcecc1cc8132aa6de56acf22c5ca529a9e9df",
+    "FINAL_VERDICT_SHA256": "3fc6c965bed72e901a441fa7a7f0dca4ddc40713130da74d6859b959db9bff40"
+  },
+  "independent_reproduction": {
+    "method": "independent audit of sealed metric point files plus existing G1 independent sklearn reconstruction; raw stage-15 map reread was attempted but aborted for memory safety before output",
+    "R15_macro_final": 0.8009030272597615,
+    "R15_Fbar": 0.049880812720965895,
+    "FS_B_macro_final": 0.5791,
+    "FS_B_delta_ID": 0.007200244686,
+    "FS_B_delta_ID_CI": [
+      0.002045,
+      0.013002
+    ],
+    "metric_definition": "native Pixel AP, category macro; acquisition minus final signed F; positive-part reported separately"
+  },
+  "mechanism_matrix": [
+    {
+      "category": "bottle",
+      "R15_acq": 0.8970041535942861,
+      "R15_final": 0.8745492912348078,
+      "signed_F": 0.022454862359478245,
+      "positive_F": 0.022454862359478245,
+      "note": "R15 sealed native AP"
+    },
+    {
+      "category": "carpet",
+      "R15_acq": 0.829866978070329,
+      "R15_final": 0.7921436730547718,
+      "signed_F": 0.03772330501555721,
+      "positive_F": 0.03772330501555721,
+      "note": "R15 sealed native AP"
+    },
+    {
+      "category": "hazelnut",
+      "R15_acq": 0.8254803882775672,
+      "R15_final": 0.736016117489705,
+      "signed_F": 0.08946427078786223,
+      "positive_F": 0.08946427078786223,
+      "note": "R15 sealed native AP"
+    }
+  ],
+  "score_decomposition_stage9": {
+    "ID|9": {
+      "ap": 0.6685238868181264,
+      "within_ap": 0.745909967394586,
+      "neg_q99": 0.1890464651363867,
+      "neg_q999": 0.2926199966006809,
+      "neg_mean": 0.06913410196149791,
+      "pos_mean": 0.1875032067850784
+    },
+    "FS_B|9": {
+      "ap": 0.6865708759466399,
+      "within_ap": 0.762451572147353,
+      "neg_q99": 0.1875969127372459,
+      "neg_q999": 0.3000698939517692,
+      "neg_mean": 0.07003517559281101,
+      "pos_mean": 0.23938634081019297
+    },
+    "CN|9": {
+      "ap": 0.663966528410671,
+      "within_ap": 0.7404361206063567,
+      "neg_q99": 0.1775381584410314,
+      "neg_q999": 0.2724573115507762,
+      "neg_mean": 0.06631518748623354,
+      "pos_mean": 0.17486316765900012
+    }
+  },
+  "g1_per_category_stage9": {
+    "FS_A|Q2": {
+      "bottle": {
+        "ap": 0.011741836345675013,
+        "within_ap": 0.014194963783147737,
+        "neg_q99": -0.0024436811606089273,
+        "pos_mean": 0.325825959444046
+      },
+      "cable": {
+        "ap": 0.012729732457241627,
+        "within_ap": 0.005880445940546227,
+        "neg_q99": -0.0007740606864293417,
+        "pos_mean": 0.24811585744222006
+      },
+      "capsule": {
+        "ap": -0.02889257464233545,
+        "within_ap": -0.02164912144443687,
+        "neg_q99": 0.014237175385157267,
+        "pos_mean": 0.4014778435230255
+      },
+      "carpet": {
+        "ap": -0.04321253019674228,
+        "within_ap": -0.0626094293472453,
+        "neg_q99": 0.09860704342524211,
+        "pos_mean": 0.388042410214742
+      },
+      "grid": {
+        "ap": 0.038727549170040475,
+        "within_ap": 0.015698513217300387,
+        "neg_q99": 0.009513715902964274,
+        "pos_mean": 0.3077579240004222
+      },
+      "hazelnut": {
+        "ap": 0.0006847177637140748,
+        "within_ap": -0.012644143846541925,
+        "neg_q99": -0.0014904191096623738,
+        "pos_mean": 0.4709257980187734
+      },
+      "leather": {
+        "ap": 0.009894945691949411,
+        "within_ap": 0.00816564797540261,
+        "neg_q99": -0.00721372663974762,
+        "pos_mean": 0.17807536323865256
+      },
+      "metal_nut": {
+        "ap": 0.018114407389252296,
+        "within_ap": 0.010352700965365558,
+        "neg_q99": 0.005793978770573934,
+        "pos_mean": 0.38868512709935504
+      },
+      "pill": {
+        "ap": 0.00038419619068263966,
+        "within_ap": 0.0031418225859346505,
+        "neg_q99": -0.0003139724334081014,
+        "pos_mean": 0.2826102872689565
+      }
+    },
+    "FS_A|Q3": {
+      "bottle": {
+        "ap": 0.12784239939394615,
+        "within_ap": 0.1130496312077179,
+        "neg_q99": 0.21694408853848776,
+        "pos_mean": 1.0042860855658848
+      },
+      "cable": {
+        "ap": 0.10250810302178663,
+        "within_ap": 0.07667866551203233,
+        "neg_q99": 0.48296282192071277,
+        "pos_mean": 0.8398054242134094
+      },
+      "capsule": {
+        "ap": 0.13941789031169563,
+        "within_ap": 0.1272016437138078,
+        "neg_q99": 0.21166297793388367,
+        "pos_mean": 1.036781132221222
+      },
+      "carpet": {
+        "ap": 0.08698352248466597,
+        "within_ap": 0.09201361866389075,
+        "neg_q99": 0.6948021501302719,
+        "pos_mean": 0.6074561749895414
+      },
+      "grid": {
+        "ap": 0.41453143481939975,
+        "within_ap": 0.2829164124681783,
+        "neg_q99": 0.5182315607865652,
+        "pos_mean": 0.987180714805921
+      },
+      "hazelnut": {
+        "ap": 0.20362101137935348,
+        "within_ap": 0.16246183846877146,
+        "neg_q99": 1.1481175770362217,
+        "pos_mean": 0.9715365072091421
+      },
+      "leather": {
+        "ap": 0.18182182696177004,
+        "within_ap": 0.15558877253277234,
+        "neg_q99": 0.03340882062911987,
+        "pos_mean": 0.8809137841065725
+      },
+      "metal_nut": {
+        "ap": 0.10383361631796666,
+        "within_ap": 0.07983305785958598,
+        "neg_q99": 0.8054599314928055,
+        "pos_mean": 0.9535564730564753
+      },
+      "pill": {
+        "ap": 0.15890607782395086,
+        "within_ap": 0.13072920560564724,
+        "neg_q99": 0.0317036509513855,
+        "pos_mean": 1.1184944957494736
+      }
+    },
+    "FS_B|Q2": {
+      "bottle": {
+        "ap": 0.04708215437345831,
+        "within_ap": 0.05290928782355627,
+        "neg_q99": -0.059548536936442055,
+        "pos_mean": 1.0728089312712352
+      },
+      "cable": {
+        "ap": 0.03958288272282632,
+        "within_ap": 0.01982595293021679,
+        "neg_q99": -0.00860967735449473,
+        "pos_mean": 1.0640345017115276
+      },
+      "capsule": {
+        "ap": 0.02269136250466138,
+        "within_ap": 0.02871241184842266,
+        "neg_q99": -0.06183115144570669,
+        "pos_mean": 0.9204502602418264
+      },
+      "carpet": {
+        "ap": 0.03328874056709171,
+        "within_ap": 0.014885570733661627,
+        "neg_q99": -0.03871623675028483,
+        "pos_mean": 0.9196445246537527
+      },
+      "grid": {
+        "ap": 0.06797283985761098,
+        "within_ap": 0.03921255703876495,
+        "neg_q99": -0.005534032980600993,
+        "pos_mean": 1.0004825095335643
+      },
+      "hazelnut": {
+        "ap": 0.03341878315048141,
+        "within_ap": 0.03759710743350223,
+        "neg_q99": -0.031026015679041546,
+        "pos_mean": 1.0890075266361237
+      },
+      "leather": {
+        "ap": 0.03668788694311198,
+        "within_ap": 0.018354280689001617,
+        "neg_q99": -0.07361118495464325,
+        "pos_mean": 1.0378677944342296
+      },
+      "metal_nut": {
+        "ap": 0.04588021685303215,
+        "within_ap": 0.01435599623376945,
+        "neg_q99": -0.02060529092947642,
+        "pos_mean": 1.0842652718226116
+      },
+      "pill": {
+        "ap": 0.023219611423542896,
+        "within_ap": 0.015090105013169838,
+        "neg_q99": -0.05292947590351105,
+        "pos_mean": 1.1024146278699238
+      }
+    },
+    "FS_B|Q3": {
+      "bottle": {
+        "ap": 0.02008358525090363,
+        "within_ap": 0.01977057537892309,
+        "neg_q99": -0.004201879103978475,
+        "pos_mean": 0.06688903272151947
+      },
+      "cable": {
+        "ap": -0.0027521981094874213,
+        "within_ap": -0.0034831955446632903,
+        "neg_q99": 0.00222228467464447,
+        "pos_mean": 0.05457660059134165
+      },
+      "capsule": {
+        "ap": 0.022991606537743608,
+        "within_ap": 0.01591739324315185,
+        "neg_q99": -0.0027103622754414878,
+        "pos_mean": 0.05694905420144399
+      },
+      "carpet": {
+        "ap": 0.014547423438736162,
+        "within_ap": 0.008541580666582838,
+        "neg_q99": -0.002860297759373983,
+        "pos_mean": 0.001446773608525594
+      },
+      "grid": {
+        "ap": 0.03423824046838884,
+        "within_ap": 0.033943736402501035,
+        "neg_q99": 0.0033020079135894775,
+        "pos_mean": 0.087348073720932
+      },
+      "hazelnut": {
+        "ap": 0.013246998302308799,
+        "within_ap": 0.010835617902094752,
+        "neg_q99": 0.00042376915613810223,
+        "pos_mean": 0.052675336599349976
+      },
+      "leather": {
+        "ap": 0.04039269544073839,
+        "within_ap": 0.03880271633897492,
+        "neg_q99": -0.004385744531949361,
+        "pos_mean": 0.07297579944133759
+      },
+      "metal_nut": {
+        "ap": 0.008234723670251057,
+        "within_ap": 0.0080377843524622,
+        "neg_q99": 0.00017713507016499838,
+        "pos_mean": 0.041500598192214966
+      },
+      "pill": {
+        "ap": 0.011439827157039284,
+        "within_ap": 0.01650823403487356,
+        "neg_q99": -0.005012884736061096,
+        "pos_mean": 0.032586937149365745
+      }
+    },
+    "CN|Q2": {
+      "bottle": {
+        "ap": -0.0052369580574489856,
+        "within_ap": -9.827011653603297e-05,
+        "neg_q99": -0.011854097247123718,
+        "pos_mean": -0.02344984809557597
+      },
+      "cable": {
+        "ap": -0.004822577557320813,
+        "within_ap": -0.002075590486646739,
+        "neg_q99": -0.015252237518628439,
+        "pos_mean": -0.026857584714889526
+      },
+      "capsule": {
+        "ap": 0.004513158207980927,
+        "within_ap": -0.004314173884514494,
+        "neg_q99": -0.020899901787439983,
+        "pos_mean": -0.02600264549255371
+      },
+      "carpet": {
+        "ap": -0.010432218490380488,
+        "within_ap": -0.0008890089473838255,
+        "neg_q99": -0.00993389884630839,
+        "pos_mean": -0.040518989165623985
+      },
+      "grid": {
+        "ap": -0.01597133614536439,
+        "within_ap": 0.006553165635370746,
+        "neg_q99": -0.013846218585968018,
+        "pos_mean": -0.039138615131378174
+      },
+      "hazelnut": {
+        "ap": -0.0008432472333984217,
+        "within_ap": -0.004839419755937158,
+        "neg_q99": -0.009919782479604086,
+        "pos_mean": -0.020332107941309612
+      },
+      "leather": {
+        "ap": 0.002906864979627407,
+        "within_ap": -0.001076911348694587,
+        "neg_q99": -0.028779516617457073,
+        "pos_mean": -0.05432423949241638
+      },
+      "metal_nut": {
+        "ap": -0.012138159941336083,
+        "within_ap": -0.0007004468183868425,
+        "neg_q99": -0.0023184369007746377,
+        "pos_mean": -0.022383928298950195
+      },
+      "pill": {
+        "ap": -0.0032796945181385873,
+        "within_ap": -0.0007650979840500375,
+        "neg_q99": -0.008195112148920694,
+        "pos_mean": -0.026314069827397663
+      }
+    },
+    "CN|Q3": {
+      "bottle": {
+        "ap": -0.002348361020742873,
+        "within_ap": -0.003238594236068463,
+        "neg_q99": -0.015541210770606995,
+        "pos_mean": -0.017354518175125122
+      },
+      "cable": {
+        "ap": -0.004604008323053262,
+        "within_ap": -0.0055448388899153045,
+        "neg_q99": -0.011489629745483398,
+        "pos_mean": -0.014902869860331217
+      },
+      "capsule": {
+        "ap": 0.00022438301691862783,
+        "within_ap": -0.0021363388848412526,
+        "neg_q99": -0.009560679395993551,
+        "pos_mean": -0.012934585412343344
+      },
+      "carpet": {
+        "ap": -0.003324226996359129,
+        "within_ap": -0.011189612300690136,
+        "neg_q99": -0.008950603504975637,
+        "pos_mean": -0.0066294074058532715
+      },
+      "grid": {
+        "ap": -0.003964805815060146,
+        "within_ap": -0.006123793135912455,
+        "neg_q99": -0.017964373032251995,
+        "pos_mean": -0.017398903767267864
+      },
+      "hazelnut": {
+        "ap": -0.008525015460499219,
+        "within_ap": -0.007516214977717446,
+        "neg_q99": -0.011415297786394754,
+        "pos_mean": -0.006637503703435262
+      },
+      "leather": {
+        "ap": 0.0011225770424698374,
+        "within_ap": 0.0006633025392771922,
+        "neg_q99": -0.010220885276794434,
+        "pos_mean": -0.00885238746802012
+      },
+      "metal_nut": {
+        "ap": -0.012041948971634242,
+        "within_ap": -0.009455742367727504,
+        "neg_q99": -0.010368391871452332,
+        "pos_mean": -0.015174160401026407
+      },
+      "pill": {
+        "ap": -0.0075548191391375434,
+        "within_ap": -0.004722788840470245,
+        "neg_q99": -0.00806368887424469,
+        "pos_mean": -0.013876015941301981
+      }
+    },
+    "FP|Q2": {
+      "bottle": {
+        "ap": -0.07123543761974098,
+        "within_ap": -0.04510140333067184,
+        "neg_q99": 0.015636359651883442,
+        "pos_mean": 0.023225098848342896
+      },
+      "cable": {
+        "ap": -0.0186985837493376,
+        "within_ap": -0.006830594917240067,
+        "neg_q99": 0.010771726568539938,
+        "pos_mean": 0.08224604527155559
+      },
+      "capsule": {
+        "ap": -0.12186126583030114,
+        "within_ap": -0.06795441924041934,
+        "neg_q99": 0.0682418445746104,
+        "pos_mean": 0.07968830068906148
+      },
+      "carpet": {
+        "ap": -0.0015464703875134693,
+        "within_ap": 0.001867827306060536,
+        "neg_q99": -0.0012506147225697835,
+        "pos_mean": 0.0010020633538564046
+      },
+      "grid": {
+        "ap": -0.004448638111983594,
+        "within_ap": 0.008269486406874563,
+        "neg_q99": -0.0006400942802429199,
+        "pos_mean": -0.003353277842203776
+      },
+      "hazelnut": {
+        "ap": -0.0008446386103595493,
+        "within_ap": -0.006186648032158404,
+        "neg_q99": 0.010390217105547586,
+        "pos_mean": 0.020211011171340942
+      },
+      "leather": {
+        "ap": 0.005035466621551706,
+        "within_ap": -0.0001457719925959481,
+        "neg_q99": 0.003540302316347758,
+        "pos_mean": 0.009169300397237143
+      },
+      "metal_nut": {
+        "ap": -0.029321467532831824,
+        "within_ap": -0.016542274367707537,
+        "neg_q99": 0.008706822991371155,
+        "pos_mean": 0.03648666540781657
+      },
+      "pill": {
+        "ap": -0.009380670142894343,
+        "within_ap": -0.005167173706170036,
+        "neg_q99": 1.2636184692382812e-05,
+        "pos_mean": -0.004197279612223308
+      }
+    },
+    "FP|Q3": {
+      "bottle": {
+        "ap": -0.026738560534208682,
+        "within_ap": -0.026784912019623703,
+        "neg_q99": 0.021477381388346355,
+        "pos_mean": 0.04461656014124552
+      },
+      "cable": {
+        "ap": -0.0040644827072640055,
+        "within_ap": -0.0035759683929568187,
+        "neg_q99": 0.006632943948109944,
+        "pos_mean": 0.03204780320326487
+      },
+      "capsule": {
+        "ap": -0.01907241467117408,
+        "within_ap": -0.015744369930246267,
+        "neg_q99": 0.010172103842099508,
+        "pos_mean": 0.024985189239184063
+      },
+      "carpet": {
+        "ap": -0.0015912164557999782,
+        "within_ap": -0.005555105816220984,
+        "neg_q99": 0.0006894717613855997,
+        "pos_mean": 0.0011103823781013489
+      },
+      "grid": {
+        "ap": 0.008436332739636454,
+        "within_ap": 0.004579094678567763,
+        "neg_q99": -0.002887080113093058,
+        "pos_mean": -0.0007861504952112833
+      },
+      "hazelnut": {
+        "ap": -0.0005733635046130484,
+        "within_ap": -0.00023091713282989237,
+        "neg_q99": 0.006124248107274373,
+        "pos_mean": 0.013745908935864767
+      },
+      "leather": {
+        "ap": -0.0004998601624179496,
+        "within_ap": 0.00020012319616491414,
+        "neg_q99": 0.0013825992743174236,
+        "pos_mean": 0.0003847728172938029
+      },
+      "metal_nut": {
+        "ap": -0.00039680031064045124,
+        "within_ap": 0.0012350935784928296,
+        "neg_q99": 0.003335272272427877,
+        "pos_mean": 0.0425601601600647
+      },
+      "pill": {
+        "ap": 0.0015219637844819574,
+        "within_ap": 0.0021610804441611897,
+        "neg_q99": -0.002780174215634664,
+        "pos_mean": -0.0033026387294133506
+      }
+    }
+  },
+  "trajectory_logs_compact": {
+    "ID|2711|7": {
+      "train_loss_last": 0.04621127203983419,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2711|8": {
+      "train_loss_last": 0.045628924361046624,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2711|9": {
+      "train_loss_last": 0.03612562268972397,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2712|7": {
+      "train_loss_last": 0.04412871412932873,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2712|8": {
+      "train_loss_last": 0.04668857157230377,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2712|9": {
+      "train_loss_last": 0.035555304192444855,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2713|7": {
+      "train_loss_last": 0.04331522643127862,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2713|8": {
+      "train_loss_last": 0.0466725547962329,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "ID|2713|9": {
+      "train_loss_last": 0.038962419856997096,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2711|7": {
+      "train_loss_last": 0.04352379699840265,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2711|8": {
+      "train_loss_last": 0.03836042806506157,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2711|9": {
+      "train_loss_last": 0.039824622957145464,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2712|7": {
+      "train_loss_last": 0.04718467998592293,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2712|8": {
+      "train_loss_last": 0.04678389178041149,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2712|9": {
+      "train_loss_last": 0.04058914993177442,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2713|7": {
+      "train_loss_last": 0.03996162927326034,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2713|8": {
+      "train_loss_last": 0.046099878080627495,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_A|2713|9": {
+      "train_loss_last": 0.03969633162898176,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2711|7": {
+      "train_loss_last": 0.03420270563048475,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2711|8": {
+      "train_loss_last": 0.04866283474599614,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2711|9": {
+      "train_loss_last": 0.037349451114149654,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2712|7": {
+      "train_loss_last": 0.0351022650652072,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2712|8": {
+      "train_loss_last": 0.046241702073637175,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2712|9": {
+      "train_loss_last": 0.04129001290044364,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2713|7": {
+      "train_loss_last": 0.039259822820039356,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2713|8": {
+      "train_loss_last": 0.039193218793062604,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FS_B|2713|9": {
+      "train_loss_last": 0.04111359783393495,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2711|7": {
+      "train_loss_last": 0.040625690866042584,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2711|8": {
+      "train_loss_last": 0.03653726825381026,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2711|9": {
+      "train_loss_last": 0.037328996750361776,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2712|7": {
+      "train_loss_last": 0.03385503151837517,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2712|8": {
+      "train_loss_last": 0.04849039752255468,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2712|9": {
+      "train_loss_last": 0.04374588620575035,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2713|7": {
+      "train_loss_last": 0.038525104851407165,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2713|8": {
+      "train_loss_last": 0.038345079321195095,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "CN|2713|9": {
+      "train_loss_last": 0.03882417849758092,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2711|7": {
+      "train_loss_last": 0.04213985559694907,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2711|8": {
+      "train_loss_last": 0.038769837578429896,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2711|9": {
+      "train_loss_last": 0.03318470354904147,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2712|7": {
+      "train_loss_last": 0.043485328993376565,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2712|8": {
+      "train_loss_last": 0.04633088639992125,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2712|9": {
+      "train_loss_last": 0.03692743576624814,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2713|7": {
+      "train_loss_last": 0.040795269257882065,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2713|8": {
+      "train_loss_last": 0.04229481978451505,
+      "clip_saturation": null,
+      "aux": null
+    },
+    "FP|2713|9": {
+      "train_loss_last": 0.035002928884590376,
+      "clip_saturation": null,
+      "aux": null
+    }
+  },
+  "m4_forgetting": {
+    "CN": {
+      "acquisition_ap": {
+        "bottle": 0.840195622818916,
+        "cable": 0.6955973978980564,
+        "capsule": 0.5919056342636865,
+        "carpet": 0.6872739687172137,
+        "grid": 0.461959615748525,
+        "hazelnut": 0.7764360296148775,
+        "leather": 0.5007056535394644,
+        "metal_nut": 0.7552315625911606,
+        "pill": 0.7459492448713934,
+        "screw": 0.5452356300605521,
+        "tile": 0.6755930030690774,
+        "toothbrush": 0.4419315178568585,
+        "transistor": 0.5913527236097628,
+        "wood": 0.6826374244003607,
+        "zipper": 0.6585509261539654
+      },
+      "macro_F": 0.0804371222077326,
+      "macro_F_ci95": [
+        0.07019015169824432,
+        0.0905636517709516
+      ],
+      "macro_F_plus": 0.09579804281829371,
+      "per_category": {
+        "bottle": -0.011452182190963,
+        "cable": 0.2689655219497376,
+        "capsule": 0.16726955044746664,
+        "carpet": -0.026984935520497744,
+        "grid": 0.15085526401339006,
+        "hazelnut": 0.0700440939967129,
+        "leather": -0.04588665132222047,
+        "metal_nut": 0.05410782734251348,
+        "pill": 0.09338699351935853,
+        "screw": 0.4149487955103744,
+        "tile": -0.09897449043961186,
+        "toothbrush": -0.028213269812652635,
+        "transistor": 0.12159455267655828,
+        "wood": -0.003541359261909719
+      },
+      "per_seed_macro_F": [
+        0.08598968465821051,
+        0.07743352246728749,
+        0.07788815949769987
+      ],
+      "worst": [
+        "screw",
+        0.4149487955103744
+      ]
+    },
+    "FS_B": {
+      "acquisition_ap": {
+        "bottle": 0.840195622818916,
+        "cable": 0.6955973978980564,
+        "capsule": 0.5919056342636865,
+        "carpet": 0.6872739687172137,
+        "grid": 0.461959615748525,
+        "hazelnut": 0.7764360296148775,
+        "leather": 0.5462174375916766,
+        "metal_nut": 0.7358710459758159,
+        "pill": 0.7491584806088382,
+        "screw": 0.5640841975616279,
+        "tile": 0.7375298993518903,
+        "toothbrush": 0.46216855139626417,
+        "transistor": 0.5850552116343707,
+        "wood": 0.6862615225668635,
+        "zipper": 0.6989714100228682
+      },
+      "macro_F": 0.08085140690406321,
+      "macro_F_ci95": [
+        0.0698273523106648,
+        0.09077874731392503
+      ],
+      "macro_F_plus": 0.08929159610884911,
+      "per_category": {
+        "bottle": -0.00341814934388592,
+        "cable": 0.25860546181915917,
+        "capsule": 0.14202414474663558,
+        "carpet": -0.031552314730868836,
+        "grid": 0.0741766687102105,
+        "hazelnut": 0.06248228846353602,
+        "leather": 0.010535370932047186,
+        "metal_nut": 0.045653992306253034,
+        "pill": 0.09663176821699304,
+        "screw": 0.4152117115559169,
+        "tile": -0.03476288662672744,
+        "toothbrush": -0.04842929816552074,
+        "transistor": 0.1361633661158031,
+        "wood": 0.008597572657333333
+      },
+      "per_seed_macro_F": [
+        0.0833318495218457,
+        0.07532975473130109,
+        0.08389261645904281
+      ],
+      "worst": [
+        "screw",
+        0.4152117115559169
+      ]
+    },
+    "FS_B-CN": {
+      "ci95": [
+        -0.005124811422694037,
+        0.004813696617964485
+      ],
+      "delta_macro_F": 0.00041428469633061904
+    },
+    "FS_B-ID": {
+      "ci95": [
+        -0.003433936490114008,
+        0.006519932094790517
+      ],
+      "delta_macro_F": 0.0021714294756479124
+    },
+    "ID": {
+      "acquisition_ap": {
+        "bottle": 0.840195622818916,
+        "cable": 0.6955973978980564,
+        "capsule": 0.5919056342636865,
+        "carpet": 0.6872739687172137,
+        "grid": 0.461959615748525,
+        "hazelnut": 0.7764360296148775,
+        "leather": 0.5022145162514208,
+        "metal_nut": 0.7527118461461608,
+        "pill": 0.7428648921016325,
+        "screw": 0.5568260376355556,
+        "tile": 0.6902029221456836,
+        "toothbrush": 0.44120124820398793,
+        "transistor": 0.5868383212489947,
+        "wood": 0.684158053788622,
+        "zipper": 0.6698962382209518
+      },
+      "macro_F": 0.0786799774284153,
+      "macro_F_ci95": [
+        0.06902636796635148,
+        0.08785087505344674
+      ],
+      "macro_F_plus": 0.0917646884963835,
+      "per_category": {
+        "bottle": -0.014597490546426228,
+        "cable": 0.24329702160472078,
+        "capsule": 0.1509197433867576,
+        "carpet": -0.022336389995590806,
+        "grid": 0.14303923813308222,
+        "hazelnut": 0.06360743503286881,
+        "leather": -0.03159038343918983,
+        "metal_nut": 0.053137228070722076,
+        "pill": 0.08382093161532611,
+        "screw": 0.4073889137880578,
+        "tile": -0.06474906858047609,
+        "toothbrush": -0.04359400737375566,
+        "transistor": 0.13949512731783356,
+        "wood": -0.006318615016116043
+      },
+      "per_seed_macro_F": [
+        0.08109242634522393,
+        0.07475180376872832,
+        0.08019570217129368
+      ],
+      "worst": [
+        "screw",
+        0.4073889137880578
+      ]
+    }
+  },
+  "replay_and_coverage": {
+    "classification": "ASSOCIATION_ONLY",
+    "evidence": "RH-01b coverage forensics report: association with old-normal loss in 2/3 seeds, absent in seed 2712; no randomized replay intervention, hence no causality. NLCAD-06C anchor held replay members but harmed old normals outside buffer."
+  },
+  "prospective_signal_audit": {
+    "status": "SIGNAL_UNIDENTIFIED",
+    "legal_observation": "current normal/replay scores, pre-update tails, gradient/moment history only if actually logged",
+    "finding": "G1 reports no forward-predictive signal beyond fixed rules; the only seed-ranking tail was held-out normal harm already present, not a lawful precursor. Existing logs lack a complete timestamped pre-update lawful feature and delayed target across all 15 stages.",
+    "controls": [
+      "persistence",
+      "task clock",
+      "fixed threshold/rule",
+      "optimizer history",
+      "shuffled history"
+    ],
+    "slow_credit_justified": false
+  },
+  "shadow": {
+    "status": "NOT_RUN",
+    "reason": "no precise preregisterable prospective signal/causal contrast; avoid consuming GPU budget"
+  },
+  "verdict_flags": {
+    "primary": "DISCRIMINATIVE_FAILURE_MECHANISM_IDENTIFIED",
+    "CAUSAL_SHADOW": "NOT_RUN",
+    "SLOW_CREDIT": "NOT_IDENTIFIED"
+  },
+  "strongest_counterargument": "Post-hoc MVTec labels and one trajectory-level G1 diagnostics cannot prove causal attribution; stage-15 decomposition is partly inherited from sealed scorer summaries rather than a new raw-map recomputation."
+}

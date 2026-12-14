@@ -1,0 +1,19 @@
+{
+ "protocol_md_sha256": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+ "causal_timing_sha256": "c75bf50d56fdf1e9e81f614b76bf4fb43eb78e4d96efc74a790c8df3f993ca2b",
+ "coverage_sha256": "43ba64d4b4a914baa740fc4d3d6942989166e012c463d85c0915368ac256b93c",
+ "note": "frozen before any incoming-task feature exists; tables.py / validate.py are hashed into ANALYSIS_LOCK.json before the first table is built",
+ "probe_manifest_sha256": "c882143c26d999671f59cc41fcb4a6c53e485ec0bdf10cdfaf6711ff25d033f1",
+ "reproduction_sha256": "045a9a8dc5c713ccf94aa4a86c413268ca1bc43fd90c0e4b18778beea865c885",
+ "signal_dictionary_sha256": "56067cf2cd4f08d77bc7f38cd297de4c7314f570405cb1476d80fa6582a03a1c",
+ "sources": {
+  "exps/nl_ret_01a/common.py": "c07434d5bd807a5597796cef4a7ac5da3f7dff261ef3bb8e9a86048979f8bd48",
+  "exps/nl_ret_01a/validate.py": "eb6859bf6378589510bd528cb4a11e0ed4ceb146c84cf879f16793c1c077ef8d",
+  "exps/nl_ret_02/common.py": "523a0526e58d8796ffe503b7ee0f5b101d8a4aa16f2a8cf0ac5e31ddeea97f48",
+  "exps/nl_ret_02/g0.py": "ee21d76e11c7176f155dd899c88ce28e9b1d7d3cf7b17eae4ad58d08302218fa",
+  "exps/nl_ret_02/prereg.py": "8f0af0bccc64ef7a79300e70ea250aeeffaefb8d36d85e86025797389080ac01",
+  "exps/nl_ret_02/probe.py": "25d9cce02c857a9d7120caf7fc09020a69054d549b3227cd00ffa0588ed59c3c"
+ },
+ "task": "NL-RET-02",
+ "utc": "2026-11-05T23:31:23Z"
+}

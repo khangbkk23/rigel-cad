@@ -1,0 +1,47 @@
+{
+  "anomaly_and_sealed_payload_reads": 0,
+  "comparisons_do_not_select_hyperparameters": true,
+  "cpu_gpu_max_residual_error": 2.86102294921875e-06,
+  "final_parameter_norm": 20.327491760253906,
+  "first_query_window": 0.2769687443971634,
+  "gates": {
+    "bounded_parameter_norm": true,
+    "controller_inactive": true,
+    "cpu_gpu_parity": true,
+    "query_decreases": true,
+    "slow_state_unchanged": true,
+    "synthetic_full_pipeline": true,
+    "zero_slow_gradient": true
+  },
+  "initial_parameter_norm": 17.943096160888672,
+  "last_query_window": 0.04667751789093018,
+  "normal_residuals": {
+    "B": {
+      "first_ten_mean_residual": 5.622098445892334,
+      "last_ten_mean_residual": 5.673219203948975
+    },
+    "C2": {
+      "first_ten_mean_residual": 7.343946933746338,
+      "last_ten_mean_residual": 7.408068656921387
+    },
+    "D2": {
+      "first_ten_mean_residual": 6.83004093170166,
+      "last_ten_mean_residual": 6.8866286277771
+    },
+    "E": {
+      "first_ten_mean_residual": 5.622386932373047,
+      "last_ten_mean_residual": 5.673408508300781
+    }
+  },
+  "normal_rows": 100,
+  "passed": true,
+  "peak_vram_allocated_bytes": 128095744,
+  "precision": "FP32 exact P2d numerical path, no AMP or compile",
+  "probe_state_sha256": "f93749ce68325b25761e61687430a2dd391703d2204b1eb57b97840edf2a1436",
+  "probe_trace_sha256": "079315e519b2bf7c3434ca5c4e8fb75d514ffe8d2483b7815b1e22010ada227a",
+  "replay_tensor_bytes": 57807808,
+  "seconds": 13.817239715001051,
+  "seconds_per_cycle": 0.0427682142899539,
+  "state_tensor_bytes": 3968096,
+  "utc": "2026-10-17T16:01:23.456112+00:00"
+}

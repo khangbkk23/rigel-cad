@@ -1,0 +1,34 @@
+{
+  "schema": "nar_systems_01_complete",
+  "sources": {
+    "exps/nar_systems_01/audit.py": "7fa09bfc89235d15ed7e489cf3467296571f7685237fd7643c1dc677740fc664",
+    "exps/nar_systems_01/forensics.py": "7139f3f26c2e6d7c28797bfadcfb730f3ad277d368056a23dc72d7a2788b9b6b",
+    "exps/nar_systems_01/inference_profile.py": "eff02e6d27de65765f11fa2353add06bf56a7971dcf708b86221f9edba6f161a",
+    "exps/nar_systems_01/resident.py": "4d3f60135cfd13d09a56a088bd66beefc0a1cb30136932588fd3436c25b5be10",
+    "exps/nar_systems_01/test_resident.py": "526852531b63f476a2b72f8ac1727aff3284c8f23728d79374791732dc7aebc9",
+    "protocols/task_nar_systems_01.md": "675fdadf1ea2657f82f72dcde479d1af1360b3afd9abf583e886e4918f56eb72",
+    "protocols/plans/nar_systems_01_protocol.md": "ef4d6f8e75e8b10979fd4dff7d23cf3224a2b3e79285ecf634e4ca8960b8bb06",
+    "protocols/reports/nar_systems_01.md": "368e8913d2a81c693079c138b1a17d424503a74bdc7b92e95b888d27d9ca02f7"
+  },
+  "outputs": {
+    "ANALYSIS.json": "bd2c39792248dcfaa2838923292773e289f5b44f7840c2d5653b5a53b861a54a",
+    "ARTIFACT_RECHECK.json": "85bcee22ba11f6cf390797a3eb4624d50f70c50962bc563953e816163fb9d252",
+    "BASE_REGEN.json": "6d98c31c44c00507e5c1ec3495dcbd90b60f6626e83980055ac3813d2a0975ed",
+    "FINAL_CHECK.json": "363079f4989551836edf58bbb64485fc51774fd16d8894f7ae15be950ba88014",
+    "FORENSICS.json": "7006d91ce8b7316a3f3ea4c98c25a2b80d4b4727d674e8f3f023f72611d5325a",
+    "FORENSIC_MAPPING.json": "58bac3b1a4ebe007511cc17e6b878a54cc5405e256e9446da3dcbe2783355720",
+    "LITERATURE.json": "e5f429eb6cf2d4a8243e971c6cdb3877b7c70692353742909d6124bd71a20085",
+    "LITERATURE_ARITHMETIC.json": "4ea89fd4e1206be467c0e2a0d3bce6f9fd2778b571a7e02b5aaffb80bbd4b637",
+    "literature_per_category.csv": "a28d9e854755f0fc3c2a6582aaf7c9a7faff54707ead04ba5935c746a89e506d",
+    "PROFILE.json": "bc9efceec5128c7f6d3a86ecb63bacc492628049e8fc0b668b282cb33efa03e1",
+    "PROFILE_LOCK.json": "263b7ce5e058bca5f66a8957308ddc684daab22288466659517e154e89cea485",
+    "PROFILE_RUN_SOURCE.py": "43907763e2acbc6898bf6da633c5998646969e4d740a8b9252dbbe0a26d7bde5",
+    "RECHECK_PROVENANCE.json": "24b4bb2f9c54c1c96f2155769ef5e5ad6bdef67fd96f4af8c7f8f09d3d95b403",
+    "SOURCE_RENAME.json": "7fc4b196bffe546ce2d52292c33c7602f07666961866f4fc9a9990fc19cd6cd9",
+    "TRACE_oracle.json": "d1f41057dc497069904824c1c637b05506569f1ca33d42fb990e4410ddc695c0",
+    "TRACE_resident_deferred.json": "bc2931a739d776bd0ec3d9c2849e25ffcc5c5c1ea92e45837d6e73c196c7049b"
+  },
+  "historical_final_audit_sha256": "85bcee22ba11f6cf390797a3eb4624d50f70c50962bc563953e816163fb9d252",
+  "status": "DONE",
+  "no_baseline_or_full_training_rerun": true
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "cache_sha256": {
+    "clean/bottle_train.pt": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+    "clean/carpet_train.pt": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+    "clean/hazelnut_train.pt": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180"
+  },
+  "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "canonical_source_digest": "060579457d344992eef159b1d4f1a86c34dd9283b97b70d3c3a386006b0f4dcc",
+  "disjointness": {
+    "counts": {
+      "updates": 350,
+      "probes": 59,
+      "excluded_r1": 60,
+      "excluded_p0": 60
+    },
+    "filename_content_disjoint": true,
+    "probe_counts_by_category": {
+      "bottle": 19,
+      "carpet": 20,
+      "hazelnut": 20
+    }
+  },
+  "p0_arrival_reconstruction_matches": true,
+  "numeric_future_cache_access_before_arrival": false
+}

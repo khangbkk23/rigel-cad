@@ -1,0 +1,9 @@
+{
+ "decoder_bytes_fp32": 245701632,
+ "encoder_bytes_fp32": 343231488,
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "pipeline": "preprocess excluded; ViT-B/8 + decoder + R_D-style map + native upsample 900x900",
+ "repeats": 20,
+ "replay_buffer_feature_bytes": 57802752,
+ "seconds_per_image_batch1_fp32_median": 0.0490223730012076
+}

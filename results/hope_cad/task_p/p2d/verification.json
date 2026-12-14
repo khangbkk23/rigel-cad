@@ -1,0 +1,95 @@
+{
+  "checks": {},
+  "max_cpu_gpu_difference": 7.62939453125e-06,
+  "max_sklearn_ap_difference": 2.220446049250313e-16,
+  "max_sklearn_auroc_difference": 1.1102230246251565e-16,
+  "p1_protocol_sha256": "11c1cc03b20cb1f79a6e8b7e472bb6f44758b43046b61043368ea11b4ce1e08f",
+  "passed": true,
+  "preserved_files_checked": 341,
+  "runs": {
+    "alternate/2711": {
+      "chains_ok": {
+        "C2": true,
+        "D2": true
+      },
+      "controller_contract": {
+        "C2": true,
+        "D2": true
+      },
+      "cycles": {
+        "C2": 700,
+        "D2": 700
+      }
+    },
+    "alternate/2712": {
+      "chains_ok": {
+        "C2": true,
+        "D2": true
+      },
+      "controller_contract": {
+        "C2": true,
+        "D2": true
+      },
+      "cycles": {
+        "C2": 700,
+        "D2": 700
+      }
+    },
+    "alternate/2713": {
+      "chains_ok": {
+        "C2": true,
+        "D2": true
+      },
+      "controller_contract": {
+        "C2": true,
+        "D2": true
+      },
+      "cycles": {
+        "C2": 700,
+        "D2": 700
+      }
+    },
+    "canonical/2711": {
+      "chains_ok": {
+        "C2": true,
+        "D2": true
+      },
+      "controller_contract": {
+        "C2": true,
+        "D2": true
+      },
+      "cycles": {
+        "C2": 700,
+        "D2": 700
+      }
+    },
+    "canonical/2712": {
+      "chains_ok": {
+        "C2": true,
+        "D2": true
+      },
+      "controller_contract": {
+        "C2": true,
+        "D2": true
+      },
+      "cycles": {
+        "C2": 700,
+        "D2": 700
+      }
+    },
+    "canonical/2713": {
+      "chains_ok": {
+        "C2": true,
+        "D2": true
+      },
+      "controller_contract": {
+        "C2": true,
+        "D2": true
+      },
+      "cycles": {
+        "C2": 700,
+        "D2": 700
+      }
+    }
+  }
+}

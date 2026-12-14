@@ -1,0 +1,12 @@
+{
+ "amendment": {
+  "protocols/task_nl03_pressure_00_amendment_a2.md": "d41e510e57acb8f1eee5bb3d84dc34dd9facaa8c8bcf2d7e4e1699e77bb513e1"
+ },
+ "code": {
+  "exps/nl03_pressure_00/amend_a2.py": "ec605cc41445cb96a200b78ef5eaec86a13454dbc6d234c874169b8b6cc3922e"
+ },
+ "base_lock_sha256": "fcde852909f4ff127ad40e669877f8c6651e0da87c320ca3399ed4c77a09f824",
+ "a1_lock_sha256": "2244a6da3055ec1477143dffea6bbf2fe3b760e24a1fc8f450f79478db0c0bb5",
+ "owner_decision": "2026-11-24 \"\u01afu ti\u00ean ch\u1ea1y mvtec ad tr\u01b0\u1edbc ... report chi ti\u1ebft tr\u01b0\u1edbc 1 l\u1ea7n\"",
+ "time": "2026-11-24T07:42:02"
+}

@@ -1,0 +1,66 @@
+{
+ "inputs": {
+  "candle": {
+   "n": 900,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/candle_train.pt",
+   "sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd"
+  },
+  "capsules": {
+   "n": 542,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/capsules_train.pt",
+   "sha256": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c"
+  },
+  "cashew": {
+   "n": 450,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/cashew_train.pt",
+   "sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035"
+  },
+  "chewinggum": {
+   "n": 453,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/chewinggum_train.pt",
+   "sha256": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916"
+  },
+  "fryum": {
+   "n": 450,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/fryum_train.pt",
+   "sha256": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014"
+  },
+  "macaroni1": {
+   "n": 900,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/macaroni1_train.pt",
+   "sha256": "a81ce5c9134301cc169d2001aeae5cfa48e5d10dfbd5d9f293450183469896e2"
+  },
+  "macaroni2": {
+   "n": 900,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/macaroni2_train.pt",
+   "sha256": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf"
+  },
+  "pcb1": {
+   "n": 904,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb1_train.pt",
+   "sha256": "55a8c58ac49cbbd1132f1a80c801859d89bf0f3895b96dc16c806b28ea06facc"
+  },
+  "pcb2": {
+   "n": 901,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb2_train.pt",
+   "sha256": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac"
+  },
+  "pcb3": {
+   "n": 905,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb3_train.pt",
+   "sha256": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607"
+  },
+  "pcb4": {
+   "n": 904,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb4_train.pt",
+   "sha256": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94"
+  },
+  "pipe_fryum": {
+   "n": 450,
+   "path": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pipe_fryum_train.pt",
+   "sha256": "8bf64b6e71d20aba347fed4e47e08e859974ef6bf72b2c416c1b985c8b0f3afa"
+  }
+ },
+ "note": "NANM-REPRO-01 re-issued input lock; only `inputs` is read by bench_g3",
+ "repro_of": "./results/hope_cad/vbench_00/LOCK.json"
+}

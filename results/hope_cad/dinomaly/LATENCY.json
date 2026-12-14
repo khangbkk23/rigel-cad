@@ -1,0 +1,8 @@
+{
+ "decoder_bytes_fp32": 245701632,
+ "encoder_bytes_fp32": 346334208,
+ "encoder_parameters": 86583552,
+ "pipeline": "preprocess excluded; encoder + decoder + R_D map + native upsample 900x900",
+ "repeats": 20,
+ "seconds_per_image_batch1_fp32": 0.05199061150005946
+}

@@ -1,0 +1,27 @@
+{
+  "after_release_allocated_bytes": 94314496,
+  "candidate_seconds": 3.9470240810001087,
+  "checkpoint_bytes": 59820593,
+  "counts": {
+    "image_forward_accesses": 606,
+    "inner_gradient_adjoint_sites": 54,
+    "input_patches": 475104,
+    "loss_forwards": 508,
+    "meta_gradient_calls": 5,
+    "normal_gradient_calls": 196,
+    "queried_patches": 237552
+  },
+  "cycles": 16,
+  "enumerated_persistent_tensor_bytes": 20473216,
+  "forward_parity": true,
+  "host_maxrss_bytes": 1648500736,
+  "peak_allocated_bytes": 1220284416,
+  "peak_reserved_bytes": 1237319680,
+  "reference_seconds": 0.2314373659996818,
+  "replay_host_bytes": 38585344,
+  "resume": true,
+  "tape_tensor_bytes": 67549440,
+  "time_ratio": 17.054394237296737,
+  "unexplained_allocated_bytes": 73841280,
+  "window": 1
+}

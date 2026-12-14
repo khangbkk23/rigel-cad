@@ -1,0 +1,11 @@
+{
+ "files": {
+  "exps/nanm_nl_01_d/run.py": "eaa6e7dd56610b90d1300eaae7150f46ef2458215a360004e2f7aa0f9c8ad602",
+  "exps/nanm_nl_01_d/core.py": "f5500760ad1c79d3223ccd2e737ddcce9ace7a7ff4ce5574845dd71805b8ed37",
+  "exps/nanm_nl_01_d/test_core.py": "5b9280fb0958b46cedd11f548035a38a7db6e421c277e213d14dbefb95057b29",
+  "protocols/task_nanm_nl_01_d.md": "10c5ac8c31c0305351e9bb659c12e87e1d7b9db749218473290283e7824a24d4",
+  "results/hope_cad/nanm_nl_01_d/AUDIT.json": "0ff40de3c1f74e5e238581403b0b05947a514abec980491e560941e09f534d90"
+ },
+ "time": "2026-11-22T07:48:56",
+ "note": "frozen before any EVAL metric or oracle inspection"
+}

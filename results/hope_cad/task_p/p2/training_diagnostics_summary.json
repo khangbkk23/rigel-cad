@@ -1,0 +1,250 @@
+{
+  "all_diagnostics_finite": true,
+  "arms": {
+    "A": {
+      "controller_gradient_norm_max": 0.0,
+      "controller_gradient_norm_min": 0.0,
+      "cycles": 4200,
+      "mean_update_ms_per_image": 25.157472880944276,
+      "outer_gradient_norm_max": 0.5402489304542542,
+      "parameter_norm_max": 24.99393653869629,
+      "parameter_norm_min": 17.952890396118164,
+      "query_loss_last_per_run": [
+        0.0491589792072773,
+        0.049806781113147736,
+        0.05137414112687111,
+        0.04911566898226738,
+        0.0489853098988533,
+        0.048938993364572525
+      ],
+      "support_gradient_norm_max": 1.1110024452209473
+    },
+    "B": {
+      "controller_gradient_norm_max": 0.0,
+      "controller_gradient_norm_min": 0.0,
+      "cycles": 4200,
+      "mean_update_ms_per_image": 26.02432318143136,
+      "outer_gradient_norm_max": 0.6055452227592468,
+      "parameter_norm_max": 23.736669540405273,
+      "parameter_norm_min": 17.952890396118164,
+      "query_loss_last_per_run": [
+        0.04691202938556671,
+        0.04613766819238663,
+        0.07045524567365646,
+        0.0474843867123127,
+        0.0460977740585804,
+        0.07138219475746155
+      ],
+      "support_gradient_norm_max": 0.7189021706581116
+    },
+    "C": {
+      "controller_gradient_norm_max": 0.0,
+      "controller_gradient_norm_min": 0.0,
+      "cycles": 4200,
+      "fast_displacement_max": 0.4017876088619232,
+      "fast_slow_distance_max": 5.994612693786621,
+      "mean_update_ms_per_image": 54.378158397605496,
+      "mix_max": 0.019999999552965164,
+      "mix_min": 0.019999999552965164,
+      "outer_gradient_norm_max": 0.014891103841364384,
+      "parameter_norm_max": 18.333877563476562,
+      "parameter_norm_min": 17.944072723388672,
+      "query_loss_last_per_run": [
+        0.09248493611812592,
+        0.09397265315055847,
+        0.26219257712364197,
+        0.09285860508680344,
+        0.09406168758869171,
+        0.18570418655872345
+      ],
+      "rate_max": 0.0010000000474974513,
+      "rate_min": 0.0010000000474974513,
+      "support_gradient_norm_max": 0.3358535170555115
+    },
+    "D": {
+      "controller_gradient_norm_max": 0.0906875804066658,
+      "controller_gradient_norm_min": 5.5111657275119796e-05,
+      "cycles": 4200,
+      "fast_displacement_max": 0.4017876088619232,
+      "fast_slow_distance_max": 5.906795978546143,
+      "mean_update_ms_per_image": 60.17278956904496,
+      "mix_max": 0.050743307918310165,
+      "mix_min": 0.016346363350749016,
+      "outer_gradient_norm_max": 0.03245391324162483,
+      "parameter_norm_max": 18.367856979370117,
+      "parameter_norm_min": 17.944072723388672,
+      "query_loss_last_per_run": [
+        0.1201406717300415,
+        0.11754783242940903,
+        0.2773769795894623,
+        0.10674216598272324,
+        0.10824565589427948,
+        0.19153496623039246
+      ],
+      "rate_max": 0.0011668566148728132,
+      "rate_min": 0.0004227980971336365,
+      "support_gradient_norm_max": 0.4177302420139313
+    },
+    "D_noinner": {
+      "controller_gradient_norm_max": 0.005629334133118391,
+      "controller_gradient_norm_min": 0.0,
+      "cycles": 4200,
+      "fast_displacement_max": 0.04836057126522064,
+      "fast_slow_distance_max": 1.3048640489578247,
+      "mean_update_ms_per_image": 44.42193290143483,
+      "mix_max": 0.0526948980987072,
+      "mix_min": 0.019999999552965164,
+      "outer_gradient_norm_max": 0.023437565192580223,
+      "parameter_norm_max": 18.688396453857422,
+      "parameter_norm_min": 17.9422550201416,
+      "query_loss_last_per_run": [
+        0.14572402834892273,
+        0.14514636993408203,
+        0.18516184389591217,
+        0.14942722022533417,
+        0.14749975502490997,
+        0.16530059278011322
+      ],
+      "rate_max": 0.0010000000474974513,
+      "rate_min": 0.0010000000474974513,
+      "support_gradient_norm_max": 0.4996923506259918
+    }
+  },
+  "peak_training_vram_allocated_bytes": 153161728,
+  "peak_training_vram_reserved_bytes": 176160768,
+  "runs": [
+    {
+      "cycles_per_arm": {
+        "A": 700,
+        "B": 700,
+        "C": 700,
+        "D": 700,
+        "D_noinner": 700
+      },
+      "diagnostic_overhead": "per-cycle GPU synchronization, full parameter/optimizer state hashing and boundary serialization included in wall time, excluded from update_seconds",
+      "peak_vram_allocated_bytes": 153161728,
+      "peak_vram_reserved_bytes": 176160768,
+      "process_peak_rss_bytes": 1828970496,
+      "run": "alternate_seed2711",
+      "seconds": 148.20061009600067,
+      "update_seconds_by_arm": {
+        "A": 10.638111351004227,
+        "B": 10.423362207009632,
+        "C": 21.836314823992325,
+        "D": 23.78857746498943,
+        "D_noinner": 17.698770755989244
+      }
+    },
+    {
+      "cycles_per_arm": {
+        "A": 700,
+        "B": 700,
+        "C": 700,
+        "D": 700,
+        "D_noinner": 700
+      },
+      "diagnostic_overhead": "per-cycle GPU synchronization, full parameter/optimizer state hashing and boundary serialization included in wall time, excluded from update_seconds",
+      "peak_vram_allocated_bytes": 153161728,
+      "peak_vram_reserved_bytes": 176160768,
+      "process_peak_rss_bytes": 1828970496,
+      "run": "alternate_seed2712",
+      "seconds": 128.26006326300012,
+      "update_seconds_by_arm": {
+        "A": 8.683805013992242,
+        "B": 8.984846882009151,
+        "C": 18.704742446002456,
+        "D": 21.10946349499045,
+        "D_noinner": 15.359669562010822
+      }
+    },
+    {
+      "cycles_per_arm": {
+        "A": 700,
+        "B": 700,
+        "C": 700,
+        "D": 700,
+        "D_noinner": 700
+      },
+      "diagnostic_overhead": "per-cycle GPU synchronization, full parameter/optimizer state hashing and boundary serialization included in wall time, excluded from update_seconds",
+      "peak_vram_allocated_bytes": 153161728,
+      "peak_vram_reserved_bytes": 176160768,
+      "process_peak_rss_bytes": 1828970496,
+      "run": "alternate_seed2713",
+      "seconds": 127.13668516399957,
+      "update_seconds_by_arm": {
+        "A": 8.402058198992563,
+        "B": 8.83990430799804,
+        "C": 18.669281771990427,
+        "D": 20.69475421000152,
+        "D_noinner": 15.312866030005353
+      }
+    },
+    {
+      "cycles_per_arm": {
+        "A": 700,
+        "B": 700,
+        "C": 700,
+        "D": 700,
+        "D_noinner": 700
+      },
+      "diagnostic_overhead": "per-cycle GPU synchronization, full parameter/optimizer state hashing and boundary serialization included in wall time, excluded from update_seconds",
+      "peak_vram_allocated_bytes": 153161728,
+      "peak_vram_reserved_bytes": 176160768,
+      "process_peak_rss_bytes": 1828970496,
+      "run": "canonical_seed2711",
+      "seconds": 126.03074484499939,
+      "update_seconds_by_arm": {
+        "A": 8.502421271994535,
+        "B": 8.903311618985754,
+        "C": 18.587559888990654,
+        "D": 20.194918179000524,
+        "D_noinner": 14.905672433997097
+      }
+    },
+    {
+      "cycles_per_arm": {
+        "A": 700,
+        "B": 700,
+        "C": 700,
+        "D": 700,
+        "D_noinner": 700
+      },
+      "diagnostic_overhead": "per-cycle GPU synchronization, full parameter/optimizer state hashing and boundary serialization included in wall time, excluded from update_seconds",
+      "peak_vram_allocated_bytes": 153161728,
+      "peak_vram_reserved_bytes": 176160768,
+      "process_peak_rss_bytes": 1828970496,
+      "run": "canonical_seed2712",
+      "seconds": 126.71572099500008,
+      "update_seconds_by_arm": {
+        "A": 8.414117293007621,
+        "B": 8.865498489014499,
+        "C": 18.513103379986205,
+        "D": 20.726219418005712,
+        "D_noinner": 15.202358914000797
+      }
+    },
+    {
+      "cycles_per_arm": {
+        "A": 700,
+        "B": 700,
+        "C": 700,
+        "D": 700,
+        "D_noinner": 700
+      },
+      "diagnostic_overhead": "per-cycle GPU synchronization, full parameter/optimizer state hashing and boundary serialization included in wall time, excluded from update_seconds",
+      "peak_vram_allocated_bytes": 153161728,
+      "peak_vram_reserved_bytes": 176160768,
+      "process_peak_rss_bytes": 1828970496,
+      "run": "canonical_seed2713",
+      "seconds": 123.82224783500078,
+      "update_seconds_by_arm": {
+        "A": 8.190179920991795,
+        "B": 8.63415517598878,
+        "C": 17.88313032400947,
+        "D": 19.84892532800677,
+        "D_noinner": 14.806721397009824
+      }
+    }
+  ],
+  "total_training_seconds": 781.4216180439998
+}

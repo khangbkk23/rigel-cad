@@ -1,0 +1,281 @@
+{
+  "norm": {
+    "lock_sha256": "1362d808d44e1da53e2d5536f802101999d765c296dabf36e9ed2d304a039e16",
+    "source_matches": {
+      "exps/norm_00/__init__.py": true,
+      "exps/norm_00/run.py": true,
+      "exps/norm_00/test_norm_00.py": true,
+      "dataset/benchmark_protocol_v1.py": true,
+      "models/feature_extractors/cadic_vit_v1.py": true,
+      "exps/calm02/data.py": true,
+      "exps/nl_cad_pilot_00/nnx.py": true,
+      "exps/cadfinal/metrics.py": true,
+      "exps/bench_aud_00/run.py": true,
+      "protocols/plans/norm_00_prereg.md": true
+    },
+    "result_exists": true,
+    "per_category_from_stdout": {
+      "bottle": {
+        "IMN": {
+          "pixel_ap_native": 0.8359389798881487,
+          "pixel_ap_224": 0.8362577136654277,
+          "image_auroc": 1.0
+        },
+        "INC": {
+          "pixel_ap_native": 0.8395368146033533,
+          "pixel_ap_224": 0.8394273010942708,
+          "image_auroc": 1.0
+        }
+      },
+      "cable": {
+        "IMN": {
+          "pixel_ap_native": 0.27268515152879186,
+          "pixel_ap_224": 0.27322544664642223,
+          "image_auroc": 0.9332833583208396
+        },
+        "INC": {
+          "pixel_ap_native": 0.532797118805965,
+          "pixel_ap_224": 0.5335041655835553,
+          "image_auroc": 0.9559595202398801
+        }
+      },
+      "capsule": {
+        "IMN": {
+          "pixel_ap_native": 0.4942317062279884,
+          "pixel_ap_224": 0.49545085361995617,
+          "image_auroc": 0.9377742321499801
+        },
+        "INC": {
+          "pixel_ap_native": 0.5163358337099312,
+          "pixel_ap_224": 0.5172553106007292,
+          "image_auroc": 0.9609094535301156
+        }
+      },
+      "carpet": {
+        "IMN": {
+          "pixel_ap_native": 0.6986296273208574,
+          "pixel_ap_224": 0.6996428433798167,
+          "image_auroc": 0.9935794542536116
+        },
+        "INC": {
+          "pixel_ap_native": 0.6884146559977598,
+          "pixel_ap_224": 0.689268424458043,
+          "image_auroc": 0.9951845906902087
+        }
+      },
+      "grid": {
+        "IMN": {
+          "pixel_ap_native": 0.4279700287426833,
+          "pixel_ap_224": 0.4288151324640021,
+          "image_auroc": 0.9949874686716793
+        },
+        "INC": {
+          "pixel_ap_native": 0.36876153925493727,
+          "pixel_ap_224": 0.36999228807850953,
+          "image_auroc": 0.9949874686716792
+        }
+      },
+      "hazelnut": {
+        "IMN": {
+          "pixel_ap_native": 0.6866227853742137,
+          "pixel_ap_224": 0.6870123199722789,
+          "image_auroc": 0.9710714285714286
+        },
+        "INC": {
+          "pixel_ap_native": 0.7191626342229558,
+          "pixel_ap_224": 0.7200901552931435,
+          "image_auroc": 0.9989285714285714
+        }
+      },
+      "leather": {
+        "IMN": {
+          "pixel_ap_native": 0.2557969962527029,
+          "pixel_ap_224": 0.25647850419144125,
+          "image_auroc": 1.0
+        },
+        "INC": {
+          "pixel_ap_native": 0.25104182423076815,
+          "pixel_ap_224": 0.25179471015572374,
+          "image_auroc": 1.0
+        }
+      },
+      "metal_nut": {
+        "IMN": {
+          "pixel_ap_native": 0.900548853705308,
+          "pixel_ap_224": 0.9000943881786982,
+          "image_auroc": 0.9956011730205279
+        },
+        "INC": {
+          "pixel_ap_native": 0.7932510857269587,
+          "pixel_ap_224": 0.7932521272637596,
+          "image_auroc": 1.0
+        }
+      },
+      "pill": {
+        "IMN": {
+          "pixel_ap_native": 0.7870391720160765,
+          "pixel_ap_224": 0.787480370592575,
+          "image_auroc": 0.9724495362793234
+        },
+        "INC": {
+          "pixel_ap_native": 0.7126778576713404,
+          "pixel_ap_224": 0.7133197666062331,
+          "image_auroc": 0.9885433715220949
+        }
+      },
+      "screw": {
+        "IMN": {
+          "pixel_ap_native": 0.31582295918391706,
+          "pixel_ap_224": 0.3167115578254886,
+          "image_auroc": 0.6081164172986269
+        },
+        "INC": {
+          "pixel_ap_native": 0.5114821720502368,
+          "pixel_ap_224": 0.5120958165353515,
+          "image_auroc": 0.9612625538020086
+        }
+      },
+      "tile": {
+        "IMN": {
+          "pixel_ap_native": 0.6332581474712852,
+          "pixel_ap_224": 0.633445797939629,
+          "image_auroc": 0.9985569985569985
+        },
+        "INC": {
+          "pixel_ap_native": 0.6315911911030742,
+          "pixel_ap_224": 0.6318497098256696,
+          "image_auroc": 0.9985569985569986
+        }
+      },
+      "toothbrush": {
+        "IMN": {
+          "pixel_ap_native": 0.6016627060267082,
+          "pixel_ap_224": 0.6040125478685211,
+          "image_auroc": 0.9944444444444445
+        },
+        "INC": {
+          "pixel_ap_native": 0.5754789132209599,
+          "pixel_ap_224": 0.5771031382611136,
+          "image_auroc": 0.8361111111111111
+        }
+      },
+      "transistor": {
+        "IMN": {
+          "pixel_ap_native": 0.36279633652472904,
+          "pixel_ap_224": 0.3635759073640939,
+          "image_auroc": 0.90875
+        },
+        "INC": {
+          "pixel_ap_native": 0.47612203230472694,
+          "pixel_ap_224": 0.47753655566918063,
+          "image_auroc": 0.9412499999999999
+        }
+      },
+      "wood": {
+        "IMN": {
+          "pixel_ap_native": 0.6525655643226241,
+          "pixel_ap_224": 0.6533603795678136,
+          "image_auroc": 0.999122807017544
+        },
+        "INC": {
+          "pixel_ap_native": 0.6741602587593362,
+          "pixel_ap_224": 0.6750621884669832,
+          "image_auroc": 0.9947368421052631
+        }
+      },
+      "zipper": {
+        "IMN": {
+          "pixel_ap_native": 0.4805812954889232,
+          "pixel_ap_224": 0.4815812069899776,
+          "image_auroc": 0.930672268907563
+        },
+        "INC": {
+          "pixel_ap_native": 0.4647483916164755,
+          "pixel_ap_224": 0.4656917812936709,
+          "image_auroc": 0.9866071428571428
+        }
+      }
+    },
+    "category_count": 15,
+    "last_cumulative_wall": "1364s",
+    "log_sha256": "b17c45fafae29f942b03ba35f49cac4af7e82dbb5dc13187e67fc7ec85c8a8a8",
+    "missing_parity": true,
+    "resume_implemented": false
+  },
+  "cpu": {
+    "device": "cpu",
+    "threads": 2,
+    "torch": "2.10.0+cu126",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cuda_available": false,
+    "input": [
+      1,
+      784,
+      768
+    ],
+    "rank": 8,
+    "sites": [
+      "bottleneck.0.fc1",
+      "bottleneck.0.fc2",
+      "decoder.0.attn.qkv",
+      "decoder.0.attn.proj",
+      "decoder.0.mlp.fc1",
+      "decoder.0.mlp.fc2",
+      "decoder.1.attn.qkv",
+      "decoder.1.attn.proj",
+      "decoder.1.mlp.fc1",
+      "decoder.1.mlp.fc2",
+      "decoder.2.attn.qkv",
+      "decoder.2.attn.proj",
+      "decoder.2.mlp.fc1",
+      "decoder.2.mlp.fc2",
+      "decoder.3.attn.qkv",
+      "decoder.3.attn.proj",
+      "decoder.3.mlp.fc1",
+      "decoder.3.mlp.fc2",
+      "decoder.4.attn.qkv",
+      "decoder.4.attn.proj",
+      "decoder.4.mlp.fc1",
+      "decoder.4.mlp.fc2",
+      "decoder.5.attn.qkv",
+      "decoder.5.attn.proj",
+      "decoder.5.mlp.fc1",
+      "decoder.5.mlp.fc2",
+      "decoder.6.attn.qkv",
+      "decoder.6.attn.proj",
+      "decoder.6.mlp.fc1",
+      "decoder.6.mlp.fc2",
+      "decoder.7.attn.qkv",
+      "decoder.7.attn.proj",
+      "decoder.7.mlp.fc1",
+      "decoder.7.mlp.fc2"
+    ],
+    "site_count": 34,
+    "base_source": "deterministic initialization; shape/cost probe only",
+    "base_bytes": 245701632,
+    "adapter_bytes": 3391488,
+    "slow_phi_bytes": 3391488,
+    "slow_lam_bytes": 272,
+    "detector_tensor_bytes_T3": 259267856,
+    "detector_tensor_bytes_T15": 299965712,
+    "active_adapter_bytes": 3391488,
+    "optimizer_moment_bytes_estimate": 10174464,
+    "window_snapshot_bytes": 3391488,
+    "one_fit_plus_one_credit_s": 4.22657227597665,
+    "process_peak_rss_bytes": 1622167552,
+    "fit": [
+      1.0001652240753174
+    ],
+    "credit": [
+      0.9960018992424011
+    ],
+    "lam_max_abs": 0.045859865142272985,
+    "gpu_runtime_estimate_validated": false
+  },
+  "status": "NAR_PILOT_BLOCKED",
+  "blockers": [
+    "NORM-00 lacks final result and resumable parity state",
+    "frontend and causal shared-base checkpoint not resolved"
+  ],
+  "pilot_executed": false
+}

@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "exps/nar_systems_01/profile.py": "43907763e2acbc6898bf6da633c5998646969e4d740a8b9252dbbe0a26d7bde5",
+    "exps/nar_systems_01/resident.py": "4d3f60135cfd13d09a56a088bd66beefc0a1cb30136932588fd3436c25b5be10",
+    "exps/nar_systems_01/test_resident.py": "526852531b63f476a2b72f8ac1727aff3284c8f23728d79374791732dc7aebc9",
+    "protocols/plans/nar_systems_01_protocol.md": "ef4d6f8e75e8b10979fd4dff7d23cf3224a2b3e79285ecf634e4ca8960b8bb06"
+  },
+  "input_seal": "85bcee22ba11f6cf390797a3eb4624d50f70c50962bc563953e816163fb9d252",
+  "model": "1c22c545fa33dc8d42fb03f0c108e1294f56edbc843bfcac5a29cf14a94e0d0f",
+  "modes": [
+    "oracle",
+    "resident",
+    "resident_deferred"
+  ],
+  "seconds_cap": 600,
+  "queries": "first20 bottle/train/good; 2 passes in reverse mode order",
+  "parity_queries": "first EVAL normal/category for both arms; no test features or masks"
+}

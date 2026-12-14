@@ -1,0 +1,427 @@
+{
+ "dataset": "mpdd",
+ "order": [
+  "mpdd/bracket_black",
+  "mpdd/bracket_brown",
+  "mpdd/bracket_white",
+  "mpdd/connector",
+  "mpdd/metal_plate",
+  "mpdd/tubes"
+ ],
+ "seed": 2711,
+ "tasks": {
+  "mpdd/bracket_black": {
+   "n_fit_images": 175,
+   "n_eval_images": 32,
+   "acq": {
+    "Q4T": {
+     "nll_profile": -2647.17434127708,
+     "sphericity": 0.6705273619249651,
+     "mean_e": 310.36334228515625,
+     "n_tokens": 25088
+    },
+    "SC4": {
+     "nll_profile": -2679.8737601008033,
+     "sphericity": 0.7124460818093825,
+     "mean_e": 248.1945037841797,
+     "n_tokens": 25088
+    },
+    "V1": {
+     "nll_profile": -2745.5361182019906,
+     "sphericity": 0.7097387775868756,
+     "mean_e": 240.22914123535156,
+     "n_tokens": 25088
+    },
+    "SC16": {
+     "nll_profile": -2745.5360659611147,
+     "sphericity": 0.7097387763684463,
+     "mean_e": 242.65573120117188,
+     "n_tokens": 25088
+    }
+   },
+   "fast_equal_q4t_sc4": true,
+   "fast_equal_v1_sc16": true,
+   "bytes": {
+    "Q4T": 1710784,
+    "SC4": 1710784,
+    "V1": 4466696,
+    "SC16": 4466696
+   },
+   "final": {
+    "Q4T": {
+     "nll_profile": -2634.93844775705,
+     "sphericity": 0.7131944556716024,
+     "mean_e": 319.4110412597656,
+     "n_tokens": 25088
+    },
+    "SC4": {
+     "nll_profile": -2647.8144773425706,
+     "sphericity": 0.710660376079893,
+     "mean_e": 269.93109130859375,
+     "n_tokens": 25088
+    },
+    "V1": {
+     "nll_profile": -2722.540821608621,
+     "sphericity": 0.6961504849266293,
+     "mean_e": 254.2575225830078,
+     "n_tokens": 25088
+    },
+    "SC16": {
+     "nll_profile": -2725.113705297725,
+     "sphericity": 0.6989852393089905,
+     "mean_e": 262.6164245605469,
+     "n_tokens": 25088
+    }
+   }
+  },
+  "mpdd/bracket_brown": {
+   "n_fit_images": 94,
+   "n_eval_images": 31,
+   "acq": {
+    "Q4T": {
+     "nll_profile": -2678.265415581879,
+     "sphericity": 0.6199336823401456,
+     "mean_e": 298.7406005859375,
+     "n_tokens": 24304
+    },
+    "SC4": {
+     "nll_profile": -2704.5736546607636,
+     "sphericity": 0.6424586285608073,
+     "mean_e": 241.2452392578125,
+     "n_tokens": 24304
+    },
+    "V1": {
+     "nll_profile": -2798.547329119108,
+     "sphericity": 0.6423781276265011,
+     "mean_e": 218.40289306640625,
+     "n_tokens": 24304
+    },
+    "SC16": {
+     "nll_profile": -2798.5095678663247,
+     "sphericity": 0.6435854918929961,
+     "mean_e": 223.47621154785156,
+     "n_tokens": 24304
+    }
+   },
+   "fast_equal_q4t_sc4": true,
+   "fast_equal_v1_sc16": true,
+   "bytes": {
+    "Q4T": 1995266,
+    "SC4": 1995266,
+    "V1": 5598728,
+    "SC16": 5598728
+   },
+   "final": {
+    "Q4T": {
+     "nll_profile": -2671.4423469643834,
+     "sphericity": 0.6360072773141308,
+     "mean_e": 290.4456787109375,
+     "n_tokens": 24304
+    },
+    "SC4": {
+     "nll_profile": -2685.11038546168,
+     "sphericity": 0.6426064439388943,
+     "mean_e": 244.947021484375,
+     "n_tokens": 24304
+    },
+    "V1": {
+     "nll_profile": -2774.2769300462837,
+     "sphericity": 0.6201544353870918,
+     "mean_e": 222.20895385742188,
+     "n_tokens": 24304
+    },
+    "SC16": {
+     "nll_profile": -2775.785001139709,
+     "sphericity": 0.6238498897634566,
+     "mean_e": 230.15155029296875,
+     "n_tokens": 24304
+    }
+   }
+  },
+  "mpdd/bracket_white": {
+   "n_fit_images": 66,
+   "n_eval_images": 22,
+   "acq": {
+    "Q4T": {
+     "nll_profile": -2657.215732334359,
+     "sphericity": 0.6160994260739343,
+     "mean_e": 315.5584716796875,
+     "n_tokens": 17248
+    },
+    "SC4": {
+     "nll_profile": -2671.668397602281,
+     "sphericity": 0.6220974505413759,
+     "mean_e": 264.4358825683594,
+     "n_tokens": 17248
+    },
+    "V1": {
+     "nll_profile": -2763.2781736065713,
+     "sphericity": 0.620287210531967,
+     "mean_e": 239.40093994140625,
+     "n_tokens": 17248
+    },
+    "SC16": {
+     "nll_profile": -2764.777528091075,
+     "sphericity": 0.6251262739734322,
+     "mean_e": 246.855224609375,
+     "n_tokens": 17248
+    }
+   },
+   "fast_equal_q4t_sc4": true,
+   "fast_equal_v1_sc16": true,
+   "bytes": {
+    "Q4T": 2195214,
+    "SC4": 2195214,
+    "V1": 6394376,
+    "SC16": 6394376
+   },
+   "final": {
+    "Q4T": {
+     "nll_profile": -2650.2044911400526,
+     "sphericity": 0.6147033079701085,
+     "mean_e": 306.96185302734375,
+     "n_tokens": 17248
+    },
+    "SC4": {
+     "nll_profile": -2657.4788329427984,
+     "sphericity": 0.6200879708919536,
+     "mean_e": 263.22235107421875,
+     "n_tokens": 17248
+    },
+    "V1": {
+     "nll_profile": -2739.3910424365613,
+     "sphericity": 0.5973894118003956,
+     "mean_e": 243.3417510986328,
+     "n_tokens": 17248
+    },
+    "SC16": {
+     "nll_profile": -2741.6768829975017,
+     "sphericity": 0.6034260050112632,
+     "mean_e": 251.5297393798828,
+     "n_tokens": 17248
+    }
+   }
+  },
+  "mpdd/connector": {
+   "n_fit_images": 78,
+   "n_eval_images": 25,
+   "acq": {
+    "Q4T": {
+     "nll_profile": -2641.4432692547143,
+     "sphericity": 0.6242797347120648,
+     "mean_e": 325.86834716796875,
+     "n_tokens": 19600
+    },
+    "SC4": {
+     "nll_profile": -2651.2354402128776,
+     "sphericity": 0.6394112092990358,
+     "mean_e": 279.0219421386719,
+     "n_tokens": 19600
+    },
+    "V1": {
+     "nll_profile": -2743.835012257696,
+     "sphericity": 0.6263272549256702,
+     "mean_e": 249.59716796875,
+     "n_tokens": 19600
+    },
+    "SC16": {
+     "nll_profile": -2743.19893313286,
+     "sphericity": 0.635995923869112,
+     "mean_e": 262.1208801269531,
+     "n_tokens": 19600
+    }
+   },
+   "fast_equal_q4t_sc4": true,
+   "fast_equal_v1_sc16": true,
+   "bytes": {
+    "Q4T": 2431446,
+    "SC4": 2431446,
+    "V1": 7334408,
+    "SC16": 7334408
+   },
+   "final": {
+    "Q4T": {
+     "nll_profile": -2635.278444908827,
+     "sphericity": 0.6200276794396907,
+     "mean_e": 319.12835693359375,
+     "n_tokens": 19600
+    },
+    "SC4": {
+     "nll_profile": -2641.0851614895846,
+     "sphericity": 0.6304294833971134,
+     "mean_e": 274.703125,
+     "n_tokens": 19600
+    },
+    "V1": {
+     "nll_profile": -2721.9856072508037,
+     "sphericity": 0.6090780780190023,
+     "mean_e": 254.6254119873047,
+     "n_tokens": 19600
+    },
+    "SC16": {
+     "nll_profile": -2722.7868491639756,
+     "sphericity": 0.6156112004321805,
+     "mean_e": 264.21258544921875,
+     "n_tokens": 19600
+    }
+   }
+  },
+  "mpdd/metal_plate": {
+   "n_fit_images": 34,
+   "n_eval_images": 10,
+   "acq": {
+    "Q4T": {
+     "nll_profile": -2531.464286420988,
+     "sphericity": 0.3553598284773131,
+     "mean_e": 426.4810485839844,
+     "n_tokens": 7840
+    },
+    "SC4": {
+     "nll_profile": -2541.208589708173,
+     "sphericity": 0.3768686772843677,
+     "mean_e": 364.1314697265625,
+     "n_tokens": 7840
+    },
+    "V1": {
+     "nll_profile": -2626.6885513784705,
+     "sphericity": 0.3927234507278313,
+     "mean_e": 332.8154296875,
+     "n_tokens": 7840
+    },
+    "SC16": {
+     "nll_profile": -2624.9949400920723,
+     "sphericity": 0.4017793378859631,
+     "mean_e": 349.5595397949219,
+     "n_tokens": 7840
+    }
+   },
+   "fast_equal_q4t_sc4": true,
+   "fast_equal_v1_sc16": true,
+   "bytes": {
+    "Q4T": 2534508,
+    "SC4": 2534508,
+    "V1": 7744520,
+    "SC16": 7744520
+   },
+   "final": {
+    "Q4T": {
+     "nll_profile": -2530.3838743824663,
+     "sphericity": 0.35401078003658876,
+     "mean_e": 419.37115478515625,
+     "n_tokens": 7840
+    },
+    "SC4": {
+     "nll_profile": -2537.716918144907,
+     "sphericity": 0.3728543683905742,
+     "mean_e": 359.5592956542969,
+     "n_tokens": 7840
+    },
+    "V1": {
+     "nll_profile": -2624.043141464131,
+     "sphericity": 0.3907859623024651,
+     "mean_e": 328.6035461425781,
+     "n_tokens": 7840
+    },
+    "SC16": {
+     "nll_profile": -2622.2280800304484,
+     "sphericity": 0.3973068254947146,
+     "mean_e": 343.3072509765625,
+     "n_tokens": 7840
+    }
+   }
+  },
+  "mpdd/tubes": {
+   "n_fit_images": 74,
+   "n_eval_images": 24,
+   "acq": {
+    "Q4T": {
+     "nll_profile": -2575.103192377151,
+     "sphericity": 0.4534993588682448,
+     "mean_e": 373.2691650390625,
+     "n_tokens": 18816
+    },
+    "SC4": {
+     "nll_profile": -2578.7589459940737,
+     "sphericity": 0.4544182198195437,
+     "mean_e": 323.1119384765625,
+     "n_tokens": 18816
+    },
+    "V1": {
+     "nll_profile": -2656.4404489984536,
+     "sphericity": 0.4641201897886766,
+     "mean_e": 302.0172119140625,
+     "n_tokens": 18816
+    },
+    "SC16": {
+     "nll_profile": -2657.081817597114,
+     "sphericity": 0.4655077032775816,
+     "mean_e": 313.519287109375,
+     "n_tokens": 18816
+    }
+   },
+   "fast_equal_q4t_sc4": true,
+   "fast_equal_v1_sc16": true,
+   "bytes": {
+    "Q4T": 2758774,
+    "SC4": 2758774,
+    "V1": 8388104,
+    "SC16": 8388104
+   },
+   "final": {
+    "Q4T": {
+     "nll_profile": -2575.103192377151,
+     "sphericity": 0.4534993588682448,
+     "mean_e": 373.2691650390625,
+     "n_tokens": 18816
+    },
+    "SC4": {
+     "nll_profile": -2578.7589459940737,
+     "sphericity": 0.4544182198195437,
+     "mean_e": 323.1119384765625,
+     "n_tokens": 18816
+    },
+    "V1": {
+     "nll_profile": -2656.4404489984536,
+     "sphericity": 0.4641201897886766,
+     "mean_e": 302.0172119140625,
+     "n_tokens": 18816
+    },
+    "SC16": {
+     "nll_profile": -2657.081817597114,
+     "sphericity": 0.4655077032775816,
+     "mean_e": 313.519287109375,
+     "n_tokens": 18816
+    }
+   }
+  }
+ },
+ "summary": {
+  "Q4T": {
+   "acq_nll_profile": -2621.7777062076952,
+   "acq_sphericity": 0.5566165653994446,
+   "final_nll_profile": -2616.2251329216556,
+   "final_sphericity": 0.565240476550061
+  },
+  "SC4": {
+   "acq_nll_profile": -2637.886464713162,
+   "acq_sphericity": 0.5746167112190855,
+   "final_nll_profile": -2624.6607868959354,
+   "final_sphericity": 0.571842810419662
+  },
+  "V1": {
+   "acq_nll_profile": -2722.387605593715,
+   "acq_sphericity": 0.5759291685312536,
+   "final_nll_profile": -2706.4463319674755,
+   "final_sphericity": 0.5629464270373767
+  },
+  "SC16": {
+   "acq_nll_profile": -2722.349808790094,
+   "acq_sphericity": 0.5802889178779219,
+   "final_nll_profile": -2707.445389371079,
+   "final_sphericity": 0.5674478105480312
+  }
+ },
+ "all_fast_equal": true,
+ "bytes_equal": true,
+ "seconds": 33.60910987854004
+}

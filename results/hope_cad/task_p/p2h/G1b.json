@@ -1,0 +1,233 @@
+{
+  "G3_untouched": true,
+  "engineering_runs": [
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1901
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1902
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1903
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1904
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1905
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1906
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1907
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1908
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1909
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1910
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1901
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1902
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1903
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1904
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1905
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1906
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1907
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1908
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1909
+    },
+    {
+      "arm": "candidate",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D16",
+      "seed": 1910
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1901
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1902
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1903
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1904
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1905
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1906
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1907
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1908
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1909
+    },
+    {
+      "arm": "relaxed_cap",
+      "completed_cycles": 128,
+      "first_failure": null,
+      "regime": "D8",
+      "seed": 1910
+    }
+  ],
+  "first_failure": null,
+  "passed": true,
+  "power": {
+    "D16": {
+      "absolute": 5.405254770142567e-08,
+      "headroom": 0.0010509340441785752,
+      "passed": true,
+      "relative": 5.143286393740713e-05
+    },
+    "D8": {
+      "absolute": 6.115754830205617e-08,
+      "headroom": 0.0010761917510535568,
+      "passed": true,
+      "relative": 5.6827743050608696e-05
+    }
+  },
+  "seconds": 1221.7022306919998,
+  "verdict": null
+}

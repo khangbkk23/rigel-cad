@@ -1,0 +1,13 @@
+{
+ "category": "pill",
+ "codebook_sha256": "ac69161c9575b8ae7ed4277e396cf4e2bce923eeeabb068150e6e1bf1be4e08e",
+ "encode_seconds": 42.45107650756836,
+ "fit_pool_rows": 99568,
+ "fit_rows": 99568,
+ "fit_sample_gids_sha": "45f8abf1eebca8c0ebfbf7fd1f6b3a0908b0746055d9e9c575a3fb138dfeca51",
+ "fit_seconds": 269.2283351421356,
+ "peak_rss_gb": 3.037212371826172,
+ "sel_nmse": 0.08214813384083355,
+ "sel_pool_rows": 100352,
+ "t": 8
+}

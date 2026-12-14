@@ -1,0 +1,18 @@
+{
+  "point_metrics.json": {
+    "identical": true,
+    "max_abs_difference": 0.0
+  },
+  "bootstrap_samples.json": {
+    "identical": true,
+    "max_abs_difference": 0.0
+  },
+  "score_separation.json": {
+    "identical": true,
+    "max_abs_difference": 0.0
+  },
+  "reference_reconciliation.json": {
+    "identical": true,
+    "max_abs_difference": 0.0
+  }
+}

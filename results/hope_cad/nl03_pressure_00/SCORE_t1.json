@@ -1,0 +1,17 @@
+{
+ "visa|a|2711": {
+  "seconds": 966.4320955276489,
+  "peak_vram": 892548096,
+  "parity_eval01_U_all": true
+ },
+ "mvtec|a|2711": {
+  "seconds": 828.8002233505249,
+  "peak_vram": 490037248,
+  "parity_eval01_U_all": null
+ },
+ "s33|a|2711": {
+  "seconds": 2184.1459033489227,
+  "peak_vram": 1221188096,
+  "parity_eval01_U_all": null
+ }
+}

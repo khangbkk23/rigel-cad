@@ -1,0 +1,72 @@
+{
+  "artifact_manifest_files_checked": 33,
+  "artifact_manifest_mismatches": {},
+  "protocol_sha256": {
+    "recorded": "e406745aebdbda6b96f7abe4a917baa79db246001f682cfc69f9d2f6e9a8e980",
+    "actual": "e406745aebdbda6b96f7abe4a917baa79db246001f682cfc69f9d2f6e9a8e980",
+    "match": true
+  },
+  "all_expected_shas_pinned_in_protocol": {
+    "clean/bottle_train.pt": {
+      "pinned": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+      "actual": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+      "match": true
+    },
+    "clean/carpet_train.pt": {
+      "pinned": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+      "actual": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+      "match": true
+    },
+    "clean/hazelnut_train.pt": {
+      "pinned": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180",
+      "actual": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180",
+      "match": true
+    }
+  },
+  "checkpoint_sha256_match": true,
+  "max_abs_delta_recomputed_tail_vs_recorded": 0.0,
+  "recomputed_macro_from_saved_distances": {
+    "FROZEN_FIRST": 1.6795678650570398,
+    "RESERVOIR": 1.1832335721316296,
+    "STREAM_GREEDY": 1.149342915453741,
+    "WITNESS_PROTECTED": 1.150403438480414
+  },
+  "reported_macro": {
+    "FROZEN_FIRST": 1.6795678650570398,
+    "RESERVOIR": 1.1832335721316296,
+    "STREAM_GREEDY": 1.149342915453741,
+    "WITNESS_PROTECTED": 1.150403438480414
+  },
+  "macro_recomputation_max_abs_delta": 0.0,
+  "recomputed_primary_benefit": -0.0009227211586844142,
+  "reported_primary_benefit": -0.0009227211586844142,
+  "recomputed_primary_ci95": [
+    -0.001318991790444607,
+    -0.0005991007328418563
+  ],
+  "reported_primary_ci95": [
+    -0.001318991790444607,
+    -0.0005991007328418563
+  ],
+  "recorded_gates": {
+    "valid_execution": true,
+    "final_gain_at_least_5pct": false,
+    "gain_ci_lower_above_zero": false,
+    "retention_within_20pct": true,
+    "acquisition_at_least_10pct_each": true,
+    "per_category_within_10pct_greedy": true,
+    "actual_witness_constraint_effect": true,
+    "synthetic_guard_off_and_causal_tests": true
+  },
+  "access_log_entries": 530,
+  "access_log_illegal_entries": [],
+  "boundary_events": [
+    100,
+    200,
+    300,
+    350
+  ],
+  "probe_records": 180,
+  "inputs_read_by_this_audit": [],
+  "attestation": "read-only audit; no learner update, no probe-driven selection, no defect/test/ground-truth/sealed access, no artifact mutation"
+}

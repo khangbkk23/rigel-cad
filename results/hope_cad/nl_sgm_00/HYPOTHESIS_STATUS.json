@@ -1,0 +1,28 @@
+{
+ "task": "NL-SGM-00",
+ "A_decoder_plus_support_fusion": {
+  "status": "UNTESTED_IN_REPOSITORY; NOT_NL",
+  "evidence": "No fusion experiment exists. Decoder (DINOv2-B reg4, 392, R_D) and support scorers (ViT-B/8 L9, 224, NN) are FEATURE_LINEAGE_NOT_MATCHED, so a fusion would change encoder, scorer and memory at once.",
+  "decision": "Out of scope for NL-SGM. May be proposed later as a separately preregistered ensemble (Track D only, no NL attribution)."
+ },
+ "B_learned_support_compression": {
+  "status": "PARTIALLY_COVERED",
+  "covered": ["per-row UINT8 quantisation (CSG-01: near-lossless, not the bottleneck)", "summarising centroids/subspaces (NSG-01: fails)", "compact tubes (CSG-00: false acceptance)", "learned low-rank metric steering selection (NCSL: -3% excess, below gate)"],
+  "not_covered": ["product quantisation / per-row codebook codes that trade precision for many more rows (PROPOSED_ONLY)", "any codebook shared across tasks with an explicit update/transport rule"],
+  "decision": "Conventional (non-learned) PQ at matched bytes is the first untested question, and it is not NL."
+ },
+ "C_genuine_NL_support_memory": {
+  "status": "NARROW_VARIANT_UNTESTED; PRIOR_FORMS_REJECTED",
+  "tested_and_rejected": ["CALM-L2: slow per-category prices over fast exact-swap memory (REJECT_CURRENT_CALM_MECHANISM)", "NCSL: slow learned metric governing FPS reselection (NCSL_STAGE0_NEGATIVE)"],
+  "remaining_untested": "A slow, shared code space (codebook) for per-row compressed support, consolidated at task boundaries with explicit code/version transport, coupled to a fast exact residual buffer whose admission is defined relative to the slow decoded support.",
+  "nl_label_condition": "Justified only if (i) a fixed task-1 codebook is measurably inadequate for later categories, (ii) updating a shared codebook measurably drifts old decoded support, (iii) append-only per-task codebooks and a fixed boundary refit at matched bytes do not already resolve (i)-(ii), and (iv) a learned slow rule then beats the fixed-schedule rule and a single-timescale learned compressor at matched bytes and compute. (i)-(iii) are testable in NL-SGM-01A Stage B with no learning.",
+  "prior_probability_assessment": "Low: the two closest NL forms failed and normal-only objectives have never transferred to AP in this project. Not zero: the specific code-space consolidation problem has never been measured."
+ },
+ "headroom_channels": {
+  "H1_selection": "MEASURED on 3 categories / bin scorer (CSG-01): dominant. NOT measured under SC-SN-01 on 15 MVTec categories.",
+  "H2_compression": "MEASURED for UINT8 only (CSG-01): small. PQ unmeasured.",
+  "H3_consolidation_drift": "UNMEASURED (no shared codebook has ever existed in the repository).",
+  "H4_cross_category_masking": "INDIRECT evidence only (CALM-02A pooled loss; CCNM; global-NN monotonicity). Unmeasured as a separated channel."
+ },
+ "measurement_vs_plan": "No headroom measurement was made in NL-SGM-00. All headroom statements above are either historical (cited) or planned (NL-SGM-01A)."
+}

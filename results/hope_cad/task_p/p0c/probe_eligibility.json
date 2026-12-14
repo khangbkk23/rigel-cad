@@ -1,0 +1,189 @@
+{
+  "report": {
+    "counts": {
+      "updates": 350,
+      "probes_p0c": 59,
+      "excluded_r1": 60,
+      "excluded_p0": 60
+    },
+    "probe_ranges": {
+      "bottle": {
+        "count": 19,
+        "min": 190,
+        "max": 208,
+        "contiguous": true
+      },
+      "carpet": {
+        "count": 20,
+        "min": 140,
+        "max": 159,
+        "contiguous": true
+      },
+      "hazelnut": {
+        "count": 20,
+        "min": 140,
+        "max": 159,
+        "contiguous": true
+      }
+    }
+  },
+  "details": {
+    "manifest_membership": true,
+    "pairwise_disjointness": {
+      "updates__probes_p0c": {
+        "path_overlap": 0,
+        "content_overlap": 0
+      },
+      "updates__excluded_r1": {
+        "path_overlap": 0,
+        "content_overlap": 0
+      },
+      "updates__excluded_p0": {
+        "path_overlap": 0,
+        "content_overlap": 0
+      },
+      "probes_p0c__excluded_r1": {
+        "path_overlap": 0,
+        "content_overlap": 0
+      },
+      "probes_p0c__excluded_p0": {
+        "path_overlap": 0,
+        "content_overlap": 0
+      },
+      "excluded_r1__excluded_p0": {
+        "path_overlap": 0,
+        "content_overlap": 0
+      }
+    },
+    "content_uniqueness": {
+      "rows": 529,
+      "distinct_content": 529,
+      "all_distinct": true
+    },
+    "p0_frozen_probe_set": [
+      "bottle/train/good/170.png",
+      "bottle/train/good/171.png",
+      "bottle/train/good/172.png",
+      "bottle/train/good/173.png",
+      "bottle/train/good/174.png",
+      "bottle/train/good/175.png",
+      "bottle/train/good/176.png",
+      "bottle/train/good/177.png",
+      "bottle/train/good/178.png",
+      "bottle/train/good/179.png",
+      "bottle/train/good/180.png",
+      "bottle/train/good/181.png",
+      "bottle/train/good/182.png",
+      "bottle/train/good/183.png",
+      "bottle/train/good/184.png",
+      "bottle/train/good/185.png",
+      "bottle/train/good/186.png",
+      "bottle/train/good/187.png",
+      "bottle/train/good/188.png",
+      "bottle/train/good/189.png",
+      "carpet/train/good/120.png",
+      "carpet/train/good/121.png",
+      "carpet/train/good/122.png",
+      "carpet/train/good/123.png",
+      "carpet/train/good/124.png",
+      "carpet/train/good/125.png",
+      "carpet/train/good/126.png",
+      "carpet/train/good/127.png",
+      "carpet/train/good/128.png",
+      "carpet/train/good/129.png",
+      "carpet/train/good/130.png",
+      "carpet/train/good/131.png",
+      "carpet/train/good/132.png",
+      "carpet/train/good/133.png",
+      "carpet/train/good/134.png",
+      "carpet/train/good/135.png",
+      "carpet/train/good/136.png",
+      "carpet/train/good/137.png",
+      "carpet/train/good/138.png",
+      "carpet/train/good/139.png",
+      "hazelnut/train/good/120.png",
+      "hazelnut/train/good/121.png",
+      "hazelnut/train/good/122.png",
+      "hazelnut/train/good/123.png",
+      "hazelnut/train/good/124.png",
+      "hazelnut/train/good/125.png",
+      "hazelnut/train/good/126.png",
+      "hazelnut/train/good/127.png",
+      "hazelnut/train/good/128.png",
+      "hazelnut/train/good/129.png",
+      "hazelnut/train/good/130.png",
+      "hazelnut/train/good/131.png",
+      "hazelnut/train/good/132.png",
+      "hazelnut/train/good/133.png",
+      "hazelnut/train/good/134.png",
+      "hazelnut/train/good/135.png",
+      "hazelnut/train/good/136.png",
+      "hazelnut/train/good/137.png",
+      "hazelnut/train/good/138.png",
+      "hazelnut/train/good/139.png"
+    ],
+    "p0c_probe_set": [
+      "bottle/train/good/190.png",
+      "bottle/train/good/191.png",
+      "bottle/train/good/192.png",
+      "bottle/train/good/193.png",
+      "bottle/train/good/194.png",
+      "bottle/train/good/195.png",
+      "bottle/train/good/196.png",
+      "bottle/train/good/197.png",
+      "bottle/train/good/198.png",
+      "bottle/train/good/199.png",
+      "bottle/train/good/200.png",
+      "bottle/train/good/201.png",
+      "bottle/train/good/202.png",
+      "bottle/train/good/203.png",
+      "bottle/train/good/204.png",
+      "bottle/train/good/205.png",
+      "bottle/train/good/206.png",
+      "bottle/train/good/207.png",
+      "bottle/train/good/208.png",
+      "carpet/train/good/140.png",
+      "carpet/train/good/141.png",
+      "carpet/train/good/142.png",
+      "carpet/train/good/143.png",
+      "carpet/train/good/144.png",
+      "carpet/train/good/145.png",
+      "carpet/train/good/146.png",
+      "carpet/train/good/147.png",
+      "carpet/train/good/148.png",
+      "carpet/train/good/149.png",
+      "carpet/train/good/150.png",
+      "carpet/train/good/151.png",
+      "carpet/train/good/152.png",
+      "carpet/train/good/153.png",
+      "carpet/train/good/154.png",
+      "carpet/train/good/155.png",
+      "carpet/train/good/156.png",
+      "carpet/train/good/157.png",
+      "carpet/train/good/158.png",
+      "carpet/train/good/159.png",
+      "hazelnut/train/good/140.png",
+      "hazelnut/train/good/141.png",
+      "hazelnut/train/good/142.png",
+      "hazelnut/train/good/143.png",
+      "hazelnut/train/good/144.png",
+      "hazelnut/train/good/145.png",
+      "hazelnut/train/good/146.png",
+      "hazelnut/train/good/147.png",
+      "hazelnut/train/good/148.png",
+      "hazelnut/train/good/149.png",
+      "hazelnut/train/good/150.png",
+      "hazelnut/train/good/151.png",
+      "hazelnut/train/good/152.png",
+      "hazelnut/train/good/153.png",
+      "hazelnut/train/good/154.png",
+      "hazelnut/train/good/155.png",
+      "hazelnut/train/good/156.png",
+      "hazelnut/train/good/157.png",
+      "hazelnut/train/good/158.png",
+      "hazelnut/train/good/159.png"
+    ],
+    "p0_and_p0c_probe_sets_disjoint": true,
+    "source_manifest_digest": "060579457d344992eef159b1d4f1a86c34dd9283b97b70d3c3a386006b0f4dcc"
+  }
+}

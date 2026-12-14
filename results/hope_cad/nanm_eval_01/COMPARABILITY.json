@@ -1,0 +1,98 @@
+{
+ "baselines": {
+  "A0b": {
+   "status": "SOURCE_VERIFIED",
+   "source": "bench_g3.a0b_sizes / euclid; stored REPRO grids",
+   "matching": "same encoder/FIT/seed/k-centre; bytes = G3 + <=1 key"
+  },
+  "G1b": {
+   "status": "SOURCE_VERIFIED",
+   "source": "bench_g3._normal_ds (Sx, s1) + R2.shrink 0.5; stored REPRO grids",
+   "matching": "G3 1 % bank + centred feature covariance; bytes = G3 + 3,072"
+  },
+  "CADIC": {
+   "status": "UNMATCHED_PUBLISHED",
+   "paper_sha256": "fce2e29ab8bc41f2ec97293f6922521982d7fc493028d2052996f2fd77f92116",
+   "mismatches": [
+    "ViT-B/8 IN-21k layer 9 vs DINOv2-reg B/14 blocks 6-9",
+    "224 vs 392 input",
+    "no smoothing vs Gaussian sigma 4",
+    "Eq. 9 image score vs top-1 % mean",
+    "all train normals vs FIT (~60 %)",
+    "local paper-faithful code lacks exact checkpoint/preprocessing parity (protocols/reports/01_cadic_parity_audit.md)"
+   ],
+   "published": {
+    "mvtec_1x15": {
+     "i_auroc": 0.972,
+     "p_aupr": 0.584
+    },
+    "visa_1x12": {
+     "i_auroc": 0.891,
+     "p_aupr": 0.438
+    }
+   }
+  },
+  "ReplayCAD": {
+   "status": "UNMATCHED_PUBLISHED",
+   "paper_sha256": "b857599ab324670f007012496e905895698c7663be9abc770a2c8c9f74bb8f9f",
+   "mismatches": [
+    "diffusion generator (~1B params, not counted) + InvAD detector",
+    "detector input UNRESOLVED",
+    "no local source code"
+   ],
+   "published": {
+    "mvtec_1x15": {
+     "i_auroc": 0.948,
+     "p_aupr": 0.537
+    },
+    "visa_1x12": {
+     "i_auroc": 0.903,
+     "p_aupr": 0.415
+    }
+   }
+  },
+  "ContCore": {
+   "status": "UNMATCHED_PUBLISHED",
+   "paper_sha256": "7141652c549f81dcc74c06d03e95db730f4cb8b7ef313d2dbe32eefa05c61399",
+   "mismatches": [
+    "WRN50 backbone",
+    "reports pixel AUROC, not P-AUPR (not comparable to our primary metric)",
+    "no local source code"
+   ],
+   "published": {
+    "mvtec_1x15": {
+     "i_auroc": 0.988,
+     "p_auroc": 0.974
+    },
+    "visa_1x12": {
+     "i_auroc": 0.937,
+     "p_auroc": 0.972
+    },
+    "realiad_1x30": {
+     "i_auroc": 0.902,
+     "p_auroc": 0.975
+    }
+   },
+   "provenance": "protocols/reports/lit_01_cad_benchmark_accuracy_memory_time.md (owner-verified ledger)"
+  },
+  "Dinomaly/Replay-24 ViT-B/8 pipeline": {
+   "status": "DIFFERENT_SUBSTRATE",
+   "note": "never presented as a G3 reproduction"
+  }
+ },
+ "qualifier": "historically exposed cohort; unmatched backbone, resolution, preprocessing and training normals; published values not reproduced; CONTEXT ONLY",
+ "visa_N0_native_ap_ci95": [
+  0.45743605494499207,
+  0.5122705698013306
+ ],
+ "visa_N0_auroc_ci95": [
+  0.9656126499176025,
+  0.9778267741203308
+ ],
+ "visa_N0": {
+  "ap_native": 0.4865828632767104,
+  "ap224": 0.4875294493703212,
+  "auroc": 0.9720440731573157
+ },
+ "note_ap224": "the bootstrap above is on native AP; the BENCH-G3 RESULT_visa published_comparison (resized-224) remains the paper-comparable reference"
+}

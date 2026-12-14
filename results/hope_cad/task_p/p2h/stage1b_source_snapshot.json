@@ -1,0 +1,16 @@
+{
+  "files": {
+    "__init__.py": "6b20c6960dbd642afd24aa57a07bce534db09d423ede4ba54c7aae8b255ab32c",
+    "check_contracts.py": "1de70878dc282159541be834683ae2e6276d099cf72ab3fc3b79a21f04157c63",
+    "core.py": "3f384036b3f4b26c1f6960711d9a7f02b17a0799eeb4d86ae75411f501083756",
+    "data.py": "0c4188db9fc85175ed3418b7fdb1ab12228f40b61e86ba967c958c354f44c389",
+    "design.py": "24697714b75f8fd970910960e89ec5c0ceca325c30b8a2ca5aba2951a2c07c67",
+    "diagnose_guard.py": "0981665818c64c7b65f27eda2daeadcb394af7e1844b7f635f622ade6157abb0",
+    "learner.py": "a4e5f2c10908a23bc750af5e6a200af5e78af3f207bfd1192e61ee5050f90d56",
+    "preflight.py": "1bcd8bf9bf72eadad23f572d5be7e777594d7c3c3cdbf20eced89d26488ff0a0",
+    "statistics.py": "db69ec9f62c66a1100651a83ec215bc5bce13402d03fbff48881fb42fbf44b10",
+    "test_mechanics.py": "17ac93616679082ca181bd5bf89dbbf3fb11f607814933c101f40cb7fd6b5728"
+  },
+  "scope": "executed unchanged engineering sources; captured after G1b before any later implementation amendment",
+  "utc": "2026-10-18T06:37:40.218752+00:00"
+}

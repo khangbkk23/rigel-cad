@@ -1,0 +1,13 @@
+{
+ "category": "toothbrush",
+ "codebook_sha256": "f26b716fdc404d46771f3989b249fb3a50460bc4a72af4eb82abf2cd3273bf7e",
+ "encode_seconds": 8.029923439025879,
+ "fit_pool_rows": 18816,
+ "fit_rows": 18816,
+ "fit_sample_gids_sha": "cb1eb52705c4eebe50a3b38b7072c9dc7c5d9b66566e0e27687d7df225b68c83",
+ "fit_seconds": 56.883729696273804,
+ "peak_rss_gb": 3.0567245483398438,
+ "sel_nmse": 0.09574318145454293,
+ "sel_pool_rows": 18816,
+ "t": 11
+}

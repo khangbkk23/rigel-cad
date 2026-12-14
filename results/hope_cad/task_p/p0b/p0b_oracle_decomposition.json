@@ -1,0 +1,105 @@
+{
+  "registered_arms_final": {
+    "FROZEN_FIRST": {
+      "bottle": {
+        "u_raw": 19.098538901746963,
+        "u_normalized": 0.8765371688007146
+      },
+      "carpet": {
+        "u_raw": 28.483986976379946,
+        "u_normalized": 1.5970138733330974
+      },
+      "hazelnut": {
+        "u_raw": 23.08452203210806,
+        "u_normalized": 2.565152553037306
+      },
+      "macro_normalized": 1.6795678650570391
+    },
+    "RESERVOIR": {
+      "bottle": {
+        "u_raw": 18.5708410122943,
+        "u_normalized": 0.8523182054348503
+      },
+      "carpet": {
+        "u_raw": 13.610831629080263,
+        "u_normalized": 0.7631195365054418
+      },
+      "hazelnut": {
+        "u_raw": 17.406971057849056,
+        "u_normalized": 1.9342629744545967
+      },
+      "macro_normalized": 1.1832335721316296
+    },
+    "STREAM_GREEDY": {
+      "bottle": {
+        "u_raw": 18.341152584286984,
+        "u_normalized": 0.8417765380629341
+      },
+      "carpet": {
+        "u_raw": 13.195005977030444,
+        "u_normalized": 0.7398054079123477
+      },
+      "hazelnut": {
+        "u_raw": 16.79667442556202,
+        "u_normalized": 1.866446800385941
+      },
+      "macro_normalized": 1.149342915453741
+    },
+    "WITNESS_PROTECTED": {
+      "bottle": {
+        "u_raw": 18.41047459709619,
+        "u_normalized": 0.8449581071429533
+      },
+      "carpet": {
+        "u_raw": 13.195005977030444,
+        "u_normalized": 0.7398054079123477
+      },
+      "hazelnut": {
+        "u_raw": 16.79667442556202,
+        "u_normalized": 1.866446800385941
+      },
+      "macro_normalized": 1.1504034384804138
+    }
+  },
+  "proposal_oracle_5600": {
+    "bottle": {
+      "u_raw": 18.299356065804602,
+      "u_normalized": 0.8398582655623648
+    },
+    "carpet": {
+      "u_raw": 13.195005977030444,
+      "u_normalized": 0.7398054079123477
+    },
+    "hazelnut": {
+      "u_raw": 16.79667442556202,
+      "u_normalized": 1.866446800385941
+    },
+    "macro_normalized": 1.1487034912868845
+  },
+  "full_grid_oracle_274400": {
+    "bottle": {
+      "u_raw": 7.156629617035105,
+      "u_normalized": 0.32845716077775416
+    },
+    "carpet": {
+      "u_raw": 11.418831010789443,
+      "u_normalized": 0.6402204704207659
+    },
+    "hazelnut": {
+      "u_raw": 12.928337894841325,
+      "u_normalized": 1.4365971671995126
+    },
+    "macro_normalized": 0.8017582661326775
+  },
+  "decomposition_macro_normalized": {
+    "budget_gap_C_minus_proposal_oracle": 0.0006394241668563616,
+    "observation_grid_gap_proposal_oracle_minus_full_grid": 0.346945225154207,
+    "total_C_minus_full_grid": 0.34758464932106337,
+    "full_grid_floor": 0.8017582661326775
+  },
+  "counterfactual_minimum_16_position_floor": "the proposal oracle is bounded below by the same 16-position observation grid; the full-grid oracle is the smallest reachable U for this feature space with unlimited storage",
+  "labels": {
+    "proposal_oracle_5600": "audit-only unbounded bank of all 5600 admitted training proposals",
+    "full_grid_oracle_274400": "audit-only unbounded bank of all 784 positions of all 350 admitted images"
+  }
+}

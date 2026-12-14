@@ -1,0 +1,8 @@
+{
+  "dtype": "torch.bfloat16",
+  "relative_mean_abs_error": 0.017934464413198226,
+  "token_cosine_min": 0.989916205406189,
+  "token_cosine_mean": 0.9976435383160909,
+  "images": 60,
+  "passed": true
+}

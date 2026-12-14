@@ -1,0 +1,231 @@
+{
+ "alpha": 0.5,
+ "arms": [
+  "B0",
+  "B5",
+  "B2",
+  "B6",
+  "B4",
+  "B3"
+ ],
+ "boot": [
+  2000,
+  20261119
+ ],
+ "configs": {
+  "c1": [
+   "alpha",
+   2711,
+   [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+   ]
+  ],
+  "c2": [
+   "reverse",
+   2711,
+   [
+    "zipper",
+    "wood",
+    "transistor",
+    "toothbrush",
+    "tile",
+    "screw",
+    "pill",
+    "metal_nut",
+    "leather",
+    "hazelnut",
+    "grid",
+    "carpet",
+    "capsule",
+    "cable",
+    "bottle"
+   ]
+  ],
+  "c3": [
+   "perm2711",
+   2711,
+   [
+    "metal_nut",
+    "carpet",
+    "bottle",
+    "grid",
+    "hazelnut",
+    "screw",
+    "zipper",
+    "wood",
+    "cable",
+    "transistor",
+    "leather",
+    "capsule",
+    "tile",
+    "toothbrush",
+    "pill"
+   ]
+  ],
+  "c4": [
+   "alpha",
+   2712,
+   [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+   ]
+  ],
+  "c5": [
+   "alpha",
+   2713,
+   [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+   ]
+  ]
+ },
+ "gates": {
+  "cat_max_log": 0.04879016416943205,
+  "fail": 0.1,
+  "i2_tol": 1e-05,
+  "id": 0.1,
+  "overlap_max": 0.95,
+  "pass": 0.25
+ },
+ "gpu_h_cap": 1.0,
+ "inputs": {
+  "norm_eval": {
+   "bottle": [
+    "d2e1f3a7188541b53ab213a0815b8aa80ec61dabc99814f2640aeaeb8be426ed",
+    "6a0770cdd424feaa4ad3f77e2d8ff231f7dcc912b89638e509dcba2d7bd255e5"
+   ],
+   "cable": [
+    "c66de92e9bee5614f59eed7096a8c486d8a43164ee454e70fa0c741b950e2e0e",
+    "de1ee0d67bf8618c92bcc493c19cb06c6d6ba5e25eb65c2449f904cb46f63c7a"
+   ],
+   "capsule": [
+    "5838c271c276570b90a6233fbf1747dbf0eaabc0794ed803a4dbc709ecde361d",
+    "2f3098362a833d9ae74fd5294068c28127846e069f60af18625e894eca4b7201"
+   ],
+   "carpet": [
+    "ce168135b149826dbca98c652fb582a32fdea9075622a68d0f8b8389a1583c48",
+    "d7837a111ff34f5f47d75bb7504a4bfbc4033ff8b1ccbce1ce40a8f668f75efc"
+   ],
+   "grid": [
+    "afdea403df91e3aed8caf4df988ce07114e1c3f725536bcaef18237823134340",
+    "5a7a74300fe919c9aa23059e642d85ff3f23fd78d646467d5590e7ffb05e4711"
+   ],
+   "hazelnut": [
+    "62a88346a9830ae6e091da3cc736ccd9a0ceda18a97f4a5c8687163f4564b791",
+    "294256a45c71d3bbc40015ce0a4a9204e3410d371b4698094292187edba5fce6"
+   ],
+   "leather": [
+    "bfad4135e7d0c4f4d419db0968508496e7364397fc30e012a52431f15b737177",
+    "bb71fd407272c4c532e35a6e66eca9bef6a9a09d682f55dcaea570b24881984a"
+   ],
+   "metal_nut": [
+    "0a6a975e746b495ea56eb52c971fcd29d3b7c8759099f12b2c7201fdad5899ce",
+    "61834406bff64df7891ea9c017731484b88faeb1516f827a9df42c6f9b36e31d"
+   ],
+   "pill": [
+    "b8b72b4a6267ae6bb91de9e37474254e36ceaa97fb81a032b01bb2d4e95ecce0",
+    "ffe6eed715c384482f38a75021a0cc18f5e6f62b32eb40622c2b11b395dd4a13"
+   ],
+   "screw": [
+    "5d344d53415625c4afad763bc2ad30c1c15f756628de687f30ecd01d913b8f44",
+    "4590bc03eac8aefb9214a3ef0c6b6e93446d09122cf704abde566f0cbcd2be67"
+   ],
+   "tile": [
+    "69bcfe9095489789ee138080b5a240528b4ef3755ecca52db9536d79f619a3c1",
+    "8d597d88266350d4d97d3a55d7b63330c2db3eaa61aee6c3a7f50a24a2b824a6"
+   ],
+   "toothbrush": [
+    "6a7b2ceb3330e27c55f86d1e520f0427e7dbd2e61f1035157fd527981194b00a",
+    "9be01139d70f86bf0f6ad9bd85cb27ad9462c6eba7315b911f46e84551a063eb"
+   ],
+   "transistor": [
+    "21281842ec76e65c5bb65d8774df62bc3e01367d84a1947f5a21fb7aef91fa4e",
+    "299995bf3b861ba0ec25004123454af752119402c88606314f686c5757427f58"
+   ],
+   "wood": [
+    "c706c3f2d13cb7e4e6e09f998d1bf08ab71e8ac13752902f7e254689171bc8ac",
+    "7c1481f863e7555d3cb4bf257874c91d9fafc5113c2c93188dc74a971336c925"
+   ],
+   "zipper": [
+    "fd4317f23de72ff99b41d708b55322c8f62736ac2c7893e1b30a7d16256b5b0d",
+    "2f1459eefcc7d4541abc023435e8f759d5cc2f9aeb6ceb6cf9c13543fbd86e1c"
+   ]
+  },
+  "r0_NORMAL": "f38041592176971dba11022411b152105a74e28791cadf161f3a02dae5201a7d",
+  "r1_CORESETS": "f34e93970e73cc811af55347487c09de1ea1a22f14cef630260c5b3987ac74fd",
+  "r2_NORMAL": "6f813473ba7e821a4063083c1788163e8bbcc205cc6364a0dedb4bc6e5672aeb",
+  "r2_stage_metrics": "e561bc83a1c8dbe0ff1d7d10489868a59c90bb8247084189a8b00442f899f916",
+  "train_features": {
+   "bottle": "c307d402a40131df2473af1ab9489e5a7e5331cdc8018d48a82bdb27b7a5c5c4",
+   "cable": "05d8a7c660f86731de53c3991408eab7aeb34940e55e059f28538726774daccf",
+   "capsule": "0dd53393f7ce782361d749f9becf860536426a41520f113e1474ce7a18b2432f",
+   "carpet": "ce7aba72d15b24598bebec7cd825bf2eec8866093373bb126bfb6b7c538251dc",
+   "grid": "790e9533a0f8bd600748ce3e5005aefdc8f7e0957e54f77ad1612e246ff01089",
+   "hazelnut": "226d2b2ee176be2d8a85716ce0f029e89cfde1ca8a7e84660e55bb4b08421555",
+   "leather": "c20013a14cc5946dd0a554c295d91ec614a5833639195b84ab7562a4f7f5b1f3",
+   "metal_nut": "19c2aa36525bf8a50e22f0579bd3c976c74d4fc1603b69fe840a81544e065229",
+   "pill": "dc1faac978fb1f81aff80e6a534cce37bb8f408ecfdf8d453c27022a2bc756d3",
+   "screw": "12d72914769613811934bcc019e6e2232983351e1c4ab26874dd89a61c93c068",
+   "tile": "33f69c33218128df625f62281817a6591d3161fbfb8878df523d1eb97a1caf89",
+   "toothbrush": "03ad2f629a780316312a284466f5497df377ba8a94d098eed61d5d74ebb31e32",
+   "transistor": "8669694b1c3525803b9d3b59bc6d319682f46dade59581d790216a55e7cae838",
+   "wood": "ea25c3014db7e2d02c298b668171702296ec48d55dd44f70ba82d5518a10f00d",
+   "zipper": "41f56c6c9b0a32b65462b32a4ecc3c45da0c4970320947e659d2ccb6bc97b261"
+  }
+ },
+ "note": "normal-only; no test image, mask or Pixel AP is opened by any phase",
+ "persistent_bytes_per_arm": null,
+ "proj_dim": 128,
+ "ratio": 0.01,
+ "s_bytes": 2359304,
+ "sources": {
+  "protocols/task_nanm_write_01.md": "9916839ae19327b7649337d35d06f7d3f90cd402a71dd4bdfd6063c7f42a8d49",
+  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/nanm_write_01/run.py": "7ed101850479394d356721bc0276880d16e86d0427eaade8fe7b51e38aa2baa4",
+  "exps/nanm_write_01/test_run.py": "4c822674043cb910b5e37a3fbc32021a10c047237ecc7a102a028631c755c577"
+ },
+ "torch": "2.10.0+cu126"
+}

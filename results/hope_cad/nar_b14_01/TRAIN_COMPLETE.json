@@ -1,0 +1,47 @@
+{
+  "lock_sha256": "40f2f78caa701b825b80ec62b7b568052ad6d48e05e2a027b5e433b0868d6848",
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "checkpoints": {
+    "stage01.pt": "62a72c77c515bb6c27d634193970a4aee30a27f4eb6323053b94c76b2c4227bd",
+    "stage02.pt": "9b85d1c3994c686bc60976a9420be19c68c67f45626123096ffd93dfc7c8f6fc",
+    "stage03.pt": "052c0dfca8a711b7e159971fb89ee26fc4d4815db5e614d947f8a210b2146de2",
+    "stage04.pt": "e1e4c9f5affb3ed66efe50a230c2a32ea05a4e419661afd848abdf81d999d4f3",
+    "stage05.pt": "c53e455f95dd525ceccc2e0726e1c34525841f3a48930271b6389fe3fc8f3193",
+    "stage06.pt": "196e50fc765324c39852b3c0e7f45616109843b53b4e7762497316ca8920cedb",
+    "stage07.pt": "b781e074b1c23232f96fb0a2d874cd8697bbb5930828775cd126e454c50bff58",
+    "stage08.pt": "5a31d6d900a2459f0971563e20df034c100f8dd00630dd6cd76d999282bc9c6d",
+    "stage09.pt": "205c7c3737b90063c1712837393c2fc172c72ea02301df29b97901f1a5388bc8",
+    "stage10.pt": "0fec04383cd097facd797fe56ad816a022f0b1f16f866c104aae032d0d52849a",
+    "stage11.pt": "2217d9c50b62cccd3f8559fab0122674cf7c494897720f7b08db7d3618d4a6d9",
+    "stage12.pt": "ce58f6ac7d45b7a0567ba3816e02efa58f37f0797e0eb7009d2807a4728773d6",
+    "stage13.pt": "980c88bdd9d7d68ae825a4ed2e2cb73bd7a99a201522211e42eac092c88621dd",
+    "stage14.pt": "8319c4161efe9873b80cb1cf30f37a60a8cdc8dcf5be3f0496a4445b3af94ab9",
+    "stage15.pt": "65bfe50ba7b48c0113d51df63c9bbcdb14ae3646c39a1a25e46069c4d53850dd"
+  },
+  "records": {
+    "stage01.json": "382f7ac83177626c9e8bf64ce31348212ec737092adf9739a5cd5c2e0d25bffe",
+    "stage02.json": "4fd48562904a50f59f857b0f7205ca90ee689658d70f24a5b6af84b75d55b6ee",
+    "stage03.json": "de71955e200daab4dfb049f74d3f13355ce8e4ae77901297836f82eef32c26d3",
+    "stage04.json": "49ef768f228a48dc812c1bc5e25af75af2e685b209a61ab4ecc278cb3c2f5625",
+    "stage05.json": "e60fc08e4ccc8415bb8bc42fc8c483a170760b567b4390efca24cf643c55df29",
+    "stage06.json": "ae492aefea562ecbe3852a42b868c919c4785fb7dd4ca4229a78e80d9ef9faca",
+    "stage07.json": "b51fa4164ab77b714cbdcc9e6e077f17107b4149ca1210c79e76050bb7331de6",
+    "stage08.json": "448d89889b52aa1a14a1da0e0de89c05f910ce66d6af0dc79c89e8d0e3896610",
+    "stage09.json": "db3bd193e716becbe90ddfedd44d8403ca19988569c4bbdea5bc66faa66a267c",
+    "stage10.json": "fe6a7095dc7bf2a683228cd73a230d6ae032772e8f5cfa54cb2307563fdea87e",
+    "stage11.json": "d2e6d09bbaf89cf4329b95a00f0fed52a29aba25d79bbfee98d2042b02a15706",
+    "stage12.json": "949e1b15fc41c9bb14974290458a82db446deec571db195da371399e4a7deaec",
+    "stage13.json": "9c7015998b7d7bbfd084a870b113d55643c9bbeeb07f794ca2bbbe5c96e142ef",
+    "stage14.json": "eaaea7ca1012b9813eec2a4012c00fcb4b013f718d50c040a8d19f5b06d6b4b8",
+    "stage15.json": "0fd01c73bb8cfe2e03a74d963a96f25294fcbbbb476680750e81c7216b0b25cd"
+  },
+  "update_seconds": 558.7353195590003,
+  "resource_at_seal": {
+    "wall_seconds": 593.9438786569999,
+    "gpu_phase_seconds": 0.0,
+    "phase_seconds": {},
+    "peak_cuda_allocated_bytes": 761923584,
+    "peak_rss_bytes": 4336259072,
+    "artifact_bytes": 460611273
+  }
+}

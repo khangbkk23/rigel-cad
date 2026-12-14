@@ -1,0 +1,10 @@
+{
+ "amended_source_sha256": "e15bb7928b6b5d3153e09a5e0c7e835bbec464ec19aeaa3860aa0791d95ed276",
+ "locked_source_sha256": "039249b8fa51eea7291088d74f44360eaab141fe1e2e7f59d16594d241bae239",
+ "plan": "FORENSIC_06A_PLAN.json",
+ "plan_sha256": "b656039e791461977fc1080da08dd4c64ba579a06af2e5da3dc557d3a0af61bd",
+ "reason": "engineering only: the per-stage progress checkpoint used the create-exclusive D.write_json and could not be overwritten after stage 7 (run aborted with FileExistsError; the first launch had been OOM-killed at stage 8 by a concurrent smoke test). Now written via a temp file + os.replace.",
+ "results_seen_before_amendment": "stage 7 only (reproduced bit-identically by the second launch)",
+ "unchanged": "all computations, subsets, states, configs, metrics and the decision gate",
+ "utc": "2026-10-28T01:18:28Z"
+}

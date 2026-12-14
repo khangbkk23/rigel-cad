@@ -1,0 +1,5 @@
+{
+  "mode": "run",
+  "type": "TypeError",
+  "error": "Object of type bool is not JSON serializable"
+}

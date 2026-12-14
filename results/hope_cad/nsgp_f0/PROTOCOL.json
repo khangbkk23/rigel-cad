@@ -1,0 +1,589 @@
+{
+ "absolute_budget": 15360000,
+ "arms": {
+  "C0": {
+   "C": 94,
+   "Q": 127
+  },
+  "N0": {
+   "C": 90,
+   "Q": 123
+  },
+  "N0_hidden": 256,
+  "N0_train": {
+   "clip": 1.0,
+   "log_every": 100,
+   "lr": 0.001,
+   "lr_min": 1e-05,
+   "seed": 20261114,
+   "steps": 4000
+  },
+  "P0": {
+   "iters": 25,
+   "seed": 20261106
+  }
+ },
+ "bank": {
+  "arm": "DOM_PQ_B2",
+  "checkpoints": {
+   "0": {
+    "boundary_record_sha256": "69336c1c81b2c73aac1fe6bfcacaaaaf5e06e1d2de106824c40adcd0aa8880fc",
+    "ckpt_sha256": "c7c0d90f8e6e607635e26f0d4b54b6c4b247e1ad79308e4130033409a7909de5"
+   },
+   "4": {
+    "boundary_record_sha256": "58462f3ad92f52e124a746cf529815b3cf63496b4ca0f411121025ab979ba3fd",
+    "ckpt_sha256": "363975e0bcb15af5659308d8ad8ed20bb68a9650cbd7067a307fd249f07ad75b"
+   },
+   "9": {
+    "boundary_record_sha256": "5a5670c6e6baccc4d5796c7c46fe1d8635fd80e27c273d1aea63209334e0cf8c",
+    "ckpt_sha256": "e547340dd0a9fe768d1584f7c9cf789632d5dd0cb871a6f5b9e053a3e071fd95"
+   },
+   "14": {
+    "boundary_record_sha256": "a8b39f67b2824092caf8da729224119647c7d2dd552500aa94ee7e1e432f1973",
+    "ckpt_sha256": "19c81131ec85000ccf07a0909e608771765b86cb176c38cf870e5a1056b4d62c"
+   }
+  },
+  "codebooks": {
+   "bottle": "fe1a1c534f692b779069a684ebe277b2dcfe8ceeddb483a8821140ef1867d1c3",
+   "cable": "7b6a6aca50577da5ef2b2e58e8fe8e19f433c6ca13cdb588f1ffb93de90d7588",
+   "capsule": "f5eb247e99bce8a53dbec7fc734883dcc54dfb63c5712a550a334829ee2b4e8e",
+   "carpet": "2a0aeaa4b6f4a133273551d3099f7ed736962ac4db91d1eeb33e9e90838390d6",
+   "grid": "cb9875c39c907a869d9957d40788b208308d7bf751d31d1657ed8ddafe618f56",
+   "hazelnut": "fcb300bbe52f1164b6f348897f5ae7cc5f5f6ebea646495bd80b8c3abfbae959",
+   "leather": "49c2b98950c059e3ec41247565facf8b23c073ba215c19d3d4a86c78238587e2",
+   "metal_nut": "95cb0eb648cb95021bb97a30551a8a6efaad0c2b2ec5d5e997e52163fcefb89b",
+   "pill": "ac69161c9575b8ae7ed4277e396cf4e2bce923eeeabb068150e6e1bf1be4e08e",
+   "screw": "2dfc2020cadd09f87765d15da97df952a4905ac9c4e3ce2dab28df64eb73f217",
+   "tile": "b6c8f348fbbb6645bc13c72d22810d1e0c9871f28ea1c8be1601d05a9a843e16",
+   "toothbrush": "f26b716fdc404d46771f3989b249fb3a50460bc4a72af4eb82abf2cd3273bf7e",
+   "transistor": "b3e170b97c67e8fb87d9fd927cefc979de2598247b2edde5a19bd77f3344d34c",
+   "wood": "468c83b982997bff35b8bb90c267f92b286c269647d81205dff4aec2551fccdd",
+   "zipper": "84806e4328e547e0a5f40b82f010e8d12612cf703ecfadc3c00a31e814b64bf3"
+  },
+  "final_bytes": 15359984
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261108,
+  "unit": "category (paired, resample categories with replacement)"
+ },
+ "boundaries_0based": [
+  0,
+  4,
+  9,
+  14
+ ],
+ "bytes_final": {
+  "B0": 15359984,
+  "C0_C": 11468824,
+  "C0_Q": 15322564,
+  "N0_C": 11441512,
+  "N0_Q": 15312148,
+  "P0": 15359984
+ },
+ "caps": {
+  "rss_gb": 8.5,
+  "vram_gib": 3.0,
+  "wall_h_per_command": 3.0
+ },
+ "cohorts": {
+  "bottle": {
+   "eval": [
+    "bottle/train/good/010.png",
+    "bottle/train/good/012.png",
+    "bottle/train/good/054.png",
+    "bottle/train/good/071.png",
+    "bottle/train/good/128.png",
+    "bottle/train/good/136.png"
+   ],
+   "fitq": [
+    "bottle/train/good/070.png",
+    "bottle/train/good/089.png",
+    "bottle/train/good/119.png",
+    "bottle/train/good/132.png",
+    "bottle/train/good/137.png",
+    "bottle/train/good/140.png"
+   ],
+   "heldout": [
+    "bottle/train/good/154.png",
+    "bottle/train/good/156.png",
+    "bottle/train/good/158.png",
+    "bottle/train/good/162.png",
+    "bottle/train/good/163.png",
+    "bottle/train/good/165.png",
+    "bottle/train/good/166.png",
+    "bottle/train/good/168.png",
+    "bottle/train/good/170.png",
+    "bottle/train/good/173.png",
+    "bottle/train/good/175.png",
+    "bottle/train/good/179.png",
+    "bottle/train/good/180.png",
+    "bottle/train/good/182.png",
+    "bottle/train/good/183.png",
+    "bottle/train/good/187.png",
+    "bottle/train/good/191.png",
+    "bottle/train/good/197.png",
+    "bottle/train/good/198.png",
+    "bottle/train/good/202.png"
+   ],
+   "sel": [
+    "bottle/train/good/004.png",
+    "bottle/train/good/035.png",
+    "bottle/train/good/050.png",
+    "bottle/train/good/053.png",
+    "bottle/train/good/130.png",
+    "bottle/train/good/145.png"
+   ]
+  },
+  "cable": {
+   "eval": [
+    "cable/train/good/018.png",
+    "cable/train/good/066.png",
+    "cable/train/good/124.png",
+    "cable/train/good/126.png",
+    "cable/train/good/165.png",
+    "cable/train/good/179.png"
+   ],
+   "fitq": [
+    "cable/train/good/013.png",
+    "cable/train/good/040.png",
+    "cable/train/good/097.png",
+    "cable/train/good/117.png",
+    "cable/train/good/185.png",
+    "cable/train/good/208.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "cable/train/good/065.png",
+    "cable/train/good/087.png",
+    "cable/train/good/104.png",
+    "cable/train/good/132.png",
+    "cable/train/good/191.png",
+    "cable/train/good/212.png"
+   ]
+  },
+  "capsule": {
+   "eval": [
+    "capsule/train/good/075.png",
+    "capsule/train/good/083.png",
+    "capsule/train/good/164.png",
+    "capsule/train/good/175.png",
+    "capsule/train/good/206.png",
+    "capsule/train/good/215.png"
+   ],
+   "fitq": [
+    "capsule/train/good/032.png",
+    "capsule/train/good/082.png",
+    "capsule/train/good/144.png",
+    "capsule/train/good/193.png",
+    "capsule/train/good/208.png",
+    "capsule/train/good/213.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "capsule/train/good/001.png",
+    "capsule/train/good/002.png",
+    "capsule/train/good/004.png",
+    "capsule/train/good/042.png",
+    "capsule/train/good/104.png",
+    "capsule/train/good/155.png"
+   ]
+  },
+  "carpet": {
+   "eval": [
+    "carpet/train/good/001.png",
+    "carpet/train/good/006.png",
+    "carpet/train/good/018.png",
+    "carpet/train/good/025.png",
+    "carpet/train/good/084.png",
+    "carpet/train/good/087.png"
+   ],
+   "fitq": [
+    "carpet/train/good/005.png",
+    "carpet/train/good/014.png",
+    "carpet/train/good/021.png",
+    "carpet/train/good/070.png",
+    "carpet/train/good/085.png",
+    "carpet/train/good/090.png"
+   ],
+   "heldout": [
+    "carpet/train/good/126.png",
+    "carpet/train/good/130.png",
+    "carpet/train/good/133.png",
+    "carpet/train/good/135.png",
+    "carpet/train/good/136.png",
+    "carpet/train/good/140.png",
+    "carpet/train/good/142.png",
+    "carpet/train/good/155.png",
+    "carpet/train/good/156.png",
+    "carpet/train/good/161.png",
+    "carpet/train/good/165.png",
+    "carpet/train/good/166.png",
+    "carpet/train/good/177.png",
+    "carpet/train/good/179.png",
+    "carpet/train/good/189.png",
+    "carpet/train/good/201.png",
+    "carpet/train/good/207.png",
+    "carpet/train/good/238.png",
+    "carpet/train/good/251.png",
+    "carpet/train/good/258.png"
+   ],
+   "sel": [
+    "carpet/train/good/019.png",
+    "carpet/train/good/020.png",
+    "carpet/train/good/031.png",
+    "carpet/train/good/046.png",
+    "carpet/train/good/054.png",
+    "carpet/train/good/074.png"
+   ]
+  },
+  "grid": {
+   "eval": [
+    "grid/train/good/008.png",
+    "grid/train/good/027.png",
+    "grid/train/good/091.png",
+    "grid/train/good/120.png",
+    "grid/train/good/165.png",
+    "grid/train/good/240.png"
+   ],
+   "fitq": [
+    "grid/train/good/081.png",
+    "grid/train/good/102.png",
+    "grid/train/good/156.png",
+    "grid/train/good/169.png",
+    "grid/train/good/211.png",
+    "grid/train/good/246.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "grid/train/good/019.png",
+    "grid/train/good/045.png",
+    "grid/train/good/160.png",
+    "grid/train/good/163.png",
+    "grid/train/good/202.png",
+    "grid/train/good/262.png"
+   ]
+  },
+  "hazelnut": {
+   "eval": [
+    "hazelnut/train/good/019.png",
+    "hazelnut/train/good/051.png",
+    "hazelnut/train/good/065.png",
+    "hazelnut/train/good/076.png",
+    "hazelnut/train/good/086.png",
+    "hazelnut/train/good/093.png"
+   ],
+   "fitq": [
+    "hazelnut/train/good/004.png",
+    "hazelnut/train/good/015.png",
+    "hazelnut/train/good/020.png",
+    "hazelnut/train/good/030.png",
+    "hazelnut/train/good/035.png",
+    "hazelnut/train/good/042.png"
+   ],
+   "heldout": [
+    "hazelnut/train/good/111.png",
+    "hazelnut/train/good/132.png",
+    "hazelnut/train/good/143.png",
+    "hazelnut/train/good/164.png",
+    "hazelnut/train/good/168.png",
+    "hazelnut/train/good/178.png",
+    "hazelnut/train/good/204.png",
+    "hazelnut/train/good/239.png",
+    "hazelnut/train/good/251.png",
+    "hazelnut/train/good/252.png",
+    "hazelnut/train/good/265.png",
+    "hazelnut/train/good/270.png",
+    "hazelnut/train/good/273.png",
+    "hazelnut/train/good/279.png",
+    "hazelnut/train/good/286.png",
+    "hazelnut/train/good/289.png",
+    "hazelnut/train/good/303.png",
+    "hazelnut/train/good/363.png",
+    "hazelnut/train/good/377.png",
+    "hazelnut/train/good/381.png"
+   ],
+   "sel": [
+    "hazelnut/train/good/025.png",
+    "hazelnut/train/good/039.png",
+    "hazelnut/train/good/044.png",
+    "hazelnut/train/good/050.png",
+    "hazelnut/train/good/075.png",
+    "hazelnut/train/good/077.png"
+   ]
+  },
+  "leather": {
+   "eval": [
+    "leather/train/good/043.png",
+    "leather/train/good/082.png",
+    "leather/train/good/156.png",
+    "leather/train/good/205.png",
+    "leather/train/good/213.png",
+    "leather/train/good/240.png"
+   ],
+   "fitq": [
+    "leather/train/good/026.png",
+    "leather/train/good/037.png",
+    "leather/train/good/053.png",
+    "leather/train/good/089.png",
+    "leather/train/good/151.png",
+    "leather/train/good/225.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "leather/train/good/056.png",
+    "leather/train/good/119.png",
+    "leather/train/good/137.png",
+    "leather/train/good/144.png",
+    "leather/train/good/147.png",
+    "leather/train/good/230.png"
+   ]
+  },
+  "metal_nut": {
+   "eval": [
+    "metal_nut/train/good/037.png",
+    "metal_nut/train/good/058.png",
+    "metal_nut/train/good/152.png",
+    "metal_nut/train/good/165.png",
+    "metal_nut/train/good/203.png",
+    "metal_nut/train/good/218.png"
+   ],
+   "fitq": [
+    "metal_nut/train/good/006.png",
+    "metal_nut/train/good/032.png",
+    "metal_nut/train/good/042.png",
+    "metal_nut/train/good/046.png",
+    "metal_nut/train/good/144.png",
+    "metal_nut/train/good/145.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "metal_nut/train/good/020.png",
+    "metal_nut/train/good/063.png",
+    "metal_nut/train/good/075.png",
+    "metal_nut/train/good/104.png",
+    "metal_nut/train/good/126.png",
+    "metal_nut/train/good/215.png"
+   ]
+  },
+  "pill": {
+   "eval": [
+    "pill/train/good/014.png",
+    "pill/train/good/057.png",
+    "pill/train/good/102.png",
+    "pill/train/good/187.png",
+    "pill/train/good/241.png",
+    "pill/train/good/242.png"
+   ],
+   "fitq": [
+    "pill/train/good/020.png",
+    "pill/train/good/185.png",
+    "pill/train/good/203.png",
+    "pill/train/good/204.png",
+    "pill/train/good/214.png",
+    "pill/train/good/244.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "pill/train/good/006.png",
+    "pill/train/good/043.png",
+    "pill/train/good/048.png",
+    "pill/train/good/062.png",
+    "pill/train/good/085.png",
+    "pill/train/good/218.png"
+   ]
+  },
+  "screw": {
+   "eval": [
+    "screw/train/good/032.png",
+    "screw/train/good/042.png",
+    "screw/train/good/083.png",
+    "screw/train/good/105.png",
+    "screw/train/good/244.png",
+    "screw/train/good/315.png"
+   ],
+   "fitq": [
+    "screw/train/good/039.png",
+    "screw/train/good/075.png",
+    "screw/train/good/088.png",
+    "screw/train/good/129.png",
+    "screw/train/good/165.png",
+    "screw/train/good/225.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "screw/train/good/016.png",
+    "screw/train/good/134.png",
+    "screw/train/good/143.png",
+    "screw/train/good/164.png",
+    "screw/train/good/197.png",
+    "screw/train/good/293.png"
+   ]
+  },
+  "tile": {
+   "eval": [
+    "tile/train/good/051.png",
+    "tile/train/good/080.png",
+    "tile/train/good/091.png",
+    "tile/train/good/124.png",
+    "tile/train/good/157.png",
+    "tile/train/good/210.png"
+   ],
+   "fitq": [
+    "tile/train/good/001.png",
+    "tile/train/good/048.png",
+    "tile/train/good/070.png",
+    "tile/train/good/082.png",
+    "tile/train/good/122.png",
+    "tile/train/good/145.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "tile/train/good/011.png",
+    "tile/train/good/018.png",
+    "tile/train/good/056.png",
+    "tile/train/good/071.png",
+    "tile/train/good/077.png",
+    "tile/train/good/146.png"
+   ]
+  },
+  "toothbrush": {
+   "eval": [
+    "toothbrush/train/good/007.png",
+    "toothbrush/train/good/017.png",
+    "toothbrush/train/good/033.png",
+    "toothbrush/train/good/049.png",
+    "toothbrush/train/good/052.png",
+    "toothbrush/train/good/058.png"
+   ],
+   "fitq": [
+    "toothbrush/train/good/005.png",
+    "toothbrush/train/good/009.png",
+    "toothbrush/train/good/020.png",
+    "toothbrush/train/good/025.png",
+    "toothbrush/train/good/040.png",
+    "toothbrush/train/good/059.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "toothbrush/train/good/018.png",
+    "toothbrush/train/good/031.png",
+    "toothbrush/train/good/042.png",
+    "toothbrush/train/good/045.png",
+    "toothbrush/train/good/047.png",
+    "toothbrush/train/good/056.png"
+   ]
+  },
+  "transistor": {
+   "eval": [
+    "transistor/train/good/051.png",
+    "transistor/train/good/066.png",
+    "transistor/train/good/151.png",
+    "transistor/train/good/162.png",
+    "transistor/train/good/168.png",
+    "transistor/train/good/170.png"
+   ],
+   "fitq": [
+    "transistor/train/good/000.png",
+    "transistor/train/good/005.png",
+    "transistor/train/good/028.png",
+    "transistor/train/good/142.png",
+    "transistor/train/good/169.png",
+    "transistor/train/good/186.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "transistor/train/good/062.png",
+    "transistor/train/good/093.png",
+    "transistor/train/good/118.png",
+    "transistor/train/good/122.png",
+    "transistor/train/good/177.png",
+    "transistor/train/good/199.png"
+   ]
+  },
+  "wood": {
+   "eval": [
+    "wood/train/good/006.png",
+    "wood/train/good/030.png",
+    "wood/train/good/086.png",
+    "wood/train/good/174.png",
+    "wood/train/good/202.png",
+    "wood/train/good/231.png"
+   ],
+   "fitq": [
+    "wood/train/good/011.png",
+    "wood/train/good/058.png",
+    "wood/train/good/196.png",
+    "wood/train/good/198.png",
+    "wood/train/good/199.png",
+    "wood/train/good/205.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "wood/train/good/056.png",
+    "wood/train/good/065.png",
+    "wood/train/good/146.png",
+    "wood/train/good/191.png",
+    "wood/train/good/227.png",
+    "wood/train/good/245.png"
+   ]
+  },
+  "zipper": {
+   "eval": [
+    "zipper/train/good/007.png",
+    "zipper/train/good/009.png",
+    "zipper/train/good/058.png",
+    "zipper/train/good/150.png",
+    "zipper/train/good/155.png",
+    "zipper/train/good/227.png"
+   ],
+   "fitq": [
+    "zipper/train/good/026.png",
+    "zipper/train/good/047.png",
+    "zipper/train/good/113.png",
+    "zipper/train/good/169.png",
+    "zipper/train/good/172.png",
+    "zipper/train/good/176.png"
+   ],
+   "heldout": [],
+   "sel": [
+    "zipper/train/good/082.png",
+    "zipper/train/good/092.png",
+    "zipper/train/good/142.png",
+    "zipper/train/good/156.png",
+    "zipper/train/good/206.png",
+    "zipper/train/good/216.png"
+   ]
+  }
+ },
+ "exposure": "EVAL probes were AM02's normal-only Stage-B cohort and SAND diagnostics; never a fit or selection input here; MVTec test data are not opened",
+ "final": 14,
+ "fitq_key": "NSGP-F0/fitq/v1|",
+ "gate": {
+  "compression_bytes_frac": 0.75,
+  "compression_ci_hi_frac": 0.03,
+  "compression_err_frac": 1.03,
+  "guard_frac": 1.1,
+  "guard_negligible_frac": 0.1,
+  "quality_bytes_frac": 1.0,
+  "quality_err_frac": 0.9,
+  "quantile": 0.95,
+  "select_rule_frac": 1.03
+ },
+ "inputs": {
+  "c2dom_lock_sha256": "02f9aa1a1c1c2f53ab1531d739043edfd5381b7ec18ee03fbaf5c971bd5280d7",
+  "calm02_manifest_sha256": "fcfaf66c25999aaf1605e277157928093a31e058c50221f87494b2211767ce86",
+  "r15_digest": "2fa385feebfa87f1d1560b27462d9aa833237f0c4a17c1d2a9ab7d75b4d78035"
+ },
+ "plan": "protocols/plans/nsgp_f0_protocol.md",
+ "plan_sha256": "78ceed13cbcacfe706785e0bf66119aa3fb6a72368361d0ce494a9be524f47f5",
+ "schema": "nsgp_f0_protocol_v1",
+ "selection_rule": "N0* = N0_C if FITQ macro P95(N0_C) <= 1.03 x FITQ macro P95(B0) at the final boundary, else N0_Q",
+ "task_sha256_at_lock": "7a3a302bd511df326d70d1856706b29021a451f504670b7365a16380b7378cb7",
+ "verdicts": [
+  "F0_FEASIBLE",
+  "F0_NOT_SUPPORTED",
+  "F0_INCONCLUSIVE_VALIDATION",
+  "F0_BLOCKED"
+ ]
+}

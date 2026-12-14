@@ -1,0 +1,29 @@
+{
+ "changes": [
+  "arm RND: NL with the computed hypergradient replaced at each slow event by a random direction of equal norm (generator seed*1000+77); same clock, compute, information and update budget",
+  "SUPPORTED additionally requires NL - RND >= 0.005 on Q2 with CI lower > 0",
+  "train_stage(stop_at=...) used by the audit only; no change to the training path when stop_at is None",
+  "verdict labels: NESTED_LEARNING_MECHANISM_SUPPORTED -> NL_SPECIFIC_GAIN_SUPPORTED, OBJECTIVE_ONLY_IMPROVEMENT -> OBJECTIVE_GAIN_ONLY, LEARNED_SLOW_LEVEL_REJECTED -> NL_MECHANISM_NOT_SUPPORTED, INCONCLUSIVE -> INCONCLUSIVE (decision logic otherwise unchanged)"
+ ],
+ "files": {
+  "exps/nl_align_01/g2.py": {
+   "amended_sha256": "e066e8fbfe6957b1031bbc7251659f34ab500e0147d0e8b07cf707b0f8dd32c4",
+   "locked_sha256": "afdbec7084f537353be1a7a90da75b43c9227ba2576d6e9f663ba8255842339c"
+  }
+ },
+ "g1_decision_exists": false,
+ "g1_runs_done": [
+  "FS_A_seed2711",
+  "ID_seed2711"
+ ],
+ "hypergradient_audit_rule": "g2_audit: seed 2711 stage 7 window [96,128), eps 0.5, central FD vs the analytic estimate; significant iff |J+ - J-| > max(4 noise, 1e-6). SIGN_FAILURE blocks G2 training; CREDIT_BELOW_NOISE proceeds flagged; PASS proceeds",
+ "native_endpoints_descriptive": "after G2 seal+decision only. Stage-9 decoders of ID, FS_A, FP, CN, NL, SC, RESET, CLO, RND on MVTec test categories 1-9: macro native Pixel AP, pooled AP (65,536-bin histogram), Image AUROC, worst category, forgetting = AP at acquisition - AP at stage 9 (acquisition from the M1 R15 'acq' scores for categories 1-6, the arm's own stage-7/8 decoders for leather/metal_nut), trajectories at stages 7, 8, 9; paired image bootstrap; Delta_objective = FS_A - ID, Delta_NL = NL - FS_A. BENCHMARK_DESCRIPTIVE; never fed back into any choice",
+ "new_files": {
+  "exps/nl_align_01/chain_g2.sh": "110df1bedc3e51cc1f59cce7400f4002f556ac6b71be962c011e4a44a71781ee",
+  "exps/nl_align_01/g2_audit.py": "6c405f5795b79db0810f8c2db3276323af760264c925f31b9b03072eba82f126",
+  "exps/nl_align_01/test_g2.py": "e40f9b86680831d1d2ac1e5d66ecf273c5b2657c9a3a8842282d85ce213e094f"
+ },
+ "reason": "owner G2 brief of 2026-11-04 (protocols/task_nl_align_01_g2.md), applied before any G1 decision or G2 run: matched-budget random controller, hypergradient finite-difference audit, verdict labels, native-AP endpoints",
+ "scope": "stages 7-9 pilot from the verified R15 stage-6 checkpoints (registered scope); it cannot establish full-stream (7-15) efficacy; no automatic full-stream run",
+ "utc": "2026-11-04T16:49:44.983238+00:00"
+}

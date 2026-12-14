@@ -1,0 +1,62 @@
+{
+ "bottle": {
+  "expected": "0afcd3cf2cbddbf7984d5ea961ac0d934878677834d33baecdb95a5896546579",
+  "sha256": "0afcd3cf2cbddbf7984d5ea961ac0d934878677834d33baecdb95a5896546579"
+ },
+ "cable": {
+  "expected": "3ea845ee72dbc8e19fcdb687f3bb5e463d31ab8df8971adac4ac206670550abd",
+  "sha256": "3ea845ee72dbc8e19fcdb687f3bb5e463d31ab8df8971adac4ac206670550abd"
+ },
+ "capsule": {
+  "expected": "df996e9c74ecdec1c6f2bb7bd5df7612de4d896127fe2ae1b882fc87df3f4aca",
+  "sha256": "df996e9c74ecdec1c6f2bb7bd5df7612de4d896127fe2ae1b882fc87df3f4aca"
+ },
+ "carpet": {
+  "expected": "243a0943995b416204002b775cdcc0b94bb5a458be237227f8b97e5595c2bba7",
+  "sha256": "243a0943995b416204002b775cdcc0b94bb5a458be237227f8b97e5595c2bba7"
+ },
+ "grid": {
+  "expected": "06600e8def26ae002568cd1c9fc9f37ba7cd0dc0fd00d60173c4045bf774ca2f",
+  "sha256": "06600e8def26ae002568cd1c9fc9f37ba7cd0dc0fd00d60173c4045bf774ca2f"
+ },
+ "hazelnut": {
+  "expected": "753bb65fd5462d4e20fc2139d0193133e09b8e225344f7261b4983b8215b80e0",
+  "sha256": "753bb65fd5462d4e20fc2139d0193133e09b8e225344f7261b4983b8215b80e0"
+ },
+ "leather": {
+  "expected": "0d69c60bd5de2d05d69aba89e754a0968b7a173aaa6ce627c00ff125e15278aa",
+  "sha256": "0d69c60bd5de2d05d69aba89e754a0968b7a173aaa6ce627c00ff125e15278aa"
+ },
+ "metal_nut": {
+  "expected": "9038854eb62592f948a935cdf78434a5587a4340b9713bef3310d04d94fde68f",
+  "sha256": "9038854eb62592f948a935cdf78434a5587a4340b9713bef3310d04d94fde68f"
+ },
+ "pill": {
+  "expected": "77715f08b86c01a15b853a33e38981db8b96695aac0e6d98ee5445b650c5fa0b",
+  "sha256": "77715f08b86c01a15b853a33e38981db8b96695aac0e6d98ee5445b650c5fa0b"
+ },
+ "screw": {
+  "expected": "f16ac8a5ce24ae18c575ddd516d97bbd8617fefab2a3463101ee5f716f4f8b1b",
+  "sha256": "f16ac8a5ce24ae18c575ddd516d97bbd8617fefab2a3463101ee5f716f4f8b1b"
+ },
+ "tile": {
+  "expected": "d9c1abeeb983327e55603bff4a1ea163db61e1c085ed35881e6988ba79b31540",
+  "sha256": "d9c1abeeb983327e55603bff4a1ea163db61e1c085ed35881e6988ba79b31540"
+ },
+ "toothbrush": {
+  "expected": "97c38d18901e228ca2432820449ea7c730a8c0796adf894457873a6d3bf5ab48",
+  "sha256": "97c38d18901e228ca2432820449ea7c730a8c0796adf894457873a6d3bf5ab48"
+ },
+ "transistor": {
+  "expected": "236a972a62cf10e96cd44ca38c2b9421056d4a39b9fa066d1dbb245e84d9bf51",
+  "sha256": "236a972a62cf10e96cd44ca38c2b9421056d4a39b9fa066d1dbb245e84d9bf51"
+ },
+ "wood": {
+  "expected": "33b737412c80b89d8568c1ee81f203ef1e95a6afd07bcf199ef0f1eda7f6e687",
+  "sha256": "33b737412c80b89d8568c1ee81f203ef1e95a6afd07bcf199ef0f1eda7f6e687"
+ },
+ "zipper": {
+  "expected": "3c7515ee62aaa8584f09f6c7618be034e2af0f19aaeff3c69ab7c7bb9ad4795b",
+  "sha256": "3c7515ee62aaa8584f09f6c7618be034e2af0f19aaeff3c69ab7c7bb9ad4795b"
+ }
+}

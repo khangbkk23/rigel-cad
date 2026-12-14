@@ -1,0 +1,98 @@
+{
+ "cells": [
+  {
+   "category": "bottle",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 1
+  },
+  {
+   "category": "carpet",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 1
+  },
+  {
+   "category": "hazelnut",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 1
+  },
+  {
+   "category": "bottle",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 4
+  },
+  {
+   "category": "carpet",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 4
+  },
+  {
+   "category": "hazelnut",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 4
+  },
+  {
+   "category": "bottle",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 6
+  },
+  {
+   "category": "carpet",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 6
+  },
+  {
+   "category": "hazelnut",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 6
+  },
+  {
+   "category": "bottle",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 10
+  },
+  {
+   "category": "carpet",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 10
+  },
+  {
+   "category": "hazelnut",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 10
+  },
+  {
+   "category": "bottle",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 15
+  },
+  {
+   "category": "carpet",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 15
+  },
+  {
+   "category": "hazelnut",
+   "max_abs": 0.0,
+   "n": 20,
+   "stage": 15
+  }
+ ],
+ "pass": true,
+ "tolerance": 0.0001,
+ "utc": "2026-11-05T18:07:03Z",
+ "worst": 0.0
+}

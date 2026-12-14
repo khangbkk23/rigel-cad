@@ -1,0 +1,360 @@
+{
+  "records": [
+    {
+      "task": "candle",
+      "seconds": 61.78706301600323,
+      "before": {
+        "eval_error": 1.0035057067871094,
+        "std_ratio": 0.17791621387004852
+      },
+      "after": {
+        "eval_error": 0.11828617006540298,
+        "std_ratio": 1.9174314737319946
+      },
+      "diag": [
+        {
+          "k": 0,
+          "rho": 0.9922769069671631,
+          "teacher_gap": 0.10080903768539429,
+          "student_gap_to_teacher": 0.9885872602462769,
+          "grad_norm_fit": 0.1655169278383255,
+          "grad_norm_t": 0.18217913806438446
+        },
+        {
+          "k": 10,
+          "rho": 0.9767339825630188,
+          "teacher_gap": 0.09853056073188782,
+          "student_gap_to_teacher": 0.5320279598236084,
+          "grad_norm_fit": 0.19260668754577637,
+          "grad_norm_t": 0.2122945338487625
+        },
+        {
+          "k": 20,
+          "rho": 0.9270539879798889,
+          "teacher_gap": 0.09957002103328705,
+          "student_gap_to_teacher": 0.4100400507450104,
+          "grad_norm_fit": 0.047581881284713745,
+          "grad_norm_t": 0.05240536481142044
+        },
+        {
+          "k": 30,
+          "rho": 0.9373672604560852,
+          "teacher_gap": 0.10067766159772873,
+          "student_gap_to_teacher": 0.28622522950172424,
+          "grad_norm_fit": 0.06852444261312485,
+          "grad_norm_t": 0.07608853280544281
+        },
+        {
+          "k": 40,
+          "rho": 0.9102214574813843,
+          "teacher_gap": 0.10247673839330673,
+          "student_gap_to_teacher": 0.2244681864976883,
+          "grad_norm_fit": 0.06283973902463913,
+          "grad_norm_t": 0.06914322078227997
+        },
+        {
+          "k": 50,
+          "rho": 0.8494929671287537,
+          "teacher_gap": 0.09637319296598434,
+          "student_gap_to_teacher": 0.17225304245948792,
+          "grad_norm_fit": 0.05338633060455322,
+          "grad_norm_t": 0.054222289472818375
+        },
+        {
+          "k": 60,
+          "rho": 0.8445624709129333,
+          "teacher_gap": 0.10474805533885956,
+          "student_gap_to_teacher": 0.143070787191391,
+          "grad_norm_fit": 0.05024607852101326,
+          "grad_norm_t": 0.050200577825307846
+        },
+        {
+          "k": 70,
+          "rho": 0.8190388083457947,
+          "teacher_gap": 0.09571242332458496,
+          "student_gap_to_teacher": 0.10726071894168854,
+          "grad_norm_fit": 0.04698067530989647,
+          "grad_norm_t": 0.05060691386461258
+        },
+        {
+          "k": 80,
+          "rho": 0.708837628364563,
+          "teacher_gap": 0.10192544013261795,
+          "student_gap_to_teacher": 0.08543264120817184,
+          "grad_norm_fit": 0.049109917134046555,
+          "grad_norm_t": 0.05433895066380501
+        },
+        {
+          "k": 90,
+          "rho": 0.82606440782547,
+          "teacher_gap": 0.09745048731565475,
+          "student_gap_to_teacher": 0.06878473609685898,
+          "grad_norm_fit": 0.0567939393222332,
+          "grad_norm_t": 0.06298543512821198
+        },
+        {
+          "k": 100,
+          "rho": 0.710975170135498,
+          "teacher_gap": 0.10215509682893753,
+          "student_gap_to_teacher": 0.05551573261618614,
+          "grad_norm_fit": 0.053382039070129395,
+          "grad_norm_t": 0.05924244597554207
+        },
+        {
+          "k": 110,
+          "rho": 0.7890470027923584,
+          "teacher_gap": 0.09736119210720062,
+          "student_gap_to_teacher": 0.042951423674821854,
+          "grad_norm_fit": 0.05839059501886368,
+          "grad_norm_t": 0.06406734883785248
+        },
+        {
+          "k": 120,
+          "rho": 0.7168060541152954,
+          "teacher_gap": 0.10662747919559479,
+          "student_gap_to_teacher": 0.03437810763716698,
+          "grad_norm_fit": 0.05828283727169037,
+          "grad_norm_t": 0.059158388525247574
+        },
+        {
+          "k": 130,
+          "rho": 0.6777366399765015,
+          "teacher_gap": 0.09368216246366501,
+          "student_gap_to_teacher": 0.025831524282693863,
+          "grad_norm_fit": 0.04713111370801926,
+          "grad_norm_t": 0.04918105527758598
+        },
+        {
+          "k": 140,
+          "rho": 0.6668322086334229,
+          "teacher_gap": 0.10254310816526413,
+          "student_gap_to_teacher": 0.022089172154664993,
+          "grad_norm_fit": 0.06017990782856941,
+          "grad_norm_t": 0.06472907215356827
+        }
+      ],
+      "fast_first_last": [
+        1.0044918060302734,
+        0.13036369904875755
+      ],
+      "consol_first_last": [
+        {
+          "fit": 1.0016343593597412,
+          "t": 0.9904833436012268,
+          "rep": null
+        },
+        {
+          "fit": 0.1389952152967453,
+          "t": 0.023669814690947533,
+          "rep": null
+        }
+      ],
+      "reservoir_tags_at_consolidation": [],
+      "counters": {
+        "dec_fb_current": 450,
+        "fast_steps": 300,
+        "teacher_fwd": 150,
+        "slow_steps": 150
+      }
+    },
+    {
+      "task": "capsules",
+      "seconds": 76.45117532600125,
+      "before": {
+        "eval_error": 0.3894481062889099,
+        "std_ratio": 1.5061174631118774
+      },
+      "after": {
+        "eval_error": 0.1282232254743576,
+        "std_ratio": 2.060751438140869
+      },
+      "diag": [
+        {
+          "k": 0,
+          "rho": 0.9836456179618835,
+          "teacher_gap": 0.1060178279876709,
+          "student_gap_to_teacher": 0.3164335787296295,
+          "grad_norm_fit": 0.2621685564517975,
+          "grad_norm_t": 0.343524307012558
+        },
+        {
+          "k": 10,
+          "rho": 0.9217892289161682,
+          "teacher_gap": 0.1067616194486618,
+          "student_gap_to_teacher": 0.14975865185260773,
+          "grad_norm_fit": 0.08908561617136002,
+          "grad_norm_t": 0.10768850147724152
+        },
+        {
+          "k": 20,
+          "rho": 0.8797601461410522,
+          "teacher_gap": 0.10772237926721573,
+          "student_gap_to_teacher": 0.10862769931554794,
+          "grad_norm_fit": 0.0713101327419281,
+          "grad_norm_t": 0.0923723578453064
+        },
+        {
+          "k": 30,
+          "rho": 0.8891487717628479,
+          "teacher_gap": 0.1083926260471344,
+          "student_gap_to_teacher": 0.08176425844430923,
+          "grad_norm_fit": 0.06354883313179016,
+          "grad_norm_t": 0.0755375549197197
+        },
+        {
+          "k": 40,
+          "rho": 0.8379046320915222,
+          "teacher_gap": 0.11068736761808395,
+          "student_gap_to_teacher": 0.0704558789730072,
+          "grad_norm_fit": 0.06150646507740021,
+          "grad_norm_t": 0.073990099132061
+        },
+        {
+          "k": 50,
+          "rho": 0.8856515288352966,
+          "teacher_gap": 0.1098761036992073,
+          "student_gap_to_teacher": 0.0607740618288517,
+          "grad_norm_fit": 0.07594722509384155,
+          "grad_norm_t": 0.09298159927129745
+        },
+        {
+          "k": 60,
+          "rho": 0.8062168955802917,
+          "teacher_gap": 0.11172699928283691,
+          "student_gap_to_teacher": 0.05021108686923981,
+          "grad_norm_fit": 0.06484755873680115,
+          "grad_norm_t": 0.0686904788017273
+        },
+        {
+          "k": 70,
+          "rho": 0.8745617270469666,
+          "teacher_gap": 0.11186416447162628,
+          "student_gap_to_teacher": 0.045733269304037094,
+          "grad_norm_fit": 0.0878053531050682,
+          "grad_norm_t": 0.10619643330574036
+        },
+        {
+          "k": 80,
+          "rho": 0.8510966300964355,
+          "teacher_gap": 0.10586757957935333,
+          "student_gap_to_teacher": 0.03971479833126068,
+          "grad_norm_fit": 0.0738641768693924,
+          "grad_norm_t": 0.08427805453538895
+        },
+        {
+          "k": 90,
+          "rho": 0.8277298808097839,
+          "teacher_gap": 0.10726198554039001,
+          "student_gap_to_teacher": 0.03631012886762619,
+          "grad_norm_fit": 0.06870370358228683,
+          "grad_norm_t": 0.08418948948383331
+        },
+        {
+          "k": 100,
+          "rho": 0.8230658173561096,
+          "teacher_gap": 0.10801108926534653,
+          "student_gap_to_teacher": 0.03235725313425064,
+          "grad_norm_fit": 0.06494348496198654,
+          "grad_norm_t": 0.07628986239433289
+        },
+        {
+          "k": 110,
+          "rho": 0.8230551481246948,
+          "teacher_gap": 0.10443272441625595,
+          "student_gap_to_teacher": 0.02941436693072319,
+          "grad_norm_fit": 0.06626801192760468,
+          "grad_norm_t": 0.07394452393054962
+        },
+        {
+          "k": 120,
+          "rho": 0.7663459181785583,
+          "teacher_gap": 0.10755465924739838,
+          "student_gap_to_teacher": 0.028108583763241768,
+          "grad_norm_fit": 0.07032462954521179,
+          "grad_norm_t": 0.07536278665065765
+        },
+        {
+          "k": 130,
+          "rho": 0.843416154384613,
+          "teacher_gap": 0.11004139482975006,
+          "student_gap_to_teacher": 0.026018904522061348,
+          "grad_norm_fit": 0.08138097077608109,
+          "grad_norm_t": 0.08642255514860153
+        },
+        {
+          "k": 140,
+          "rho": 0.7607969045639038,
+          "teacher_gap": 0.110475093126297,
+          "student_gap_to_teacher": 0.025177503004670143,
+          "grad_norm_fit": 0.06388914585113525,
+          "grad_norm_t": 0.07515697926282883
+        }
+      ],
+      "fast_first_last": [
+        0.5111389756202698,
+        0.14045370221138
+      ],
+      "consol_first_last": [
+        {
+          "fit": 0.5132443904876709,
+          "t": 0.480084091424942,
+          "rep": 0.14100369811058044
+        },
+        {
+          "fit": 0.14795245230197906,
+          "t": 0.029887232929468155,
+          "rep": 0.1321050524711609
+        }
+      ],
+      "reservoir_tags_at_consolidation": [
+        "candle"
+      ],
+      "counters": {
+        "dec_fb_current": 450,
+        "fast_steps": 300,
+        "teacher_fwd": 150,
+        "dec_fb_replay": 150,
+        "encoder_fwd": 150,
+        "slow_steps": 150
+      }
+    }
+  ],
+  "rho_mean_task2": 0.8516123334566752,
+  "teacher_gap_mean_task2": 0.10844624092181523,
+  "projected_e4_seconds": 4269.65641564806,
+  "smoke_wall_seconds": 147.72283003899793,
+  "peak_cuda": 1371395072,
+  "ledger": {
+    "deploy_adapter_bytes_bf16": 1695744,
+    "adapter_bytes_bf16": 1695744,
+    "slow_adapter_fp32": 3391488,
+    "slow_optimizer_state": 10174464,
+    "replay_bytes": 25118745,
+    "replay_items": 245,
+    "replay_items_per_task": {
+      "capsules": 98,
+      "candle": 147
+    },
+    "metadata_rng": 5595,
+    "continual_state_bytes": 38690292,
+    "transient_fast_bytes_fp32": 13565952
+  },
+  "checks": {
+    "P4_finite_decreasing": true,
+    "P5_slow_improves_on_current": true,
+    "P5_no_collapse": true,
+    "P6_rho_below": true,
+    "P6_teacher_gap": true,
+    "P1_projected_cost": true,
+    "smoke_wall": true,
+    "P3_ledger": true
+  },
+  "decision": "GO",
+  "preflight_rules": {
+    "rho_max": 0.95,
+    "teacher_gap_min": 0.02,
+    "projected_e4_gpu_max": 7200.0,
+    "smoke_wall_max": 900
+  },
+  "note": "normal-only mechanics; no anomaly data opened"
+}

@@ -1,0 +1,71 @@
+{
+ "checkpoint_sha256": "599b1f07972b90ea227f901765d8e3fc5d5fcaf2ad952bd88eab441b6795603c",
+ "lock_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+ "macro_image_auroc": 0.958633850597544,
+ "macro_pixel_ap": 0.5211163710681941,
+ "per_category": {
+  "bottle": {
+   "anomalous_image_score_mean": 0.8746602535247803,
+   "good_image_score_mean": 0.05696900561451912,
+   "good_image_score_q99": 0.10265982896089554,
+   "image_auroc": 0.9976190476190476,
+   "map_max": 1.6786940097808838,
+   "map_min": 0.0010008352110162377,
+   "map_std": 0.1278606653213501,
+   "n": 83,
+   "n_anomalous": 63,
+   "pixel_ap": 0.7993307770883118
+  },
+  "cable": {
+   "anomalous_image_score_mean": 0.3793330490589142,
+   "good_image_score_mean": 0.13179674744606018,
+   "good_image_score_q99": 0.1725185066461563,
+   "image_auroc": 0.960832083958021,
+   "map_max": 1.5182878971099854,
+   "map_min": 0.005036846734583378,
+   "map_std": 0.053917355835437775,
+   "n": 150,
+   "n_anomalous": 92,
+   "pixel_ap": 0.2654951531465312
+  },
+  "capsule": {
+   "anomalous_image_score_mean": 0.11138038337230682,
+   "good_image_score_mean": 0.055457331240177155,
+   "good_image_score_q99": 0.08103959262371063,
+   "image_auroc": 0.8775428799361787,
+   "map_max": 1.0685110092163086,
+   "map_min": 0.0024017172399908304,
+   "map_std": 0.020000813528895378,
+   "n": 132,
+   "n_anomalous": 109,
+   "pixel_ap": 0.4443828674628254
+  },
+  "carpet": {
+   "anomalous_image_score_mean": 1.078340768814087,
+   "good_image_score_mean": 0.1542726755142212,
+   "good_image_score_q99": 0.6775022149085999,
+   "image_auroc": 0.9747191011235955,
+   "map_max": 1.6420738697052002,
+   "map_min": 0.006865876726806164,
+   "map_std": 0.14447249472141266,
+   "n": 117,
+   "n_anomalous": 89,
+   "pixel_ap": 0.7478770445307209
+  },
+  "grid": {
+   "anomalous_image_score_mean": 0.49677133560180664,
+   "good_image_score_mean": 0.05930294468998909,
+   "good_image_score_q99": 0.08706241101026535,
+   "image_auroc": 0.9824561403508771,
+   "map_max": 1.6171760559082031,
+   "map_min": 0.005788251757621765,
+   "map_std": 0.07690698653459549,
+   "n": 78,
+   "n_anomalous": 57,
+   "pixel_ap": 0.34849601311258116
+  }
+ },
+ "seconds": 95.49676869099494,
+ "stage": 5,
+ "utc": "2026-11-06T18:11:36.173788+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "sources": {
+    "protocols/plans/nar_full_15_cost_protocol.txt": "d38fd2b63f862b6537727020edca143901c161ab1316fbf8e0e36dad5d248887",
+    "exps/nar_pilot_00/cost.py": "3ef1f4fef964dfe32b482b88fe5dc3d60cacadecaabcdc605b501f40f1d3bbfa"
+  },
+  "status": "fixed before test access"
+}

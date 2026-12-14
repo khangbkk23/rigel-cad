@@ -1,0 +1,133 @@
+{
+ "tasks": {
+  "visa/candle": {
+   "n_t": 698544,
+   "images": 900,
+   "weight_pooled": 0.10393815228799812,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2580562275032014,
+   "rel_fro_Ct_vs_pooled": 0.5855927084813153,
+   "whitened_trace_pooled": 0.6915751863487838,
+   "whitened_trace_uniform": 0.6800189763859067
+  },
+  "visa/capsules": {
+   "n_t": 420678,
+   "images": 542,
+   "weight_pooled": 0.06259375791390445,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.3721925416262186,
+   "rel_fro_Ct_vs_pooled": 0.8756097958969344,
+   "whitened_trace_pooled": 1.0282496238655714,
+   "whitened_trace_uniform": 0.9939093350843567
+  },
+  "visa/cashew": {
+   "n_t": 349272,
+   "images": 450,
+   "weight_pooled": 0.05196907614399906,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.3226289974695092,
+   "rel_fro_Ct_vs_pooled": 0.8708662217950537,
+   "whitened_trace_pooled": 0.8811967268210387,
+   "whitened_trace_uniform": 0.8352510287562636
+  },
+  "visa/chewinggum": {
+   "n_t": 351600,
+   "images": 453,
+   "weight_pooled": 0.052315465231195374,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.35998741188359673,
+   "rel_fro_Ct_vs_pooled": 0.9179306142754147,
+   "whitened_trace_pooled": 1.0012407282570561,
+   "whitened_trace_uniform": 0.9502095505145965
+  },
+  "visa/fryum": {
+   "n_t": 349272,
+   "images": 450,
+   "weight_pooled": 0.05196907614399906,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2775145111989741,
+   "rel_fro_Ct_vs_pooled": 0.7330064800876587,
+   "whitened_trace_pooled": 0.707830143357204,
+   "whitened_trace_uniform": 0.6826593685369876
+  },
+  "visa/macaroni1": {
+   "n_t": 698544,
+   "images": 900,
+   "weight_pooled": 0.10393815228799812,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.26996697153430593,
+   "rel_fro_Ct_vs_pooled": 0.5237255506016637,
+   "whitened_trace_pooled": 0.7047810122461923,
+   "whitened_trace_uniform": 0.6932690917993919
+  },
+  "visa/macaroni2": {
+   "n_t": 698544,
+   "images": 900,
+   "weight_pooled": 0.10393815228799812,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2951153934009397,
+   "rel_fro_Ct_vs_pooled": 0.5807879925160276,
+   "whitened_trace_pooled": 0.750452613478513,
+   "whitened_trace_uniform": 0.7374265193307766
+  },
+  "visa/pcb1": {
+   "n_t": 701648,
+   "images": 904,
+   "weight_pooled": 0.10440000440425987,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2595401681522206,
+   "rel_fro_Ct_vs_pooled": 0.43273773167846497,
+   "whitened_trace_pooled": 0.7081992322069759,
+   "whitened_trace_uniform": 0.6955468042019687
+  },
+  "visa/pcb2": {
+   "n_t": 699320,
+   "images": 901,
+   "weight_pooled": 0.10405361531706356,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.27366985930802146,
+   "rel_fro_Ct_vs_pooled": 0.45928741496469594,
+   "whitened_trace_pooled": 0.7516979890447503,
+   "whitened_trace_uniform": 0.7393848068369246
+  },
+  "visa/pcb3": {
+   "n_t": 702424,
+   "images": 905,
+   "weight_pooled": 0.10451546743332531,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2517136710876093,
+   "rel_fro_Ct_vs_pooled": 0.48869889816988205,
+   "whitened_trace_pooled": 0.6607059486522405,
+   "whitened_trace_uniform": 0.6509162755877635
+  },
+  "visa/pcb4": {
+   "n_t": 701648,
+   "images": 904,
+   "weight_pooled": 0.10440000440425987,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2658044659230056,
+   "rel_fro_Ct_vs_pooled": 0.5098115207155658,
+   "whitened_trace_pooled": 0.7033496330236654,
+   "whitened_trace_uniform": 0.6902413602397961
+  },
+  "visa/pipe_fryum": {
+   "n_t": 349272,
+   "images": 450,
+   "weight_pooled": 0.05196907614399906,
+   "weight_uniform": 0.08333333333333333,
+   "trace_Ct": 0.2859119201260889,
+   "rel_fro_Ct_vs_pooled": 0.690160900156712,
+   "whitened_trace_pooled": 0.7260574269187604,
+   "whitened_trace_uniform": 0.700853514110618
+  }
+ },
+ "T": 12,
+ "n_total": 6720766,
+ "weight_max_over_min": 2.0111088206326304,
+ "weight_effective_tasks": 11.023411398438283,
+ "trace_pooled": 0.28336311756840077,
+ "cond_pooled_shrunk": 19.91153762881362,
+ "eig_top10_share": 0.15554597871237236,
+ "rel_fro_uniform_vs_pooled_moment": 0.07197665099493397,
+ "rel_fro_W_uniform_vs_pooled": 0.020248655920182462
+}

@@ -1,0 +1,9 @@
+{
+  "analysis_sha256": "bf3dc0dfdd0ebce79f1248a91f8317ec41406ef8b6cd6d2496377765af8027bf",
+  "created_utc": "2026-10-21T04:09:31Z",
+  "ledger_sha256": "4f503d1e16009ba79dd8550a990bd39b80513ff6b961bd8046f80a30c12a5e80",
+  "manifest_sha256": "079ac793b0b99745f5a11dc579204f48779a03bfe23c1740ddcb589565dcffc7",
+  "primary_decision": "NPIM03_NORMAL_READOUT_STATISTICALLY_UNRELIABLE",
+  "schema": "npim03_calib_seal_v1",
+  "stats_sha256": "374d6ed56c9ed05db47b4c4ad9f21b58f29d902187cfc99f0e9efe069f2acff8"
+}

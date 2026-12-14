@@ -1,0 +1,448 @@
+{
+ "groups": {
+  "FULL784_GREEDY__bottle@200": {
+   "cells": {
+    "00": {
+     "mean_nn": 8.214913719763738,
+     "median_nn": 7.806426884003247,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 8.214913719763738,
+     "median_nn": 7.806426884003247,
+     "foreign_frac": 0.0
+    },
+    "10": {
+     "mean_nn": 11.12590933078062,
+     "median_nn": 11.144175105118237,
+     "foreign_frac": 0.0
+    },
+    "11": {
+     "mean_nn": 11.125561219258337,
+     "median_nn": 11.14417510511824,
+     "foreign_frac": 0.0005102040816326531
+    }
+   },
+   "shapley": {
+    "eviction": -0.06432319314806234,
+    "eviction_first": -0.06408207934863186,
+    "eviction_second": -0.06456430694749282,
+    "interaction": -0.00048222759886096256,
+    "intrusion": -0.00024111379943048128,
+    "intrusion_first": 0.0,
+    "intrusion_second": -0.00048222759886096256,
+    "shapley_sum": -0.06456430694749282,
+    "total": -0.06456430694749282
+   },
+   "intrusion_amplification": null,
+   "ap_equal_00_01": true
+  },
+  "FULL784_GREEDY__bottle@300": {
+   "cells": {
+    "00": {
+     "mean_nn": 8.214913719763738,
+     "median_nn": 7.806426884003247,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 8.214141959737498,
+     "median_nn": 7.806426884003247,
+     "foreign_frac": 0.0018494897959183674
+    },
+    "10": {
+     "mean_nn": 11.564139451912624,
+     "median_nn": 11.896546995580984,
+     "foreign_frac": 0.0
+    },
+    "11": {
+     "mean_nn": 11.554435667400774,
+     "median_nn": 11.895719996610588,
+     "foreign_frac": 0.013584183673469388
+    }
+   },
+   "shapley": {
+    "eviction": -0.06355164572511052,
+    "eviction_first": -0.05997709273299734,
+    "eviction_second": -0.0671261987172237,
+    "interaction": -0.007149105984226356,
+    "intrusion": -0.003930131245516555,
+    "intrusion_first": -0.0003555782534033769,
+    "intrusion_second": -0.007504684237629733,
+    "shapley_sum": -0.06748177697062707,
+    "total": -0.06748177697062707
+   },
+   "intrusion_amplification": 21.10557708689859,
+   "ap_equal_00_01": false
+  },
+  "FULL784_GREEDY__carpet@300": {
+   "cells": {
+    "00": {
+     "mean_nn": 12.287102029845025,
+     "median_nn": 12.279323720038532,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 12.286431648859223,
+     "median_nn": 12.279323720038532,
+     "foreign_frac": 0.0011479591836734695
+    },
+    "10": {
+     "mean_nn": 13.461709650390906,
+     "median_nn": 13.465200921800811,
+     "foreign_frac": 0.0001913265306122449
+    },
+    "11": {
+     "mean_nn": 13.456641610211332,
+     "median_nn": 13.46445896468358,
+     "foreign_frac": 0.005293367346938776
+    }
+   },
+   "shapley": {
+    "eviction": 4.884420531425793e-06,
+    "eviction_first": 0.007706681854742881,
+    "eviction_second": -0.007696913013680029,
+    "interaction": -0.01540359486842291,
+    "intrusion": -0.012216743310839495,
+    "intrusion_first": -0.00451494587662804,
+    "intrusion_second": -0.01991854074505095,
+    "shapley_sum": -0.01221185889030807,
+    "total": -0.01221185889030807
+   },
+   "intrusion_amplification": 4.411689816296755,
+   "ap_equal_00_01": false
+  },
+  "FULL784_GREEDY__hazelnut@350": {
+   "cells": {
+    "00": {
+     "mean_nn": 12.634298632703842,
+     "median_nn": 12.554111323076615,
+     "foreign_frac": 0.001913265306122449
+    },
+    "01": {
+     "mean_nn": 12.634298632703842,
+     "median_nn": 12.554111323076615,
+     "foreign_frac": 0.001913265306122449
+    },
+    "10": {
+     "mean_nn": 12.640306773731348,
+     "median_nn": 12.556887995311813,
+     "foreign_frac": 0.001913265306122449
+    },
+    "11": {
+     "mean_nn": 12.640306773731348,
+     "median_nn": 12.556887995311813,
+     "foreign_frac": 0.001913265306122449
+    }
+   },
+   "shapley": {
+    "eviction": -4.160830025967677e-05,
+    "eviction_first": -4.160830025967677e-05,
+    "eviction_second": -4.160830025967677e-05,
+    "interaction": 0.0,
+    "intrusion": 0.0,
+    "intrusion_first": 0.0,
+    "intrusion_second": 0.0,
+    "shapley_sum": -4.160830025967677e-05,
+    "total": -4.160830025967677e-05
+   },
+   "intrusion_amplification": null,
+   "ap_equal_00_01": true
+  },
+  "FULL784_GREEDY__bottle@350": {
+   "cells": {
+    "00": {
+     "mean_nn": 8.214913719763738,
+     "median_nn": 7.806426884003247,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 8.179351538950222,
+     "median_nn": 7.782175428891107,
+     "foreign_frac": 0.0017857142857142857
+    },
+    "10": {
+     "mean_nn": 11.564341520906673,
+     "median_nn": 11.896546995580984,
+     "foreign_frac": 0.0
+    },
+    "11": {
+     "mean_nn": 10.43851938700419,
+     "median_nn": 10.009558913522444,
+     "foreign_frac": 0.007206632653061224
+    }
+   },
+   "shapley": {
+    "eviction": -0.04653298230342129,
+    "eviction_first": -0.06010549851834068,
+    "eviction_second": -0.032960466088501894,
+    "interaction": 0.02714503242983879,
+    "intrusion": 0.012629620036984424,
+    "intrusion_first": -0.0009428961779349709,
+    "intrusion_second": 0.026202136251903818,
+    "shapley_sum": -0.033903362266436865,
+    "total": -0.033903362266436865
+   },
+   "intrusion_amplification": 27.788994021896343,
+   "ap_equal_00_01": false
+  },
+  "FULL784_GREEDY__carpet@350": {
+   "cells": {
+    "00": {
+     "mean_nn": 12.287102029845025,
+     "median_nn": 12.279323720038532,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 12.286431648859223,
+     "median_nn": 12.279323720038532,
+     "foreign_frac": 0.0011479591836734695
+    },
+    "10": {
+     "mean_nn": 13.487778016833134,
+     "median_nn": 13.489554909715862,
+     "foreign_frac": 0.0001913265306122449
+    },
+    "11": {
+     "mean_nn": 13.48256077716208,
+     "median_nn": 13.488687651311356,
+     "foreign_frac": 0.005420918367346939
+    }
+   },
+   "shapley": {
+    "eviction": -0.00326416605916513,
+    "eviction_first": 0.004532654438073602,
+    "eviction_second": -0.011060986556403862,
+    "interaction": -0.015593640994477465,
+    "intrusion": -0.012311766373866773,
+    "intrusion_first": -0.00451494587662804,
+    "intrusion_second": -0.020108586871105505,
+    "shapley_sum": -0.015575932433031903,
+    "total": -0.015575932433031903
+   },
+   "intrusion_amplification": 4.453782486119962,
+   "ap_equal_00_01": false
+  },
+  "FULL784_RESERVOIR__bottle@200": {
+   "cells": {
+    "00": {
+     "mean_nn": 6.0459709976750045,
+     "median_nn": 5.491296831630082,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 6.042147520803709,
+     "median_nn": 5.491296831630082,
+     "foreign_frac": 0.0028698979591836736
+    },
+    "10": {
+     "mean_nn": 6.501065231714857,
+     "median_nn": 6.109648342420332,
+     "foreign_frac": 0.0
+    },
+    "11": {
+     "mean_nn": 6.496482249039238,
+     "median_nn": 6.109648342420332,
+     "foreign_frac": 0.003698979591836735
+    }
+   },
+   "shapley": {
+    "eviction": -0.008073510515662408,
+    "eviction_first": -0.007993140653743458,
+    "eviction_second": -0.008153880377581357,
+    "interaction": -0.00016073972383789936,
+    "intrusion": 0.004770193526670408,
+    "intrusion_first": 0.004850563388589357,
+    "intrusion_second": 0.004689823664751458,
+    "shapley_sum": -0.003303316988992,
+    "total": -0.003303316988992
+   },
+   "intrusion_amplification": 0.9668616383375116,
+   "ap_equal_00_01": false
+  },
+  "FULL784_RESERVOIR__bottle@300": {
+   "cells": {
+    "00": {
+     "mean_nn": 6.0459709976750045,
+     "median_nn": 5.491296831630082,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 6.035817765704566,
+     "median_nn": 5.491296831630082,
+     "foreign_frac": 0.009948979591836734
+    },
+    "10": {
+     "mean_nn": 6.804648038280884,
+     "median_nn": 6.480215344768034,
+     "foreign_frac": 0.0
+    },
+    "11": {
+     "mean_nn": 6.782099812866322,
+     "median_nn": 6.480215344768034,
+     "foreign_frac": 0.014285714285714285
+    }
+   },
+   "shapley": {
+    "eviction": -0.019772471221807808,
+    "eviction_first": -0.022078363134245937,
+    "eviction_second": -0.01746657930936968,
+    "interaction": 0.004611783824876259,
+    "intrusion": 0.001880896509146468,
+    "intrusion_first": -0.0004249954032916614,
+    "intrusion_second": 0.004186788421584597,
+    "shapley_sum": -0.01789157471266134,
+    "total": -0.01789157471266134
+   },
+   "intrusion_amplification": 9.851373424646976,
+   "ap_equal_00_01": false
+  },
+  "FULL784_RESERVOIR__carpet@300": {
+   "cells": {
+    "00": {
+     "mean_nn": 11.524122865588415,
+     "median_nn": 11.410395430803346,
+     "foreign_frac": 0.0008928571428571428
+    },
+    "01": {
+     "mean_nn": 11.523103349374592,
+     "median_nn": 11.410395430803346,
+     "foreign_frac": 0.0019770408163265305
+    },
+    "10": {
+     "mean_nn": 11.694406095338357,
+     "median_nn": 11.594074066606465,
+     "foreign_frac": 0.0010204081632653062
+    },
+    "11": {
+     "mean_nn": 11.693255608094812,
+     "median_nn": 11.594074066606465,
+     "foreign_frac": 0.002104591836734694
+    }
+   },
+   "shapley": {
+    "eviction": 0.0013506434833155945,
+    "eviction_first": 0.001971119558209944,
+    "eviction_second": 0.0007301674084212451,
+    "interaction": -0.0012409521497886988,
+    "intrusion": -0.009001863113985764,
+    "intrusion_first": -0.008381387039091415,
+    "intrusion_second": -0.009622339188880114,
+    "shapley_sum": -0.00765121963067017,
+    "total": -0.00765121963067017
+   },
+   "intrusion_amplification": 1.1480604754321457,
+   "ap_equal_00_01": false
+  },
+  "FULL784_RESERVOIR__hazelnut@350": {
+   "cells": {
+    "00": {
+     "mean_nn": 10.451876580315464,
+     "median_nn": 8.749989259436743,
+     "foreign_frac": 0.00510204081632653
+    },
+    "01": {
+     "mean_nn": 10.451868627371896,
+     "median_nn": 8.749989259436743,
+     "foreign_frac": 0.005165816326530613
+    },
+    "10": {
+     "mean_nn": 10.551762630813762,
+     "median_nn": 8.858945173236723,
+     "foreign_frac": 0.0047831632653061226
+    },
+    "11": {
+     "mean_nn": 10.551754677870193,
+     "median_nn": 8.858945173236723,
+     "foreign_frac": 0.004846938775510204
+    }
+   },
+   "shapley": {
+    "eviction": -0.005232377825678758,
+    "eviction_first": -0.005232377818870537,
+    "eviction_second": -0.0052323778324869785,
+    "interaction": -1.3616441307817695e-11,
+    "intrusion": 5.59316482018346e-10,
+    "intrusion_first": 5.661247026722549e-10,
+    "intrusion_second": 5.525082613644372e-10,
+    "shapley_sum": -0.005232377266362276,
+    "total": -0.005232377266362276
+   },
+   "intrusion_amplification": 0.975947982408214,
+   "ap_equal_00_01": false
+  },
+  "FULL784_RESERVOIR__bottle@350": {
+   "cells": {
+    "00": {
+     "mean_nn": 6.0459709976750045,
+     "median_nn": 5.491296831630082,
+     "foreign_frac": 0.0
+    },
+    "01": {
+     "mean_nn": 5.949159049344509,
+     "median_nn": 5.399963655028518,
+     "foreign_frac": 0.009247448979591837
+    },
+    "10": {
+     "mean_nn": 6.957106441455176,
+     "median_nn": 6.685169298907567,
+     "foreign_frac": 0.0
+    },
+    "11": {
+     "mean_nn": 6.564818830567443,
+     "median_nn": 6.232474277155162,
+     "foreign_frac": 0.013265306122448979
+    }
+   },
+   "shapley": {
+    "eviction": -0.013812638765518415,
+    "eviction_first": -0.02066784433235691,
+    "eviction_second": -0.006957433198679919,
+    "interaction": 0.013710411133676992,
+    "intrusion": 0.010122787635722053,
+    "intrusion_first": 0.0032675820688835566,
+    "intrusion_second": 0.01697799320256055,
+    "shapley_sum": -0.003689851129796362,
+    "total": -0.003689851129796362
+   },
+   "intrusion_amplification": 5.195888839101588,
+   "ap_equal_00_01": false
+  },
+  "FULL784_RESERVOIR__carpet@350": {
+   "cells": {
+    "00": {
+     "mean_nn": 11.524122865588415,
+     "median_nn": 11.410395430803346,
+     "foreign_frac": 0.0008928571428571428
+    },
+    "01": {
+     "mean_nn": 11.52321016295818,
+     "median_nn": 11.410395430803346,
+     "foreign_frac": 0.0017857142857142857
+    },
+    "10": {
+     "mean_nn": 11.787166437954415,
+     "median_nn": 11.669120259807936,
+     "foreign_frac": 0.0011479591836734695
+    },
+    "11": {
+     "mean_nn": 11.785997582798375,
+     "median_nn": 11.669120259807936,
+     "foreign_frac": 0.0021683673469387755
+    }
+   },
+   "shapley": {
+    "eviction": 0.010644595608231444,
+    "eviction_first": 0.011864023947300906,
+    "eviction_second": 0.009425167269161983,
+    "interaction": -0.002438856678138923,
+    "intrusion": -0.008385012050183771,
+    "intrusion_first": -0.0071655837111143095,
+    "intrusion_second": -0.009604440389253233,
+    "shapley_sum": 0.002259583558047673,
+    "total": 0.002259583558047673
+   },
+   "intrusion_amplification": 1.3403570143708028,
+   "ap_equal_00_01": false
+  }
+ }
+}

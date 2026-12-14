@@ -1,0 +1,26 @@
+{
+ "coverage": "15 categories x 3 seeds x {ID 15 states, FS_B 9 own states}; 315 ID rows + 315 FS_B rows (90 distinct)",
+ "cpu": {
+  "audit_with_checkpoint_copy": "3 min",
+  "features": "0.5 min",
+  "validate+align+decide": "2 min"
+ },
+ "gpu": {
+  "extract+grads_seed2711_rest+2712+2713": "18:31:28-19:20:34Z (49 min)",
+  "extract_seed2711": "18:08:10-18:29:19Z (21 min)",
+  "grads_failed_attempts": "two OOM aborts before any output (~2 min); fixed per AMENDMENT_01.json",
+  "parity": "about 1 min",
+  "total_gpu_h": 1.25
+ },
+ "peak_gpu_alloc": "extract ~2.1 GiB; grads 1.4 GiB (cap 4.5 GiB)",
+ "peak_rss": "about 2.2 GiB",
+ "preflight": {
+  "measured": "27-34 ms per image-state decoder pass (bottle 3,600 passes in 121 s; cable 5,152 in 141 s)",
+  "projection": "about 25 min GPU per seed extraction + a few min gradients; about 1.5 GPU-h total; ceiling 12 GPU-h"
+ },
+ "storage": {
+  "ext4_checkpoint_copies_outside_repo": "~/hope_cad_cache/nl_ret_01a/ckpt, 17.6 GB (deletable; SHA-verified copies)",
+  "results_dir": "about 100 MB (extract records ~90 MB, tables, JSON)"
+ },
+ "training": "none"
+}

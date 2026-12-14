@@ -1,0 +1,6 @@
+{
+  "authorize_exposed_development_only": true,
+  "dataset_restriction": "we only use MVTec AD version 1",
+  "scope": "One frozen development experiment; no independent validation claim; exclude all sealed confirmation payloads.",
+  "user_decision": "Authorize exposed development evaluation only"
+}

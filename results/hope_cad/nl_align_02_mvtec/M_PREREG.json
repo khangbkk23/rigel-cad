@@ -1,0 +1,65 @@
+{
+ "arms": [
+  "ID",
+  "FS_B",
+  "CN"
+ ],
+ "cells_per_seed": 78,
+ "forgetting": "F_{c,s} = AP_{c,a(c)} - AP_{c,s}, s > a(c). For c <= 6 the acquisition state is the shared R15 stage-a(c) checkpoint (common lineage of all arms), scored from the sealed M1 acq maps; for c in 7..9 each arm's own stage-c state. Stage-6 -> s retention uses the S6 predictions.",
+ "g0": "8090f059b4c0ec2b842d2b3489452792bdd96c4812de796010b45d4d3d7cbe5c",
+ "metrics": "exact native Pixel AP (ties grouped; masks never resized; R_D 256^2 bilinear to native), Image AUROC (top-1% R_D), pooled AP from 65,536-bin histograms, bootstrap CIs from 8,192-bin per-image histograms with paired whole-image weights",
+ "rule": {
+  "continuation": "M3 (stages 10-15) only on Q2_MVTEC_EARLY_TRANSFER_SUPPORTED and a measured projection <= 12 GPU-h",
+  "inconclusive": "neither supported nor not_supported",
+  "integrity_blocked": "any of G0 / M0 / seal fails",
+  "labels": {
+   "inconclusive": "Q2_MVTEC_EARLY_INCONCLUSIVE",
+   "integrity_blocked": "M1_INTEGRITY_BLOCKED",
+   "not_supported": "Q2_MVTEC_EARLY_TRANSFER_NOT_SUPPORTED",
+   "supported": "Q2_MVTEC_EARLY_TRANSFER_SUPPORTED"
+  },
+  "not_supported": "CI upper(Delta_ID) < 0.005 (a benefit of the meaningful size is excluded), or Delta_ID <= 0 with at most 1 of 3 seeds positive",
+  "primary_endpoint": "stage-averaged macro native Pixel AP: mean over s in {7,8,9} of the category-balanced macro over the acquired set C_s = {c_1..c_s}; seed mean; paired whole-image bootstrap (1,000 reps, stratified by category x label, identical weights for every arm/stage/seed)",
+  "prior_exposure_disclosure": "stage-9 / categories 1-9 real AP of ID, FS_B, CN was already computed descriptively in NL-ALIGN-01 (G1_REAL.json: FS_B - ID +0.0004 [-0.0049, +0.0056], FS_B - CN about +0.008). Thresholds above are derived from that run's noise level, not from its effect. Stages 7-8, per-seed/per-stage cells, forgetting and tails are new.",
+  "supported": [
+   "(1) Delta_ID = FS_B - ID >= 0.005",
+   "(2) CI lower(Delta_ID) > 0",
+   "(3) Delta_CN = FS_B - CN > 0 and CI lower(Delta_CN) > 0",
+   "(4) Delta_ID > 0 in >= 2 of 3 seeds",
+   "(5) no category with stage-9 seed-mean Delta_ID < -0.03",
+   "(6) test/good image-score q99 ratio FS_B/ID <= 1.25 in every category at stage 9 (seed mean)",
+   "(7) integrity: G0 pass, M0 parity pass, prediction seal complete"
+  ]
+ },
+ "seeds": [
+  2711,
+  2712,
+  2713
+ ],
+ "sources": {
+  "exps/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+  "exps/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
+  "exps/cadfinal/m1.py": "e1620e986e4a4cc402580f440dd73bf2864a0def2d5e443b64134ea708043e67",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/calm/stats.py": "1c9316863d87b1f49761c2dd8ed8dded3472ee0d5bec4bb2c898f067fda68f01",
+  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/nl_align_02/m.py": "b5f9ae0f71e54de9cd38e0d07e6f392084463133c332e28de9bb04a948cec086"
+ },
+ "stages": [
+  7,
+  8,
+  9
+ ],
+ "task": "protocols/task_nl_align_02_mvtec.md",
+ "thresholds": {
+  "cat_harm": 0.03,
+  "delta_min": 0.005,
+  "tail_ratio": 1.25
+ },
+ "utc": "2026-11-05T01:29:31Z"
+}

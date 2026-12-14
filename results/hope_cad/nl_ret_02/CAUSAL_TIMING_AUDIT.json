@@ -1,0 +1,31 @@
+{
+ "excluded": [
+  "any state after s",
+  "nonmember (eval-only) images",
+  "test images, masks, labels",
+  "tasks > s+1"
+ ],
+ "facts": {
+  "first_step_lr": "WarmCosineScheduler warm-up starts at 0: the iteration-0 step has lr = 0 (moments only); the first parameter change happens at iteration 1 with lr = 2e-3/99",
+  "iteration0_loss": "hm p = 0 at iteration 0 -> global_cosine_hm_percent masks nothing == global_cosine",
+  "optimizer_state": "O.make_optimizer / block_optimizer is called inside every stage: StableAdamW moments start at zero at each boundary, so no historical moments are needed for the first step",
+  "probe_vs_training_numerics": "training: train mode (dropout active), bf16 autocast, FP32 core; probes: eval mode (dropout off, deterministic), bf16 autocast, FP32 core, same reduction"
+ },
+ "lawful_inputs": [
+  "theta_s",
+  "M_s members (features, identities)",
+  "incoming task s+1 train normals (probe identities)",
+  "Q2 bank items hosted on stage-(s+1) allowed hosts (FS_B)"
+ ],
+ "observation_timestamp": "after stage-s checkpoint, before stage s+1 iteration 0",
+ "timeline": [
+  "1. restore theta_s: SHA-verified end-of-stage-s checkpoint (R15 or FS_B own state; FS_B s=6 is the R15 state)",
+  "2. restore M_s: buffer_index(seed, n, STREAM[:s]) = the replay identities recorded in R15 STAGE{s+1}.json",
+  "3. incoming task s+1 arrives: its normal training set is loaded in full before stage s+1's first update (exps/rh01b/run.py: `current = C.load_features(c)` precedes train_stage_guarded; same in FS_B); probe = the incoming halves of the first K = 4 sampler batches, regenerated with the identical DR.Batches/generator path",
+  "4. compute diagnostics in eval mode, no optimizer object, parameters hashed before/after",
+  "5. freeze the record (per-state JSON, SHA in the feature-table lock)",
+  "6. no optimizer step; no stage-(s+1) checkpoint, log or score is read by probe.py",
+  "7. pair with the historical after-stage-(s+1) outcome (NL-RET-01A OUTCOME_TABLE, Y1-Y3) only in tables.py"
+ ],
+ "utc": "2026-11-05T23:31:23Z"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "zipper",
+ "codebook_sha256": "84806e4328e547e0a5f40b82f010e8d12612cf703ecfadc3c00a31e814b64bf3",
+ "encode_seconds": 38.955276012420654,
+ "fit_pool_rows": 89376,
+ "fit_rows": 89376,
+ "fit_sample_gids_sha": "e4db4a536ad7618ecf2a9ee15000c8a4f15562896130c04db2af489ab1bde1d5",
+ "fit_seconds": 655.5447776317596,
+ "peak_rss_gb": 3.0567245483398438,
+ "sel_nmse": 0.09990962604567254,
+ "sel_pool_rows": 89376,
+ "t": 14
+}

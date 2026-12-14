@@ -1,0 +1,2655 @@
+{
+ "decision_inputs": {
+  "full_vs_replicate_disagree": [
+   "Q1",
+   "Q4"
+  ],
+  "normal_valid_confirmed": [
+   "Q5"
+  ],
+  "synthetic_underpowered": false,
+  "synthetic_valid_confirmed": [
+   "Q2",
+   "Q3"
+  ],
+  "valid_unconfirmed": []
+ },
+ "noise_ceiling": {
+  "P1/bottle": 0.8604848484848484,
+  "P1/carpet": 0.8061223174514283,
+  "P1/hazelnut": 0.92,
+  "P2/bottle": 0.9570776160776161,
+  "P2/carpet": 0.9394204510349089,
+  "P2/hazelnut": 0.9122040531097134
+ },
+ "noise_ceiling_mean": 0.8992182143597525,
+ "proxies": {
+  "Q1": {
+   "cross_family_pooled_tau": {
+    "bottle": 0.2012631611715637,
+    "carpet": 0.7461723855989213,
+    "hazelnut": 0.41602071041447625
+   },
+   "families": [
+    "P1",
+    "C00",
+    "CALM",
+    "NTM",
+    "P2"
+   ],
+   "full": {
+    "agreement": 0.72,
+    "agreement_ci95": [
+     0.64,
+     0.76
+    ],
+    "contrast_detail": [
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": -0.0004325193555784776,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": -0.25112988314579043,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0026272967800216717,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.002721557511735575,
+      "delta_real": -0.061388223533323294,
+      "family": "C00",
+      "name": "10-00 FULL784_GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.000159481135307916,
+      "delta_real": -0.016913116040115434,
+      "family": "C00",
+      "name": "10-00 FULL784_RESERVOIR",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0002875195956744892,
+      "delta_real": -0.01667244595652808,
+      "family": "CALM",
+      "name": "L2-L1",
+      "pairs": 10
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.0005548784166636406,
+      "delta_real": -0.49816316485180345,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -1.2217403087417741e-05,
+      "delta_real": -0.15037513639003214,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": 7.476702109667898e-05,
+      "delta_real": -0.21117773674179846,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": -0.0704492676199215,
+      "delta_real": -0.09643928213812408,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.04571739163328424,
+      "delta_real": 0.058114922102195155,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": 0.0732888742084494,
+      "delta_real": -0.033079248575138,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.0006380308129153439,
+      "delta_real": -0.30613324418792237,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.00010008635832477013,
+      "delta_real": -0.09537438017083416,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.0015065967363222564,
+      "delta_real": -0.10780698858001292,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.0009323084895278838,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.2673811396128333,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.0015333125030833443,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.0001631423817713289,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.013699865552015756,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.00017845321530399788,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.0006330581605600487,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.23373224488980077,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.0012196515004988862,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0003939759149394438,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 39,
+    "effective": 25,
+    "mean_tau": 0.42340605507277473,
+    "qualifying": 25,
+    "strata": {
+     "C00/bottle": {
+      "cells": 26,
+      "tau": 0.614423081655011
+     },
+     "C00/carpet": {
+      "cells": 18,
+      "tau": -0.5806140961345031
+     },
+     "C00/hazelnut": {
+      "cells": 10,
+      "tau": 0.21434647870329343
+     },
+     "CALM/bottle": {
+      "cells": 30,
+      "tau": 0.78795377600666
+     },
+     "CALM/carpet": {
+      "cells": 24,
+      "tau": 0.8478260869565217
+     },
+     "CALM/hazelnut": {
+      "cells": 20,
+      "tau": 0.7578947368421053
+     },
+     "NTM/bottle": {
+      "cells": 7,
+      "tau": 0.14285714285714288
+     },
+     "NTM/carpet": {
+      "cells": 7,
+      "tau": 0.23809523809523814
+     },
+     "NTM/hazelnut": {
+      "cells": 7,
+      "tau": -0.33333333333333337
+     },
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.5454545454545454
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.3236694374850748
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.6
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.6874566874566875
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8307074451652764
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.6743535988819007
+     }
+    },
+    "tau_ci95": [
+     0.32156828306039875,
+     0.4887973032281759
+    ],
+    "valid": false
+   },
+   "per_family_tau": {
+    "C00": 0.08271848807460046,
+    "CALM": 0.797891533268429,
+    "NTM": 0.01587301587301589,
+    "P1": 0.4897079943132067,
+    "P2": 0.7308392438346215
+   },
+   "replicate_subset": {
+    "agreement": 0.8461538461538461,
+    "agreement_ci95": [
+     0.7692307692307693,
+     0.9230769230769231
+    ],
+    "contrast_detail": [
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": -0.0004325193555784776,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": -0.25112988314579043,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0026272967800216717,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.0009323084895278838,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.2673811396128333,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.0015333125030833443,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.0001631423817713289,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.013699865552015756,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.00017845321530399788,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.0006330581605600487,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.23373224488980077,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.0012196515004988862,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0003939759149394438,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 15,
+    "effective": 13,
+    "mean_tau": 0.6102736190739142,
+    "qualifying": 13,
+    "strata": {
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.5454545454545454
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.3236694374850748
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.6
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.6874566874566875
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8307074451652764
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.6743535988819007
+     }
+    },
+    "tau_ci95": [
+     0.4936170244137727,
+     0.707969305736463
+    ],
+    "valid": true
+   },
+   "valid": false
+  },
+  "Q2": {
+   "confirmed": true,
+   "cross_family_pooled_tau": {
+    "bottle": 0.7910277240835039,
+    "carpet": 0.7911468403533448,
+    "hazelnut": 0.7302066080470123
+   },
+   "families": [
+    "P1",
+    "C00",
+    "CALM",
+    "NTM",
+    "P2"
+   ],
+   "full": {
+    "agreement": 0.84,
+    "agreement_ci95": [
+     0.76,
+     0.88
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.014763114294710444,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.0019839543289498773,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.0035018678550098326,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.028565761530911005,
+      "delta_real": -0.061388223533323294,
+      "family": "C00",
+      "name": "10-00 FULL784_GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.008161770642477676,
+      "delta_real": -0.016913116040115434,
+      "family": "C00",
+      "name": "10-00 FULL784_RESERVOIR",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.004344884816044159,
+      "delta_real": -0.01667244595652808,
+      "family": "CALM",
+      "name": "L2-L1",
+      "pairs": 10
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.12475002058176754,
+      "delta_real": -0.49816316485180345,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": 0.026116358501662246,
+      "delta_real": -0.15037513639003214,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": 0.01646700169061449,
+      "delta_real": -0.21117773674179846,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": -0.013607133832389068,
+      "delta_real": -0.09643928213812408,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.00040949152789729326,
+      "delta_real": 0.058114922102195155,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": 0.026175644597949993,
+      "delta_real": -0.033079248575138,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.22638559156516683,
+      "delta_real": -0.30613324418792237,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.09669853223808361,
+      "delta_real": -0.09537438017083416,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.17535946612576697,
+      "delta_real": -0.10780698858001292,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.07307782608941031,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.17236459139743185,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.10113977910140985,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.010459571926230532,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.007280424496775264,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.012252505150488618,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.03310419685403981,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.06401588362220495,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.032930075255616816,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.005787597678487928,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 39,
+    "effective": 25,
+    "mean_tau": 0.5214930630136092,
+    "qualifying": 25,
+    "strata": {
+     "C00/bottle": {
+      "cells": 26,
+      "tau": 0.6177854631704058
+     },
+     "C00/carpet": {
+      "cells": 18,
+      "tau": 0.511478158987012
+     },
+     "C00/hazelnut": {
+      "cells": 10,
+      "tau": -0.522862326927363
+     },
+     "CALM/bottle": {
+      "cells": 30,
+      "tau": 0.7551963048498844
+     },
+     "CALM/carpet": {
+      "cells": 24,
+      "tau": -0.014492753623188406
+     },
+     "CALM/hazelnut": {
+      "cells": 20,
+      "tau": 0.7368421052631579
+     },
+     "NTM/bottle": {
+      "cells": 7,
+      "tau": 0.14285714285714288
+     },
+     "NTM/carpet": {
+      "cells": 7,
+      "tau": -0.04761904761904762
+     },
+     "NTM/hazelnut": {
+      "cells": 7,
+      "tau": 0.9047619047619049
+     },
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.909090909090909
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.8285714285714285
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.3333333333333333
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.8624393624393625
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.9308001235712078
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.8742138364779873
+     }
+    },
+    "tau_ci95": [
+     0.46750009701748785,
+     0.6539530551251943
+    ],
+    "valid": true
+   },
+   "heldout": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.08042435094629465,
+      "delta_real": 0.3113810163294265,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.18349282771941375,
+      "delta_real": 0.5281345972818902,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.10600160786136452,
+      "delta_real": 0.3164120133725156,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.01032438946048398,
+      "delta_real": 0.024054318063024344,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.02753586088507771,
+      "delta_real": 0.11655441618433432,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.012895866507446495,
+      "delta_real": 0.05645071217556466,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.03565249709015456,
+      "delta_real": 0.16893364348121415,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.06123468673636414,
+      "delta_real": 0.2856778187760194,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.03504640164576214,
+      "delta_real": 0.17205172393081192,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.002010023644129296,
+      "delta_real": -0.017412624346466725,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 9
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.8965331159251494,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 81,
+      "tau": 0.8913580246913579
+     },
+     "P2/carpet": {
+      "cells": 54,
+      "tau": 0.9161425576519916
+     },
+     "P2/hazelnut": {
+      "cells": 81,
+      "tau": 0.8820987654320988
+     }
+    },
+    "tau_ci95": [
+     0.8489419791909311,
+     0.9052006172839506
+    ],
+    "valid": true
+   },
+   "per_family_tau": {
+    "C00": 0.20213376507668498,
+    "CALM": 0.4925152188299513,
+    "NTM": 0.3333333333333334,
+    "P1": 0.6903318903318904,
+    "P2": 0.8891511074961859
+   },
+   "replicate_subset": {
+    "agreement": 0.9230769230769231,
+    "agreement_ci95": [
+     0.8461538461538461,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.014763114294710444,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.0019839543289498773,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.0035018678550098326,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.07307782608941031,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.17236459139743185,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.10113977910140985,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.010459571926230532,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.007280424496775264,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.012252505150488618,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.03310419685403981,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.06401588362220495,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.032930075255616816,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.005787597678487928,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 15,
+    "effective": 13,
+    "mean_tau": 0.7897414989140382,
+    "qualifying": 13,
+    "strata": {
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.909090909090909
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.8285714285714285
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.3333333333333333
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.8624393624393625
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.9308001235712078
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.8742138364779873
+     }
+    },
+    "tau_ci95": [
+     0.7153474011078013,
+     0.8891530769107113
+    ],
+    "valid": true
+   },
+   "valid": true
+  },
+  "Q3": {
+   "confirmed": true,
+   "cross_family_pooled_tau": {
+    "bottle": 0.8517649904149877,
+    "carpet": 0.6303635883943262,
+    "hazelnut": 0.8868331285709442
+   },
+   "families": [
+    "P1",
+    "C00",
+    "CALM",
+    "NTM",
+    "P2"
+   ],
+   "full": {
+    "agreement": 0.92,
+    "agreement_ci95": [
+     0.88,
+     0.92
+    ],
+    "contrast_detail": [
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": -0.020115634559280796,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.004912819234099332,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0551840832775109,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.023927028135797057,
+      "delta_real": -0.061388223533323294,
+      "family": "C00",
+      "name": "10-00 FULL784_GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.027220428998390982,
+      "delta_real": -0.016913116040115434,
+      "family": "C00",
+      "name": "10-00 FULL784_RESERVOIR",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.007125086988331836,
+      "delta_real": -0.01667244595652808,
+      "family": "CALM",
+      "name": "L2-L1",
+      "pairs": 10
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.23057284808506529,
+      "delta_real": -0.49816316485180345,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.010952386796619806,
+      "delta_real": -0.15037513639003214,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -0.03249080188945022,
+      "delta_real": -0.21117773674179846,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": -0.014864968854517477,
+      "delta_real": -0.09643928213812408,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": -0.00164561956265305,
+      "delta_real": 0.058114922102195155,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": -0.0028144953480856577,
+      "delta_real": -0.033079248575138,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.15127745118847996,
+      "delta_real": -0.30613324418792237,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.030920137619891708,
+      "delta_real": -0.09537438017083416,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.11592085935828637,
+      "delta_real": -0.10780698858001292,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.13962096510241254,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.03258733834722323,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.09806571450315983,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.014364617233128554,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.0016049217911410275,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.013446630878141722,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.076104795852608,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.023203032278462807,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.048271459149780316,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.011371097510696768,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 39,
+    "effective": 25,
+    "mean_tau": 0.6420886555263942,
+    "qualifying": 25,
+    "strata": {
+     "C00/bottle": {
+      "cells": 26,
+      "tau": 0.11856488687108799
+     },
+     "C00/carpet": {
+      "cells": 18,
+      "tau": -0.19809186809294807
+     },
+     "C00/hazelnut": {
+      "cells": 10,
+      "tau": 0.9775252199076786
+     },
+     "CALM/bottle": {
+      "cells": 30,
+      "tau": 0.7598152424942263
+     },
+     "CALM/carpet": {
+      "cells": 24,
+      "tau": 0.8043478260869565
+     },
+     "CALM/hazelnut": {
+      "cells": 20,
+      "tau": 0.631578947368421
+     },
+     "NTM/bottle": {
+      "cells": 7,
+      "tau": 0.5238095238095238
+     },
+     "NTM/carpet": {
+      "cells": 7,
+      "tau": 0.33333333333333337
+     },
+     "NTM/hazelnut": {
+      "cells": 7,
+      "tau": 0.9047619047619049
+     },
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.4848484848484848
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.6767633692869747
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.9999999999999999
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.9164934164934165
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8387395736793326
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.858839972047519
+     }
+    },
+    "tau_ci95": [
+     0.5824867098656242,
+     0.6648484096865535
+    ],
+    "valid": true
+   },
+   "heldout": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.15222479703642308,
+      "delta_real": 0.3113810163294265,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.03793010197015175,
+      "delta_real": 0.5281345972818902,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.09489090928140786,
+      "delta_real": 0.3164120133725156,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.01278042838927506,
+      "delta_real": 0.024054318063024344,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.007047152127383878,
+      "delta_real": 0.11655441618433432,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.009052934355031819,
+      "delta_real": 0.05645071217556466,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.08165459990697636,
+      "delta_real": 0.16893364348121415,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.02705732079025899,
+      "delta_real": 0.2856778187760194,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.047420096478377166,
+      "delta_real": 0.17205172393081192,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0033482864406282125,
+      "delta_real": -0.017412624346466725,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 9
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.8550896808758445,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 81,
+      "tau": 0.945679012345679
+     },
+     "P2/carpet": {
+      "cells": 54,
+      "tau": 0.8504542278127184
+     },
+     "P2/hazelnut": {
+      "cells": 81,
+      "tau": 0.7691358024691358
+     }
+    },
+    "tau_ci95": [
+     0.8009367963351192,
+     0.8801926585915055
+    ],
+    "valid": true
+   },
+   "per_family_tau": {
+    "C00": 0.2993327462286062,
+    "CALM": 0.7319140053165345,
+    "NTM": 0.5873015873015873,
+    "P1": 0.7205372847118198,
+    "P2": 0.8713576540734227
+   },
+   "replicate_subset": {
+    "agreement": 0.9230769230769231,
+    "agreement_ci95": [
+     0.8461538461538461,
+     0.9230769230769231
+    ],
+    "contrast_detail": [
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": -0.020115634559280796,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.004912819234099332,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0551840832775109,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.13962096510241254,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.03258733834722323,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.09806571450315983,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.014364617233128554,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.0016049217911410275,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.013446630878141722,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.076104795852608,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.023203032278462807,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.048271459149780316,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.011371097510696768,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 15,
+    "effective": 13,
+    "mean_tau": 0.7959474693926213,
+    "qualifying": 13,
+    "strata": {
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.4848484848484848
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.6767633692869747
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.9999999999999999
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.9164934164934165
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8387395736793326
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.858839972047519
+     }
+    },
+    "tau_ci95": [
+     0.709634644508905,
+     0.820855428066402
+    ],
+    "valid": true
+   },
+   "valid": true
+  },
+  "Q4": {
+   "cross_family_pooled_tau": {},
+   "families": [
+    "P1",
+    "C00",
+    "CALM",
+    "NTM",
+    "P2"
+   ],
+   "full": {
+    "agreement": 0.72,
+    "agreement_ci95": [
+     0.72,
+     0.8
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.9082331657409668,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": -0.052085558573404946,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -1.456711769104004,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -4.898364384969075,
+      "delta_real": -0.061388223533323294,
+      "family": "C00",
+      "name": "10-00 FULL784_GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -1.315518061319987,
+      "delta_real": -0.016913116040115434,
+      "family": "C00",
+      "name": "10-00 FULL784_RESERVOIR",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.23751907348632811,
+      "delta_real": -0.01667244595652808,
+      "family": "CALM",
+      "name": "L2-L1",
+      "pairs": 10
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": -3.790921211242676,
+      "delta_real": -0.49816316485180345,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": 0.15842199325561523,
+      "delta_real": -0.15037513639003214,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "bottle",
+      "delta_proxy": 0.16720199584960938,
+      "delta_real": -0.21117773674179846,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": -0.3240199089050293,
+      "delta_real": -0.09643928213812408,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.442965030670166,
+      "delta_real": 0.058114922102195155,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": 0.5929780006408691,
+      "delta_real": -0.033079248575138,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.0345759391784668,
+      "delta_real": -0.30613324418792237,
+      "family": "NTM",
+      "name": "CTX-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 0.3378415107727051,
+      "delta_real": -0.09537438017083416,
+      "family": "NTM",
+      "name": "NTM_FLOOR-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": false,
+      "category": "hazelnut",
+      "delta_proxy": 1.1839299201965332,
+      "delta_real": -0.10780698858001292,
+      "family": "NTM",
+      "name": "NTM_MIN-BANK",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 4.679279168446858,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 16.606413947211372,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 4.404318809509277,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.5215976238250732,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.9438419342041016,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.6769940058390299,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 3.1489789485931396,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 5.939975102742513,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 2.6246533393859863,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.5584979057312012,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 39,
+    "effective": 25,
+    "mean_tau": 0.5959081056342365,
+    "qualifying": 25,
+    "strata": {
+     "C00/bottle": {
+      "cells": 26,
+      "tau": 0.7259058538692686
+     },
+     "C00/carpet": {
+      "cells": 18,
+      "tau": -0.18575245830608816
+     },
+     "C00/hazelnut": {
+      "cells": 10,
+      "tau": 0.9764672918705589
+     },
+     "CALM/bottle": {
+      "cells": 30,
+      "tau": 0.8154762086231268
+     },
+     "CALM/carpet": {
+      "cells": 24,
+      "tau": 0.8446422341857261
+     },
+     "CALM/hazelnut": {
+      "cells": 20,
+      "tau": 0.6133878591220646
+     },
+     "NTM/bottle": {
+      "cells": 7,
+      "tau": 0.15018785229652765
+     },
+     "NTM/carpet": {
+      "cells": 7,
+      "tau": 0.14285714285714288
+     },
+     "NTM/hazelnut": {
+      "cells": 7,
+      "tau": -0.19518001458970663
+     },
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.8181818181818181
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.6767633692869747
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.9660917830792959
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.8444213444213446
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8541859746679022
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.8909853249475891
+     }
+    },
+    "tau_ci95": [
+     0.5592108186425385,
+     0.6178592295761406
+    ],
+    "valid": false
+   },
+   "per_family_tau": {
+    "C00": 0.5055402291445797,
+    "CALM": 0.7578354339769725,
+    "NTM": 0.032621660187987976,
+    "P1": 0.820345656849363,
+    "P2": 0.8631975480122787
+   },
+   "replicate_subset": {
+    "agreement": 0.9230769230769231,
+    "agreement_ci95": [
+     0.9230769230769231,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.9082331657409668,
+      "delta_real": 0.037282843624935086,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 4
+     },
+     {
+      "agree": false,
+      "category": "carpet",
+      "delta_proxy": -0.052085558573404946,
+      "delta_real": 0.016297324983145473,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 3
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -1.456711769104004,
+      "delta_real": -0.1151465290240431,
+      "family": "P1",
+      "name": "RESERVOIR-GREEDY",
+      "pairs": 2
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 4.679279168446858,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 16.606413947211372,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 4.404318809509277,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.5215976238250732,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.9438419342041016,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.6769940058390299,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 3.1489789485931396,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 5.939975102742513,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 2.6246533393859863,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.5584979057312012,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 15,
+    "effective": 13,
+    "mean_tau": 0.8417716024308208,
+    "qualifying": 13,
+    "strata": {
+     "P1/bottle": {
+      "cells": 12,
+      "tau": 0.8181818181818181
+     },
+     "P1/carpet": {
+      "cells": 9,
+      "tau": 0.6767633692869747
+     },
+     "P1/hazelnut": {
+      "cells": 6,
+      "tau": 0.9660917830792959
+     },
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.8444213444213446
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8541859746679022
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.8909853249475891
+     }
+    },
+    "tau_ci95": [
+     0.763000619543806,
+     0.8618700607418933
+    ],
+    "valid": true
+   },
+   "valid": false
+  },
+  "Q5": {
+   "confirmed": true,
+   "cross_family_pooled_tau": {},
+   "families": [
+    "P2"
+   ],
+   "full": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.09957298566241218,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.20438605163254195,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.12481071868859983,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.008772853229443973,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.009680251879698275,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.019186411684303503,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.05011072872098171,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.07208784898593987,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.0587001296622908,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.008889195963599683,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.857273203980789,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.8846153846153847
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8912573370404695
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.7959468902865128
+     }
+    },
+    "tau_ci95": [
+     0.8157110428052687,
+     0.8732714363747931
+    ],
+    "valid": true
+   },
+   "heldout": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.11025305349141568,
+      "delta_real": 0.3113810163294265,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.2481949264592601,
+      "delta_real": 0.5281345972818902,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.11148079879952084,
+      "delta_real": 0.3164120133725156,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.01063849809465061,
+      "delta_real": 0.024054318063024344,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.03119641519702263,
+      "delta_real": 0.11655441618433432,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.011674727496607144,
+      "delta_real": 0.05645071217556466,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.05532418259891115,
+      "delta_real": 0.16893364348121415,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.0807843805087419,
+      "delta_real": 0.2856778187760194,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.05435820268568625,
+      "delta_real": 0.17205172393081192,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.003105980845539329,
+      "delta_real": -0.017412624346466725,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 9
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.8505357558816677,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 81,
+      "tau": 0.9172839506172838
+     },
+     "P2/carpet": {
+      "cells": 54,
+      "tau": 0.8867924528301886
+     },
+     "P2/hazelnut": {
+      "cells": 81,
+      "tau": 0.7475308641975309
+     }
+    },
+    "tau_ci95": [
+     0.7940640771799051,
+     0.8713297810389006
+    ],
+    "valid": true
+   },
+   "per_family_tau": {
+    "P2": 0.857273203980789
+   },
+   "replicate_subset": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.09957298566241218,
+      "delta_real": 0.28016284741301695,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.20438605163254195,
+      "delta_real": 0.5228123342445407,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.12481071868859983,
+      "delta_real": 0.32059326182762343,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.008772853229443973,
+      "delta_real": 0.03496239860457294,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.009680251879698275,
+      "delta_real": 0.03440057336351597,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.019186411684303503,
+      "delta_real": 0.042927916169279205,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.05011072872098171,
+      "delta_real": 0.15672938788049418,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 12
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.07208784898593987,
+      "delta_real": 0.3008429509136132,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.0587001296622908,
+      "delta_real": 0.14339810839255743,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.008889195963599683,
+      "delta_real": -0.031005523766569638,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 6
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.857273203980789,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 108,
+      "tau": 0.8846153846153847
+     },
+     "P2/carpet": {
+      "cells": 81,
+      "tau": 0.8912573370404695
+     },
+     "P2/hazelnut": {
+      "cells": 54,
+      "tau": 0.7959468902865128
+     }
+    },
+    "tau_ci95": [
+     0.8157110428052687,
+     0.8732714363747931
+    ],
+    "valid": true
+   },
+   "valid": true
+  },
+  "Q6": {
+   "cross_family_pooled_tau": {},
+   "families": [
+    "CALM"
+   ],
+   "full": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.1982774358037855,
+      "delta_real": -0.01667244595652808,
+      "family": "CALM",
+      "name": "L2-L1",
+      "pairs": 10
+     }
+    ],
+    "contrasts_total": 3,
+    "effective": 1,
+    "mean_tau": 0.7548795948767321,
+    "qualifying": 1,
+    "strata": {
+     "CALM/bottle": {
+      "cells": 30,
+      "tau": 0.8116476606756052
+     },
+     "CALM/carpet": {
+      "cells": 24,
+      "tau": 0.8330962434132622
+     },
+     "CALM/hazelnut": {
+      "cells": 20,
+      "tau": 0.6198948805413287
+     }
+    },
+    "tau_ci95": [
+     0.7548795948767321,
+     0.7548795948767321
+    ],
+    "valid": false
+   },
+   "per_family_tau": {
+    "CALM": 0.7548795948767321
+   },
+   "replicate_subset": {
+    "note": "no family with real replicates",
+    "valid": null
+   },
+   "valid": false
+  }
+ },
+ "verdict": "SYNTHETIC_OUTER_OBJECTIVE_ADMISSIBLE"
+}

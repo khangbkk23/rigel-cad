@@ -1,0 +1,30 @@
+{
+  "G3_untouched": true,
+  "passed": true,
+  "tests": {
+    "actual_delayed_path": {
+      "details": {
+        "broken_first_read_gradient": 0.0,
+        "intact_first_read_gradient": 0.0004965817112314311
+      },
+      "passed": true
+    },
+    "harness_resume": {
+      "details": {
+        "bitwise_final": true,
+        "causal_replay_rng": true,
+        "current_image_preserved": true,
+        "resume_completed_cycle": 23,
+        "witness_in_learner": false
+      },
+      "passed": true
+    },
+    "write_after_read": {
+      "details": {
+        "bitwise_forward_after_write": true,
+        "old_versions_unmodified": true
+      },
+      "passed": true
+    }
+  }
+}

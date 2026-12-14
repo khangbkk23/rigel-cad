@@ -1,0 +1,102 @@
+{
+ "boot": [
+  1000,
+  20261119,
+  8192
+ ],
+ "decision": {
+  "BYTES_SUFFICE": "G(2%) <= 0.005",
+  "CONSOLIDATION_HEADROOM": "G(2%) >= 0.010 and image-boot LB > 0 and G(1%) >= 0.015",
+  "else": "INCONCLUSIVE"
+ },
+ "fuse": [
+  0.005,
+  0.01,
+  0.02
+ ],
+ "mvtec_test_inputs": {
+  "bottle": "9bf4db590a6d264955e9a43def15c3653c4abbd92d9d58e379564e182caed8d5",
+  "cable": "06e7654e7c25174ea0457eec0724bb48af378080da2a6c5677465323a7af6a47",
+  "capsule": "1271cfc84b3083776d3ddfc8d5843b024a9d8f1a8a269302c95fec09563c4c0a",
+  "carpet": "4d8aa9f5b5c062cf84a9d2ac2637f03c84e0a8e250352970294c532f758d70db",
+  "grid": "f6a307328c15acdf0c5b3640bb7a87fb95fb5e8aae3c0b64097bfd3f2da6aff2",
+  "hazelnut": "aca95b1bae6413456509eedbf393760defec7e579bb114be5446e45069f5ac78",
+  "leather": "bd6f45f61c7b94266f75720503b8822c0b54092b5c53ee536162d0234486d259",
+  "metal_nut": "67f77a7c2d3209b0b0d47130018b4325cd023ed163854eb75851ab0935e83331",
+  "pill": "9e0e91d123f6cdef8cc7079849e236bb4a6a5b973f776b47f53bc5f29b2bc3ad",
+  "screw": "2e031a83e213e5647aa694bd45ba66cf5545fe3887cec6b1a1c628ad6f3101d2",
+  "tile": "0e9fd5f6a03984a0fed232c006658ef54ad6a922b7b694d090145af3795f7b58",
+  "toothbrush": "a05e4ea12460d7ca66d275566fd03c1968c6db14b6e7be5e376be6e78b8be1e5",
+  "transistor": "de8c1f0afce06e0a57794c1e4aae3ef72696729e46517379327e2411c932953c",
+  "wood": "de5ea76482ffdc831769b52496a9e05f1d89dde49c4b376179f71fde9d4fe63b",
+  "zipper": "bd4c07b2ed88b34149672342b202ba33cc4ea6e6dcbb65a24c1f3c9f8ef2196c"
+ },
+ "r0": {
+  "KNN_COMPLETE.json": "f4e1cad8adb8c91d138b9343c6db0f48e32da743ca50d954954e31218c1c94e2",
+  "LOCK.json": "3fc5d84530239a644d6a715ed3ad7c78a8e0fe807007822624aedb0e8b315560",
+  "LOCK_r1.json": "9c9836ad6ae9c70ac082eeab6eca00f1d9a4beb11defe019a2892acdeb10a2d4",
+  "NORMAL.json": "f38041592176971dba11022411b152105a74e28791cadf161f3a02dae5201a7d",
+  "RESULT_r1.json": "382466c9c59a55d016e75d536fd62dc3190a203466ca80f972c9725eaf19f81c"
+ },
+ "rand": 0.01,
+ "ratios": [
+  0.0025,
+  0.005,
+  0.01,
+  0.02,
+  0.04
+ ],
+ "seed": 2711,
+ "sources": {
+  "protocols/task_nanm_r1_memory_frontier.md": "1e6a4c80597ae74ce69bf8075f5a880a285b0c2ce85f1e931929898c9e5706b6",
+  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/nanm_r0/audit_r1.py": "579c990a2cf11b94af8a345dcf3cb81cf592c56b995471152c0dc91eb5335e81",
+  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/nanm_r1/test_run.py": "fb392c92dd28d280a616f721fb8c8eb88e0cfbdd09930014f94dbfb299c7cc23"
+ },
+ "torch": "2.10.0+cu126",
+ "visa_devr": {
+  "candle": "c1e201958652c37c5f45d12825c5ca5f49e24a12ada8768e504478e2e8f2e077",
+  "capsules": "71facfb96dcc7d9d8b84b9bbe5074fc5c13eeac958611ea09ce58c4b0e50d79a",
+  "cashew": "495ec786c768e3cf9b75d25dbfd8aaa0008854ef009972ede17d0dc3bf3ab2a7",
+  "chewinggum": "54c3bf30e28a0e66374966ee818e626bc244c4e8de45f899fa525aa144ac0944",
+  "fryum": "34e6e8df7c53c03c0a65965bd9117dcad37fd8d28c87ab079745e35a92c51390",
+  "macaroni1": "7bb3ac5f1336a9470aa73c528df66067ab22d63f3caf61a10a66b0c1d63a97c9",
+  "macaroni2": "28f2ad8958c29809c578f2385ec13126f6ecae155f4cc6c4b6f21110dd74a07c",
+  "pcb1": "40b2e85fd629b2521663374e8049648286276a066a5eeffc46036106cf1add48",
+  "pcb2": "b2319cb422acc9f163738d945101fa65c03f7b378398d8753955e59f1457b05b",
+  "pcb3": "e169ffae34af7509e48c98dd1803533d1b7ecef43939fb64929934f30444e604",
+  "pcb4": "be3c76cf068cfe3ca6cc31d0ea30d34f1c617dd61a9dea3b1807b15ba56a2dd2",
+  "pipe_fryum": "b6ca911968aa171c7b7e6d9f550f2b60fe2fee274b479dd4b12d23d506d76a0f"
+ },
+ "visa_eval_n": 40,
+ "visa_final_sha256": "f05b8a3b592801f16fe461c100738088645677074f18481ccfade24ea3babed2",
+ "visa_scores": {
+  "scores_candle.pt": "71ce7654ad30870a65152243923585e951292945f83b379944c8923cc5dc963a",
+  "scores_capsules.pt": "3582fac48ef8f913e13c5bd1b6e6c23e8ca5fd0bbaea5cc194918ab6ad82f668",
+  "scores_cashew.pt": "ca8a8e95f8cb223c767b0798d5e65a62afb135c04f0199c183b88f5724cfab45",
+  "scores_chewinggum.pt": "5bd2d78b58b5a647f76977acbf5e405a2a7bf0eeb58ad4481022fc672fbfe2e6",
+  "scores_fryum.pt": "16f044a4a1a574124482b26c712bd84e6688f956eb2e714cf892b3c5b1d930bd",
+  "scores_macaroni1.pt": "1752df84c0e0ca618ce146b7ada58af605a2aa9ea21efdc093002e18e4b2b0e7",
+  "scores_macaroni2.pt": "d29f4430fbbf0b46d5fbe6b4e78b5d9f2c5fcb9f6ac56db32c31b128e00f0e10",
+  "scores_pcb1.pt": "655355aae2f15b682b0f02f3ed127cce0ae1e470a623cfde7637734e6e5d01c0",
+  "scores_pcb2.pt": "af387f2f91b20b4f6daa838ed71e4f32eed5a0441a6c34aec4730554cd4c76a6",
+  "scores_pcb3.pt": "306d64b0cb192b0d4785aeb349d5923ab997055a4ba43aa68643a751b5e46192",
+  "scores_pcb4.pt": "bffbe6708563311792c15a33f1a55dd922f7dea13a6f992a7cc8dc20033d788d",
+  "scores_pipe_fryum.pt": "56c36613aafd34d4b88ee33448dc553ce28b1975cff3a8f692ae5552839c09e5"
+ },
+ "visa_train_inputs": {
+  "candle": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+  "capsules": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c",
+  "cashew": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+  "chewinggum": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+  "fryum": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+  "macaroni1": "a81ce5c9134301cc169d2001aeae5cfa48e5d10dfbd5d9f293450183469896e2",
+  "macaroni2": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+  "pcb1": "55a8c58ac49cbbd1132f1a80c801859d89bf0f3895b96dc16c806b28ea06facc",
+  "pcb2": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac",
+  "pcb3": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+  "pcb4": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94",
+  "pipe_fryum": "8bf64b6e71d20aba347fed4e47e08e859974ef6bf72b2c416c1b985c8b0f3afa"
+ }
+}

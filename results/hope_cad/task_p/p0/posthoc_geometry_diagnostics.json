@@ -1,0 +1,814 @@
+{
+  "scope": "POSTHOC DESCRIPTIVE ONLY; saved predictions/traces/states, no feature cache, inference, fitting, threshold change or gate modification",
+  "categories": {
+    "bottle": {
+      "all_images_top7_distance_multiset_bitwise_equal": false,
+      "images_equal_top7": 0,
+      "C_top7_same_nearest_serial_fraction_C_vs_D": 0.5642857142857143,
+      "mean_patch_distance_C_minus_D": -0.01533919134212951,
+      "tail_nearest_source_counts": {
+        "STREAM_GREEDY": {
+          "bottle": 56,
+          "carpet": 0,
+          "hazelnut": 84
+        },
+        "WITNESS_PROTECTED": {
+          "bottle": 66,
+          "carpet": 0,
+          "hazelnut": 74
+        }
+      },
+      "top7_position_counts": {
+        "STREAM_GREEDY": [
+          0,
+          0,
+          0,
+          2,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          3,
+          0,
+          0,
+          5,
+          0,
+          12,
+          0,
+          0,
+          0,
+          1,
+          3,
+          16,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          0,
+          0,
+          4,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          19,
+          0,
+          0,
+          0
+        ],
+        "WITNESS_PROTECTED": [
+          0,
+          0,
+          0,
+          2,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          4,
+          0,
+          0,
+          3,
+          0,
+          12,
+          0,
+          0,
+          0,
+          1,
+          2,
+          15,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          0,
+          1,
+          5,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          19,
+          0,
+          0,
+          0
+        ]
+      },
+      "most_frequent_top7_positions": {
+        "STREAM_GREEDY": [
+          {
+            "row": 26,
+            "col": 15,
+            "count": 19
+          },
+          {
+            "row": 1,
+            "col": 15,
+            "count": 18
+          },
+          {
+            "row": 15,
+            "col": 1,
+            "count": 16
+          },
+          {
+            "row": 15,
+            "col": 26,
+            "count": 16
+          },
+          {
+            "row": 22,
+            "col": 4,
+            "count": 15
+          },
+          {
+            "row": 26,
+            "col": 11,
+            "count": 15
+          },
+          {
+            "row": 11,
+            "col": 8,
+            "count": 12
+          },
+          {
+            "row": 11,
+            "col": 1,
+            "count": 5
+          }
+        ],
+        "WITNESS_PROTECTED": [
+          {
+            "row": 26,
+            "col": 15,
+            "count": 19
+          },
+          {
+            "row": 26,
+            "col": 11,
+            "count": 18
+          },
+          {
+            "row": 1,
+            "col": 15,
+            "count": 16
+          },
+          {
+            "row": 15,
+            "col": 26,
+            "count": 16
+          },
+          {
+            "row": 15,
+            "col": 1,
+            "count": 15
+          },
+          {
+            "row": 22,
+            "col": 4,
+            "count": 15
+          },
+          {
+            "row": 11,
+            "col": 8,
+            "count": 12
+          },
+          {
+            "row": 8,
+            "col": 11,
+            "count": 5
+          }
+        ]
+      }
+    },
+    "carpet": {
+      "all_images_top7_distance_multiset_bitwise_equal": true,
+      "images_equal_top7": 20,
+      "C_top7_same_nearest_serial_fraction_C_vs_D": 1.0,
+      "mean_patch_distance_C_minus_D": 0.0,
+      "tail_nearest_source_counts": {
+        "STREAM_GREEDY": {
+          "bottle": 0,
+          "carpet": 140,
+          "hazelnut": 0
+        },
+        "WITNESS_PROTECTED": {
+          "bottle": 0,
+          "carpet": 140,
+          "hazelnut": 0
+        }
+      },
+      "top7_position_counts": {
+        "STREAM_GREEDY": [
+          9,
+          6,
+          1,
+          2,
+          1,
+          6,
+          6,
+          9,
+          3,
+          2,
+          2,
+          0,
+          3,
+          0,
+          1,
+          5,
+          0,
+          2,
+          2,
+          2,
+          1,
+          3,
+          1,
+          4,
+          3,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          2,
+          2,
+          3,
+          1,
+          0,
+          1,
+          3,
+          4,
+          2,
+          1,
+          2,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          2,
+          0,
+          5,
+          3,
+          1,
+          1,
+          11
+        ],
+        "WITNESS_PROTECTED": [
+          9,
+          6,
+          1,
+          2,
+          1,
+          6,
+          6,
+          9,
+          3,
+          2,
+          2,
+          0,
+          3,
+          0,
+          1,
+          5,
+          0,
+          2,
+          2,
+          2,
+          1,
+          3,
+          1,
+          4,
+          3,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          2,
+          2,
+          3,
+          1,
+          0,
+          1,
+          3,
+          4,
+          2,
+          1,
+          2,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          2,
+          0,
+          5,
+          3,
+          1,
+          1,
+          11
+        ]
+      },
+      "most_frequent_top7_positions": {
+        "STREAM_GREEDY": [
+          {
+            "row": 26,
+            "col": 26,
+            "count": 11
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "count": 9
+          },
+          {
+            "row": 1,
+            "col": 26,
+            "count": 9
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "count": 6
+          },
+          {
+            "row": 1,
+            "col": 18,
+            "count": 6
+          },
+          {
+            "row": 1,
+            "col": 22,
+            "count": 6
+          },
+          {
+            "row": 4,
+            "col": 26,
+            "count": 5
+          },
+          {
+            "row": 26,
+            "col": 11,
+            "count": 5
+          }
+        ],
+        "WITNESS_PROTECTED": [
+          {
+            "row": 26,
+            "col": 26,
+            "count": 11
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "count": 9
+          },
+          {
+            "row": 1,
+            "col": 26,
+            "count": 9
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "count": 6
+          },
+          {
+            "row": 1,
+            "col": 18,
+            "count": 6
+          },
+          {
+            "row": 1,
+            "col": 22,
+            "count": 6
+          },
+          {
+            "row": 4,
+            "col": 26,
+            "count": 5
+          },
+          {
+            "row": 26,
+            "col": 11,
+            "count": 5
+          }
+        ]
+      }
+    },
+    "hazelnut": {
+      "all_images_top7_distance_multiset_bitwise_equal": true,
+      "images_equal_top7": 20,
+      "C_top7_same_nearest_serial_fraction_C_vs_D": 1.0,
+      "mean_patch_distance_C_minus_D": -0.14491081100352537,
+      "tail_nearest_source_counts": {
+        "STREAM_GREEDY": {
+          "bottle": 0,
+          "carpet": 1,
+          "hazelnut": 139
+        },
+        "WITNESS_PROTECTED": {
+          "bottle": 0,
+          "carpet": 1,
+          "hazelnut": 139
+        }
+      },
+      "top7_position_counts": {
+        "STREAM_GREEDY": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          9,
+          3,
+          3,
+          3,
+          2,
+          0,
+          0,
+          5,
+          4,
+          3,
+          2,
+          2,
+          14,
+          0,
+          0,
+          7,
+          0,
+          2,
+          5,
+          4,
+          14,
+          0,
+          0,
+          1,
+          4,
+          1,
+          1,
+          1,
+          10,
+          0,
+          0,
+          0,
+          0,
+          12,
+          15,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "WITNESS_PROTECTED": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          9,
+          3,
+          3,
+          3,
+          2,
+          0,
+          0,
+          5,
+          4,
+          3,
+          2,
+          2,
+          14,
+          0,
+          0,
+          7,
+          0,
+          2,
+          5,
+          4,
+          14,
+          0,
+          0,
+          1,
+          4,
+          1,
+          1,
+          1,
+          10,
+          0,
+          0,
+          0,
+          0,
+          12,
+          15,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "most_frequent_top7_positions": {
+        "STREAM_GREEDY": [
+          {
+            "row": 22,
+            "col": 15,
+            "count": 15
+          },
+          {
+            "row": 11,
+            "col": 22,
+            "count": 14
+          },
+          {
+            "row": 15,
+            "col": 22,
+            "count": 14
+          },
+          {
+            "row": 22,
+            "col": 11,
+            "count": 12
+          },
+          {
+            "row": 18,
+            "col": 22,
+            "count": 10
+          },
+          {
+            "row": 8,
+            "col": 8,
+            "count": 9
+          },
+          {
+            "row": 22,
+            "col": 18,
+            "count": 8
+          },
+          {
+            "row": 15,
+            "col": 4,
+            "count": 7
+          }
+        ],
+        "WITNESS_PROTECTED": [
+          {
+            "row": 22,
+            "col": 15,
+            "count": 15
+          },
+          {
+            "row": 11,
+            "col": 22,
+            "count": 14
+          },
+          {
+            "row": 15,
+            "col": 22,
+            "count": 14
+          },
+          {
+            "row": 22,
+            "col": 11,
+            "count": 12
+          },
+          {
+            "row": 18,
+            "col": 22,
+            "count": 10
+          },
+          {
+            "row": 8,
+            "col": 8,
+            "count": 9
+          },
+          {
+            "row": 22,
+            "col": 18,
+            "count": 8
+          },
+          {
+            "row": 15,
+            "col": 4,
+            "count": 7
+          }
+        ]
+      }
+    }
+  },
+  "state_geometry": {
+    "FROZEN_FIRST": {
+      "capacity": 2702,
+      "occupied": 1600,
+      "read_only_allocated_bank_and_serial_bytes": 8322160,
+      "inference_minimal_occupied_descriptor_bytes": 4915200,
+      "state_tensor_byte_ledger": {
+        "bank": 8300544,
+        "ids": 21616,
+        "nn_distance": 21616,
+        "nn_index": 21616,
+        "rng_state": 5056
+      },
+      "stored_exact_bank_nearest_other_distance": {
+        "minimum": 0.30014521391929483,
+        "mean": 3.0049101587593134,
+        "median": 3.0631845732334564,
+        "p90": 4.932303485210638
+      }
+    },
+    "RESERVOIR": {
+      "capacity": 2716,
+      "occupied": 2716,
+      "read_only_allocated_bank_and_serial_bytes": 8365280,
+      "inference_minimal_occupied_descriptor_bytes": 8343552,
+      "state_tensor_byte_ledger": {
+        "bank": 8343552,
+        "ids": 21728,
+        "rng_state": 5056
+      }
+    },
+    "STREAM_GREEDY": {
+      "capacity": 2702,
+      "occupied": 2702,
+      "read_only_allocated_bank_and_serial_bytes": 8322160,
+      "inference_minimal_occupied_descriptor_bytes": 8300544,
+      "state_tensor_byte_ledger": {
+        "bank": 8300544,
+        "ids": 21616,
+        "nn_distance": 21616,
+        "nn_index": 21616,
+        "rng_state": 5056
+      },
+      "stored_exact_bank_nearest_other_distance": {
+        "minimum": 5.599559043162358,
+        "mean": 9.657515918447421,
+        "median": 10.22902161132513,
+        "p90": 12.36688826420044
+      }
+    },
+    "WITNESS_PROTECTED": {
+      "capacity": 2350,
+      "occupied": 2350,
+      "read_only_allocated_bank_and_serial_bytes": 7238000,
+      "inference_minimal_occupied_descriptor_bytes": 7219200,
+      "state_tensor_byte_ledger": {
+        "bank": 7219200,
+        "ids": 18800,
+        "nn_distance": 18800,
+        "nn_index": 18800,
+        "witnesses": 393216,
+        "witness_ids": 1024,
+        "rng_state": 5056
+      },
+      "stored_exact_bank_nearest_other_distance": {
+        "minimum": 2.2480217767952992,
+        "mean": 10.274488527100493,
+        "median": 10.493887403565807,
+        "p90": 12.526675187515373
+      }
+    }
+  },
+  "score_bank_overlap": {
+    "common_descriptors": 2215,
+    "C_only": 487,
+    "D_only": 135
+  },
+  "witness_sensitivity_descriptive": {
+    "accepted_replacements": 3250,
+    "zero_accepted_witness_cost_count": 2859,
+    "zero_accepted_tail_increment_count": 3250,
+    "accepted_gain_minus_cost_min_median_max": [
+      0.051832993920106485,
+      0.38101657276587486,
+      6.988967843278374
+    ],
+    "accepted_tail_cost_min_median_max": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "accepted_cost_to_gain_sum_ratio": 0.0021767464544630243,
+    "guard_changes_eviction_not_admission": true,
+    "candidate_no_update_image_count": 0
+  }
+}

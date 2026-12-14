@@ -1,0 +1,17 @@
+{
+ "files": {
+  "exps/ptag/run.py": {
+   "amended_sha256": "c0230a073aa399d31af17160c1846682dfb86b6a1aa0fbe6cd14d7b27005eedf",
+   "change": "clean-host feature sanity rule: absolute 1e-3 replaced by (i) bitwise equality when an identically composed CALM-02 batch of 16 is re-extracted and (ii) host deviation <= the max abs disagreement between the two historical canonical caches (calm02 CUDA vs frozen_features_v1) over all training images of the category; the check now runs before saving; amendment records chain",
+   "locked_sha256": "4378a9e4725cdbb8ec70752ca43bb58e3995444b47a8bdf2972958032d336743",
+   "outcome_blind": "no proxy value, score or alignment statistic existed when the rule fired or when it was amended",
+   "reason": "the pre-registered sanity stop fired on carpet (max abs 1.455e-3 > 1e-3). Diagnosis: re-extracting the CALM-02 batch with identical composition reproduces the cache bitwise (0.0) for bottle, carpet and hazelnut, so the preprocessing pipeline is identical; batch-size-only changes move features by up to 5.4e-4 (carpet); the two historical caches already used by evaluated detectors disagree by up to 7.53e-3 (carpet), 7.4e-4 (bottle), 1.81e-3 (hazelnut). The 1e-3 value was mis-specified below the extractor's intrinsic batch-composition nondeterminism.",
+   "scientific_content": "none: proxies, generators, seeds, hosts, cells, contrasts, statistics and decision rules unchanged; only an engineering sanity guard changed"
+  }
+ },
+ "preserved_partial_outputs": {
+  "bottle.pt": "4042587e8cde74505bd66c4255eafb71acf6cbbd2a9432820731e847fcfcf12c",
+  "carpet.pt": "6897b283311fbad07f0ae5fab4896c95b9c52458dfe340a5c3445f1374b846e8"
+ },
+ "utc": "2026-10-23T14:57:25Z"
+}

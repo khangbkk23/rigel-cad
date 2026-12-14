@@ -1,0 +1,470 @@
+{
+  "01_candle": {
+    "stage": 1,
+    "category": "candle",
+    "pixel_ap": 0.4021849975304748,
+    "image_auroc": 0.9470000000000001
+  },
+  "02_candle": {
+    "stage": 2,
+    "category": "candle",
+    "pixel_ap": 0.40172463001830155,
+    "image_auroc": 0.9483999999999999
+  },
+  "03_candle": {
+    "stage": 3,
+    "category": "candle",
+    "pixel_ap": 0.3899709994727349,
+    "image_auroc": 0.9455
+  },
+  "04_candle": {
+    "stage": 4,
+    "category": "candle",
+    "pixel_ap": 0.3894873478508141,
+    "image_auroc": 0.9452
+  },
+  "05_candle": {
+    "stage": 5,
+    "category": "candle",
+    "pixel_ap": 0.3839810004760423,
+    "image_auroc": 0.9485
+  },
+  "06_candle": {
+    "stage": 6,
+    "category": "candle",
+    "pixel_ap": 0.3904510593311703,
+    "image_auroc": 0.9521999999999999
+  },
+  "07_candle": {
+    "stage": 7,
+    "category": "candle",
+    "pixel_ap": 0.37714978914655967,
+    "image_auroc": 0.9521000000000001
+  },
+  "08_candle": {
+    "stage": 8,
+    "category": "candle",
+    "pixel_ap": 0.377361645913203,
+    "image_auroc": 0.9524
+  },
+  "09_candle": {
+    "stage": 9,
+    "category": "candle",
+    "pixel_ap": 0.37853934445572857,
+    "image_auroc": 0.9529
+  },
+  "10_candle": {
+    "stage": 10,
+    "category": "candle",
+    "pixel_ap": 0.3785476543518782,
+    "image_auroc": 0.9528
+  },
+  "11_candle": {
+    "stage": 11,
+    "category": "candle",
+    "pixel_ap": 0.3811254117905918,
+    "image_auroc": 0.9531
+  },
+  "12_candle": {
+    "stage": 12,
+    "category": "candle",
+    "pixel_ap": 0.38016992611324335,
+    "image_auroc": 0.9532999999999999
+  },
+  "02_capsules": {
+    "stage": 2,
+    "category": "capsules",
+    "pixel_ap": 0.49233842998462324,
+    "image_auroc": 0.9411666666666666
+  },
+  "03_capsules": {
+    "stage": 3,
+    "category": "capsules",
+    "pixel_ap": 0.496160963088272,
+    "image_auroc": 0.9388333333333334
+  },
+  "04_capsules": {
+    "stage": 4,
+    "category": "capsules",
+    "pixel_ap": 0.4962530238661935,
+    "image_auroc": 0.9388333333333334
+  },
+  "05_capsules": {
+    "stage": 5,
+    "category": "capsules",
+    "pixel_ap": 0.49765485678394256,
+    "image_auroc": 0.9418333333333333
+  },
+  "06_capsules": {
+    "stage": 6,
+    "category": "capsules",
+    "pixel_ap": 0.5029626546117706,
+    "image_auroc": 0.9438333333333333
+  },
+  "07_capsules": {
+    "stage": 7,
+    "category": "capsules",
+    "pixel_ap": 0.5116543610783817,
+    "image_auroc": 0.9455
+  },
+  "08_capsules": {
+    "stage": 8,
+    "category": "capsules",
+    "pixel_ap": 0.5106186649639342,
+    "image_auroc": 0.9455
+  },
+  "09_capsules": {
+    "stage": 9,
+    "category": "capsules",
+    "pixel_ap": 0.5116607004194341,
+    "image_auroc": 0.9453333333333334
+  },
+  "10_capsules": {
+    "stage": 10,
+    "category": "capsules",
+    "pixel_ap": 0.5105565921860737,
+    "image_auroc": 0.9455
+  },
+  "11_capsules": {
+    "stage": 11,
+    "category": "capsules",
+    "pixel_ap": 0.5104696281027661,
+    "image_auroc": 0.9455
+  },
+  "12_capsules": {
+    "stage": 12,
+    "category": "capsules",
+    "pixel_ap": 0.5140043473829955,
+    "image_auroc": 0.945
+  },
+  "03_cashew": {
+    "stage": 3,
+    "category": "cashew",
+    "pixel_ap": 0.6005834759934703,
+    "image_auroc": 0.9504
+  },
+  "04_cashew": {
+    "stage": 4,
+    "category": "cashew",
+    "pixel_ap": 0.6008607120150846,
+    "image_auroc": 0.9514
+  },
+  "05_cashew": {
+    "stage": 5,
+    "category": "cashew",
+    "pixel_ap": 0.6007530917066407,
+    "image_auroc": 0.9514
+  },
+  "06_cashew": {
+    "stage": 6,
+    "category": "cashew",
+    "pixel_ap": 0.6008846768866277,
+    "image_auroc": 0.9514
+  },
+  "07_cashew": {
+    "stage": 7,
+    "category": "cashew",
+    "pixel_ap": 0.6010826726015035,
+    "image_auroc": 0.9516
+  },
+  "08_cashew": {
+    "stage": 8,
+    "category": "cashew",
+    "pixel_ap": 0.6010034068199139,
+    "image_auroc": 0.9516
+  },
+  "09_cashew": {
+    "stage": 9,
+    "category": "cashew",
+    "pixel_ap": 0.6010086251240481,
+    "image_auroc": 0.9518
+  },
+  "10_cashew": {
+    "stage": 10,
+    "category": "cashew",
+    "pixel_ap": 0.6009787525154943,
+    "image_auroc": 0.9518
+  },
+  "11_cashew": {
+    "stage": 11,
+    "category": "cashew",
+    "pixel_ap": 0.600979806761263,
+    "image_auroc": 0.9518
+  },
+  "12_cashew": {
+    "stage": 12,
+    "category": "cashew",
+    "pixel_ap": 0.6013935153293463,
+    "image_auroc": 0.9518
+  },
+  "04_chewinggum": {
+    "stage": 4,
+    "category": "chewinggum",
+    "pixel_ap": 0.5942888725793599,
+    "image_auroc": 0.978
+  },
+  "05_chewinggum": {
+    "stage": 5,
+    "category": "chewinggum",
+    "pixel_ap": 0.5977215302572348,
+    "image_auroc": 0.978
+  },
+  "06_chewinggum": {
+    "stage": 6,
+    "category": "chewinggum",
+    "pixel_ap": 0.5974870267737367,
+    "image_auroc": 0.978
+  },
+  "07_chewinggum": {
+    "stage": 7,
+    "category": "chewinggum",
+    "pixel_ap": 0.6071476665213652,
+    "image_auroc": 0.978
+  },
+  "08_chewinggum": {
+    "stage": 8,
+    "category": "chewinggum",
+    "pixel_ap": 0.5981756281137393,
+    "image_auroc": 0.978
+  },
+  "09_chewinggum": {
+    "stage": 9,
+    "category": "chewinggum",
+    "pixel_ap": 0.6011313414921828,
+    "image_auroc": 0.9778
+  },
+  "10_chewinggum": {
+    "stage": 10,
+    "category": "chewinggum",
+    "pixel_ap": 0.6177486220172745,
+    "image_auroc": 0.9778
+  },
+  "11_chewinggum": {
+    "stage": 11,
+    "category": "chewinggum",
+    "pixel_ap": 0.6187132123595025,
+    "image_auroc": 0.9778
+  },
+  "12_chewinggum": {
+    "stage": 12,
+    "category": "chewinggum",
+    "pixel_ap": 0.6241214313344673,
+    "image_auroc": 0.9778
+  },
+  "05_fryum": {
+    "stage": 5,
+    "category": "fryum",
+    "pixel_ap": 0.40889150464091517,
+    "image_auroc": 0.9392
+  },
+  "06_fryum": {
+    "stage": 6,
+    "category": "fryum",
+    "pixel_ap": 0.41316356086937805,
+    "image_auroc": 0.9374
+  },
+  "07_fryum": {
+    "stage": 7,
+    "category": "fryum",
+    "pixel_ap": 0.42161960412285204,
+    "image_auroc": 0.933
+  },
+  "08_fryum": {
+    "stage": 8,
+    "category": "fryum",
+    "pixel_ap": 0.4216976434201349,
+    "image_auroc": 0.9329999999999999
+  },
+  "09_fryum": {
+    "stage": 9,
+    "category": "fryum",
+    "pixel_ap": 0.421719395795578,
+    "image_auroc": 0.9329999999999999
+  },
+  "10_fryum": {
+    "stage": 10,
+    "category": "fryum",
+    "pixel_ap": 0.4221384117158658,
+    "image_auroc": 0.9329999999999999
+  },
+  "11_fryum": {
+    "stage": 11,
+    "category": "fryum",
+    "pixel_ap": 0.42215559658157237,
+    "image_auroc": 0.9329999999999999
+  },
+  "12_fryum": {
+    "stage": 12,
+    "category": "fryum",
+    "pixel_ap": 0.4222454526959175,
+    "image_auroc": 0.9329999999999999
+  },
+  "06_macaroni1": {
+    "stage": 6,
+    "category": "macaroni1",
+    "pixel_ap": 0.07967962868526585,
+    "image_auroc": 0.8842
+  },
+  "07_macaroni1": {
+    "stage": 7,
+    "category": "macaroni1",
+    "pixel_ap": 0.08253135102618431,
+    "image_auroc": 0.8822
+  },
+  "08_macaroni1": {
+    "stage": 8,
+    "category": "macaroni1",
+    "pixel_ap": 0.08245968258110195,
+    "image_auroc": 0.8822
+  },
+  "09_macaroni1": {
+    "stage": 9,
+    "category": "macaroni1",
+    "pixel_ap": 0.0824620974081585,
+    "image_auroc": 0.8823
+  },
+  "10_macaroni1": {
+    "stage": 10,
+    "category": "macaroni1",
+    "pixel_ap": 0.08718374961304932,
+    "image_auroc": 0.8823
+  },
+  "11_macaroni1": {
+    "stage": 11,
+    "category": "macaroni1",
+    "pixel_ap": 0.08707877234097386,
+    "image_auroc": 0.8822
+  },
+  "12_macaroni1": {
+    "stage": 12,
+    "category": "macaroni1",
+    "pixel_ap": 0.08715879319356223,
+    "image_auroc": 0.8822
+  },
+  "07_macaroni2": {
+    "stage": 7,
+    "category": "macaroni2",
+    "pixel_ap": 0.10632224345724994,
+    "image_auroc": 0.8281999999999999
+  },
+  "08_macaroni2": {
+    "stage": 8,
+    "category": "macaroni2",
+    "pixel_ap": 0.10632224345724994,
+    "image_auroc": 0.8281999999999999
+  },
+  "09_macaroni2": {
+    "stage": 9,
+    "category": "macaroni2",
+    "pixel_ap": 0.1063222434574404,
+    "image_auroc": 0.8281999999999999
+  },
+  "10_macaroni2": {
+    "stage": 10,
+    "category": "macaroni2",
+    "pixel_ap": 0.10660544283878,
+    "image_auroc": 0.8281
+  },
+  "11_macaroni2": {
+    "stage": 11,
+    "category": "macaroni2",
+    "pixel_ap": 0.10674255179661388,
+    "image_auroc": 0.8284
+  },
+  "12_macaroni2": {
+    "stage": 12,
+    "category": "macaroni2",
+    "pixel_ap": 0.10680120461447115,
+    "image_auroc": 0.8284
+  },
+  "08_pcb1": {
+    "stage": 8,
+    "category": "pcb1",
+    "pixel_ap": 0.6908255353956086,
+    "image_auroc": 0.9606000000000001
+  },
+  "09_pcb1": {
+    "stage": 9,
+    "category": "pcb1",
+    "pixel_ap": 0.6886498685282861,
+    "image_auroc": 0.96
+  },
+  "10_pcb1": {
+    "stage": 10,
+    "category": "pcb1",
+    "pixel_ap": 0.6905186363480476,
+    "image_auroc": 0.9604999999999999
+  },
+  "11_pcb1": {
+    "stage": 11,
+    "category": "pcb1",
+    "pixel_ap": 0.6768898119200499,
+    "image_auroc": 0.9604999999999999
+  },
+  "12_pcb1": {
+    "stage": 12,
+    "category": "pcb1",
+    "pixel_ap": 0.677311896508528,
+    "image_auroc": 0.9604999999999999
+  },
+  "09_pcb2": {
+    "stage": 9,
+    "category": "pcb2",
+    "pixel_ap": 0.3229637674451118,
+    "image_auroc": 0.8811
+  },
+  "10_pcb2": {
+    "stage": 10,
+    "category": "pcb2",
+    "pixel_ap": 0.3245748710230853,
+    "image_auroc": 0.8804000000000001
+  },
+  "11_pcb2": {
+    "stage": 11,
+    "category": "pcb2",
+    "pixel_ap": 0.31556600336076024,
+    "image_auroc": 0.8799
+  },
+  "12_pcb2": {
+    "stage": 12,
+    "category": "pcb2",
+    "pixel_ap": 0.3160210348093159,
+    "image_auroc": 0.8804
+  },
+  "10_pcb3": {
+    "stage": 10,
+    "category": "pcb3",
+    "pixel_ap": 0.41223458714214956,
+    "image_auroc": 0.9336633663366336
+  },
+  "11_pcb3": {
+    "stage": 11,
+    "category": "pcb3",
+    "pixel_ap": 0.4095362106501483,
+    "image_auroc": 0.9302970297029703
+  },
+  "12_pcb3": {
+    "stage": 12,
+    "category": "pcb3",
+    "pixel_ap": 0.40956807234658543,
+    "image_auroc": 0.9308910891089109
+  },
+  "11_pcb4": {
+    "stage": 11,
+    "category": "pcb4",
+    "pixel_ap": 0.34045681405468775,
+    "image_auroc": 0.982970297029703
+  },
+  "12_pcb4": {
+    "stage": 12,
+    "category": "pcb4",
+    "pixel_ap": 0.34098589587765493,
+    "image_auroc": 0.9844554455445544
+  },
+  "12_pipe_fryum": {
+    "stage": 12,
+    "category": "pipe_fryum",
+    "pixel_ap": 0.5230813101095951,
+    "image_auroc": 0.9600000000000001
+  }
+}

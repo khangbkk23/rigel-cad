@@ -1,0 +1,99 @@
+{
+ "cap_gib": 2.6,
+ "decoder_steps": {
+  "base_bf16": {
+   "message": "CUDA out of memory. Tried to allocate 74.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.33 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.60",
+   "oom": true
+  },
+  "base_bf16_ckpt": {
+   "message": "CUDA out of memory. Tried to allocate 74.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.39 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.60",
+   "oom": true
+  },
+  "base_fp32": {
+   "message": "CUDA out of memory. Tried to allocate 112.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.38 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.6",
+   "oom": true
+  },
+  "base_fp32_ckpt": {
+   "message": "CUDA out of memory. Tried to allocate 148.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.34 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.6",
+   "oom": true
+  },
+  "small_fp32_ckpt_shape_only": {
+   "finite": true,
+   "loss_first_last": [
+    0.9980626106262207,
+    0.5972376465797424
+   ],
+   "oom": false,
+   "peak_allocated_mib": 1616.22265625,
+   "peak_reserved_mib": 1892.0,
+   "seconds_per_step": 0.4422880118499961
+  },
+  "small_fp32_shape_only": {
+   "message": "CUDA out of memory. Tried to allocate 74.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.39 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.60",
+   "oom": true
+  }
+ },
+ "decoder_trainable_parameters": {
+  "base": 61425408,
+  "small": 15377280
+ },
+ "encoder": {
+  "feature_shape": [
+   2,
+   789,
+   768
+  ],
+  "gpu_vs_cpu_max_abs": 0.00020635128021240234,
+  "parameters": 86583552,
+  "peak_allocated_mib": 1180.1279296875,
+  "seconds_per_image_batch8": [
+   0.029683556000009048,
+   0.02995805799992013,
+   0.029804927499981204
+  ]
+ },
+ "gpu": {
+  "bf16": true,
+  "cuda": "12.6",
+  "free_bytes": 5321523200,
+  "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 525 MiB, 560.94",
+  "python": "3.11.17",
+  "torch": "2.10.0+cu126",
+  "total_bytes": 6438780928
+ },
+ "inputs": [
+  "bottle/train/good/044.png",
+  "bottle/train/good/019.png",
+  "bottle/train/good/093.png",
+  "bottle/train/good/090.png",
+  "bottle/train/good/071.png",
+  "bottle/train/good/069.png",
+  "bottle/train/good/037.png",
+  "bottle/train/good/095.png",
+  "bottle/train/good/053.png",
+  "bottle/train/good/091.png",
+  "bottle/train/good/081.png",
+  "bottle/train/good/042.png",
+  "bottle/train/good/080.png",
+  "bottle/train/good/085.png",
+  "bottle/train/good/074.png",
+  "bottle/train/good/056.png",
+  "bottle/train/good/076.png",
+  "bottle/train/good/063.png",
+  "bottle/train/good/082.png",
+  "bottle/train/good/040.png",
+  "bottle/train/good/026.png",
+  "bottle/train/good/092.png",
+  "bottle/train/good/057.png",
+  "bottle/train/good/010.png",
+  "bottle/train/good/016.png",
+  "bottle/train/good/066.png",
+  "bottle/train/good/089.png",
+  "bottle/train/good/041.png",
+  "bottle/train/good/097.png",
+  "bottle/train/good/008.png",
+  "bottle/train/good/031.png",
+  "bottle/train/good/024.png"
+ ],
+ "note": "normal training identities only; no evaluation access"
+}

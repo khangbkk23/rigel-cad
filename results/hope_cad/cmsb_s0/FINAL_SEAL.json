@@ -1,0 +1,10 @@
+{
+  "lock_sha256": "a79084ef28c8f61ffb09c18f308de1d86a46735d5a9dabe380d3a1842aa79891",
+  "files": {
+    "grids.pt": "8fb2aedeead90e39782b54ac8d37f3567be46a45c2fc63b8948aab0747d9bd22",
+    "LOCK.json": "a79084ef28c8f61ffb09c18f308de1d86a46735d5a9dabe380d3a1842aa79891",
+    "RESULT.json": "74b3982a4db8c6bb29729a38825630b3a0e43682149fb2fcb8f3627e53e1cb6a",
+    "run.log": "f5bc84b3adfe35702148abacdb4605551379a5c982f2c79aa0a07e7484157ff5",
+    "STARTED.json": "85d9562c9e371efbe81d354dc3b100baeba8794075bf7280b9b0ed46c86b8ab0"
+  }
+}

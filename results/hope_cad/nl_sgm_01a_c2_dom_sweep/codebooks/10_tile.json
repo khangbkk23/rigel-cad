@@ -1,0 +1,13 @@
+{
+ "category": "tile",
+ "codebook_sha256": "b6c8f348fbbb6645bc13c72d22810d1e0c9871f28ea1c8be1601d05a9a843e16",
+ "encode_seconds": 37.50323462486267,
+ "fit_pool_rows": 85456,
+ "fit_rows": 85456,
+ "fit_sample_gids_sha": "81ee579a6d698a742e36f284545d4e8d0652da62f1371ba5339becc2b5e0ae8d",
+ "fit_seconds": 321.54731249809265,
+ "peak_rss_gb": 3.0567245483398438,
+ "sel_nmse": 0.17207829538638741,
+ "sel_pool_rows": 85456,
+ "t": 10
+}

@@ -1,0 +1,6214 @@
+{
+ "cap_gib": 2.6,
+ "dinomaly_commit": "1f252be03a918789b19848f0ca37166e7c28dada",
+ "encoder": {
+  "arch": "base",
+  "groups": [
+   [
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    6,
+    7,
+    8,
+    9
+   ]
+  ],
+  "sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "size": 392
+ },
+ "evaluation": {
+  "bottle": [
+   {
+    "bytes": 533399,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/000.png",
+    "role": "development_eval",
+    "sha256": "9e7bfe658efe9b6db2607a96405b4ac6880936eaf93b89c85bcd311122ceb57b"
+   },
+   {
+    "bytes": 532508,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/001.png",
+    "role": "development_eval",
+    "sha256": "a45aba86ef3e1ef8dbd95ca56abeb63f576fcd2bbd040ba748a1410bb70d6d78"
+   },
+   {
+    "bytes": 543186,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/002.png",
+    "role": "development_eval",
+    "sha256": "281e0b0dada22effec4fee5b09bef9a54feaef9d8d717aeb7947aa499ab9a1f8"
+   },
+   {
+    "bytes": 533112,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/003.png",
+    "role": "development_eval",
+    "sha256": "08c6a6cbeecb25f84c1a8a6fbc1437228980076075058550eedd2f7e1d172978"
+   },
+   {
+    "bytes": 532480,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/004.png",
+    "role": "development_eval",
+    "sha256": "22e8a84b84435aa6e67266529d6a2f3b7a29f89e4701fd0a969031e517a12dea"
+   },
+   {
+    "bytes": 535964,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/005.png",
+    "role": "development_eval",
+    "sha256": "fa1fb2fa7dbdebe55fa61b1aec5563c769d10ceaa96e8a822fd544a748429807"
+   },
+   {
+    "bytes": 547565,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/006.png",
+    "role": "development_eval",
+    "sha256": "cb8b1201fa027fada3209cde87514b778231e5d0923c5517d40e78b2e0423e35"
+   },
+   {
+    "bytes": 541151,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/007.png",
+    "role": "development_eval",
+    "sha256": "7d3036445dcce53d746e8e1804eca5e2acaa2646c85eb574782c74a940a72921"
+   },
+   {
+    "bytes": 536925,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/008.png",
+    "role": "development_eval",
+    "sha256": "c87eba626d55a28bcf5d046f8c1f5abf543d9eb9dd6c647181a26a29a58582b7"
+   },
+   {
+    "bytes": 531584,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "bottle/test/good/009.png",
+    "role": "development_eval",
+    "sha256": "b093faf3767345a4a75ed355d62e8461590fe94778df733e6acbeff2353f9f6b"
+   },
+   {
+    "bytes": 526002,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_large/000_mask.png",
+    "mask_sha256": "e0c99ed15df25c67ad48505a3c50682172d49115650b8d0bdafa687e3c48c7c5",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_large/000.png",
+    "role": "development_eval",
+    "sha256": "11a691a06a33dd78c5fcab6a822caa48c0d72f27f660e19f5abd9b5aa392b0eb"
+   },
+   {
+    "bytes": 542362,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_small/000_mask.png",
+    "mask_sha256": "e869e1c4a70db5f15fa178e69b2163c830298447296e62cb65e96cdab6aa8564",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_small/000.png",
+    "role": "development_eval",
+    "sha256": "05b96e1102fba8cc19bf60e17d33a0830247df2bbba56cae3df100336392941e"
+   },
+   {
+    "bytes": 529339,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/contamination/000_mask.png",
+    "mask_sha256": "cfe36811f8cce820e7f154da92428e95686b2611602b875f7e40081814363456",
+    "mode": "RGB",
+    "relative_path": "bottle/test/contamination/000.png",
+    "role": "development_eval",
+    "sha256": "fe2e96a8cba624ace02985481197ee8ab112d2a2faa4b79f137ace2c452eb4ea"
+   },
+   {
+    "bytes": 525657,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_large/001_mask.png",
+    "mask_sha256": "d13b7c8b89e6944e9a3d94e5572fe258a1ced9f61238454508174de0e88ae5da",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_large/001.png",
+    "role": "development_eval",
+    "sha256": "b5e6fd5f3f9ac5310f4fecc37f64d42eaa3326d3d3b327369d2d789752189a0f"
+   },
+   {
+    "bytes": 548455,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_small/001_mask.png",
+    "mask_sha256": "e57b703ea298039a154302c943333bb7c68f3f2404ff01063eed8b05f0e1a717",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_small/001.png",
+    "role": "development_eval",
+    "sha256": "bc60260af053f2f84f71550dda6f2d88c9c8e427109a56249f0dc60e30bc9759"
+   },
+   {
+    "bytes": 538570,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/contamination/001_mask.png",
+    "mask_sha256": "ed47aed3dbd0783af35ab384247df3da86dc7b5651ad9f0016695df8d00942b6",
+    "mode": "RGB",
+    "relative_path": "bottle/test/contamination/001.png",
+    "role": "development_eval",
+    "sha256": "2ddf5d0d53b2dc3d13286af69d668e9b572a360a87309bb91a4682dde8f2311a"
+   },
+   {
+    "bytes": 515614,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_large/002_mask.png",
+    "mask_sha256": "9ebd1eb07373c7e60515c82d92fea198acd86418ee6ef31140327d3b78cd5ef3",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_large/002.png",
+    "role": "development_eval",
+    "sha256": "249813c6bccb58b9de711a6b7248f4fd8ba4136364cfad2e0577769db91353c2"
+   },
+   {
+    "bytes": 555946,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_small/002_mask.png",
+    "mask_sha256": "a2a132da1d5f7d101f8aa3cd9eb187a4351536d6af1481bdf1b9d97e5f689021",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_small/002.png",
+    "role": "development_eval",
+    "sha256": "e605efdbf20478f09084f3026eaa96b91d9d1e7bc113cbe8fb700f2bbcc2763e"
+   },
+   {
+    "bytes": 532333,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/contamination/002_mask.png",
+    "mask_sha256": "dc2fba450415a63981345a4347ed445c0c395f98182b7b0be9dff4f4b700b80e",
+    "mode": "RGB",
+    "relative_path": "bottle/test/contamination/002.png",
+    "role": "development_eval",
+    "sha256": "905880d6f1f7c33cce414116beae1bda241efff97ba78647e7c2b5d25a94dd05"
+   },
+   {
+    "bytes": 488569,
+    "category": "bottle",
+    "hw": [
+     900,
+     900
+    ],
+    "label": 1,
+    "mask_path": "bottle/ground_truth/broken_large/003_mask.png",
+    "mask_sha256": "3388a546b00286c0c8098a530d0bea4bbd05efea40d80f4e587c37ad1bf16e92",
+    "mode": "RGB",
+    "relative_path": "bottle/test/broken_large/003.png",
+    "role": "development_eval",
+    "sha256": "b4797ce35dd407629e29dd199cd6e497f0a706a1ddd72ace226f30858d3199c4"
+   }
+  ],
+  "carpet": [
+   {
+    "bytes": 1847987,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/000.png",
+    "role": "development_eval",
+    "sha256": "22c6a63be1eec01601689abb9e794b69ee0aefc1addd9233c63b7e02c70dc0b5"
+   },
+   {
+    "bytes": 1848583,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/001.png",
+    "role": "development_eval",
+    "sha256": "132224b0761e2839a563ca1e339a9f64b1f1f71ca8f6229fa2c74e093888091e"
+   },
+   {
+    "bytes": 1846075,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/002.png",
+    "role": "development_eval",
+    "sha256": "f2f554c14de40f84297d24c2bda95a842693b709830f679957e51e292312c91e"
+   },
+   {
+    "bytes": 1848984,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/003.png",
+    "role": "development_eval",
+    "sha256": "1386be8c4f20aae730f9d7e70253ad90b19e2e71ef65c16a588b1660d6bdf6f2"
+   },
+   {
+    "bytes": 1843957,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/004.png",
+    "role": "development_eval",
+    "sha256": "115a3d1b84e0206be269fc0b8d484ee0c79385daff199b6864bf64415d0e2964"
+   },
+   {
+    "bytes": 1836910,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/005.png",
+    "role": "development_eval",
+    "sha256": "1affd101ed59c87279548b4cfa97d5c926093e230b7e0c0168fb25eb1c0f4ba5"
+   },
+   {
+    "bytes": 1870402,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/006.png",
+    "role": "development_eval",
+    "sha256": "4aba9333d8c7c985e00562cc18dd5d7ae06fcd287017c5c39d08584f8d718905"
+   },
+   {
+    "bytes": 1845904,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/007.png",
+    "role": "development_eval",
+    "sha256": "27b7c449f0a491fc502db0c4622d5eeb655bb136c079d945fb49b2e9e508e9ad"
+   },
+   {
+    "bytes": 1934644,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/008.png",
+    "role": "development_eval",
+    "sha256": "c675b1c4440dfdf0b953e67cdcf42d4791d46973abe152b6b5fa2fb7bd1ca4ed"
+   },
+   {
+    "bytes": 1935333,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "carpet/test/good/009.png",
+    "role": "development_eval",
+    "sha256": "9ea1e9884de2c5abc71e0bcd6048632dbbb8105b58cab89f4d6e04968583ff49"
+   },
+   {
+    "bytes": 1819113,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/color/000_mask.png",
+    "mask_sha256": "dddfe66b56bd36a64f996b0e29173cb22bc8d73f4c50249a32da84c9e9e8e06c",
+    "mode": "RGB",
+    "relative_path": "carpet/test/color/000.png",
+    "role": "development_eval",
+    "sha256": "12dff41957a900a38a9def83edbea55006c9190109678fc29b0d96b546ecae28"
+   },
+   {
+    "bytes": 1898642,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/cut/000_mask.png",
+    "mask_sha256": "2ae5503d33706c7bd3f9279075232783aa5326bf8ab4b0d4bdfe46b9d559a2c0",
+    "mode": "RGB",
+    "relative_path": "carpet/test/cut/000.png",
+    "role": "development_eval",
+    "sha256": "cfc42f69f8592f8b6dd17bf7a83fa71c18a7c65455a872a2c0d113f94c5b9ad0"
+   },
+   {
+    "bytes": 1910929,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/hole/000_mask.png",
+    "mask_sha256": "5cc6e80c2305e2291380e2e91857f4c356fcd0dc438d8d600812cf22b0a605b5",
+    "mode": "RGB",
+    "relative_path": "carpet/test/hole/000.png",
+    "role": "development_eval",
+    "sha256": "d2740db7d12ef923a5db4ef4c5a49a4bdb7b7d4af9f4024680988bf1cc88a6da"
+   },
+   {
+    "bytes": 1859166,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/metal_contamination/000_mask.png",
+    "mask_sha256": "63078d7879c41c52b2475403cf01bd8ce7d20aaedb8244bf4cd794e63d29172d",
+    "mode": "RGB",
+    "relative_path": "carpet/test/metal_contamination/000.png",
+    "role": "development_eval",
+    "sha256": "163002f1ec836e20ed14ac98c5a9e5b19b6f1df1d214cb986005f48500b83d5c"
+   },
+   {
+    "bytes": 1813645,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/thread/000_mask.png",
+    "mask_sha256": "53c92c394435d6c2d1dc9afada37856dc036a7ab540a4821a991e3152ca84117",
+    "mode": "RGB",
+    "relative_path": "carpet/test/thread/000.png",
+    "role": "development_eval",
+    "sha256": "c99519607bd5ff30cbe4536e8335b5fb2f383ef6ce5a74c06e5f789dc9db8ff1"
+   },
+   {
+    "bytes": 1837195,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/color/001_mask.png",
+    "mask_sha256": "743dff71465bdf125d97c78ddaba250cb9d3ec69121988d03989154614eb33e9",
+    "mode": "RGB",
+    "relative_path": "carpet/test/color/001.png",
+    "role": "development_eval",
+    "sha256": "541e2d09dbc332ed74981424fb04368f65f3c58473965785832c9416d4578452"
+   },
+   {
+    "bytes": 1857791,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/cut/001_mask.png",
+    "mask_sha256": "56c8bdd0415a9bb3411f441ee6aa055f8129ec0e61e471205f3f5dc2fb37b7f9",
+    "mode": "RGB",
+    "relative_path": "carpet/test/cut/001.png",
+    "role": "development_eval",
+    "sha256": "ff79bdb335d9380ae6ca0e298cad2f2935d157e0ad32a665c16c0cf51703f116"
+   },
+   {
+    "bytes": 1894495,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/hole/001_mask.png",
+    "mask_sha256": "602d3c5c8d3e1da4b9548a897f36da8d71fba6febae4889e435365e1f20ca606",
+    "mode": "RGB",
+    "relative_path": "carpet/test/hole/001.png",
+    "role": "development_eval",
+    "sha256": "eeb8258f8c609285cd42e1d8570c51c6e64d9efe6e3baca0de60b05fe3075624"
+   },
+   {
+    "bytes": 1863615,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/metal_contamination/001_mask.png",
+    "mask_sha256": "d4cef1df9e96e3ac5fc49964f48cece1decd3fceece09f271f14299c37192ca1",
+    "mode": "RGB",
+    "relative_path": "carpet/test/metal_contamination/001.png",
+    "role": "development_eval",
+    "sha256": "45ba93dc86d0f769cdf12e40e512bf0f40fcdafaca967efd33819027d9669f67"
+   },
+   {
+    "bytes": 1836633,
+    "category": "carpet",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "carpet/ground_truth/thread/001_mask.png",
+    "mask_sha256": "d48f06cf5524c5a07deb81ef0273a172333003a64987fd830d8bcf84ae2b321a",
+    "mode": "RGB",
+    "relative_path": "carpet/test/thread/001.png",
+    "role": "development_eval",
+    "sha256": "e6c42919c3130503f13383cc1f31f0505c624a1cb458e68a5fc269722b71c4ad"
+   }
+  ],
+  "hazelnut": [
+   {
+    "bytes": 1256509,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/000.png",
+    "role": "development_eval",
+    "sha256": "32034b75a2dca53cff86c4833e00a25cd65939859820e96ce9b980359cb08955"
+   },
+   {
+    "bytes": 1239954,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/001.png",
+    "role": "development_eval",
+    "sha256": "5066bb0a11ad23541c2aab3fd9ee3861726bd9c3f48dd291f916118b09f39973"
+   },
+   {
+    "bytes": 1251701,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/002.png",
+    "role": "development_eval",
+    "sha256": "4d3e5e7159a2b3aaa5a90611122efef65f93d521132a7796159e9cd960619ce8"
+   },
+   {
+    "bytes": 1238827,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/003.png",
+    "role": "development_eval",
+    "sha256": "a1d0915587523d7d3ed52273c89f5afb2e74bbd3b2b872c08fd4ac6c6741beb0"
+   },
+   {
+    "bytes": 1250415,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/004.png",
+    "role": "development_eval",
+    "sha256": "16df20526a2715f8690001f9ef5eb1f615721260a08feadfc1d3bfde42d60e0b"
+   },
+   {
+    "bytes": 1254932,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/005.png",
+    "role": "development_eval",
+    "sha256": "79d966e719a6a88b12e3b07c8e339af879e1659dd5fb64c39438355ba787dad7"
+   },
+   {
+    "bytes": 1237209,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/006.png",
+    "role": "development_eval",
+    "sha256": "c925291385ea6400a6c13adf3cfd83aa607c9a7fb96c0eb7a48d3d1cf84a1280"
+   },
+   {
+    "bytes": 1247357,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/007.png",
+    "role": "development_eval",
+    "sha256": "6573308fcaa3f6a8a0e68d6cff702b5aeb3f0bf83bde1fb53d78b63ff765aea6"
+   },
+   {
+    "bytes": 1236021,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/008.png",
+    "role": "development_eval",
+    "sha256": "d2d80825dd99d8f06113fd609048752e228e42f8236a36030914aa3be44f3d89"
+   },
+   {
+    "bytes": 1233294,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 0,
+    "mask_path": null,
+    "mask_sha256": null,
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/good/009.png",
+    "role": "development_eval",
+    "sha256": "b24311ccbbb97c9affb9c4d2029f44141182d4413589d8bb55d025bbdb0e46a8"
+   },
+   {
+    "bytes": 1276104,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/crack/000_mask.png",
+    "mask_sha256": "299566b57b84b9d466f4f7f50a8210e0bd0ff2a4ac5922f456d00cd9169cfbb4",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/crack/000.png",
+    "role": "development_eval",
+    "sha256": "e26b54282b6b11286760905ca2880af594561b606dfa0643859d6ee6027cf8c2"
+   },
+   {
+    "bytes": 1244473,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/cut/000_mask.png",
+    "mask_sha256": "5dc3b2dc619d9e0d15fed32cf39b3bc8b2ba425964a00e947745c632ccf73c5b",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/cut/000.png",
+    "role": "development_eval",
+    "sha256": "901bf3b3ddef6e7d3592b00cfd0f5c512b745ef61e7837ed4e283da2f99c1b8a"
+   },
+   {
+    "bytes": 1270763,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/hole/000_mask.png",
+    "mask_sha256": "0db752dd6620c7c7493fe8b150e2a706d4c851a15a27c919e545552850e85018",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/hole/000.png",
+    "role": "development_eval",
+    "sha256": "b9a1a102db263079fec8bc9836f182253dced9ca178957b7e9bef05cba3312c2"
+   },
+   {
+    "bytes": 1235618,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/print/000_mask.png",
+    "mask_sha256": "2ad368e89aa0f9e28dd3df9a5581ab9815916447abbb5e13ee0405f666057870",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/print/000.png",
+    "role": "development_eval",
+    "sha256": "63245ac91c1f83c97e081bbcfde5bb9751b008a994c201d9f18dcd6db3552c87"
+   },
+   {
+    "bytes": 1272671,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/crack/001_mask.png",
+    "mask_sha256": "7cb4ed38c7ecc434e9aa70c2f552ba2eccdeb66a5fec4c3ef41a062f70c69d21",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/crack/001.png",
+    "role": "development_eval",
+    "sha256": "3657bc7f6776c1792dce241e76d3bd760bd780b026bf2e4f5c1d80ac102aa487"
+   },
+   {
+    "bytes": 1258998,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/cut/001_mask.png",
+    "mask_sha256": "5a63e80062824c31b8d446c71b03323686c8730c6629f888af22342883f31f47",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/cut/001.png",
+    "role": "development_eval",
+    "sha256": "f287622343bc86f5a02a683c570489324954f2a8378831dc2db7f4f9cd21370a"
+   },
+   {
+    "bytes": 1244059,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/hole/001_mask.png",
+    "mask_sha256": "08bfd26ceebe16308e9997fb7aa3dbc41718403f5aa32adac432680668b0424f",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/hole/001.png",
+    "role": "development_eval",
+    "sha256": "c3aa706e84d7b0b894755b106c3b9a04f18c48daa0819cf616ade2c1b969252e"
+   },
+   {
+    "bytes": 1207451,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/print/001_mask.png",
+    "mask_sha256": "3e1c4acb817128a80ccf6da6b731a7160662e179e5a92e4289dea609abc69845",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/print/001.png",
+    "role": "development_eval",
+    "sha256": "c49146f7142420c920735df5b4231a8cac3dc82393769ea9017360ead5d2804a"
+   },
+   {
+    "bytes": 1271095,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/crack/002_mask.png",
+    "mask_sha256": "1680655403c8336e65e65ec7f03ffc49f2a0690386a11873662836365490cd26",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/crack/002.png",
+    "role": "development_eval",
+    "sha256": "c4cd667138b269fabe65fa39a6d68a85bfdf49f8a2c77f6f03c883cdc015dad4"
+   },
+   {
+    "bytes": 1257546,
+    "category": "hazelnut",
+    "hw": [
+     1024,
+     1024
+    ],
+    "label": 1,
+    "mask_path": "hazelnut/ground_truth/cut/002_mask.png",
+    "mask_sha256": "535dd55cd8b0bd6345ebf5d7f72615d8b1e853af209e386f1bd83d451eeeb27f",
+    "mode": "RGB",
+    "relative_path": "hazelnut/test/cut/002.png",
+    "role": "development_eval",
+    "sha256": "9df68a470e5a216e39959bcd4b801ddf52bf16abbcb689dde896c1d4931dd6d7"
+   }
+  ]
+ },
+ "heldout": {
+  "bottle": [
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/154.png",
+    "sha256": "240f78d67c686abbbd1e96066a1e4d2d128778431e9088a26ab20807247dd75f"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/156.png",
+    "sha256": "8c49d86dee53b3ce63e8269c8c2ee2c83258ec34528b082e5ccb4b7e1fb61fb6"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/158.png",
+    "sha256": "395472854e57a8a7209202e88bbf76247a3ce2a434b015ee47ef53cde574da77"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/162.png",
+    "sha256": "867f712355bb3b48debff36ae7aa6959a04c2886ce1fee7dbde8966302ac8b61"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/163.png",
+    "sha256": "88821dc57a174f12252872f3bfd03dde2acc0c941bc9425035911ce969523249"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/165.png",
+    "sha256": "a8d92b29bad7077db7eded58bed35b8fe1e49faf3bc3d0886f01144d03d551ae"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/166.png",
+    "sha256": "e182aaaada3d6b701fa542289bb70854036b7183a9b8749342f50f51a75e3590"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/168.png",
+    "sha256": "79cc0a25256a33f2091c6e28c0092b6747105f7498cedea841f500c12e7eb0e7"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/170.png",
+    "sha256": "f5656d35f7bcfffd99c88b525d62964e60950143fce0c7fee7a76be09448e656"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/173.png",
+    "sha256": "e5b4469783dba8533f176214f2cc98f888c7a500f0246ddfc3c3edd88f00f87b"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/175.png",
+    "sha256": "99c43c84a67ee65a17a25d324fef1853dc04459eaf6d0e03fa7ebc20962918ca"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/179.png",
+    "sha256": "e54b7f1f22c1ed5795b3a09a426c15eac516fd712df3744223a0cd6440321c48"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/180.png",
+    "sha256": "4abbc0205890a0501807ffedcd2525d554ec057c8f57bc9dbb906144b4d5563b"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/182.png",
+    "sha256": "74d3e9c93703ce8d8e75cc27bacd72a7cb6ae3b02c3ef24594dc557a22af335e"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/183.png",
+    "sha256": "dfa04efa0b98ce6a73981b1bc971ee1e3ede3b43741cf6366e785454513dd5c4"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/187.png",
+    "sha256": "e10abf9d218aeac81d3cced1fd6367e7728c3abfb7072e003c8de3ea1a71eb34"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/191.png",
+    "sha256": "aa2be01b4b501f33fa2b9c69b150774255302f39c29ed517326b9fce7fe4ece8"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/197.png",
+    "sha256": "852d1cf77861a48bfd88ebc23a0667fc062786e527ecbd385cfa5692213c96dc"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/198.png",
+    "sha256": "4646f9fbdec0168c37f122a338968ad7b97db18ccaa35c4281a997e0d2f4cb67"
+   },
+   {
+    "category": "bottle",
+    "relative_path": "bottle/train/good/202.png",
+    "sha256": "b8b4c42700a70431f50627b0f2d92ba6d2ba5505a4f17d2c8e54a07323e91cd2"
+   }
+  ],
+  "carpet": [
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/126.png",
+    "sha256": "219eb90d3ea9cc9a935d32320bad1f5e09b95ec37b1831673f02af7284ef3b20"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/130.png",
+    "sha256": "1c07dcd8f3e9c7124e17630a8c96914cff4ef962f08ef7a355f52ba421131801"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/133.png",
+    "sha256": "d3235a291193874c221a45c7d6a3cdf833c7b3ad205ebcfdb6e8dac10224c144"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/135.png",
+    "sha256": "f2585aed44114c2d19759e6f8b8c38daffca6a7f96844d7a3eee5ffdfba5dbe1"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/136.png",
+    "sha256": "1958e600d920193185e433ee6a3323ae5c7c79344dd9626441ad3f5908dad79f"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/140.png",
+    "sha256": "d7aae8b5c98fae8a04dc61c52b887b192ab257d4e85e8d388ea90d499f5d65c5"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/142.png",
+    "sha256": "b4b20c85ceb49a13f81a3411933279ccb7fb951a53a675967f99f0fa796ecad9"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/155.png",
+    "sha256": "e4138c5d665c9e06cddeac318e6604d31b94ba2f554d3ebb06fa25886157a293"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/156.png",
+    "sha256": "9d1c1146e6d5a8fb16182d137a8c318fadc8e41bdabbead924d6e960e5ea6b1e"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/161.png",
+    "sha256": "d98a9f5c004d7fdb05e4b6dcdd00fb3a9f56e09b3083533e7e54a15f39961558"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/165.png",
+    "sha256": "a524d9d9bde54fe640f5345cc9c1ab5f4818e9894abe68184434e64cd7240629"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/166.png",
+    "sha256": "1bdc682b5dbe46eb324bc48411252f832dd763e45d29cd866b30f1ee50e43624"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/177.png",
+    "sha256": "80e863599381e800a9e4a10465f1a1f85dc6a7ea8679e8f95679c9895a11ad51"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/179.png",
+    "sha256": "00d8113ead7a93e9a41a0a25587e75800491ef49660d9addd91a6ecf90096bb1"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/189.png",
+    "sha256": "51ffb2d65211a4c77a4118246ef56977b00814af218402fece3f41db32a0ff20"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/201.png",
+    "sha256": "3abf05eb6e74b75dca56cc028d7341e39d5ce2edc9d55ce6b01d45047f925f4d"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/207.png",
+    "sha256": "c0a6a787be131fd82a741c858752543621987497ff758504311a355f9d13f278"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/238.png",
+    "sha256": "4c204660698ec3933019b8bc4081d80e48bba3124a797f6c0b1dea8dbc92dca1"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/251.png",
+    "sha256": "b7f44e3d65e5d7b6cd129d2f77ad45ce739effb59af3fe3e9caa0a066f3dc7d9"
+   },
+   {
+    "category": "carpet",
+    "relative_path": "carpet/train/good/258.png",
+    "sha256": "748d35e9f3ee8104a4585d4c80b63886b2ef9f9a42a5b0ec15061f6a1e6fb552"
+   }
+  ],
+  "hazelnut": [
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/111.png",
+    "sha256": "58c581937ffd861bccb537c0a4c1b7a59210eea65f7454518e18cada08cf05a3"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/132.png",
+    "sha256": "13c28856621e6d0a2297203736279f722dc1878991a8f157f1a22faa24fa879e"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/143.png",
+    "sha256": "11695de5d82d6024902a1e568d02adb2548bb37ffd501a4a1a395036f24ad098"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/164.png",
+    "sha256": "2e1311f4254c638c2179272221c087605f41570cb09c69a1764c9a3aea382a83"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/168.png",
+    "sha256": "d071b7101fda465a492858f3a40e3ebef6c6326aa5ff09a5c077df78fe65b8a6"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/178.png",
+    "sha256": "951b60db2f0048ab7123a66aee2b622234cb6071f2519605abd54d0a675e2437"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/204.png",
+    "sha256": "f6d3084d88491f78406a05411f2bf46013bebabc63ad095627f92ad453b5a45b"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/239.png",
+    "sha256": "996d04b37813206458475aa49c485df95c612964eec827061bfba7e5e13cf3b0"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/251.png",
+    "sha256": "c623ae30bd339e34bb4f327a7c2119ecbc2e99a521ba35bddf53ff7668afe008"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/252.png",
+    "sha256": "094e5e503c6221854b9ccf799d0a2648412014948fd29a2227291c04fe9a80b6"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/265.png",
+    "sha256": "39cc073443e9ae3fd4104c2847f79b46cd6b0d1ac827fa3edf6d362b6829176f"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/270.png",
+    "sha256": "e7936aff2e50554cd4fc1f015d2f9bf045c153aa3e6b3209ad7460c0e9b00d8b"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/273.png",
+    "sha256": "687ddfb881b38136c7228bc3fa2e59d576fac17f7de0b2ceff0b0bd9c026a9fe"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/279.png",
+    "sha256": "c22691045641b50520e779c949ed65141957d835abf1bc946ebe96cbe4ab344b"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/286.png",
+    "sha256": "db523ba611c6c026dddf15635ed066f1f803aaa0a9dd2925cbb747b3f78a773f"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/289.png",
+    "sha256": "cf37153f075dd34aa80ad57f1108ac1621fd7308def51a0c94387efaa5384e68"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/303.png",
+    "sha256": "2a8bda46eeaa3c8b5e96ec5c95a0b1f1a11d6447fb74f4c074bbbe47906b6693"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/363.png",
+    "sha256": "feebeda2fc37f17e86eccbdc4fc0fce50e095ad63d53cfae48de09ced84b4f65"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/377.png",
+    "sha256": "9bf3e602e5efa743916491c5c4ba1e293777cc2829f88ad032ecd7bcd522db37"
+   },
+   {
+    "category": "hazelnut",
+    "relative_path": "hazelnut/train/good/381.png",
+    "sha256": "60de8389ce9e081c74777c767869bda3f0e8bb7fb01538c5aa6a92a1dab894f2"
+   }
+  ]
+ },
+ "iters_per_class": 667,
+ "joint_iters": 2001,
+ "micro_batch": 8,
+ "order": [
+  "bottle",
+  "carpet",
+  "hazelnut"
+ ],
+ "p1_protocol_sha256": "11c1cc03b20cb1f79a6e8b7e472bb6f44758b43046b61043368ea11b4ce1e08f",
+ "recipe": {
+  "amsgrad": true,
+  "batch_size": 16,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "clip_grad_norm": 0.1,
+  "crop_size": 392,
+  "eps": 1e-10,
+  "eval_resize_mask": 256,
+  "final_lr": 0.0002,
+  "fuse_layer_encoder": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "gaussian": [
+   5,
+   4
+  ],
+  "hm_factor": 0.1,
+  "hm_p_final": 0.9,
+  "image_size": 448,
+  "lr": 0.002,
+  "max_ratio": 0.01,
+  "official_ramp_iters": 1000,
+  "official_total_iters": 10000,
+  "target_layers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "warmup_iters": 100,
+  "weight_decay": 0.0001
+ },
+ "replay_capacity": 24,
+ "sealed_identities_excluded": 60,
+ "seeds": [
+  2711,
+  2712,
+  2713
+ ],
+ "task": "protocols/task_drf_01_dinomaly_reconstruction_feasibility.md",
+ "train": {
+  "bottle": [
+   {
+    "bytes": 529678,
+    "cache_index": 44,
+    "category": "bottle",
+    "event": 1,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/044.png",
+    "role": "normal_train",
+    "sha256": "4ec7f7015c79583007984f83a57df369c6f81551d095386d3c3e9a4554be3aee"
+   },
+   {
+    "bytes": 535328,
+    "cache_index": 19,
+    "category": "bottle",
+    "event": 2,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/019.png",
+    "role": "normal_train",
+    "sha256": "a12a98cfa582797afce9dd170f5f6795747df8672deaed80d03c7e26406c1aa0"
+   },
+   {
+    "bytes": 530663,
+    "cache_index": 93,
+    "category": "bottle",
+    "event": 3,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/093.png",
+    "role": "normal_train",
+    "sha256": "6e3c4a472fca99a3e843fa141a0fdf5190b63e492cc58ec711437701f899bf80"
+   },
+   {
+    "bytes": 540218,
+    "cache_index": 90,
+    "category": "bottle",
+    "event": 4,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/090.png",
+    "role": "normal_train",
+    "sha256": "3237e873613706a97f28c8279f1b78188a51318c39b1d1ce019ab01cf170ceab"
+   },
+   {
+    "bytes": 535813,
+    "cache_index": 71,
+    "category": "bottle",
+    "event": 5,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/071.png",
+    "role": "normal_train",
+    "sha256": "ae1e456faaa780be0379f6ae80207d27be94369deef26e26d4cc9a62fc0dc872"
+   },
+   {
+    "bytes": 537102,
+    "cache_index": 69,
+    "category": "bottle",
+    "event": 6,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/069.png",
+    "role": "normal_train",
+    "sha256": "40802acb289937ab895aa716810049c5fa1a6d3f7129820eb55dc48ba63c4324"
+   },
+   {
+    "bytes": 535826,
+    "cache_index": 37,
+    "category": "bottle",
+    "event": 7,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/037.png",
+    "role": "normal_train",
+    "sha256": "3575e4f0785d679737e5d870d4ab308be47ea1565c0b4b6c8d76af502f9a080b"
+   },
+   {
+    "bytes": 534267,
+    "cache_index": 95,
+    "category": "bottle",
+    "event": 8,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/095.png",
+    "role": "normal_train",
+    "sha256": "3c7a20d8570806e20856fc9abde069a46cfdf9a51c7176bf9c1f49246a3de6f8"
+   },
+   {
+    "bytes": 537197,
+    "cache_index": 53,
+    "category": "bottle",
+    "event": 9,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/053.png",
+    "role": "normal_train",
+    "sha256": "60b6cc8478b5638a07677159ddb2d9310eafb8ec86458661ad9163693a0dbab8"
+   },
+   {
+    "bytes": 530081,
+    "cache_index": 91,
+    "category": "bottle",
+    "event": 10,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/091.png",
+    "role": "normal_train",
+    "sha256": "f12a6e2cc58c98b93b6aba11e6bda12af38b75216f876709e6544733072dfb68"
+   },
+   {
+    "bytes": 525748,
+    "cache_index": 81,
+    "category": "bottle",
+    "event": 11,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/081.png",
+    "role": "normal_train",
+    "sha256": "7cb0735f9914baa21ceda3699215a8e15665639b181703f3cec94b8f27e1b1a6"
+   },
+   {
+    "bytes": 534548,
+    "cache_index": 42,
+    "category": "bottle",
+    "event": 12,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/042.png",
+    "role": "normal_train",
+    "sha256": "034e70851f06468c7c48fee1845a890074f96887beaa08c0d72b86b10aa4343c"
+   },
+   {
+    "bytes": 531640,
+    "cache_index": 80,
+    "category": "bottle",
+    "event": 13,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/080.png",
+    "role": "normal_train",
+    "sha256": "8c9594232eb77990d314c9cccc953bc375917f677b9abf283417f2e26c1d0bd8"
+   },
+   {
+    "bytes": 529890,
+    "cache_index": 85,
+    "category": "bottle",
+    "event": 14,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/085.png",
+    "role": "normal_train",
+    "sha256": "8d93da99228a622b5be23bbd3edc5e434648bcd86b7b803c67fee86160c587dc"
+   },
+   {
+    "bytes": 538972,
+    "cache_index": 74,
+    "category": "bottle",
+    "event": 15,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/074.png",
+    "role": "normal_train",
+    "sha256": "0db6035ac38a14a842ca2fb4d9f761dcf0b633437b73b1e1de89d53cfb859b76"
+   },
+   {
+    "bytes": 539529,
+    "cache_index": 56,
+    "category": "bottle",
+    "event": 16,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/056.png",
+    "role": "normal_train",
+    "sha256": "ccd542b186751026009fc32ecbd8f9f48fee61cf6274ecd0b4c8ca2b4e53f1f4"
+   },
+   {
+    "bytes": 538567,
+    "cache_index": 76,
+    "category": "bottle",
+    "event": 17,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/076.png",
+    "role": "normal_train",
+    "sha256": "446fa2757b9850abe43f25a02c97fee4e187f7ba093e4684adfb227a4f70ae94"
+   },
+   {
+    "bytes": 541042,
+    "cache_index": 63,
+    "category": "bottle",
+    "event": 18,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/063.png",
+    "role": "normal_train",
+    "sha256": "28ce3e5c3cbc27ecd934bf1eb3117122baa2fd4c37a036b128771b910920b3b9"
+   },
+   {
+    "bytes": 535894,
+    "cache_index": 82,
+    "category": "bottle",
+    "event": 19,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/082.png",
+    "role": "normal_train",
+    "sha256": "ea1e99464a55dffd111a3de3a415e8a2e0191e045cfc8a8fd8f52408f5680cb0"
+   },
+   {
+    "bytes": 528050,
+    "cache_index": 40,
+    "category": "bottle",
+    "event": 20,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/040.png",
+    "role": "normal_train",
+    "sha256": "0981ee2efcd397b9881f46d2bf9a568b94f31b5905e8cd787116e9e4cea47603"
+   },
+   {
+    "bytes": 535903,
+    "cache_index": 26,
+    "category": "bottle",
+    "event": 21,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/026.png",
+    "role": "normal_train",
+    "sha256": "8c9ae9da77c9a3add73dae83d25abbd444ee9445d4e4c6f1d27d946421fa6542"
+   },
+   {
+    "bytes": 534525,
+    "cache_index": 92,
+    "category": "bottle",
+    "event": 22,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/092.png",
+    "role": "normal_train",
+    "sha256": "aef55a3c7a99c440ec4b449236be122888dab71ec5bed8d1b8bcd97b92a8591b"
+   },
+   {
+    "bytes": 536611,
+    "cache_index": 57,
+    "category": "bottle",
+    "event": 23,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/057.png",
+    "role": "normal_train",
+    "sha256": "ff41fa6adf5452d5f2d3abf0939aacac53779b4f70de4db2a816843a3179a171"
+   },
+   {
+    "bytes": 535144,
+    "cache_index": 10,
+    "category": "bottle",
+    "event": 24,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/010.png",
+    "role": "normal_train",
+    "sha256": "ad500d6c2c625ecc17f8b276a597f76ce5cabfece6326fd39682b5d6b9192db0"
+   },
+   {
+    "bytes": 528487,
+    "cache_index": 16,
+    "category": "bottle",
+    "event": 25,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/016.png",
+    "role": "normal_train",
+    "sha256": "92a6d4b311360bcd5c96ae630a377ea2ebcb29d9b9a39e2f0c1c3ad1f1b88a9a"
+   },
+   {
+    "bytes": 530533,
+    "cache_index": 66,
+    "category": "bottle",
+    "event": 26,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/066.png",
+    "role": "normal_train",
+    "sha256": "534a0841762a1bc90995a3e59ab7de332b127daed8208644819e9d28de706450"
+   },
+   {
+    "bytes": 534060,
+    "cache_index": 89,
+    "category": "bottle",
+    "event": 27,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/089.png",
+    "role": "normal_train",
+    "sha256": "e9861f73abb873306db658ae65a7c240974c4ee5453d22ecbe6dd460c7762979"
+   },
+   {
+    "bytes": 538792,
+    "cache_index": 41,
+    "category": "bottle",
+    "event": 28,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/041.png",
+    "role": "normal_train",
+    "sha256": "52c84bab48a67573f1bf589366ad7a882b1c7c866c09e3f4fffa3693bf4a69c3"
+   },
+   {
+    "bytes": 535497,
+    "cache_index": 97,
+    "category": "bottle",
+    "event": 29,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/097.png",
+    "role": "normal_train",
+    "sha256": "c56961852e48d230edf7edb841f5ca8644cf0c37c6669ac9e604fb674b6e4ada"
+   },
+   {
+    "bytes": 538951,
+    "cache_index": 8,
+    "category": "bottle",
+    "event": 30,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/008.png",
+    "role": "normal_train",
+    "sha256": "fbdca6b40932e967780ba859bb752eeed1996e874581c47d29da7d23f33048be"
+   },
+   {
+    "bytes": 526469,
+    "cache_index": 31,
+    "category": "bottle",
+    "event": 31,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/031.png",
+    "role": "normal_train",
+    "sha256": "47980ffc9411c7ef921b750051640587d829f34b2326e08144b0ac3a5e28c106"
+   },
+   {
+    "bytes": 540638,
+    "cache_index": 24,
+    "category": "bottle",
+    "event": 32,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/024.png",
+    "role": "normal_train",
+    "sha256": "0e59918793e8ad42caa415776b381f5366afbd11a9fff2511970dbc1389b8ddf"
+   },
+   {
+    "bytes": 537706,
+    "cache_index": 35,
+    "category": "bottle",
+    "event": 33,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/035.png",
+    "role": "normal_train",
+    "sha256": "1ee9369e10c7f3d73b6a03e2bf3e648ccf29b52e47de99141cbd74603fbd76f0"
+   },
+   {
+    "bytes": 535558,
+    "cache_index": 30,
+    "category": "bottle",
+    "event": 34,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/030.png",
+    "role": "normal_train",
+    "sha256": "2ae6e2e8ca1e90f4e0804e28faeb9bb51cd3c130bda50ed0bafe05fb4533cfd0"
+   },
+   {
+    "bytes": 538377,
+    "cache_index": 65,
+    "category": "bottle",
+    "event": 35,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/065.png",
+    "role": "normal_train",
+    "sha256": "e3e3f61e8377655bef0a6f54c775f128d37160ddb78bc53da0a360aac572a21a"
+   },
+   {
+    "bytes": 533913,
+    "cache_index": 7,
+    "category": "bottle",
+    "event": 36,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/007.png",
+    "role": "normal_train",
+    "sha256": "070d4cbe696071aabc660f9362273d79f0cf36b2b60084f6d545902fa455c254"
+   },
+   {
+    "bytes": 533242,
+    "cache_index": 98,
+    "category": "bottle",
+    "event": 37,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/098.png",
+    "role": "normal_train",
+    "sha256": "d11ced0126ff870d2a31c52f0884d1f7fdc8db3c6a6d7ebbef00b3eaecd1cdef"
+   },
+   {
+    "bytes": 537368,
+    "cache_index": 23,
+    "category": "bottle",
+    "event": 38,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/023.png",
+    "role": "normal_train",
+    "sha256": "5bebcd96862ca137cf0a1be85230cffb0098bd06636747c98dd3109c223dd3a0"
+   },
+   {
+    "bytes": 529692,
+    "cache_index": 20,
+    "category": "bottle",
+    "event": 39,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/020.png",
+    "role": "normal_train",
+    "sha256": "96a7e24ec9ca27a9ff389ccba0260d6d78d6762968803260804aef65f26fe077"
+   },
+   {
+    "bytes": 525694,
+    "cache_index": 29,
+    "category": "bottle",
+    "event": 40,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/029.png",
+    "role": "normal_train",
+    "sha256": "b8253d5c07aaf8c58f8d0d4a1884ea4e7e7f26b8529b27e6b55e9392db97f67f"
+   },
+   {
+    "bytes": 533175,
+    "cache_index": 78,
+    "category": "bottle",
+    "event": 41,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/078.png",
+    "role": "normal_train",
+    "sha256": "fb3190cddbc2de31ae046c672fe9959c02dcce3b7942795bbd3a1b294418ed5d"
+   },
+   {
+    "bytes": 531172,
+    "cache_index": 61,
+    "category": "bottle",
+    "event": 42,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/061.png",
+    "role": "normal_train",
+    "sha256": "f40106f40a441d24b6ef04228cab8572b81ef0daaad134b65bfe07aefa622322"
+   },
+   {
+    "bytes": 534220,
+    "cache_index": 94,
+    "category": "bottle",
+    "event": 43,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/094.png",
+    "role": "normal_train",
+    "sha256": "60d532f4ed02d61a11b1f27f729adada0f39b793cca317f5d39a8deb794a3b16"
+   },
+   {
+    "bytes": 531030,
+    "cache_index": 15,
+    "category": "bottle",
+    "event": 44,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/015.png",
+    "role": "normal_train",
+    "sha256": "8ce929a477e23b50c37913300541f324eaf6073155e4abea524a3fdd9d7c49b2"
+   },
+   {
+    "bytes": 533766,
+    "cache_index": 4,
+    "category": "bottle",
+    "event": 45,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/004.png",
+    "role": "normal_train",
+    "sha256": "e322ab1ce2714be77610b25209d5ce91df9ef3f434403cf3dc5041f469d2ade3"
+   },
+   {
+    "bytes": 542146,
+    "cache_index": 52,
+    "category": "bottle",
+    "event": 46,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/052.png",
+    "role": "normal_train",
+    "sha256": "af57768856d61b24bfdd780989cc5a6623a14c3fd66be2d755af16560fe0e8db"
+   },
+   {
+    "bytes": 535646,
+    "cache_index": 59,
+    "category": "bottle",
+    "event": 47,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/059.png",
+    "role": "normal_train",
+    "sha256": "1ba282c78f37753d7036a8d36c79a37707f46108346e88051d84e18d924cee2e"
+   },
+   {
+    "bytes": 531868,
+    "cache_index": 5,
+    "category": "bottle",
+    "event": 48,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/005.png",
+    "role": "normal_train",
+    "sha256": "ce025f228af389707430c4ff417bb0a4ccf4324b9cef4f60e4ad87ed75c735b6"
+   },
+   {
+    "bytes": 538801,
+    "cache_index": 54,
+    "category": "bottle",
+    "event": 49,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/054.png",
+    "role": "normal_train",
+    "sha256": "7ed6a41a7d4b684bfbfb89fbe3989ce90c7ea1179bbf4abec4964d15a91f28ec"
+   },
+   {
+    "bytes": 526791,
+    "cache_index": 46,
+    "category": "bottle",
+    "event": 50,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/046.png",
+    "role": "normal_train",
+    "sha256": "1adba5092ba0706b293e0ce283629a1af776e46d8c809acb2cd084cf9d49d127"
+   },
+   {
+    "bytes": 537156,
+    "cache_index": 3,
+    "category": "bottle",
+    "event": 51,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/003.png",
+    "role": "normal_train",
+    "sha256": "83a8754d0215c4512cdba27caa15d478f21e4314ac85efa639d4d31d1a82122d"
+   },
+   {
+    "bytes": 537014,
+    "cache_index": 28,
+    "category": "bottle",
+    "event": 52,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/028.png",
+    "role": "normal_train",
+    "sha256": "20ad78aefe7af62b170a569a2c96b95f12621af240e259bb1b32ba142d87638e"
+   },
+   {
+    "bytes": 541084,
+    "cache_index": 2,
+    "category": "bottle",
+    "event": 53,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/002.png",
+    "role": "normal_train",
+    "sha256": "7de0414f1744aaf5cec488928ee3b761509e4bad4f607dc4f6d41ad7862dab69"
+   },
+   {
+    "bytes": 535525,
+    "cache_index": 70,
+    "category": "bottle",
+    "event": 54,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/070.png",
+    "role": "normal_train",
+    "sha256": "3689f72faebef73b1697dd8cf5e62614d06c305c84befe0655eefd0e6a4f7d45"
+   },
+   {
+    "bytes": 538972,
+    "cache_index": 6,
+    "category": "bottle",
+    "event": 55,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/006.png",
+    "role": "normal_train",
+    "sha256": "037acb142ec7494e749da9a46de367df92df345ea3c9c4d0e0e5fe24f8b93461"
+   },
+   {
+    "bytes": 532194,
+    "cache_index": 60,
+    "category": "bottle",
+    "event": 56,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/060.png",
+    "role": "normal_train",
+    "sha256": "d325b1ada72a37bae2b950f5e5077637144f30ab4c91ce31768f0edfddd76dab"
+   },
+   {
+    "bytes": 542261,
+    "cache_index": 49,
+    "category": "bottle",
+    "event": 57,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/049.png",
+    "role": "normal_train",
+    "sha256": "59233798220711bc931bbb9f4c88a7a42e933e831749df316f949b7572f3f5a1"
+   },
+   {
+    "bytes": 531579,
+    "cache_index": 68,
+    "category": "bottle",
+    "event": 58,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/068.png",
+    "role": "normal_train",
+    "sha256": "93ade48246691fc145a13d531819652b915eeb5da738add2615c40f5590bcc5f"
+   },
+   {
+    "bytes": 541382,
+    "cache_index": 55,
+    "category": "bottle",
+    "event": 59,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/055.png",
+    "role": "normal_train",
+    "sha256": "7e2044cf73cb8df6b2d728553ab2a5d0366e93374beabe22a3e412ddd9d9907e"
+   },
+   {
+    "bytes": 538373,
+    "cache_index": 72,
+    "category": "bottle",
+    "event": 60,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/072.png",
+    "role": "normal_train",
+    "sha256": "e5f4084f3a58ea10d75f9baa674e830ab07658920d10dcd90f25d332fdc650c8"
+   },
+   {
+    "bytes": 532872,
+    "cache_index": 79,
+    "category": "bottle",
+    "event": 61,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/079.png",
+    "role": "normal_train",
+    "sha256": "408802ee90d3dadd130284d54bd702d2d3e79bd1ffbf4c3c6668731229e5cf06"
+   },
+   {
+    "bytes": 530673,
+    "cache_index": 77,
+    "category": "bottle",
+    "event": 62,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/077.png",
+    "role": "normal_train",
+    "sha256": "f37ab3e128c33f16326fc701a53a91afd2a7787e8686ca6efdbe78efe22fdcd5"
+   },
+   {
+    "bytes": 531628,
+    "cache_index": 45,
+    "category": "bottle",
+    "event": 63,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/045.png",
+    "role": "normal_train",
+    "sha256": "e49f59e90918e7d94cd5439eb595e019722a3b254e12ea6ccf901bab2a25112a"
+   },
+   {
+    "bytes": 531263,
+    "cache_index": 1,
+    "category": "bottle",
+    "event": 64,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/001.png",
+    "role": "normal_train",
+    "sha256": "ba13b82fc8c732a02277816521fe93a0fee00c524f2742bbb3feed0a31cda8df"
+   },
+   {
+    "bytes": 531837,
+    "cache_index": 32,
+    "category": "bottle",
+    "event": 65,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/032.png",
+    "role": "normal_train",
+    "sha256": "22ea2f7d08c0a5ba4f1494737bdc198375760ce42eed8fe29b68436acf2ceb7c"
+   },
+   {
+    "bytes": 524159,
+    "cache_index": 34,
+    "category": "bottle",
+    "event": 66,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/034.png",
+    "role": "normal_train",
+    "sha256": "4a44f447a81d1a9c18577b667e5dd3131b10205d2a739deedf45490f277a402b"
+   },
+   {
+    "bytes": 531568,
+    "cache_index": 11,
+    "category": "bottle",
+    "event": 67,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/011.png",
+    "role": "normal_train",
+    "sha256": "8493f6eb590418997ff950e1a2cfbe5f31ebbf49a8d075b838a98abfe851ae26"
+   },
+   {
+    "bytes": 532823,
+    "cache_index": 0,
+    "category": "bottle",
+    "event": 68,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/000.png",
+    "role": "normal_train",
+    "sha256": "8a25eb07475a5102f4823fefd82662dd65f8f2a0a333bf958124ceeee38f0e38"
+   },
+   {
+    "bytes": 531266,
+    "cache_index": 22,
+    "category": "bottle",
+    "event": 69,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/022.png",
+    "role": "normal_train",
+    "sha256": "f8e1ece1086cc7e75dcacffdb7ac5485f767a7a53cb2f92033fc29f58e2708ba"
+   },
+   {
+    "bytes": 541518,
+    "cache_index": 12,
+    "category": "bottle",
+    "event": 70,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/012.png",
+    "role": "normal_train",
+    "sha256": "0c45f021e169dc8b27120c4c70ea09c0a4e3391482ed4dda4a04baf7b2098b85"
+   },
+   {
+    "bytes": 538291,
+    "cache_index": 87,
+    "category": "bottle",
+    "event": 71,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/087.png",
+    "role": "normal_train",
+    "sha256": "d90d26b8cf6ae5684cc3d15a7f1648a2bc7bac59af7646d933a8b8f0924a2999"
+   },
+   {
+    "bytes": 530355,
+    "cache_index": 50,
+    "category": "bottle",
+    "event": 72,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/050.png",
+    "role": "normal_train",
+    "sha256": "fe999421df95604555b3c253f524e4a6328f16dc8dfe24de6eb66a34fda43d97"
+   },
+   {
+    "bytes": 528932,
+    "cache_index": 25,
+    "category": "bottle",
+    "event": 73,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/025.png",
+    "role": "normal_train",
+    "sha256": "311f88b86169b4516486999726e702ebca6c8f12c2500cc0449158ffbe0f929b"
+   },
+   {
+    "bytes": 530251,
+    "cache_index": 47,
+    "category": "bottle",
+    "event": 74,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/047.png",
+    "role": "normal_train",
+    "sha256": "87038a5973815117ec24b5cca8cd798dc31d738a0cb6f2efd5803d62f6ef9f1c"
+   },
+   {
+    "bytes": 533578,
+    "cache_index": 36,
+    "category": "bottle",
+    "event": 75,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/036.png",
+    "role": "normal_train",
+    "sha256": "9302580815770c06ed9fccad8512b25d3e80053c35dfeb35d743dd5c907761ee"
+   },
+   {
+    "bytes": 532100,
+    "cache_index": 96,
+    "category": "bottle",
+    "event": 76,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/096.png",
+    "role": "normal_train",
+    "sha256": "4fb0a3c26dc80d417473f52c3d6d5c7c410bac411b8e86391b0e23a5b0eec5cb"
+   },
+   {
+    "bytes": 535636,
+    "cache_index": 9,
+    "category": "bottle",
+    "event": 77,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/009.png",
+    "role": "normal_train",
+    "sha256": "935dd12766cf96bbdeb48ba5801a896cbd7047212f601077d1adef0db9a6ae57"
+   },
+   {
+    "bytes": 534859,
+    "cache_index": 83,
+    "category": "bottle",
+    "event": 78,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/083.png",
+    "role": "normal_train",
+    "sha256": "2ad85b709cd69e57a816f46ef33da97056a47ed4311a4c6b1d81878bf169fe4e"
+   },
+   {
+    "bytes": 532714,
+    "cache_index": 62,
+    "category": "bottle",
+    "event": 79,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/062.png",
+    "role": "normal_train",
+    "sha256": "bfafe9b9838a8668983da26610405ea0e5f31c3564a4746e80a79722085f56a2"
+   },
+   {
+    "bytes": 536010,
+    "cache_index": 84,
+    "category": "bottle",
+    "event": 80,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/084.png",
+    "role": "normal_train",
+    "sha256": "bb3c89c1d05c96c49283f1143b56695e0374741d18e40902b7d5cb857a778e0c"
+   },
+   {
+    "bytes": 532370,
+    "cache_index": 18,
+    "category": "bottle",
+    "event": 81,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/018.png",
+    "role": "normal_train",
+    "sha256": "83b1d0683d6c9dbf41ab72464838991bbb931dff24d644cd8e4bf7582ef784ce"
+   },
+   {
+    "bytes": 531517,
+    "cache_index": 17,
+    "category": "bottle",
+    "event": 82,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/017.png",
+    "role": "normal_train",
+    "sha256": "7d546aa84dbfe0c37b19346fa88e579d6b45b3075073e0ba3f1e2e8657e6cefb"
+   },
+   {
+    "bytes": 537224,
+    "cache_index": 75,
+    "category": "bottle",
+    "event": 83,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/075.png",
+    "role": "normal_train",
+    "sha256": "1f87cfa2cc3e2152ee3593e2092cc48e23132c4aaea23de20ef4547a2bb612a9"
+   },
+   {
+    "bytes": 532924,
+    "cache_index": 67,
+    "category": "bottle",
+    "event": 84,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/067.png",
+    "role": "normal_train",
+    "sha256": "0dff6a5f0dbc1cff776a090aa6fac8943497081470e6c454d38239b625bc8daa"
+   },
+   {
+    "bytes": 529772,
+    "cache_index": 13,
+    "category": "bottle",
+    "event": 85,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/013.png",
+    "role": "normal_train",
+    "sha256": "13d287cd1cc8b7e7e09ecb74594f7a30d94c35fd5e95b9421b2081d9ead6aa36"
+   },
+   {
+    "bytes": 527283,
+    "cache_index": 48,
+    "category": "bottle",
+    "event": 86,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/048.png",
+    "role": "normal_train",
+    "sha256": "15fa6566a8c01bfcd546f0cf2b34f7e351c9f10126b77ea3ad6ddb9200e21398"
+   },
+   {
+    "bytes": 525700,
+    "cache_index": 39,
+    "category": "bottle",
+    "event": 87,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/039.png",
+    "role": "normal_train",
+    "sha256": "663b485f3c271b3c7fd83c3312339c09010e7bc81dcb95d5a4f5646bb776aaaf"
+   },
+   {
+    "bytes": 534191,
+    "cache_index": 21,
+    "category": "bottle",
+    "event": 88,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/021.png",
+    "role": "normal_train",
+    "sha256": "92fe0a4a396df3bc95852130a063c241486dccb21ac54017145265a1a5dd72f2"
+   },
+   {
+    "bytes": 542078,
+    "cache_index": 64,
+    "category": "bottle",
+    "event": 89,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/064.png",
+    "role": "normal_train",
+    "sha256": "7d8468608a182806104633419bb09162dbc314247e1040226199f594ee6b6e8e"
+   },
+   {
+    "bytes": 544261,
+    "cache_index": 88,
+    "category": "bottle",
+    "event": 90,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/088.png",
+    "role": "normal_train",
+    "sha256": "53c201c39528e848f3b046eb2c29ff7f02c6bd4933c330a5394ab3a1af5b1879"
+   },
+   {
+    "bytes": 527203,
+    "cache_index": 38,
+    "category": "bottle",
+    "event": 91,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/038.png",
+    "role": "normal_train",
+    "sha256": "905e9e23f2c982de65f7687ad31d35c750f4812cf681b7263b6cd072548d474d"
+   },
+   {
+    "bytes": 525273,
+    "cache_index": 27,
+    "category": "bottle",
+    "event": 92,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/027.png",
+    "role": "normal_train",
+    "sha256": "c3d7ae38ba8602d8effc716068bb71a4e67d4c0acddd9caf5ec761d3f2853372"
+   },
+   {
+    "bytes": 531511,
+    "cache_index": 14,
+    "category": "bottle",
+    "event": 93,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/014.png",
+    "role": "normal_train",
+    "sha256": "a8826579631c43c66b2e0d33f00cf6d5beac3dcab0cadf50bec3c8837a329288"
+   },
+   {
+    "bytes": 526376,
+    "cache_index": 73,
+    "category": "bottle",
+    "event": 94,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/073.png",
+    "role": "normal_train",
+    "sha256": "afdbf14a9e365688685b3bf1ece84ae649927fa96a14cbf8fa546b481aa6af78"
+   },
+   {
+    "bytes": 532643,
+    "cache_index": 33,
+    "category": "bottle",
+    "event": 95,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/033.png",
+    "role": "normal_train",
+    "sha256": "16e52b8b32fcaa6295840300340287fed67abcaf1d4ee9d8edd5e674e46b17ca"
+   },
+   {
+    "bytes": 527287,
+    "cache_index": 58,
+    "category": "bottle",
+    "event": 96,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/058.png",
+    "role": "normal_train",
+    "sha256": "af31fae36d103e0142ba02f91359e963a50277d8af341d738e8463560dafdf86"
+   },
+   {
+    "bytes": 538806,
+    "cache_index": 86,
+    "category": "bottle",
+    "event": 97,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/086.png",
+    "role": "normal_train",
+    "sha256": "b440fd1c2dc1b8621dae3697a59b75be7046675045c8bc91715f755962435738"
+   },
+   {
+    "bytes": 536345,
+    "cache_index": 43,
+    "category": "bottle",
+    "event": 98,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/043.png",
+    "role": "normal_train",
+    "sha256": "6174ef1513643d78ff3228e0e117208b55febcd10b2b86e16c65c26ad9df3c0c"
+   },
+   {
+    "bytes": 538074,
+    "cache_index": 99,
+    "category": "bottle",
+    "event": 99,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/099.png",
+    "role": "normal_train",
+    "sha256": "e1a4c992c162158ced8b193ba0a9f6633fa2ed317f345946db4d46733de9eddb"
+   },
+   {
+    "bytes": 531453,
+    "cache_index": 51,
+    "category": "bottle",
+    "event": 100,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/051.png",
+    "role": "normal_train",
+    "sha256": "0e3eeb97862eaa2125829f6f6336036b3ce72ab6e8bcf8795bce2c28d8ea425f"
+   },
+   {
+    "bytes": 535660,
+    "cache_index": 146,
+    "category": "bottle",
+    "event": 301,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/146.png",
+    "role": "normal_train",
+    "sha256": "227c97eca0417a674392776fd7656d30a52af454835b84fdfb021dcbcdae5ec4"
+   },
+   {
+    "bytes": 540898,
+    "cache_index": 142,
+    "category": "bottle",
+    "event": 302,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/142.png",
+    "role": "normal_train",
+    "sha256": "a814867244980bcb110736f1dde7dcca3eb17e710f0a7bae4d2b1f5efe06f005"
+   },
+   {
+    "bytes": 529818,
+    "cache_index": 139,
+    "category": "bottle",
+    "event": 303,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/139.png",
+    "role": "normal_train",
+    "sha256": "1072c0c297215735147490bdc7cf954a3d2703a897d7455b67e8684f353e4ed9"
+   },
+   {
+    "bytes": 532124,
+    "cache_index": 115,
+    "category": "bottle",
+    "event": 304,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/115.png",
+    "role": "normal_train",
+    "sha256": "458a7e5623885f31ec175d1bd517e3e60b21f1e06de113573c00f6c917f8bd69"
+   },
+   {
+    "bytes": 542235,
+    "cache_index": 122,
+    "category": "bottle",
+    "event": 305,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/122.png",
+    "role": "normal_train",
+    "sha256": "31d47d2f89ce2d347e5bf13a30263e57845a2afa1ce942b8b7c09a5d5d3b0828"
+   },
+   {
+    "bytes": 525479,
+    "cache_index": 134,
+    "category": "bottle",
+    "event": 306,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/134.png",
+    "role": "normal_train",
+    "sha256": "ce3d2d784e15987c508213c87ea538e4dd82639856ce1ffd5701b175143249d4"
+   },
+   {
+    "bytes": 535106,
+    "cache_index": 114,
+    "category": "bottle",
+    "event": 307,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/114.png",
+    "role": "normal_train",
+    "sha256": "36d4e92d88ef92c638b5dbf17667a001b98beb6213acd7eeaf411be54c930bca"
+   },
+   {
+    "bytes": 536553,
+    "cache_index": 108,
+    "category": "bottle",
+    "event": 308,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/108.png",
+    "role": "normal_train",
+    "sha256": "c2af50f74c6d58638e645a9fb055ab56439d0e67a4da8daa63d00e61220c47b0"
+   },
+   {
+    "bytes": 532208,
+    "cache_index": 123,
+    "category": "bottle",
+    "event": 309,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/123.png",
+    "role": "normal_train",
+    "sha256": "3b43b81d89c9e3ba46c91ba2eef5c86c932626d91e8ed1ecf53b2a657075f0cd"
+   },
+   {
+    "bytes": 529550,
+    "cache_index": 113,
+    "category": "bottle",
+    "event": 310,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/113.png",
+    "role": "normal_train",
+    "sha256": "8799b98307e89010a0266eaccdacc20c72048b5866d2e9c01119375cd94c8d03"
+   },
+   {
+    "bytes": 525271,
+    "cache_index": 143,
+    "category": "bottle",
+    "event": 311,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/143.png",
+    "role": "normal_train",
+    "sha256": "ec15d8a9a4d1a476b96e03ffbaf3607362f6f80f42c6f968a17d7984c63d3794"
+   },
+   {
+    "bytes": 529579,
+    "cache_index": 105,
+    "category": "bottle",
+    "event": 312,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/105.png",
+    "role": "normal_train",
+    "sha256": "c4de3ba2c7d63be43db74b68fa16188f3e00cb4a2c7d51a8e37b84ab02c1b4d2"
+   },
+   {
+    "bytes": 537670,
+    "cache_index": 147,
+    "category": "bottle",
+    "event": 313,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/147.png",
+    "role": "normal_train",
+    "sha256": "effbfa26216c3804c353abf7fa8a15b802612706fc929d6176bef6ce17882652"
+   },
+   {
+    "bytes": 533708,
+    "cache_index": 104,
+    "category": "bottle",
+    "event": 314,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/104.png",
+    "role": "normal_train",
+    "sha256": "e5647ac4f4f8bd8b2a717efabfa810e88760718a3e9e402e130db44b2f0bc58a"
+   },
+   {
+    "bytes": 535412,
+    "cache_index": 124,
+    "category": "bottle",
+    "event": 315,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/124.png",
+    "role": "normal_train",
+    "sha256": "6a58ec43b155b45b76d076437925e4f167f04091748a508048d5ff96c1104136"
+   },
+   {
+    "bytes": 537381,
+    "cache_index": 109,
+    "category": "bottle",
+    "event": 316,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/109.png",
+    "role": "normal_train",
+    "sha256": "21762b7de09dcabc7934dc0c493575036cf26830ebf23492ecd6f6ce15c056c9"
+   },
+   {
+    "bytes": 532776,
+    "cache_index": 133,
+    "category": "bottle",
+    "event": 317,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/133.png",
+    "role": "normal_train",
+    "sha256": "7406eeb9d09eacdcf9ea6c54637e5586d188a0be44615cba24723bafbd547029"
+   },
+   {
+    "bytes": 534077,
+    "cache_index": 103,
+    "category": "bottle",
+    "event": 318,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/103.png",
+    "role": "normal_train",
+    "sha256": "46ca5e6ad7e75e3289a64eb6e8ac045253c9b6fe730dc1a0c913ec3a89c54803"
+   },
+   {
+    "bytes": 539098,
+    "cache_index": 121,
+    "category": "bottle",
+    "event": 319,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/121.png",
+    "role": "normal_train",
+    "sha256": "e776eef773529b358c1c300eabb3840115b8d30bf9e4c0e349d7c84fe0360433"
+   },
+   {
+    "bytes": 538511,
+    "cache_index": 137,
+    "category": "bottle",
+    "event": 320,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/137.png",
+    "role": "normal_train",
+    "sha256": "73af601ed1d53e3ef2d320bf9e9d37f66190b372ee12a183a0e163d4b7301e4b"
+   },
+   {
+    "bytes": 538203,
+    "cache_index": 107,
+    "category": "bottle",
+    "event": 321,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/107.png",
+    "role": "normal_train",
+    "sha256": "a5a5db9a4c258216dfdfef27343b7b51bb866556927f08c2aa475be9afd00ab9"
+   },
+   {
+    "bytes": 532189,
+    "cache_index": 110,
+    "category": "bottle",
+    "event": 322,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/110.png",
+    "role": "normal_train",
+    "sha256": "319d8fecca8a1c0f16a3e809598c8fead6716184b74d29a43a8de4dd0d4d6408"
+   },
+   {
+    "bytes": 529730,
+    "cache_index": 131,
+    "category": "bottle",
+    "event": 323,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/131.png",
+    "role": "normal_train",
+    "sha256": "0c3bd83326c85b3ecec654964a8fec78e16010777146ac5709028ff3c430db76"
+   },
+   {
+    "bytes": 528247,
+    "cache_index": 135,
+    "category": "bottle",
+    "event": 324,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/135.png",
+    "role": "normal_train",
+    "sha256": "0340069a42fff669cc7b902d001cad76c636a65cbd47e521dfe21172fcc244fb"
+   },
+   {
+    "bytes": 542645,
+    "cache_index": 116,
+    "category": "bottle",
+    "event": 325,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/116.png",
+    "role": "normal_train",
+    "sha256": "4ddfaaeec9edb8483cd037577e3f78a1642737f2894189b128327c3bf19fa485"
+   },
+   {
+    "bytes": 539887,
+    "cache_index": 129,
+    "category": "bottle",
+    "event": 326,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/129.png",
+    "role": "normal_train",
+    "sha256": "0c4c543d0d3f770119334e438b619b649fa84316225ee323bd3c2a558ce35c4f"
+   },
+   {
+    "bytes": 534205,
+    "cache_index": 132,
+    "category": "bottle",
+    "event": 327,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/132.png",
+    "role": "normal_train",
+    "sha256": "fb22cbb08c73151c8aa89c415d88b23688dccf394444243f04e9c192f2de83b1"
+   },
+   {
+    "bytes": 533665,
+    "cache_index": 130,
+    "category": "bottle",
+    "event": 328,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/130.png",
+    "role": "normal_train",
+    "sha256": "dd2b011340ba2b28f471e25c24cd70e86cf5501f6a7d4f413c568503a15721fe"
+   },
+   {
+    "bytes": 537244,
+    "cache_index": 127,
+    "category": "bottle",
+    "event": 329,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/127.png",
+    "role": "normal_train",
+    "sha256": "f21003dd0ed9f30ed6dee799023e198c5acd034c96c0b902acb6f71ca978cd2d"
+   },
+   {
+    "bytes": 533004,
+    "cache_index": 141,
+    "category": "bottle",
+    "event": 330,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/141.png",
+    "role": "normal_train",
+    "sha256": "3ae2b333497d25fb2bc7833a9cf99591c85c0ce8b857eb13c84fe6ff8fa99886"
+   },
+   {
+    "bytes": 543486,
+    "cache_index": 145,
+    "category": "bottle",
+    "event": 331,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/145.png",
+    "role": "normal_train",
+    "sha256": "964f0ba0b2bd34352267b72b4d8d4aa5bc447b7accdb3ac30c30b3f59d73c5fa"
+   },
+   {
+    "bytes": 534415,
+    "cache_index": 112,
+    "category": "bottle",
+    "event": 332,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/112.png",
+    "role": "normal_train",
+    "sha256": "54f1cbac4964908eea641c2c61a283c98055b5330a7ae85596abb75b883041ec"
+   },
+   {
+    "bytes": 532247,
+    "cache_index": 106,
+    "category": "bottle",
+    "event": 333,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/106.png",
+    "role": "normal_train",
+    "sha256": "3a2700ef2b72514e52b11af74a2b1e9a8bc22155391e6dd2a45540b91c682e53"
+   },
+   {
+    "bytes": 532062,
+    "cache_index": 136,
+    "category": "bottle",
+    "event": 334,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/136.png",
+    "role": "normal_train",
+    "sha256": "dee19a0c68ba61c18615ed8516ece0b6f072427e77ba57b93aca4798cfb1b979"
+   },
+   {
+    "bytes": 537998,
+    "cache_index": 128,
+    "category": "bottle",
+    "event": 335,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/128.png",
+    "role": "normal_train",
+    "sha256": "80de6ae7a48146eb91e9e8cc51d107f6fa1d2114598156e625b7ba1ab2d894bc"
+   },
+   {
+    "bytes": 542218,
+    "cache_index": 101,
+    "category": "bottle",
+    "event": 336,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/101.png",
+    "role": "normal_train",
+    "sha256": "2d7c15f07db47803d9f631772b08b32d33df095df5d51c32a2ace9c1c7883568"
+   },
+   {
+    "bytes": 532073,
+    "cache_index": 117,
+    "category": "bottle",
+    "event": 337,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/117.png",
+    "role": "normal_train",
+    "sha256": "94ce4a1ae16cea15ec2cd49deb1fde4461ad3b17956019c428904d1480fac2c2"
+   },
+   {
+    "bytes": 536779,
+    "cache_index": 119,
+    "category": "bottle",
+    "event": 338,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/119.png",
+    "role": "normal_train",
+    "sha256": "cf1cdb1de9963e0acb7d97d8f26d7b78902026d65408b5d43b2e851aaffb81d4"
+   },
+   {
+    "bytes": 542168,
+    "cache_index": 118,
+    "category": "bottle",
+    "event": 339,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/118.png",
+    "role": "normal_train",
+    "sha256": "786cbe4aa69cdba4b0f1dcc1aecb37b47cd6f8e0558c2fd73b9a8c811efddae1"
+   },
+   {
+    "bytes": 530001,
+    "cache_index": 100,
+    "category": "bottle",
+    "event": 340,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/100.png",
+    "role": "normal_train",
+    "sha256": "f3b65510a1f6480b73b7072ccd05d154cd66dda782de1628ea68045a50c129d0"
+   },
+   {
+    "bytes": 532657,
+    "cache_index": 125,
+    "category": "bottle",
+    "event": 341,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/125.png",
+    "role": "normal_train",
+    "sha256": "8d3909fa8bf034d1cdb026bcb216a498debc272c20d5f78f2ad6a0a788be7eb3"
+   },
+   {
+    "bytes": 530572,
+    "cache_index": 111,
+    "category": "bottle",
+    "event": 342,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/111.png",
+    "role": "normal_train",
+    "sha256": "141e42f26599992fea73fa005382ad25bb75518aeabbfd8d705ac83bfca1ecae"
+   },
+   {
+    "bytes": 547692,
+    "cache_index": 144,
+    "category": "bottle",
+    "event": 343,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/144.png",
+    "role": "normal_train",
+    "sha256": "73891507bcb540604d8bf4269ec73bb8121cd088813b70857f386330c07ce1ed"
+   },
+   {
+    "bytes": 531354,
+    "cache_index": 126,
+    "category": "bottle",
+    "event": 344,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/126.png",
+    "role": "normal_train",
+    "sha256": "944059e23461e9720ccf90348e03ae5d401bc470d96e5f2ff6f2609a851c5afb"
+   },
+   {
+    "bytes": 526464,
+    "cache_index": 148,
+    "category": "bottle",
+    "event": 345,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/148.png",
+    "role": "normal_train",
+    "sha256": "23b47753e2badee3fa340475d4896b2a17677c3d11d276a9a251c10e155bd36c"
+   },
+   {
+    "bytes": 530921,
+    "cache_index": 120,
+    "category": "bottle",
+    "event": 346,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/120.png",
+    "role": "normal_train",
+    "sha256": "b569d619e8e419448ff8ea6e708a3f999e348efed72d19895cd947a25c398315"
+   },
+   {
+    "bytes": 530122,
+    "cache_index": 138,
+    "category": "bottle",
+    "event": 347,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/138.png",
+    "role": "normal_train",
+    "sha256": "be3e7df715fd4d0072670f7058c70c7374475700272b8af7c95846d0eed75766"
+   },
+   {
+    "bytes": 536753,
+    "cache_index": 149,
+    "category": "bottle",
+    "event": 348,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/149.png",
+    "role": "normal_train",
+    "sha256": "444a2d7be71e2cc32928cbdbe379c3f3c9e219362e4c6189ac188e5029e404d4"
+   },
+   {
+    "bytes": 539051,
+    "cache_index": 102,
+    "category": "bottle",
+    "event": 349,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/102.png",
+    "role": "normal_train",
+    "sha256": "5386d806e16ce5d9d015cd90fe1b191c335b6b6e64026f41fa7bf14e603dc65e"
+   },
+   {
+    "bytes": 530930,
+    "cache_index": 140,
+    "category": "bottle",
+    "event": 350,
+    "hw": [
+     900,
+     900
+    ],
+    "mode": "RGB",
+    "relative_path": "bottle/train/good/140.png",
+    "role": "normal_train",
+    "sha256": "f2719c759aefc178d546217dc97640fb0f641b3dbba5735f3ce5629249cb3c47"
+   }
+  ],
+  "carpet": [
+   {
+    "bytes": 1955867,
+    "cache_index": 12,
+    "category": "carpet",
+    "event": 101,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/012.png",
+    "role": "normal_train",
+    "sha256": "acd4c9828e485067ad2d3e9ac23c7917a9ce4969717cf76bcdfcb962beeb86dc"
+   },
+   {
+    "bytes": 1874789,
+    "cache_index": 42,
+    "category": "carpet",
+    "event": 102,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/042.png",
+    "role": "normal_train",
+    "sha256": "996eb457a5e8a7d245f8e74d6d7681e5f22ba26c5587e8484ee84005bbfc5976"
+   },
+   {
+    "bytes": 1840484,
+    "cache_index": 28,
+    "category": "carpet",
+    "event": 103,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/028.png",
+    "role": "normal_train",
+    "sha256": "7bc973fd6488ab32d2cbebca0db1ec57cb59299fc04b4ea643d7117fb3d007ef"
+   },
+   {
+    "bytes": 1864860,
+    "cache_index": 68,
+    "category": "carpet",
+    "event": 104,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/068.png",
+    "role": "normal_train",
+    "sha256": "85bd2c8481eb6eec32ca1b2451ad24826e5f14fce5e0c572aeeb2fa03ebe9535"
+   },
+   {
+    "bytes": 1866699,
+    "cache_index": 79,
+    "category": "carpet",
+    "event": 105,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/079.png",
+    "role": "normal_train",
+    "sha256": "8576b1041d14a8d67e08a482909cf068e0343a1ba2daa194df51c422cd2dc22b"
+   },
+   {
+    "bytes": 1895039,
+    "cache_index": 89,
+    "category": "carpet",
+    "event": 106,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/089.png",
+    "role": "normal_train",
+    "sha256": "ef81b3f58f31220a432b456f136fe0cc8fc8c1045026de76d6eec5608659ed33"
+   },
+   {
+    "bytes": 1839393,
+    "cache_index": 72,
+    "category": "carpet",
+    "event": 107,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/072.png",
+    "role": "normal_train",
+    "sha256": "b60cd8431fd680a2d7a50a661a47c2758eb42b58f29f4841757dee12bf62dcfe"
+   },
+   {
+    "bytes": 1850352,
+    "cache_index": 61,
+    "category": "carpet",
+    "event": 108,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/061.png",
+    "role": "normal_train",
+    "sha256": "85fabd8d55f20ec137d6dee465576b8194704010768128435380cadb8c763c49"
+   },
+   {
+    "bytes": 1840811,
+    "cache_index": 15,
+    "category": "carpet",
+    "event": 109,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/015.png",
+    "role": "normal_train",
+    "sha256": "07238397645af0b2072bff3476debb46b3cb9a3504b515c6018fc389fa727186"
+   },
+   {
+    "bytes": 1899740,
+    "cache_index": 88,
+    "category": "carpet",
+    "event": 110,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/088.png",
+    "role": "normal_train",
+    "sha256": "5036ee492bc75d1995a04c8941fa1965f2119fa827c7a8070ca7f98fea4b6eca"
+   },
+   {
+    "bytes": 1819147,
+    "cache_index": 18,
+    "category": "carpet",
+    "event": 111,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/018.png",
+    "role": "normal_train",
+    "sha256": "feb358329e99472d2b51c9caffbdf6efd470249bf5f66fb374a116a2c1292799"
+   },
+   {
+    "bytes": 1883964,
+    "cache_index": 99,
+    "category": "carpet",
+    "event": 112,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/099.png",
+    "role": "normal_train",
+    "sha256": "33ace2eba8566fbdd95bf3e9952bf4c8f44b8405aff6cae60a1c1bb8763417b8"
+   },
+   {
+    "bytes": 1862132,
+    "cache_index": 16,
+    "category": "carpet",
+    "event": 113,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/016.png",
+    "role": "normal_train",
+    "sha256": "9de57d9cb40aeba7007d7884c66d8135737d8129a04c44340a9f1d3228092fde"
+   },
+   {
+    "bytes": 1792038,
+    "cache_index": 8,
+    "category": "carpet",
+    "event": 114,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/008.png",
+    "role": "normal_train",
+    "sha256": "f8bb03175ad9a71851601d99ea05b4b773e5ec8159efea7d3a315e16cdd44f67"
+   },
+   {
+    "bytes": 1912124,
+    "cache_index": 86,
+    "category": "carpet",
+    "event": 115,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/086.png",
+    "role": "normal_train",
+    "sha256": "f509c49382594823650924a4733411031ae7c1d134a1eb3fe4fba9fcae67cb74"
+   },
+   {
+    "bytes": 1835583,
+    "cache_index": 29,
+    "category": "carpet",
+    "event": 116,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/029.png",
+    "role": "normal_train",
+    "sha256": "41d2e86e59f79b1efb379ab24ae12033d20a9e37fc77fa746f245efa8629c220"
+   },
+   {
+    "bytes": 1984414,
+    "cache_index": 34,
+    "category": "carpet",
+    "event": 117,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/034.png",
+    "role": "normal_train",
+    "sha256": "a129ebd71ec50199517d7d837a905df19eed4d7eaf7860506b6cfed073f34d2b"
+   },
+   {
+    "bytes": 1916306,
+    "cache_index": 0,
+    "category": "carpet",
+    "event": 118,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/000.png",
+    "role": "normal_train",
+    "sha256": "9fd2420a125701bb31dc8025cbf62cc7152dc04505fe5f151b782493e303f39e"
+   },
+   {
+    "bytes": 1852914,
+    "cache_index": 80,
+    "category": "carpet",
+    "event": 119,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/080.png",
+    "role": "normal_train",
+    "sha256": "f26d90791537181c869fe3ae12de756bdcc6cc4c8a68a1865b08c4eae4708389"
+   },
+   {
+    "bytes": 1936275,
+    "cache_index": 74,
+    "category": "carpet",
+    "event": 120,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/074.png",
+    "role": "normal_train",
+    "sha256": "9449940739741ad86a307c9791b8f7c737b0601e3eda8f6fef6fde7f49504a88"
+   },
+   {
+    "bytes": 1905059,
+    "cache_index": 94,
+    "category": "carpet",
+    "event": 121,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/094.png",
+    "role": "normal_train",
+    "sha256": "662ab5bf0a7881fe9353e9a2efb738ae4cc910f39095e529d58e151259c8234f"
+   },
+   {
+    "bytes": 1907817,
+    "cache_index": 83,
+    "category": "carpet",
+    "event": 122,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/083.png",
+    "role": "normal_train",
+    "sha256": "ee89e464aeb193b54c06889e82729a07184b04d9ad8971b30e6039321aefbcd7"
+   },
+   {
+    "bytes": 1835934,
+    "cache_index": 53,
+    "category": "carpet",
+    "event": 123,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/053.png",
+    "role": "normal_train",
+    "sha256": "6ed850f5b07566bda5632ed34c69d66c248da43ec087eb885a0aee73b3fbcb85"
+   },
+   {
+    "bytes": 1826773,
+    "cache_index": 52,
+    "category": "carpet",
+    "event": 124,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/052.png",
+    "role": "normal_train",
+    "sha256": "a5c024af8d016ba7574abba1035fa59309bf3419a675f9556c06bd765e324bf4"
+   },
+   {
+    "bytes": 1873244,
+    "cache_index": 37,
+    "category": "carpet",
+    "event": 125,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/037.png",
+    "role": "normal_train",
+    "sha256": "bec2fe2ffe8042dc6d4199fb54527b502f1d3b0a48dd6221165396705b5641ad"
+   },
+   {
+    "bytes": 1810800,
+    "cache_index": 21,
+    "category": "carpet",
+    "event": 126,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/021.png",
+    "role": "normal_train",
+    "sha256": "b3728949d05fde3385128d3ecffb548681450d379eae98b75f1c62e6a4ba8bd9"
+   },
+   {
+    "bytes": 1850118,
+    "cache_index": 66,
+    "category": "carpet",
+    "event": 127,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/066.png",
+    "role": "normal_train",
+    "sha256": "34d6797ac06ee2332d64b8ad7552ab5ba4e868a0b29179816ceea2d6f4f47d5a"
+   },
+   {
+    "bytes": 1856411,
+    "cache_index": 35,
+    "category": "carpet",
+    "event": 128,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/035.png",
+    "role": "normal_train",
+    "sha256": "804d6e67c896e5195a21b4b7e827cb94abeb157257a9ede332496e56cab00d6c"
+   },
+   {
+    "bytes": 1954825,
+    "cache_index": 65,
+    "category": "carpet",
+    "event": 129,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/065.png",
+    "role": "normal_train",
+    "sha256": "b195e9ad89a2ee1df8328a03b29707bf969d71c3e7044b4fb32b4039bb25f55b"
+   },
+   {
+    "bytes": 1843312,
+    "cache_index": 75,
+    "category": "carpet",
+    "event": 130,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/075.png",
+    "role": "normal_train",
+    "sha256": "60365626b57e1f0c61114de21491bb1f6336d552ea4ce7b6a001013534b6c551"
+   },
+   {
+    "bytes": 1883932,
+    "cache_index": 31,
+    "category": "carpet",
+    "event": 131,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/031.png",
+    "role": "normal_train",
+    "sha256": "5690f9fd2e6790c82259fa78c287251d3971a71b8522d82ba0a803b1ada4853b"
+   },
+   {
+    "bytes": 1860763,
+    "cache_index": 5,
+    "category": "carpet",
+    "event": 132,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/005.png",
+    "role": "normal_train",
+    "sha256": "1007848bf17b90f34c6d4b0212ad5244eee37c20b13e69254d061468e8489766"
+   },
+   {
+    "bytes": 1832512,
+    "cache_index": 67,
+    "category": "carpet",
+    "event": 133,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/067.png",
+    "role": "normal_train",
+    "sha256": "a775cd5b68a2ec80eae9677fe93d92405e1b0b9cd730aca7736f97f70003150f"
+   },
+   {
+    "bytes": 1853754,
+    "cache_index": 63,
+    "category": "carpet",
+    "event": 134,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/063.png",
+    "role": "normal_train",
+    "sha256": "662e521bb5b75cd05120a0e946375af1d3476a79843cf2cdee2ca816bffa23e0"
+   },
+   {
+    "bytes": 1986653,
+    "cache_index": 44,
+    "category": "carpet",
+    "event": 135,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/044.png",
+    "role": "normal_train",
+    "sha256": "36dd2b08970d9c91a146a74453447315e601e9cca88e5c140bcc600884bffddf"
+   },
+   {
+    "bytes": 1861059,
+    "cache_index": 59,
+    "category": "carpet",
+    "event": 136,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/059.png",
+    "role": "normal_train",
+    "sha256": "cca8bf0ef5173b3068284b3578653a921306591cddd4756e657d59dfba103de2"
+   },
+   {
+    "bytes": 1906105,
+    "cache_index": 85,
+    "category": "carpet",
+    "event": 137,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/085.png",
+    "role": "normal_train",
+    "sha256": "7ee19caddad0678aa819fc738cd1039076c937bd9ed92fb3d196506393649dc3"
+   },
+   {
+    "bytes": 1850153,
+    "cache_index": 69,
+    "category": "carpet",
+    "event": 138,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/069.png",
+    "role": "normal_train",
+    "sha256": "534f1ceb0f1325e239db783dbb8e8cf57ca5163fe257e4cd75b828994cedf7cf"
+   },
+   {
+    "bytes": 1843125,
+    "cache_index": 58,
+    "category": "carpet",
+    "event": 139,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/058.png",
+    "role": "normal_train",
+    "sha256": "182bd84c19b72927346e5b61a0bfdd7826fef5d207bf7d79a3d195b18914b15b"
+   },
+   {
+    "bytes": 1829623,
+    "cache_index": 48,
+    "category": "carpet",
+    "event": 140,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/048.png",
+    "role": "normal_train",
+    "sha256": "c9b4ce7d337aa2ce252579dea23278c8e48c227412c5465d68b53d617ac51f8b"
+   },
+   {
+    "bytes": 1862628,
+    "cache_index": 17,
+    "category": "carpet",
+    "event": 141,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/017.png",
+    "role": "normal_train",
+    "sha256": "05b6a02b6147c1655e7aa6f56f1f434d37a338ed9abdb8027c5fbb4aba780031"
+   },
+   {
+    "bytes": 1835231,
+    "cache_index": 87,
+    "category": "carpet",
+    "event": 142,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/087.png",
+    "role": "normal_train",
+    "sha256": "8a091ede75ead9b27af46e935de54424e80f981afc658961d7c18d8bc2f090cf"
+   },
+   {
+    "bytes": 1867088,
+    "cache_index": 27,
+    "category": "carpet",
+    "event": 143,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/027.png",
+    "role": "normal_train",
+    "sha256": "3b2dadb2b7078f53542d720fdfd46a8752664ca96e9c65e28cb16384df06266f"
+   },
+   {
+    "bytes": 1849101,
+    "cache_index": 43,
+    "category": "carpet",
+    "event": 144,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/043.png",
+    "role": "normal_train",
+    "sha256": "bcc997a698ec80b26e845ed6dcf783d63970dd6741a2f4cb9c1a17e0e774d635"
+   },
+   {
+    "bytes": 1839251,
+    "cache_index": 78,
+    "category": "carpet",
+    "event": 145,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/078.png",
+    "role": "normal_train",
+    "sha256": "a7565666c16d085d71ab5cd3dda61c4b9be709c310a70ae685521d0fce94723a"
+   },
+   {
+    "bytes": 1845686,
+    "cache_index": 14,
+    "category": "carpet",
+    "event": 146,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/014.png",
+    "role": "normal_train",
+    "sha256": "5a282731a7250b3d20c45cf8346d928b9b46d9248c4fb794fd7dd918a0fb24fb"
+   },
+   {
+    "bytes": 1902109,
+    "cache_index": 92,
+    "category": "carpet",
+    "event": 147,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/092.png",
+    "role": "normal_train",
+    "sha256": "c328ea00b56c1a872ef4e1ba4e23ca47cb669921920d7d4ec590cb0e955ce684"
+   },
+   {
+    "bytes": 1910891,
+    "cache_index": 23,
+    "category": "carpet",
+    "event": 148,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/023.png",
+    "role": "normal_train",
+    "sha256": "b50b4f2357daee11d89b44cbd24e9498c419d41183c421d3eb115fc6ae409f41"
+   },
+   {
+    "bytes": 1829525,
+    "cache_index": 22,
+    "category": "carpet",
+    "event": 149,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/022.png",
+    "role": "normal_train",
+    "sha256": "607b5650677c45a0057c1ea135768501edcd789f22a5674037cb6493c6bb851d"
+   },
+   {
+    "bytes": 1852465,
+    "cache_index": 30,
+    "category": "carpet",
+    "event": 150,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/030.png",
+    "role": "normal_train",
+    "sha256": "5b96ce8d388924b090fb4017cdc04c9e13a3eb23779d3b4c9bbffcac19cf4f97"
+   },
+   {
+    "bytes": 1824941,
+    "cache_index": 11,
+    "category": "carpet",
+    "event": 151,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/011.png",
+    "role": "normal_train",
+    "sha256": "01f6b96a0697df5100b75a93f84e84bb051134ac8932bb1e49df35e0d386808a"
+   },
+   {
+    "bytes": 1825844,
+    "cache_index": 76,
+    "category": "carpet",
+    "event": 152,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/076.png",
+    "role": "normal_train",
+    "sha256": "eebfbab836f8c83471deb6d39b53f2cd9838573179575ae196d6ad7051f21403"
+   },
+   {
+    "bytes": 1845952,
+    "cache_index": 62,
+    "category": "carpet",
+    "event": 153,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/062.png",
+    "role": "normal_train",
+    "sha256": "d87b4cb335668ed98bc0af75643638d5aad9e56b88d54a749f0422c2c3871c93"
+   },
+   {
+    "bytes": 1840138,
+    "cache_index": 10,
+    "category": "carpet",
+    "event": 154,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/010.png",
+    "role": "normal_train",
+    "sha256": "c9856854833d85470e17dd30d96919a9140ed5904d9404e50cc58f6c09d4f942"
+   },
+   {
+    "bytes": 1840049,
+    "cache_index": 36,
+    "category": "carpet",
+    "event": 155,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/036.png",
+    "role": "normal_train",
+    "sha256": "64235c5772f9fd8cc4f7a476232155897545cdec0db3edbfeae8f64375ef4b35"
+   },
+   {
+    "bytes": 1832487,
+    "cache_index": 50,
+    "category": "carpet",
+    "event": 156,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/050.png",
+    "role": "normal_train",
+    "sha256": "9636d3fa39388a899af02cbbaa5cbfdcaa203c9f1631f86bd227eb77e25544cd"
+   },
+   {
+    "bytes": 1842375,
+    "cache_index": 4,
+    "category": "carpet",
+    "event": 157,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/004.png",
+    "role": "normal_train",
+    "sha256": "63a3b9eda6c5aa7fcda75d0298089d98357d23071ef8dd51a05a3bde58474b46"
+   },
+   {
+    "bytes": 1880243,
+    "cache_index": 91,
+    "category": "carpet",
+    "event": 158,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/091.png",
+    "role": "normal_train",
+    "sha256": "ecbb8594c1aefad166564dd790d0a462017e2b52276c89074d3858565078ebb3"
+   },
+   {
+    "bytes": 1864727,
+    "cache_index": 81,
+    "category": "carpet",
+    "event": 159,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/081.png",
+    "role": "normal_train",
+    "sha256": "16c90bb15fcaa6d35b230a494efa559050ec7e9fd0c8248d917909d226f7fdf3"
+   },
+   {
+    "bytes": 1831830,
+    "cache_index": 6,
+    "category": "carpet",
+    "event": 160,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/006.png",
+    "role": "normal_train",
+    "sha256": "57c414a078cf2520cd548fb0aa8c8be08d574f8f43c673796a3e08e92e16ff95"
+   },
+   {
+    "bytes": 1846020,
+    "cache_index": 93,
+    "category": "carpet",
+    "event": 161,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/093.png",
+    "role": "normal_train",
+    "sha256": "4ad9716d7abcc8d7447833260e0e842aada7fcdf93af50ef6b852bc424e98cdf"
+   },
+   {
+    "bytes": 1850387,
+    "cache_index": 39,
+    "category": "carpet",
+    "event": 162,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/039.png",
+    "role": "normal_train",
+    "sha256": "8aa0c026dcbfcac13d06bcb471102c637d508bb500fb3976c4254b12ed3a9041"
+   },
+   {
+    "bytes": 1914891,
+    "cache_index": 84,
+    "category": "carpet",
+    "event": 163,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/084.png",
+    "role": "normal_train",
+    "sha256": "7cc8e6a77d2eded214e173eb4daf6352d07939a286624856aace84229b9404f0"
+   },
+   {
+    "bytes": 1847316,
+    "cache_index": 77,
+    "category": "carpet",
+    "event": 164,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/077.png",
+    "role": "normal_train",
+    "sha256": "bd11b72e9da5ea73722349866bf5ee1b59a0cf05512e397be86fb517b8e5eae6"
+   },
+   {
+    "bytes": 1901563,
+    "cache_index": 26,
+    "category": "carpet",
+    "event": 165,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/026.png",
+    "role": "normal_train",
+    "sha256": "30ec8d82297dfc9cfa56f02a443d3b3156d175047da32344d8571335cfd8d1a3"
+   },
+   {
+    "bytes": 1830814,
+    "cache_index": 20,
+    "category": "carpet",
+    "event": 166,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/020.png",
+    "role": "normal_train",
+    "sha256": "5781046fd3d09c1fee7b74632d276bcdfdd2bd693443b3db2659b27353464a27"
+   },
+   {
+    "bytes": 1813037,
+    "cache_index": 54,
+    "category": "carpet",
+    "event": 167,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/054.png",
+    "role": "normal_train",
+    "sha256": "a6843194719f7e9c414d50c4e69b23e457f3e1250f96a391bdfe4b2023c50a6b"
+   },
+   {
+    "bytes": 1829288,
+    "cache_index": 51,
+    "category": "carpet",
+    "event": 168,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/051.png",
+    "role": "normal_train",
+    "sha256": "f0c6ca5ca5ef9f3d9dc96fdcf0ab1106d6a6c83388a6d54c7b5982bf3ca36f1d"
+   },
+   {
+    "bytes": 1892062,
+    "cache_index": 82,
+    "category": "carpet",
+    "event": 169,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/082.png",
+    "role": "normal_train",
+    "sha256": "ff68127939ca6ce5dce7ea29c8897bd86a5bd2cd80675b0a55a885d52d2aca6c"
+   },
+   {
+    "bytes": 1823032,
+    "cache_index": 71,
+    "category": "carpet",
+    "event": 170,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/071.png",
+    "role": "normal_train",
+    "sha256": "c48f8bfc7d3c9d6dbf66f9ac65e60192534022d0d7d191060eaecc961573fe7a"
+   },
+   {
+    "bytes": 1866209,
+    "cache_index": 7,
+    "category": "carpet",
+    "event": 171,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/007.png",
+    "role": "normal_train",
+    "sha256": "8b4a30605880bdce60e7725e7665dd4a2a83e2bfe9238f9bdbae2998aabc3a2d"
+   },
+   {
+    "bytes": 1712261,
+    "cache_index": 64,
+    "category": "carpet",
+    "event": 172,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/064.png",
+    "role": "normal_train",
+    "sha256": "106baa24b5ff12b919e972cbfccf1d5bec46a23fe4318dfc89bc3fe9674f6b6d"
+   },
+   {
+    "bytes": 1883609,
+    "cache_index": 90,
+    "category": "carpet",
+    "event": 173,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/090.png",
+    "role": "normal_train",
+    "sha256": "540dd15971b39853e472444a45961cf64b9972522d22408b8b1f744b18d9e9f1"
+   },
+   {
+    "bytes": 1856982,
+    "cache_index": 60,
+    "category": "carpet",
+    "event": 174,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/060.png",
+    "role": "normal_train",
+    "sha256": "f842a150c7bcf3702c48155883cc9705b810e782180d9a0c2fb2ef2ed463c437"
+   },
+   {
+    "bytes": 1954452,
+    "cache_index": 1,
+    "category": "carpet",
+    "event": 175,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/001.png",
+    "role": "normal_train",
+    "sha256": "beff2c083b8b9213ea6560296dc9295592e9e209f31316df06ea829f082ea51a"
+   },
+   {
+    "bytes": 1831732,
+    "cache_index": 32,
+    "category": "carpet",
+    "event": 176,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/032.png",
+    "role": "normal_train",
+    "sha256": "23e9a01e3141e4e8038f545f9b3a8bd96129f3aecfa0ffc19493ec34b0a61344"
+   },
+   {
+    "bytes": 1873002,
+    "cache_index": 2,
+    "category": "carpet",
+    "event": 177,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/002.png",
+    "role": "normal_train",
+    "sha256": "716386180b348b1f0397cbc18fd4435aa0a17287c0b22e6d1ea895e867829743"
+   },
+   {
+    "bytes": 1861989,
+    "cache_index": 13,
+    "category": "carpet",
+    "event": 178,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/013.png",
+    "role": "normal_train",
+    "sha256": "28988eb2d6a65434acc79c5c32977f0ca35731d61d1445141b47f53fa731bfe6"
+   },
+   {
+    "bytes": 1820977,
+    "cache_index": 19,
+    "category": "carpet",
+    "event": 179,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/019.png",
+    "role": "normal_train",
+    "sha256": "7457ae1f21367f853d46d379677dbeffca9e7133665133b364aa4aded79b8856"
+   },
+   {
+    "bytes": 1870809,
+    "cache_index": 45,
+    "category": "carpet",
+    "event": 180,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/045.png",
+    "role": "normal_train",
+    "sha256": "30596752a28d066451fc97e9a601b5b0adcd6c4445ad585e3a1be3f7d6f85309"
+   },
+   {
+    "bytes": 1845519,
+    "cache_index": 40,
+    "category": "carpet",
+    "event": 181,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/040.png",
+    "role": "normal_train",
+    "sha256": "9e35f34233a30f41ea231e487e0d63bb23244014b83a27c56941a743ee468793"
+   },
+   {
+    "bytes": 1824353,
+    "cache_index": 56,
+    "category": "carpet",
+    "event": 182,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/056.png",
+    "role": "normal_train",
+    "sha256": "fe0974c4c0e9fa162f85539a5c5de7d8cacdb74a71ad16010537e11007f31d28"
+   },
+   {
+    "bytes": 1848294,
+    "cache_index": 3,
+    "category": "carpet",
+    "event": 183,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/003.png",
+    "role": "normal_train",
+    "sha256": "eea9fefe64679fa744362a95ba8873ecb8ff70cf40cf795080d2e6631811f918"
+   },
+   {
+    "bytes": 1882652,
+    "cache_index": 33,
+    "category": "carpet",
+    "event": 184,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/033.png",
+    "role": "normal_train",
+    "sha256": "b696f52430caf941d8004ff2f0c7cc3412a80557d6f5ca3785128d1c05ab1daf"
+   },
+   {
+    "bytes": 1847677,
+    "cache_index": 38,
+    "category": "carpet",
+    "event": 185,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/038.png",
+    "role": "normal_train",
+    "sha256": "a156e35953a3d9a23bfabe7d113015bbc5bf2d72c66e278aa9d664d38a2d13f4"
+   },
+   {
+    "bytes": 1908144,
+    "cache_index": 97,
+    "category": "carpet",
+    "event": 186,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/097.png",
+    "role": "normal_train",
+    "sha256": "a2cc881423459fa29489b218f9261762e38851ab0656161228c5ace8884cb54f"
+   },
+   {
+    "bytes": 1844947,
+    "cache_index": 25,
+    "category": "carpet",
+    "event": 187,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/025.png",
+    "role": "normal_train",
+    "sha256": "e064a0d5f2893989bc3ddff4bb59b4ab6c336de23965a5f2d7201f71a8d41f17"
+   },
+   {
+    "bytes": 1917563,
+    "cache_index": 96,
+    "category": "carpet",
+    "event": 188,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/096.png",
+    "role": "normal_train",
+    "sha256": "23f1edf6fcd461293d1b23a6ec1e46c7455e1194a7e438965c4559e176c04b0e"
+   },
+   {
+    "bytes": 1861601,
+    "cache_index": 70,
+    "category": "carpet",
+    "event": 189,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/070.png",
+    "role": "normal_train",
+    "sha256": "75a78f4ed5b24b0c6509afe4f90fdb1bcbfcecb39438a17cf4af935af09b3cc4"
+   },
+   {
+    "bytes": 1841110,
+    "cache_index": 46,
+    "category": "carpet",
+    "event": 190,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/046.png",
+    "role": "normal_train",
+    "sha256": "04d2f756efdbf507c9bf54a1adb731087f8c4aebc0f3694300bd503085143955"
+   },
+   {
+    "bytes": 1894410,
+    "cache_index": 98,
+    "category": "carpet",
+    "event": 191,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/098.png",
+    "role": "normal_train",
+    "sha256": "bccaa9ba45dc7b07a679474fc6a4ba6eb76fafd090b18e2ddc38afc4bc4a6612"
+   },
+   {
+    "bytes": 1937461,
+    "cache_index": 55,
+    "category": "carpet",
+    "event": 192,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/055.png",
+    "role": "normal_train",
+    "sha256": "538e816cb0a423b9c2eca0ace533e909c77bed6e0d57567d44504a802dc34031"
+   },
+   {
+    "bytes": 1843803,
+    "cache_index": 9,
+    "category": "carpet",
+    "event": 193,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/009.png",
+    "role": "normal_train",
+    "sha256": "606989c99e13c6efcf650ec2e8aa5aa0f492f59c04e7086b2cb61182d4003e9a"
+   },
+   {
+    "bytes": 1831198,
+    "cache_index": 73,
+    "category": "carpet",
+    "event": 194,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/073.png",
+    "role": "normal_train",
+    "sha256": "abd857fdca93d10d841c234ece01a2ed81c487c65e819de216a787674bba1b66"
+   },
+   {
+    "bytes": 1869835,
+    "cache_index": 24,
+    "category": "carpet",
+    "event": 195,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/024.png",
+    "role": "normal_train",
+    "sha256": "b421b6c3c70c61a52063a9c11d0770d3af683169d01a2afce1a61c439eb5dbcc"
+   },
+   {
+    "bytes": 1845042,
+    "cache_index": 47,
+    "category": "carpet",
+    "event": 196,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/047.png",
+    "role": "normal_train",
+    "sha256": "a8e578e586dacc41f2e2ab852fa9907a2a7b6896f29e2d4301f3e78d95724848"
+   },
+   {
+    "bytes": 1831863,
+    "cache_index": 41,
+    "category": "carpet",
+    "event": 197,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/041.png",
+    "role": "normal_train",
+    "sha256": "695904bdc54e253844a66fd0dbd0ccaebf2c283881128b817c35702f16d08fee"
+   },
+   {
+    "bytes": 1829909,
+    "cache_index": 57,
+    "category": "carpet",
+    "event": 198,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/057.png",
+    "role": "normal_train",
+    "sha256": "87e1b924baf6381c87e24d0336e15714618c1ceb641afeb66ef22143ca76f5ee"
+   },
+   {
+    "bytes": 1866632,
+    "cache_index": 95,
+    "category": "carpet",
+    "event": 199,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/095.png",
+    "role": "normal_train",
+    "sha256": "7242e687c9247559993ad472fe9eb492d45c7d1e2e9a4dc70a9f5fa49181ffef"
+   },
+   {
+    "bytes": 1807124,
+    "cache_index": 49,
+    "category": "carpet",
+    "event": 200,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "carpet/train/good/049.png",
+    "role": "normal_train",
+    "sha256": "31a0ebf879d6e6022e2aab73d8424147809b6110bc3fe83925106fa270de841c"
+   }
+  ],
+  "hazelnut": [
+   {
+    "bytes": 1215489,
+    "cache_index": 42,
+    "category": "hazelnut",
+    "event": 201,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/042.png",
+    "role": "normal_train",
+    "sha256": "4eb69f3e9fb8d1761137a7120c76e2b65ae0cd3df838059283511172f982766b"
+   },
+   {
+    "bytes": 1220783,
+    "cache_index": 0,
+    "category": "hazelnut",
+    "event": 202,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/000.png",
+    "role": "normal_train",
+    "sha256": "5e28a714fa36ef5198c683058b607435b792974cdd23f3e0810b887dbdfe7112"
+   },
+   {
+    "bytes": 1226181,
+    "cache_index": 13,
+    "category": "hazelnut",
+    "event": 203,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/013.png",
+    "role": "normal_train",
+    "sha256": "511fb2e58ff750e69aea2aab59b95301e409ca923645e08452e06614b12688a4"
+   },
+   {
+    "bytes": 1213570,
+    "cache_index": 34,
+    "category": "hazelnut",
+    "event": 204,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/034.png",
+    "role": "normal_train",
+    "sha256": "8de5ed5e444b4eebc879e4f7d01b3273e992a9ddd573a399102341101a538870"
+   },
+   {
+    "bytes": 1220271,
+    "cache_index": 7,
+    "category": "hazelnut",
+    "event": 205,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/007.png",
+    "role": "normal_train",
+    "sha256": "b2679a80a85894a7a7bb465a7fb53f5f03d40d5b5b2fe8e0e516a4624802abb7"
+   },
+   {
+    "bytes": 1211435,
+    "cache_index": 61,
+    "category": "hazelnut",
+    "event": 206,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/061.png",
+    "role": "normal_train",
+    "sha256": "066d3e7756c99787530861d4665c1c6dc31cafef89c47b3b84174e99077fdff4"
+   },
+   {
+    "bytes": 1248685,
+    "cache_index": 98,
+    "category": "hazelnut",
+    "event": 207,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/098.png",
+    "role": "normal_train",
+    "sha256": "d32ce1eb75301e8234c7384f8f18b8c638804b3b7ae1729cb3f3c2826b55036e"
+   },
+   {
+    "bytes": 1204126,
+    "cache_index": 72,
+    "category": "hazelnut",
+    "event": 208,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/072.png",
+    "role": "normal_train",
+    "sha256": "488e59bbf74e717b100afc0f1a095cacd1d5af15750c1e8d034ac530c7b74990"
+   },
+   {
+    "bytes": 1218462,
+    "cache_index": 9,
+    "category": "hazelnut",
+    "event": 209,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/009.png",
+    "role": "normal_train",
+    "sha256": "1502087011ec6a5ec6e089e64506526f1f46fa9e852aba88b2add9b02f99f0ec"
+   },
+   {
+    "bytes": 1191960,
+    "cache_index": 65,
+    "category": "hazelnut",
+    "event": 210,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/065.png",
+    "role": "normal_train",
+    "sha256": "772d7a9ddf436911372ca95c01b8a75c57efd449612607f177c1f647f31efcc5"
+   },
+   {
+    "bytes": 1241322,
+    "cache_index": 30,
+    "category": "hazelnut",
+    "event": 211,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/030.png",
+    "role": "normal_train",
+    "sha256": "18ed753119a42f0f825cb895d5f5de7335ff4d07d8318eddd275622b857fe85b"
+   },
+   {
+    "bytes": 1237484,
+    "cache_index": 74,
+    "category": "hazelnut",
+    "event": 212,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/074.png",
+    "role": "normal_train",
+    "sha256": "4fdd45c9018f55ebcf1698322a24a94c91a70905c5fad10f2d6deccadf4583f0"
+   },
+   {
+    "bytes": 1226816,
+    "cache_index": 31,
+    "category": "hazelnut",
+    "event": 213,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/031.png",
+    "role": "normal_train",
+    "sha256": "83932d60362bdd287d2fd67ec8f94e0b385dab0d4bda6e43acd765b312d44ed7"
+   },
+   {
+    "bytes": 1245284,
+    "cache_index": 18,
+    "category": "hazelnut",
+    "event": 214,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/018.png",
+    "role": "normal_train",
+    "sha256": "a587db87c9fb3ab62b44cfadd48aa7530eae91b2b06f1f54f86f6f2df74037d9"
+   },
+   {
+    "bytes": 1224244,
+    "cache_index": 26,
+    "category": "hazelnut",
+    "event": 215,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/026.png",
+    "role": "normal_train",
+    "sha256": "e82bcfd2e70b5e53fff4f1f9087dcec5f82e4fe81557c55c6a53b9fbefbbc821"
+   },
+   {
+    "bytes": 1240329,
+    "cache_index": 6,
+    "category": "hazelnut",
+    "event": 216,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/006.png",
+    "role": "normal_train",
+    "sha256": "0cfed0af8c0d3b69101e01849aea21ddd791a55e1f032c1a235de353190d47fc"
+   },
+   {
+    "bytes": 1242077,
+    "cache_index": 94,
+    "category": "hazelnut",
+    "event": 217,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/094.png",
+    "role": "normal_train",
+    "sha256": "8bc2c5692b8dfc9c0e730700afbd515d502771400ba0fa69aef5174ce248f4dc"
+   },
+   {
+    "bytes": 1211076,
+    "cache_index": 11,
+    "category": "hazelnut",
+    "event": 218,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/011.png",
+    "role": "normal_train",
+    "sha256": "ac46ac9b51f6af9eaf033f03615270ef9fb59608dbfbd8a386871be3a04f0303"
+   },
+   {
+    "bytes": 1240450,
+    "cache_index": 64,
+    "category": "hazelnut",
+    "event": 219,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/064.png",
+    "role": "normal_train",
+    "sha256": "30c89ab11bb7dc860825b44232858af32117020c65044a5ee8ba9e8c13102519"
+   },
+   {
+    "bytes": 1207458,
+    "cache_index": 2,
+    "category": "hazelnut",
+    "event": 220,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/002.png",
+    "role": "normal_train",
+    "sha256": "96ec0d30fb80620a0c3dc09173a856cda9681a24c383866272a04f05e360c2d2"
+   },
+   {
+    "bytes": 1238778,
+    "cache_index": 96,
+    "category": "hazelnut",
+    "event": 221,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/096.png",
+    "role": "normal_train",
+    "sha256": "5d782722dc4a1e4550a725947bbfea626032c853ef81f1684d9ef4aaead9ebd6"
+   },
+   {
+    "bytes": 1216190,
+    "cache_index": 14,
+    "category": "hazelnut",
+    "event": 222,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/014.png",
+    "role": "normal_train",
+    "sha256": "7924bcfefa9736647abdf63409ce279d6df11a8e03b0aaf5bc0f9fb4db5ef601"
+   },
+   {
+    "bytes": 1185700,
+    "cache_index": 40,
+    "category": "hazelnut",
+    "event": 223,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/040.png",
+    "role": "normal_train",
+    "sha256": "18a5be656efd03bdf835d9f82447266ddd8286998f50ed1c4f579f61997f89fe"
+   },
+   {
+    "bytes": 1232147,
+    "cache_index": 75,
+    "category": "hazelnut",
+    "event": 224,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/075.png",
+    "role": "normal_train",
+    "sha256": "129e725e85dbf92f9770a7734d51fe7945d2a37d6a07050fd3fd08589c1135ff"
+   },
+   {
+    "bytes": 1209698,
+    "cache_index": 52,
+    "category": "hazelnut",
+    "event": 225,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/052.png",
+    "role": "normal_train",
+    "sha256": "9eea9e5664857778fa69b1a48dfb83c0194e4df6eecc10a17b556262a2818697"
+   },
+   {
+    "bytes": 1238718,
+    "cache_index": 22,
+    "category": "hazelnut",
+    "event": 226,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/022.png",
+    "role": "normal_train",
+    "sha256": "cd7bad4679b8ae131c2fae3e1444be8a046d4fe4c05c6fe17920acd2a94fcd18"
+   },
+   {
+    "bytes": 1209919,
+    "cache_index": 43,
+    "category": "hazelnut",
+    "event": 227,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/043.png",
+    "role": "normal_train",
+    "sha256": "25b3a8a5ddcaea6ac23c3ecf10cd5d29ea8da76a424f86c381ecb3bf29d7acee"
+   },
+   {
+    "bytes": 1234555,
+    "cache_index": 20,
+    "category": "hazelnut",
+    "event": 228,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/020.png",
+    "role": "normal_train",
+    "sha256": "494cc33938368c16c7c5e54a276646094b4692221c223f297cd2ce6140c0ec33"
+   },
+   {
+    "bytes": 1250535,
+    "cache_index": 48,
+    "category": "hazelnut",
+    "event": 229,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/048.png",
+    "role": "normal_train",
+    "sha256": "91e023f37d325c9e7c0dbb4095b75e97cbc7f83a3904313d730f3710d65809cb"
+   },
+   {
+    "bytes": 1220803,
+    "cache_index": 38,
+    "category": "hazelnut",
+    "event": 230,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/038.png",
+    "role": "normal_train",
+    "sha256": "22c11a735356eb06c02887071130d31d0c577ccb1b124ede99a59964abdc3df4"
+   },
+   {
+    "bytes": 1200135,
+    "cache_index": 91,
+    "category": "hazelnut",
+    "event": 231,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/091.png",
+    "role": "normal_train",
+    "sha256": "96fc17dd2aa6caa569d35175e8ab434af58f8b7afec0e312ac02e32ae8155f87"
+   },
+   {
+    "bytes": 1193061,
+    "cache_index": 68,
+    "category": "hazelnut",
+    "event": 232,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/068.png",
+    "role": "normal_train",
+    "sha256": "ca58734ba1bdb92ebc58a796563d49cb97c5d1b7fdcf171717d82be65c7b091e"
+   },
+   {
+    "bytes": 1219462,
+    "cache_index": 8,
+    "category": "hazelnut",
+    "event": 233,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/008.png",
+    "role": "normal_train",
+    "sha256": "7cc3bc930ceca4b58cc45050dd4aed66e42dbc7270f90a275b692adea1031c2b"
+   },
+   {
+    "bytes": 1201448,
+    "cache_index": 67,
+    "category": "hazelnut",
+    "event": 234,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/067.png",
+    "role": "normal_train",
+    "sha256": "a230979abc6bf38c939fec720ecc4dd048e5aeca740ff9844eebf4c52033a466"
+   },
+   {
+    "bytes": 1227493,
+    "cache_index": 80,
+    "category": "hazelnut",
+    "event": 235,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/080.png",
+    "role": "normal_train",
+    "sha256": "0ed0130049e1e531990f8271a2eb8f66f54523b011ae9a2a08c83808811ad3a9"
+   },
+   {
+    "bytes": 1241575,
+    "cache_index": 4,
+    "category": "hazelnut",
+    "event": 236,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/004.png",
+    "role": "normal_train",
+    "sha256": "de53dc392f6cdae2bb25e325de6c159af78552529fc2bdb35a0b8d7d7466e2f3"
+   },
+   {
+    "bytes": 1187924,
+    "cache_index": 60,
+    "category": "hazelnut",
+    "event": 237,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/060.png",
+    "role": "normal_train",
+    "sha256": "62a0ba45bcd84f8d7543dc1ed15404631d8ed22642cbb15f3edb40325d36131d"
+   },
+   {
+    "bytes": 1227187,
+    "cache_index": 16,
+    "category": "hazelnut",
+    "event": 238,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/016.png",
+    "role": "normal_train",
+    "sha256": "beb6c9bc9657b1af2e73254cf26dd42c4730ac774e3bbf5330ae765bf97591ee"
+   },
+   {
+    "bytes": 1225099,
+    "cache_index": 10,
+    "category": "hazelnut",
+    "event": 239,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/010.png",
+    "role": "normal_train",
+    "sha256": "4b3cc485775daaf8512305aae869799b6f5659833a4b1176df181c9ff7d9d102"
+   },
+   {
+    "bytes": 1219124,
+    "cache_index": 45,
+    "category": "hazelnut",
+    "event": 240,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/045.png",
+    "role": "normal_train",
+    "sha256": "6ed17d5e35bdd633329cfc306f70f64e6aff7237f8db0c23cb4e0b962b9208e6"
+   },
+   {
+    "bytes": 1208160,
+    "cache_index": 57,
+    "category": "hazelnut",
+    "event": 241,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/057.png",
+    "role": "normal_train",
+    "sha256": "0f00cfb28fe427a614d4e0efc531e32dbb1f7c69c00547f1d113efc546f80e26"
+   },
+   {
+    "bytes": 1227207,
+    "cache_index": 46,
+    "category": "hazelnut",
+    "event": 242,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/046.png",
+    "role": "normal_train",
+    "sha256": "cf96b346e6f0c42848213dd5ad21ccc0522e65a5ded251c29b354630646571fc"
+   },
+   {
+    "bytes": 1211685,
+    "cache_index": 44,
+    "category": "hazelnut",
+    "event": 243,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/044.png",
+    "role": "normal_train",
+    "sha256": "87d7922417c797664d349fae40d053fc91ae654661d961e15f9b59fdd40357f1"
+   },
+   {
+    "bytes": 1210380,
+    "cache_index": 53,
+    "category": "hazelnut",
+    "event": 244,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/053.png",
+    "role": "normal_train",
+    "sha256": "0168ba32104cae80e89badf8a99b6156709d2188b49704313ea303999c8f0541"
+   },
+   {
+    "bytes": 1217287,
+    "cache_index": 15,
+    "category": "hazelnut",
+    "event": 245,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/015.png",
+    "role": "normal_train",
+    "sha256": "8f7016b3f534a3c985794d13ba3b0671b9d6a5c99cedf365c44211e67fb93100"
+   },
+   {
+    "bytes": 1238261,
+    "cache_index": 93,
+    "category": "hazelnut",
+    "event": 246,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/093.png",
+    "role": "normal_train",
+    "sha256": "0aa0d7360b89831df97282708ea7481d56d5e37dea0fd420c9e16c46507de19c"
+   },
+   {
+    "bytes": 1256354,
+    "cache_index": 29,
+    "category": "hazelnut",
+    "event": 247,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/029.png",
+    "role": "normal_train",
+    "sha256": "9d2d1961563fad4154122c8df531fd344b969f079e67239f7ada16df4c6449b5"
+   },
+   {
+    "bytes": 1213612,
+    "cache_index": 99,
+    "category": "hazelnut",
+    "event": 248,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/099.png",
+    "role": "normal_train",
+    "sha256": "047606d80b09c5127dfaee903892b36ee3da4f2465ff22944b4f3133f9c0f4ba"
+   },
+   {
+    "bytes": 1218075,
+    "cache_index": 32,
+    "category": "hazelnut",
+    "event": 249,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/032.png",
+    "role": "normal_train",
+    "sha256": "a3b61d6441085765fffee76d58ee4d0d53994834df88cf017dbc015f0521abd6"
+   },
+   {
+    "bytes": 1237841,
+    "cache_index": 36,
+    "category": "hazelnut",
+    "event": 250,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/036.png",
+    "role": "normal_train",
+    "sha256": "6e83bea3a12d5ddd822864c830ef58c009974598a16c0cdced09b5ae1fd163a9"
+   },
+   {
+    "bytes": 1238227,
+    "cache_index": 24,
+    "category": "hazelnut",
+    "event": 251,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/024.png",
+    "role": "normal_train",
+    "sha256": "c61c8d090cef85bcfa841c5646570e6b8662a8b057e923781eadd96362610e02"
+   },
+   {
+    "bytes": 1223509,
+    "cache_index": 84,
+    "category": "hazelnut",
+    "event": 252,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/084.png",
+    "role": "normal_train",
+    "sha256": "d1dfecfccff58de00ac478d803137821bb66c7a1fe6f11a5572e9e565f6eebc8"
+   },
+   {
+    "bytes": 1227021,
+    "cache_index": 79,
+    "category": "hazelnut",
+    "event": 253,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/079.png",
+    "role": "normal_train",
+    "sha256": "53f6615931fcfa9637e883d7fb016d1b0b3072666af0a4eb98f9f192520a2d8b"
+   },
+   {
+    "bytes": 1221892,
+    "cache_index": 62,
+    "category": "hazelnut",
+    "event": 254,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/062.png",
+    "role": "normal_train",
+    "sha256": "e5aeffe866c2e8151ecb81cadd7c13b5130e31cc3044a22b0a5e2d9ea4b38945"
+   },
+   {
+    "bytes": 1237933,
+    "cache_index": 5,
+    "category": "hazelnut",
+    "event": 255,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/005.png",
+    "role": "normal_train",
+    "sha256": "90a3f7e86066c8558d81b2c2f71ecbb7ad38de78d195deddbb3d78f0348dbb4d"
+   },
+   {
+    "bytes": 1241113,
+    "cache_index": 37,
+    "category": "hazelnut",
+    "event": 256,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/037.png",
+    "role": "normal_train",
+    "sha256": "2e0a42bed3aecbeaf6f8ef95714218fb30414599e49753db5758e3521765ad26"
+   },
+   {
+    "bytes": 1202522,
+    "cache_index": 69,
+    "category": "hazelnut",
+    "event": 257,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/069.png",
+    "role": "normal_train",
+    "sha256": "e28645109eda367b25b81a3b8017eb87ac393f06b88284f91c65f1970a3cce07"
+   },
+   {
+    "bytes": 1210535,
+    "cache_index": 12,
+    "category": "hazelnut",
+    "event": 258,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/012.png",
+    "role": "normal_train",
+    "sha256": "ac46f6aa2cc8618d5d04b468390a5c9cd2f331dd3cbbfd80f69b9013f05eef0d"
+   },
+   {
+    "bytes": 1209145,
+    "cache_index": 77,
+    "category": "hazelnut",
+    "event": 259,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/077.png",
+    "role": "normal_train",
+    "sha256": "32ad7d17941a6af43fe7d5ece2dd63c1bd347e6446f4f8982507b34b5f0b2534"
+   },
+   {
+    "bytes": 1243736,
+    "cache_index": 47,
+    "category": "hazelnut",
+    "event": 260,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/047.png",
+    "role": "normal_train",
+    "sha256": "57069fc5337366161a88d3ae8a57d24cb719da5370f6a01ec1736f094a52b0dd"
+   },
+   {
+    "bytes": 1235639,
+    "cache_index": 25,
+    "category": "hazelnut",
+    "event": 261,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/025.png",
+    "role": "normal_train",
+    "sha256": "e24ccc4a25de3a8e29a7525c83bb26b82479a8cb7f56546aa1a15ab6d9fdea99"
+   },
+   {
+    "bytes": 1190734,
+    "cache_index": 66,
+    "category": "hazelnut",
+    "event": 262,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/066.png",
+    "role": "normal_train",
+    "sha256": "d80b10bf14426186b55b13ffb85458db9bae8d391af5c917fb8b48b868b0359a"
+   },
+   {
+    "bytes": 1247085,
+    "cache_index": 97,
+    "category": "hazelnut",
+    "event": 263,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/097.png",
+    "role": "normal_train",
+    "sha256": "40fbb6924ea6dfd6eba0f739a128dde1d2a4a529534918323003b15251f74efe"
+   },
+   {
+    "bytes": 1245230,
+    "cache_index": 17,
+    "category": "hazelnut",
+    "event": 264,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/017.png",
+    "role": "normal_train",
+    "sha256": "69afd4367cd59aa28925a4b51762f312452538c2d99ee24da5bda03bd7e613ab"
+   },
+   {
+    "bytes": 1218717,
+    "cache_index": 63,
+    "category": "hazelnut",
+    "event": 265,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/063.png",
+    "role": "normal_train",
+    "sha256": "51dcbd0ebcb09fa53a8580f612cfe75f4de94de364588a417f5668a182d3f583"
+   },
+   {
+    "bytes": 1218144,
+    "cache_index": 58,
+    "category": "hazelnut",
+    "event": 266,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/058.png",
+    "role": "normal_train",
+    "sha256": "941ba13184d646b1d0ff4597e77cdde0417633d9b6473ebce527ba5a85f862e8"
+   },
+   {
+    "bytes": 1227736,
+    "cache_index": 35,
+    "category": "hazelnut",
+    "event": 267,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/035.png",
+    "role": "normal_train",
+    "sha256": "eb04fc36b4c0ae79618083768bea5ae29576f7668c57e0eb07cfc035a7789888"
+   },
+   {
+    "bytes": 1254116,
+    "cache_index": 19,
+    "category": "hazelnut",
+    "event": 268,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/019.png",
+    "role": "normal_train",
+    "sha256": "f322442e8fa1090958394de84b7779831fef1075d2620e7add58b95ee0ef709b"
+   },
+   {
+    "bytes": 1231643,
+    "cache_index": 50,
+    "category": "hazelnut",
+    "event": 269,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/050.png",
+    "role": "normal_train",
+    "sha256": "ce8c41dfbffa358397855acfb78eb921ff6a82b5afc8d82c4cf2ea8255397c59"
+   },
+   {
+    "bytes": 1229849,
+    "cache_index": 86,
+    "category": "hazelnut",
+    "event": 270,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/086.png",
+    "role": "normal_train",
+    "sha256": "32ddf0b83ddd5002cbc9f428957f092e41cfb9b130830c79cb0c31cf4b71c8b0"
+   },
+   {
+    "bytes": 1213391,
+    "cache_index": 23,
+    "category": "hazelnut",
+    "event": 271,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/023.png",
+    "role": "normal_train",
+    "sha256": "ad4e4bbbb4b7b3fb8feec207171f31a9cf7b3aa81fbcfc94559ab2c16059b441"
+   },
+   {
+    "bytes": 1193591,
+    "cache_index": 88,
+    "category": "hazelnut",
+    "event": 272,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/088.png",
+    "role": "normal_train",
+    "sha256": "81600b80994cc3a8d1eab62763e7a12666b6ed245b72230cd5a23918fd4da692"
+   },
+   {
+    "bytes": 1238525,
+    "cache_index": 28,
+    "category": "hazelnut",
+    "event": 273,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/028.png",
+    "role": "normal_train",
+    "sha256": "bfb9cd351d329652e40da9bbbde26f222cbedb071b5fa718fc27847bca0ae8ee"
+   },
+   {
+    "bytes": 1227957,
+    "cache_index": 85,
+    "category": "hazelnut",
+    "event": 274,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/085.png",
+    "role": "normal_train",
+    "sha256": "b4e290a9cd857fc7e29154b4004d3acc68e60e6c8e6341308b61cb27d50585c5"
+   },
+   {
+    "bytes": 1179623,
+    "cache_index": 59,
+    "category": "hazelnut",
+    "event": 275,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/059.png",
+    "role": "normal_train",
+    "sha256": "0086140dd1cfb2429c8c0297c78c50b1eb1aabcdf3515ee45d7a4f0e78783a4b"
+   },
+   {
+    "bytes": 1218866,
+    "cache_index": 78,
+    "category": "hazelnut",
+    "event": 276,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/078.png",
+    "role": "normal_train",
+    "sha256": "16b7a5e1de6bb2f30f013a118316d36a23e88a391ac66350305788565ea75161"
+   },
+   {
+    "bytes": 1227593,
+    "cache_index": 3,
+    "category": "hazelnut",
+    "event": 277,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/003.png",
+    "role": "normal_train",
+    "sha256": "7c20b778f1226beb943485c0489373a8185fa5debbc8c371398e2d5762189cf4"
+   },
+   {
+    "bytes": 1252470,
+    "cache_index": 27,
+    "category": "hazelnut",
+    "event": 278,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/027.png",
+    "role": "normal_train",
+    "sha256": "d3dc1ae45d7e30a003fb6d6594e8aea3b0962148e09dafa03112845dd7849a5b"
+   },
+   {
+    "bytes": 1195525,
+    "cache_index": 87,
+    "category": "hazelnut",
+    "event": 279,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/087.png",
+    "role": "normal_train",
+    "sha256": "fd1c39a5c23181ff0ad59077ba37b632ac7d9411a91f5c76caf630c9d3ce4696"
+   },
+   {
+    "bytes": 1199124,
+    "cache_index": 51,
+    "category": "hazelnut",
+    "event": 280,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/051.png",
+    "role": "normal_train",
+    "sha256": "e06aacdfaef72de9018e74d3635f0d604043b0a3345dd8d64b8d301dd02d4aef"
+   },
+   {
+    "bytes": 1198073,
+    "cache_index": 70,
+    "category": "hazelnut",
+    "event": 281,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/070.png",
+    "role": "normal_train",
+    "sha256": "1c08bef49ab9525cd481f8863397b2f62b83ebed71754a1d4af4561166ebc8ad"
+   },
+   {
+    "bytes": 1244612,
+    "cache_index": 21,
+    "category": "hazelnut",
+    "event": 282,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/021.png",
+    "role": "normal_train",
+    "sha256": "786230e31458269c8aa6923596ca1b0612ef9db7443289ced6370070f2a4fe20"
+   },
+   {
+    "bytes": 1213368,
+    "cache_index": 83,
+    "category": "hazelnut",
+    "event": 283,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/083.png",
+    "role": "normal_train",
+    "sha256": "6dd0d47338aae4c506fcd0d7b9d741405eda47a0181bbb34d247fdf78cae24fd"
+   },
+   {
+    "bytes": 1212596,
+    "cache_index": 81,
+    "category": "hazelnut",
+    "event": 284,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/081.png",
+    "role": "normal_train",
+    "sha256": "fc0565151b436ec068300777f058d76c35bf1b98fe0d3c79d149b8ca67cc1c67"
+   },
+   {
+    "bytes": 1200855,
+    "cache_index": 55,
+    "category": "hazelnut",
+    "event": 285,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/055.png",
+    "role": "normal_train",
+    "sha256": "96399a843e97213e31eda9a5ae1c72b5ed4e06a4b057adb89397e7842c11d0cb"
+   },
+   {
+    "bytes": 1236084,
+    "cache_index": 33,
+    "category": "hazelnut",
+    "event": 286,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/033.png",
+    "role": "normal_train",
+    "sha256": "13d073c307a9feb5076a5ac1ae84273db65af44eed438d5b85d9d22a5b313914"
+   },
+   {
+    "bytes": 1236135,
+    "cache_index": 92,
+    "category": "hazelnut",
+    "event": 287,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/092.png",
+    "role": "normal_train",
+    "sha256": "b83b459296538ee94c2920d64ed74b3f1e217a09390a90f1e9c4b3951052338c"
+   },
+   {
+    "bytes": 1233020,
+    "cache_index": 73,
+    "category": "hazelnut",
+    "event": 288,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/073.png",
+    "role": "normal_train",
+    "sha256": "0eae96bb9f7ac8ce9eae5552570d70f5b5ffd6c67a5f95c2347df451ac99f52e"
+   },
+   {
+    "bytes": 1239534,
+    "cache_index": 49,
+    "category": "hazelnut",
+    "event": 289,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/049.png",
+    "role": "normal_train",
+    "sha256": "ca68c6dafcf5a5f1d2352687db72f9062a31634f00fe2dd6f524aa1a20420f8c"
+   },
+   {
+    "bytes": 1223011,
+    "cache_index": 76,
+    "category": "hazelnut",
+    "event": 290,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/076.png",
+    "role": "normal_train",
+    "sha256": "4a80b58814f47f201b8e3a17007cb077ccb05680979488a879ef157644a63175"
+   },
+   {
+    "bytes": 1205048,
+    "cache_index": 89,
+    "category": "hazelnut",
+    "event": 291,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/089.png",
+    "role": "normal_train",
+    "sha256": "2662e06c87173d48438aa4e484c680d4f0e786331b34400c47c6acf92eff2697"
+   },
+   {
+    "bytes": 1238875,
+    "cache_index": 82,
+    "category": "hazelnut",
+    "event": 292,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/082.png",
+    "role": "normal_train",
+    "sha256": "0d9219baec610361e3d733acc4329ce742a5b0abe64b848a40d48b343da38fac"
+   },
+   {
+    "bytes": 1198722,
+    "cache_index": 90,
+    "category": "hazelnut",
+    "event": 293,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/090.png",
+    "role": "normal_train",
+    "sha256": "131ba0d5d20f27da4a8e1c8292a8cea09e86a60067d3417213e9bd77bf8a1458"
+   },
+   {
+    "bytes": 1219938,
+    "cache_index": 41,
+    "category": "hazelnut",
+    "event": 294,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/041.png",
+    "role": "normal_train",
+    "sha256": "e8f821c1c0b300fb0108360e48397bc79d34eb7104ef3af4fd5e7679a29a949b"
+   },
+   {
+    "bytes": 1198215,
+    "cache_index": 71,
+    "category": "hazelnut",
+    "event": 295,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/071.png",
+    "role": "normal_train",
+    "sha256": "6faa9036b613944c7c1d1d0671d9aef2b5afafd50ccc70ea1cc261d87a363651"
+   },
+   {
+    "bytes": 1192009,
+    "cache_index": 1,
+    "category": "hazelnut",
+    "event": 296,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/001.png",
+    "role": "normal_train",
+    "sha256": "612e2884069ce4ca26c96b9e885d54cee1cf3f16256c83a74b985966c4098c4f"
+   },
+   {
+    "bytes": 1206167,
+    "cache_index": 54,
+    "category": "hazelnut",
+    "event": 297,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/054.png",
+    "role": "normal_train",
+    "sha256": "0ecae93f321fc4d5d8dcf4b6e809c8b750c882e43da90d82918537b8c4f30e46"
+   },
+   {
+    "bytes": 1202447,
+    "cache_index": 39,
+    "category": "hazelnut",
+    "event": 298,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/039.png",
+    "role": "normal_train",
+    "sha256": "d866fb87108075e90160efea2e4812232a40b46cc55c12f1cc7b4db6e06449ad"
+   },
+   {
+    "bytes": 1234757,
+    "cache_index": 95,
+    "category": "hazelnut",
+    "event": 299,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/095.png",
+    "role": "normal_train",
+    "sha256": "cf6ca17d952b2cf4a89f59465ebfe746a8194d15683f7252947e7108e8eff48b"
+   },
+   {
+    "bytes": 1214440,
+    "cache_index": 56,
+    "category": "hazelnut",
+    "event": 300,
+    "hw": [
+     1024,
+     1024
+    ],
+    "mode": "RGB",
+    "relative_path": "hazelnut/train/good/056.png",
+    "role": "normal_train",
+    "sha256": "66458c5980494274552836c04f0d157ab4876f4be631db1e0b53707d5627df1c"
+   }
+  ]
+ }
+}

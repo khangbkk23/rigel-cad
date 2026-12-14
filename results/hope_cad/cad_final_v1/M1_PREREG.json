@@ -1,0 +1,28 @@
+{
+ "cohorts": [
+  "full",
+  "no_p1dev"
+ ],
+ "metrics": "exact native Pixel AP (ties grouped), masks never resized; R_D 256^2 maps bilinear to native; Image AUROC on the official top-1% R_D score; pooled AP from 65,536-bin histograms; bootstrap 1000 reps stratified within task x label, seed 20261104+j",
+ "protocol_lock_v1": "0f299905c00fd9d0cf9698c1f92b6e1a45b583b8199db7ee7ace4ff0dbca274a",
+ "rule": "Retention headroom of the baseline on the full MVTec test (seed-mean macro native forgetting F = mean_{j<15} AP[j,j] - AP[15,j], 95% paired image-bootstrap CI): MATERIAL iff F >= 0.02 and CI lower > 0; SMALL iff CI upper < 0.02; otherwise AMBIGUOUS. Descriptive; the official test is historically exposed.",
+ "seeds": [
+  2711,
+  2712,
+  2713
+ ],
+ "sources": {
+  "exps/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+  "exps/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
+  "exps/cadfinal/m1.py": "e1620e986e4a4cc402580f440dd73bf2864a0def2d5e443b64134ea708043e67",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/calm/stats.py": "1c9316863d87b1f49761c2dd8ed8dded3472ee0d5bec4bb2c898f067fda68f01",
+  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
+ },
+ "utc": "2026-11-04T00:13:22Z"
+}

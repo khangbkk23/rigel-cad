@@ -1,0 +1,16 @@
+{
+ "files": {
+  "MPDD_MANIFEST.json": "c397edb65f62ba29f88dda5b9d0f956b7ef2d85f018201694642080c85484feb",
+  "NORMAL.json": "2b4c2367dabba081607f53c64366f09c6773aaaf4bec33d4b30c05ed21f68c93"
+ },
+ "mpdd_train_features": {
+  "mpdd_bracket_black_train.pt": "ec3cf520055d5e226605ef3b200f2696e7618faaeed0ddcb9a40d3d635b4ca7c",
+  "mpdd_bracket_brown_train.pt": "0cb9f6fef950c12c847d2fef3fc5dd7aa89f1a89f581aab640271ebc199adb69",
+  "mpdd_bracket_white_train.pt": "f8c7ee075b8f14445eaf01f0da34296cd7cfdf3362d4d0120945dd9273187ed7",
+  "mpdd_connector_train.pt": "93bcb1295e6b6f88782d116307f1db3c78ebb441535bd954268cff22906bf317",
+  "mpdd_metal_plate_train.pt": "b30f2f26aa2b3bfdab79c496faa28dfa7d4d2f33167cfbe8dbda3821d0e0713d",
+  "mpdd_tubes_train.pt": "f864bdbc0a8d4e1d67ea50ee00d943d1cf538f567030c57cf6fe6524f3299ad6"
+ },
+ "repro_note": "PARITY.json and COST.json not produced: VisA-DEV parity inputs (cmsb devr caches) no longer exist; cost is not a reproduction gate",
+ "task_sha256_at_prep_seal": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206"
+}

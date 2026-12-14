@@ -1,0 +1,66 @@
+{
+  "cuda_available": false,
+  "decision": "feasible; P0c full-size update run completed in 730s; full native readout/extraction cost is new and measured separately; no held-out scores used",
+  "device": "cpu",
+  "free_disk_bytes": 9043243008,
+  "prior_P0c_resource_reference": {
+    "methods": {
+      "FULL784_GREEDY": {
+        "descriptors": 274400,
+        "descriptors_per_second": 470.9253421930665,
+        "inference_ms_per_image": 11.708137636371806,
+        "max_persistent_bytes": 8386832,
+        "read_images": 176,
+        "read_seconds": 2.060632224001438,
+        "update_ms_per_arrival": 1664.8074116142627,
+        "update_seconds": 582.6825940649919
+      },
+      "FULL784_RESERVOIR": {
+        "descriptors": 274400,
+        "descriptors_per_second": 70051.05081133683,
+        "inference_ms_per_image": 10.23802415911167,
+        "max_persistent_bytes": 8386720,
+        "read_images": 176,
+        "read_seconds": 1.801892252003654,
+        "update_ms_per_arrival": 11.191837822839911,
+        "update_seconds": 3.917143237993969
+      },
+      "GRID16_GREEDY_REFERENCE": {
+        "descriptors": 5600,
+        "descriptors_per_second": 96.86416067894237,
+        "inference_ms_per_image": 10.40416552841996,
+        "max_persistent_bytes": 8386832,
+        "read_images": 176,
+        "read_seconds": 1.831133133001913,
+        "update_ms_per_arrival": 165.1797722486052,
+        "update_seconds": 57.81292028701182
+      }
+    },
+    "shared": {
+      "checkpoint_file_bytes": 343282995,
+      "clean_cache_file_bytes": 2119609073,
+      "peak_rss_bytes": 756125696,
+      "runtime_seconds": 730.4089691939998,
+      "transient_full_grid_input_bytes": 2408448
+    }
+  },
+  "projected_new_payload_bytes": 419430400,
+  "synthetic_timings": {
+    "FULL784_GREEDY": {
+      "occupied": 784,
+      "synthetic_readout_seconds": 0.04170879299999797,
+      "synthetic_update_seconds": 2.9716909009994197
+    },
+    "FULL784_RESERVOIR": {
+      "occupied": 784,
+      "synthetic_readout_seconds": 0.040962913999464945,
+      "synthetic_update_seconds": 0.009556013000292296
+    },
+    "GRID16_GREEDY": {
+      "occupied": 784,
+      "synthetic_readout_seconds": 0.03738886399969488,
+      "synthetic_update_seconds": 4.095884250999916
+    }
+  },
+  "threads": 4
+}

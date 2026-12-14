@@ -1,0 +1,533 @@
+{
+  "files": {
+    "exps/task_p/p2h/PROTOCOL.md": {
+      "bytes": 11844,
+      "sha256": "7cd6ca6c817778c9723351f31e49e345a818bde596674a3be4a7ded9669877ae"
+    },
+    "exps/task_p/p2h/__init__.py": {
+      "bytes": 79,
+      "sha256": "6b20c6960dbd642afd24aa57a07bce534db09d423ede4ba54c7aae8b255ab32c"
+    },
+    "exps/task_p/p2h/analyze_engineering.py": {
+      "bytes": 5333,
+      "sha256": "9e29db0ee12f5e5e9e030b8ff0519d7e4bf278f2d037a8f6ab9c67c988e8eaf4"
+    },
+    "exps/task_p/p2h/capture_sources.py": {
+      "bytes": 968,
+      "sha256": "9d990adc310917c13eb46e5345ef2272609856e417a089ed79d2cee504122b50"
+    },
+    "exps/task_p/p2h/check_contracts.py": {
+      "bytes": 5940,
+      "sha256": "1de70878dc282159541be834683ae2e6276d099cf72ab3fc3b79a21f04157c63"
+    },
+    "exps/task_p/p2h/check_dispatch.py": {
+      "bytes": 774,
+      "sha256": "1261503b94f0afa6533f9de9aed2fb3326435e296a28bc8d93fb7ec858d3eb80"
+    },
+    "exps/task_p/p2h/core.py": {
+      "bytes": 9623,
+      "sha256": "3f384036b3f4b26c1f6960711d9a7f02b17a0799eeb4d86ae75411f501083756"
+    },
+    "exps/task_p/p2h/data.py": {
+      "bytes": 5771,
+      "sha256": "0c4188db9fc85175ed3418b7fdb1ab12228f40b61e86ba967c958c354f44c389"
+    },
+    "exps/task_p/p2h/design.py": {
+      "bytes": 4902,
+      "sha256": "24697714b75f8fd970910960e89ec5c0ceca325c30b8a2ca5aba2951a2c07c67"
+    },
+    "exps/task_p/p2h/diagnose_guard.py": {
+      "bytes": 3999,
+      "sha256": "0981665818c64c7b65f27eda2daeadcb394af7e1844b7f635f622ade6157abb0"
+    },
+    "exps/task_p/p2h/learner.py": {
+      "bytes": 12109,
+      "sha256": "3c5f93ceb8343c7c3dea76fcb72c2421313d6d8d08302e20485628b5a3e0cf68"
+    },
+    "exps/task_p/p2h/preflight.py": {
+      "bytes": 11091,
+      "sha256": "1bcd8bf9bf72eadad23f572d5be7e777594d7c3c3cdbf20eced89d26488ff0a0"
+    },
+    "exps/task_p/p2h/profile_cuda.py": {
+      "bytes": 6361,
+      "sha256": "58840084d327c2cd49fa01d73862718ef4cc248fd9e6e0d5f2b87ace9ce93e92"
+    },
+    "exps/task_p/p2h/statistics.py": {
+      "bytes": 2039,
+      "sha256": "db69ec9f62c66a1100651a83ec215bc5bce13402d03fbff48881fb42fbf44b10"
+    },
+    "exps/task_p/p2h/test_mechanics.py": {
+      "bytes": 11258,
+      "sha256": "17ac93616679082ca181bd5bf89dbbf3fb11f607814933c101f40cb7fd6b5728"
+    },
+    "exps/task_p/p2h/verify.py": {
+      "bytes": 4954,
+      "sha256": "aa825563e980145d4f6fa6d7e1522142014e4151f1805e723f7ac82c661fa3c7"
+    },
+    "results/hope_cad/task_p/p2h/G1.json": {
+      "bytes": 6429,
+      "sha256": "9cb3fffbd4c42b184e1848eaa4f94871da58f31bda60deb274ef908377843473"
+    },
+    "results/hope_cad/task_p/p2h/G1_contract_checks.json": {
+      "bytes": 678,
+      "sha256": "9b8829adb0473cf8c2666cde4c4e4b59bcd598af281d4c7fe085ddca0cc5b9ee"
+    },
+    "results/hope_cad/task_p/p2h/G1b.json": {
+      "bytes": 4725,
+      "sha256": "3f63c960cfcf6b15250486edc7250a16ac43127b27b7852ef7a949de85bc2901"
+    },
+    "results/hope_cad/task_p/p2h/G1b_guard_diagnostic.json": {
+      "bytes": 16270,
+      "sha256": "12e8518e1732b841d9d9c07f7715ac40a9aee2b3fdc0de649b5c964b3223f704"
+    },
+    "results/hope_cad/task_p/p2h/G1b_started.json": {
+      "bytes": 185,
+      "sha256": "eb948edd40a47aad6c3f2038387affede58347dd7ae8f7a5bf07b0e843ee6f9f"
+    },
+    "results/hope_cad/task_p/p2h/G2.json": {
+      "bytes": 1084,
+      "sha256": "5509d650a569f1fd332559690fa0103072769dc73b2972244fc6af75790ceb05"
+    },
+    "results/hope_cad/task_p/p2h/G2_started.json": {
+      "bytes": 101,
+      "sha256": "2ac8dcde467a2c2b233c25ddcbeefb843a4b646a234680fd4bbb98c565cae2b0"
+    },
+    "results/hope_cad/task_p/p2h/G2_window_1.json": {
+      "bytes": 789,
+      "sha256": "d3fd373a99c378960753dfedf29791d64d8d1cd452d1bbdd0d776e291354a12a"
+    },
+    "results/hope_cad/task_p/p2h/arm_dispatch_check.json": {
+      "bytes": 342,
+      "sha256": "98c89bc5a883e55de522df81b01b7d6babfe4feea20344d1fb1d682062370084"
+    },
+    "results/hope_cad/task_p/p2h/calibration_states.pt": {
+      "bytes": 439770439,
+      "sha256": "bf943d3bc80ae05b7da7f472e5b7cc2692788591826b19bda40a772b5bed316a"
+    },
+    "results/hope_cad/task_p/p2h/design_lock.json": {
+      "bytes": 561,
+      "sha256": "ad1f127055b608ccfd5b622f367820205d5de012c86466b10ba880dd81fe513e"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1901_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "32b713e1ea1b205a80f4aea7f8577d6cddfd29175807b6d94073193b7b0c955a"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1901_candidate/state.pt": {
+      "bytes": 13298865,
+      "sha256": "4bddf6651a1e055ab825f2b9c57a08f98f08280f6f33dbaa117e8d0a6e516fc0"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1901_candidate/trace.json": {
+      "bytes": 260460,
+      "sha256": "345996d2175c2c4f86d8b008ee0eea44152bd40eb4a2907e0a1f0ec8fea436c6"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1902_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "fb5670047e0efee0ffc32507d68b473f2419ee8e6258080e886efef5fe80ab64"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1902_candidate/state.pt": {
+      "bytes": 13298865,
+      "sha256": "1549208fbb3491a8febd0773c2b689adecb1e55eef273e0f78c7ec5ded5c0922"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1902_candidate/trace.json": {
+      "bytes": 262069,
+      "sha256": "29eb7782ce34713a9ad4145cde7eeb9cad3490badcf1137e75ffe003d65fdc1d"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1903_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "d9014a6403158be8690693478ef186c53bf678fa164db0c71809cc91c26758e5"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1903_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "6414d35f9785bc6f8396b285bfae3acc28914a92ea06afcf3e11365684cdc221"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1903_candidate/trace.json": {
+      "bytes": 261565,
+      "sha256": "b74065d8747c79d8107c9f7516f35fa827091550a55950be2c49d12e30b48b15"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1904_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "455b1f3d2a51ac35f39eaafd7e8746beff552bc6d187a2d7c221e0cb14566bcf"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1904_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "ce46b52c8cb677fa436d00927ae9cfc1b3211a9d2e4e33196e2e49fe50c28fd0"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1904_candidate/trace.json": {
+      "bytes": 260401,
+      "sha256": "998c38c13fa48513d77cc721caf0a43e09f0c25f0e16235ffbe48b7cb6c8bc07"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1905_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "79fdcd3087749b6966e9a64da2406eeff4d74e5684f759310015dc46f089479b"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1905_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "f9fddab0d05e73251038f63a682ffac830ef60fb68b6f5d18df5b08b715d3832"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1905_candidate/trace.json": {
+      "bytes": 261665,
+      "sha256": "4fa1954bd5fa6f2aab6c4d869f9eb344bdb9ef53e3279254b8d1c125609dbec1"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1906_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "c9950d839b51888cc8e1140b6b1dba2be39314ab0a875d71046d4e379a3d533c"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1906_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "e5c415b47e58c47b5c578f4e111b40933600afbff62a9d2a9cdbaf5e634b8e91"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1906_candidate/trace.json": {
+      "bytes": 261142,
+      "sha256": "43742caef71c6b7553d07017e24836c9550a2f080181443cfc9353064558944d"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1907_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "4829530cc3eaba5ab3d9a6938e7725d09faaa025640137b71d12f039b73693c5"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1907_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "374b226569de6e36dc7cf55c8d43cba4255d2e6733eb4fd0593fad85df6505e0"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1907_candidate/trace.json": {
+      "bytes": 261587,
+      "sha256": "add0c6658dbedb2a618494e31e17fd0575d80d4a2372c730efdc936c888d9299"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1908_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "88aea91462467ecd736e0ce109939ad7337d4abe638f9a4db86d29c8c2ab97cd"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1908_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "fa1e55cb2b3e56d09674dee2e9970840cbd959d3cfa59c053192c8afcf7e74cf"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1908_candidate/trace.json": {
+      "bytes": 261348,
+      "sha256": "79c1b592817c78a824a1ac1173da77c6d4dc36d44b8c5bad6c9da602f1083fce"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1909_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "cca669cad824d38af5fe7c849993243dd9a40e84ab8188643569697b2f481a07"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1909_candidate/state.pt": {
+      "bytes": 13298865,
+      "sha256": "083feb2658cdf7f6ac529e3f827f6f3a50600d71a32863ddeac4bedfba10cd40"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1909_candidate/trace.json": {
+      "bytes": 261291,
+      "sha256": "1240c2c1d52a8a0c651f868c41c5d8771003795557dc37c5c16ed8d70993f7cc"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1910_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "5f52fe323a1d9472da8fb22af466920f897bfa41fcb437b58232a93d2abab085"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1910_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "2c70e2271259834f74049d1aff06c9eae1898c90c2f3dde72aac38699258d3fc"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D16_1910_candidate/trace.json": {
+      "bytes": 260801,
+      "sha256": "b68b44ba9805f638ea0d40ed174caacd5828ac9ca205e54303ec5c2607aa0216"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1901_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "899ca7f3c2c103621876b520361230475aae457fdb932529e7c8e489692dc7cc"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1901_candidate/state.pt": {
+      "bytes": 13298865,
+      "sha256": "83184c22767f97534245f3a19348901f09cef2c6dc9e8a0e38331213ac9f2516"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1901_candidate/trace.json": {
+      "bytes": 260675,
+      "sha256": "f7dcb605bf0e629c21229b4a62562c5109d55cd1b423bbcd03dd5740937d7fc7"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1901_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "74a6993e7d1b9eb91e44a4d2ceffc513f7f14227e0aeb33fd7e059f0b0f5e68c"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1901_relaxed_cap/state.pt": {
+      "bytes": 13299249,
+      "sha256": "b0623ef5b1ebf42b31c9f784e44242bc26c1a1f34882c6cd3c26101bd6ef32ca"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1901_relaxed_cap/trace.json": {
+      "bytes": 263678,
+      "sha256": "6263ab034d35898bf8d4ec64ffa828fc92c0b9d44ea0156fc9b85892d5e2e46b"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1902_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "2a6e0f7dd043bad05fc3261fd94d7135c24785ec6a14ba44838a7a1a312dd1e0"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1902_candidate/state.pt": {
+      "bytes": 13298865,
+      "sha256": "404ac5182c65a576a1b05a0c84c8cad6283c7df2348de3ab39c28c064c0f3747"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1902_candidate/trace.json": {
+      "bytes": 262096,
+      "sha256": "ef039fa394987183b19e9664eefd7795ef76f2a39cd0720998a8284a0803ea1f"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1902_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "66d38ca11156b01ae4116b365b5e890d469bcc97c1807a06af5a0e2f7b9890f5"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1902_relaxed_cap/state.pt": {
+      "bytes": 13299569,
+      "sha256": "fe045b501c70500cede84a0ceb75785bf5d6e7ca31b2ec5d5702e6e3f57ddd48"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1902_relaxed_cap/trace.json": {
+      "bytes": 263853,
+      "sha256": "c44b4ad6cb529cb553f3c6f289ea15be580967ffa2f52197b86f98fec31040ba"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1903_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "f7775b6e09a3b7fd121b5933af134f4af1cfe335c9c5a5a6132e6efd9238d32a"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1903_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "ea40fc291fef84502327c7c26e6e9fead9c5d0e6a5d761705a83b502bb8dd1a0"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1903_candidate/trace.json": {
+      "bytes": 261889,
+      "sha256": "7a17ac5e8f8ee379c7662176106134555be405773cd53fcb3c1468548a36f065"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1903_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "3a544fb595eb856c246b74e3627344ad231ae5d1feb8ae0798371ebe65287421"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1903_relaxed_cap/state.pt": {
+      "bytes": 13298993,
+      "sha256": "9a30e1ef70ea4b699c2d4cd69ff696b251c83bbc736cbfe639152cfe06c4a74e"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1903_relaxed_cap/trace.json": {
+      "bytes": 264402,
+      "sha256": "a504ee269b2a005faf3e6778cbec8c66a9473300bbd0a8168a5b8cfdc6007f8d"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1904_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "f10584ba2ed0c65948bc8ee33fa7f0d7b283bb3a6a26be7cf9e6df0538df6b9c"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1904_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "849640b33a0d376fcf45c56ec8b3c059aba40629ba8fb9b7c439c5f58674cce0"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1904_candidate/trace.json": {
+      "bytes": 261180,
+      "sha256": "068756d70f91369bbc8a3133b2c2b7dce19ad8afa7ef7402f2e509323536492e"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1904_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "746c2eb554c8446467bf43e2cf595fddba6130a4494bed8e268fdcd5cbc532ca"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1904_relaxed_cap/state.pt": {
+      "bytes": 13299377,
+      "sha256": "ead44a3b81aa9bedd101efe18d750fe196a69b6d954519f66b1540f21f386b83"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1904_relaxed_cap/trace.json": {
+      "bytes": 263997,
+      "sha256": "efc411a8c1bbc14688558d777f338d5efb92b7f07c60b193a94cb6ed5433fb91"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1905_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "4a77e689a2cffacf216191e80a0338db6a53580cdb3f7552b5f886460e968f1d"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1905_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "17e3556fdc7532f3e5f31d137fa016bb26a6d44bbd31a18092c9f3a3096a6a43"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1905_candidate/trace.json": {
+      "bytes": 262248,
+      "sha256": "3855be4bfb909b68380155613fbfdb61f82770ba1c2cbbf71ea5391dc72e4054"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1905_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "b00eb2d3b5e0e3d5011149e0f23567c532db8282e08f28771c85983a362be613"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1905_relaxed_cap/state.pt": {
+      "bytes": 13299761,
+      "sha256": "7c76016a75a9d3c226f1441300ed3d01d1880f2de1c5391d31bdc5b5c94b47e6"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1905_relaxed_cap/trace.json": {
+      "bytes": 264120,
+      "sha256": "849752a7c8b307bf536971a55467d0fc765073e4ce60eabeb1653325d1606203"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1906_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "29b694fe41190cc3db308ba9bfa83412a2d9fa5a80bedbd2359f3e1d264ae3cd"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1906_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "4b685083b3daefb8579b5f515b36c25b8fe051d457154cddbf7524fa9db06903"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1906_candidate/trace.json": {
+      "bytes": 261899,
+      "sha256": "1245d7e3d64984121d20ce42f2f97a62dbb4e5f5bdac8465b24af6823af7e9ad"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1906_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "60bd7ad9a3e308499f0f7711431090e3f4e5e88127bd7e780c1415c3021b2097"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1906_relaxed_cap/state.pt": {
+      "bytes": 13299441,
+      "sha256": "b5926558a2bf5a4623d9aebdc2fe012950e724240f533616b9e328f4f09ba186"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1906_relaxed_cap/trace.json": {
+      "bytes": 263949,
+      "sha256": "7c0c2b7e50dbc3a0a1748e1379a5c238417ee808d91d333fa16309a10964e629"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1907_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "5960c958080e63ada8b227dce6f2da8aa20b992ee5ce7a377af45b7241b7995a"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1907_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "54bca18526a4a49022628508468c9f030e3eeb7b1b6c3735985149b86326664c"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1907_candidate/trace.json": {
+      "bytes": 261662,
+      "sha256": "2c80470e5be2202ec80f4c3f2a1c52fdb3491a6485edc39d668ee99e17498047"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1907_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "3db37afa45e502d52749b12fb23d9765046bbbe6e8c66529f1dfb3bf42de72c5"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1907_relaxed_cap/state.pt": {
+      "bytes": 13299313,
+      "sha256": "1624231aea063344608206adf7895a2f2e013dddb8c18d2de7f1972012db3e2d"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1907_relaxed_cap/trace.json": {
+      "bytes": 263772,
+      "sha256": "093b2e7eac0720e6e1d833656ff04f1a67d0d978a4d19e56e60c99b36ba37c0d"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1908_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "bf13d698e7ff0a1a1fe27e3f41bf4bed15dd366e8ad3359cadaf655ffae19193"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1908_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "13ee6570f0b8b04a7a5e30850d9b93e71333a6676f2ac1857458eb851ef4fa77"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1908_candidate/trace.json": {
+      "bytes": 261788,
+      "sha256": "7592a1e7de4fb3ad301cf7774df1c5f8806049dfb5bf33d0ef426414de94be53"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1908_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "9cbfbf4ccd7914d3dd72abd19ee2251cbd2c590239dacfd99c46fbc082bc3af7"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1908_relaxed_cap/state.pt": {
+      "bytes": 13299249,
+      "sha256": "e5516549e004b61aa73a664c6874ad812e67dc35f1f867a064552262c858886c"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1908_relaxed_cap/trace.json": {
+      "bytes": 263730,
+      "sha256": "cfa7c843a4c6d93dc970b4241f299c001311ae725e3fbfc3436bce5a2bee742f"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1909_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "59774b8f9d98df392d856c482b4a295f3a456029bd6cdc5b151a8b0d7ba92f62"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1909_candidate/state.pt": {
+      "bytes": 13298865,
+      "sha256": "f2d70859c186a3c0e0a677f574d05be106be351b69058f76984226157027e260"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1909_candidate/trace.json": {
+      "bytes": 261111,
+      "sha256": "6b574e79dbf5642bd53a7408a0a4bb64955d99dd5199b73b70d508e0f005dbcb"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1909_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "7f47811ff98aadaf438e388d9cbaa225949eb41992b9467472c85d4f69ccaf50"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1909_relaxed_cap/state.pt": {
+      "bytes": 13298865,
+      "sha256": "1a2b89b52c2dc7800a13231eef57c0983c4a51dbc4a9969c9d1df4b1597027de"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1909_relaxed_cap/trace.json": {
+      "bytes": 263708,
+      "sha256": "94ca0ff3e616bceb9cc9560735bf01f8c7838da3d532acd1a2b47b2dad525c56"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1910_candidate/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "2b5b45f69555375c8d6bf90c43631b5ac3eb547652c84a9a8c7f1baab96a0f5f"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1910_candidate/state.pt": {
+      "bytes": 13298929,
+      "sha256": "090278195c875788d1d1144e2813800156c03439832acd334824e369283092ec"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1910_candidate/trace.json": {
+      "bytes": 260571,
+      "sha256": "dd0b5a1323965d6ba36c721be1e1190bc25d0b49eb404bd2faf4d0fea2dd80bb"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1910_relaxed_cap/artifact_hashes.json": {
+      "bytes": 161,
+      "sha256": "7d15f5a904a2b4d13264711ce05279bf2dbbfb92507c7c3a913e26d3c0dc7003"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1910_relaxed_cap/state.pt": {
+      "bytes": 13298929,
+      "sha256": "74e50262a3079d31af2c580245694791f57cd94408ff9fa32bf2940ccd33fd62"
+    },
+    "results/hope_cad/task_p/p2h/engineering/D8_1910_relaxed_cap/trace.json": {
+      "bytes": 263545,
+      "sha256": "c92e80a7d1830c2f46dfb489793249388610cda313c41b11c0751f70526ccf73"
+    },
+    "results/hope_cad/task_p/p2h/engineering_analysis.json": {
+      "bytes": 70466,
+      "sha256": "719ad5e59dc2ec64e44ffec14a7905bdf9708f786145dab557462a13fc5d2d63"
+    },
+    "results/hope_cad/task_p/p2h/guard_calibration.json": {
+      "bytes": 24198,
+      "sha256": "f1b16469da16dfda1389af4269154a54c20ff802fa96b16c3c0c8e5fffd6b20b"
+    },
+    "results/hope_cad/task_p/p2h/preservation.json": {
+      "bytes": 27404,
+      "sha256": "ed91540bae17026d3299abfe8b547c56f6254d372fc3a54ef3d9a00a08cf27b4"
+    },
+    "results/hope_cad/task_p/p2h/protocol_design.json": {
+      "bytes": 7123,
+      "sha256": "70789559483db1ec058b588ca1bca72bba4c8a5c52a6568eff68f21838492dfa"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/__init__.py": {
+      "bytes": 79,
+      "sha256": "6b20c6960dbd642afd24aa57a07bce534db09d423ede4ba54c7aae8b255ab32c"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/check_contracts.py": {
+      "bytes": 5940,
+      "sha256": "1de70878dc282159541be834683ae2e6276d099cf72ab3fc3b79a21f04157c63"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/core.py": {
+      "bytes": 9623,
+      "sha256": "3f384036b3f4b26c1f6960711d9a7f02b17a0799eeb4d86ae75411f501083756"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/data.py": {
+      "bytes": 5771,
+      "sha256": "0c4188db9fc85175ed3418b7fdb1ab12228f40b61e86ba967c958c354f44c389"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/design.py": {
+      "bytes": 4902,
+      "sha256": "24697714b75f8fd970910960e89ec5c0ceca325c30b8a2ca5aba2951a2c07c67"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/diagnose_guard.py": {
+      "bytes": 3999,
+      "sha256": "0981665818c64c7b65f27eda2daeadcb394af7e1844b7f635f622ade6157abb0"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/learner.py": {
+      "bytes": 11807,
+      "sha256": "a4e5f2c10908a23bc750af5e6a200af5e78af3f207bfd1192e61ee5050f90d56"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/preflight.py": {
+      "bytes": 11091,
+      "sha256": "1bcd8bf9bf72eadad23f572d5be7e777594d7c3c3cdbf20eced89d26488ff0a0"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/statistics.py": {
+      "bytes": 2039,
+      "sha256": "db69ec9f62c66a1100651a83ec215bc5bce13402d03fbff48881fb42fbf44b10"
+    },
+    "results/hope_cad/task_p/p2h/source_snapshots/stage1b/test_mechanics.py": {
+      "bytes": 11258,
+      "sha256": "17ac93616679082ca181bd5bf89dbbf3fb11f607814933c101f40cb7fd6b5728"
+    },
+    "results/hope_cad/task_p/p2h/stage1b_source_snapshot.json": {
+      "bytes": 1061,
+      "sha256": "30b0e4bedc37e11940194e1832c08ceb85f7fdc07ba12f68a567eff46a363ab6"
+    }
+  },
+  "schema": "p2h_artifacts_v1"
+}

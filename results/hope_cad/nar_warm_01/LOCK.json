@@ -1,0 +1,309 @@
+{
+  "sources": {
+    "exps/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/nar_warm_01/test_run.py": "a2f4ba2e03732cd817cd60ca80cc29fceca869e8c717a0853ef989cced86052a",
+    "exps/nar_pilot_00/cost.py": "3ef1f4fef964dfe32b482b88fe5dc3d60cacadecaabcdc605b501f40f1d3bbfa",
+    "exps/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+    "protocols/task_nar_warm_01.md": "44f6949a64a4840eb21b542d1e91ec318e7c757628cbf5a64a79defe267b68dd",
+    "protocols/reports/nar_improvement_audit_01.md": "cff5349aaf78a36d11d3016e7f60c05165766ef8f61c918d9c555e88ad257230"
+  },
+  "historical_sources": {
+    "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+    "exps/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "exps/nar_pilot_00/run.py": "28a0bd71f725d11c6263ed2e8968b21db0814afd6a88e728d78745e9e013921f",
+    "exps/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
+    "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+    "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+    "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+    "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a",
+    "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
+    "protocols/plans/nar_full_15_protocol.md": "b9e036339ce0d1e2b698f6494b9933a04ecf44a4c13bc3eb12fb8c996b29c209"
+  },
+  "historical_artifacts": {
+    "SOURCE_LOCK.json": "344cd9304184afff8f0fa897cd94950dfd5e4a0102d374ba2fee5f7781cbce83",
+    "TRAIN_LOCK.json": "287b85b97fb1603deb892799713a3e9f7173c0a5950d36defa26cd629133f32e",
+    "TRAIN_COMPLETE.json": "692bef9819291277ca5f9a926c604d328b075b3c3d2680975125d3fcaf4e6914",
+    "SCORES_COMPLETE.json": "9ac8a81cfaf45be3368f7dcb03f5c1ab370cfca3ffa3ceac35899acb1e6f8566",
+    "RESULT.json": "e16e5979351dd322a9c1a397f25ecf093fee8d8357963763d80ea2eb3bf855d2",
+    "COST.json": "d0cc733e7bdda886479549f2e4244e134facbacb6ae05c9817631bb0ad64d062",
+    "COST_PROTOCOL_LOCK.json": "1863e8680619303a12f9882c6351be25ffb3fd80aaa06dd4473a2739a0366df1"
+  },
+  "historical_audit_sha256": "85bcee22ba11f6cf390797a3eb4624d50f70c50962bc563953e816163fb9d252",
+  "inputs": {
+    "bottle": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/bottle_train.pt",
+        "sha256": "a76da8ac339110f2f8727855388d777b547cc5062fe0f82cb6fbfcaf1d5eab02",
+        "metadata_sha256": "b189b6d12629666275f8b8a188ff7234ba0328d132820657e6779ec03ed34cab",
+        "n": 209
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/bottle_test.pt",
+        "sha256": "e26537bfc7318dd98eafcefd82d472e9a7758df84f5be39d3553753b20ed29c1",
+        "metadata_sha256": "c5cc5270fb0d649dd0f6546d07a9b4e6759c2db80e6c7ee3b2e04052fd5db9d4",
+        "n": 83
+      }
+    },
+    "cable": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/cable_train.pt",
+        "sha256": "f11e0be836d9d56dd037ce79625671e3c604f1c37b55e6f25655a05a03e221be",
+        "metadata_sha256": "4b4c4ed18a4c096cd0d9009e19a38f79cfa840e16d1690c01dc7a227a5d2b83c",
+        "n": 224
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/cable_test.pt",
+        "sha256": "2c5a1970503bf7c9d0637ac0f7aa182057ff7ef2af832db328468c4d43997697",
+        "metadata_sha256": "7150735f01971968be86c8a2c62198ab36c86ca6b78151143068b716076a83b4",
+        "n": 150
+      }
+    },
+    "capsule": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/capsule_train.pt",
+        "sha256": "4f9dea0e8c88231568b3f2a540be8aebc219a8b5b700e9f193dbdef78eb9241e",
+        "metadata_sha256": "d6113275be489a0827dc79aba17e3545dcb090e2e9ffc769b26ba218529d983d",
+        "n": 219
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/capsule_test.pt",
+        "sha256": "04b2aa53ca4b221dbe1adb2c9a0edbda84b6323fd7fad5ec8ec988300dbccbbe",
+        "metadata_sha256": "089253fe04c2a953274123fb2b9ef7d7f9e32ea737327aa792725185d6c65467",
+        "n": 132
+      }
+    },
+    "carpet": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/carpet_train.pt",
+        "sha256": "f1cd9cbecd409fd36c5cb9a1c9f2d6269c98587e4a22f1ea7c6793beb116d2ea",
+        "metadata_sha256": "27031d91696c4e84140992ddc734e3da518fccbda55479fe28c8b86d84c1a2dc",
+        "n": 280
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/carpet_test.pt",
+        "sha256": "caed7a7714b93f62bc1269ecc88052cc80c176c326a627d0b7c6dbbbeb1d6f12",
+        "metadata_sha256": "7bb46f635b0c2614f966578ba8ed9cf5e85ef796e35db527bcb4abcb05b6610d",
+        "n": 117
+      }
+    },
+    "grid": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/grid_train.pt",
+        "sha256": "01a97e4a2b8132801f7840f317ff5ad2c967a50787b8fe62f20f96da4d0607aa",
+        "metadata_sha256": "e1553c128fea016c4352c68243e7b2532dfd8093d69e28ea774eb8738bab76b4",
+        "n": 264
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/grid_test.pt",
+        "sha256": "cf04040598250f44247545d6d549ce31141f5cadce66601d9b19b1585956b1fe",
+        "metadata_sha256": "f90e9efe1e6f66c3b81fd0222ed17a3033ccb72ab70d37d587c630b8125aac13",
+        "n": 78
+      }
+    },
+    "hazelnut": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/hazelnut_train.pt",
+        "sha256": "d49686b78178bf6df4bb9ccc425f5f62a5cd27607f0d85d9fabc301b41c6be2f",
+        "metadata_sha256": "0224ad83dc17a754ae4c8c24044f07ba5c75974fac1d06e65ebe6c26f4b53815",
+        "n": 391
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/hazelnut_test.pt",
+        "sha256": "e11e5e50fc09822046d54be107bfc0d3cf1a4dd7010599f947819da6f2adb2c0",
+        "metadata_sha256": "0c88fe57ca50d24143878ec7d8e953b259908bed3d0c108317b747d5cee63fbb",
+        "n": 110
+      }
+    },
+    "leather": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/leather_train.pt",
+        "sha256": "3521906e94302d64c6cf52656b599bc0b9df7d8f43b01d2c101937c64148798e",
+        "metadata_sha256": "c9bd0a6540d8aa1feeb711d7f493413e228ac14030226e4637885fe3893c1126",
+        "n": 245
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/leather_test.pt",
+        "sha256": "8757b8a8134abad56d44a16b2ab13f25104c5cce9e6043d9c595479912eb068b",
+        "metadata_sha256": "d805343965880c6ed3d62adc514212455377bdc247738674daa96f1996a3ec27",
+        "n": 124
+      }
+    },
+    "metal_nut": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/metal_nut_train.pt",
+        "sha256": "df7bc04f7e1f52de995172fc5936695af398532fc146813fba2b2c0dc1ac0e14",
+        "metadata_sha256": "b92e143aea2f69c9bdaeb484340df9e7e2fd7d7b410698a587ff5acaf8c49bb7",
+        "n": 220
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/metal_nut_test.pt",
+        "sha256": "e1abe736f7b4478fa13dd6d50b7972bcb943fc8933bee53889177619d8677ebc",
+        "metadata_sha256": "da5a4203830de198c9332ebd31404457b1c60a62a05de053124e725c86a4a837",
+        "n": 115
+      }
+    },
+    "pill": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/pill_train.pt",
+        "sha256": "986d16080655e401ef7e06318b8ee1b4b1f3f29355f95f611f5919dac55761b7",
+        "metadata_sha256": "04c4820cf0f78607da6246f31c453bed87ace5184ef57d15b775ab88d1f3e695",
+        "n": 267
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/pill_test.pt",
+        "sha256": "3a16b0c7bb7ae4b383fbc5b515397600deccb2c13b99facbba49cd4eaef6e01e",
+        "metadata_sha256": "11e3c3081c3dbe4a6fa81df03b29d4500db26b7555153c7311af9b0bac45b73c",
+        "n": 167
+      }
+    },
+    "screw": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/screw_train.pt",
+        "sha256": "20bb346d29f07ff942a43747c42c4887bb74bb7e86eebfd283140193b1a2e26f",
+        "metadata_sha256": "d60c88b61a805ce512a524c126c664cd9508a376cf178253b20ca9848f0c9ab1",
+        "n": 320
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/screw_test.pt",
+        "sha256": "6b0beede68dec65383549d913dbee894e8c0a424086411f200202e2a1394216b",
+        "metadata_sha256": "a367920c720b534a55a74a8d8f598af78038efd823682df22202cbcce3da4159",
+        "n": 160
+      }
+    },
+    "tile": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/tile_train.pt",
+        "sha256": "b0ff045a2abac5e089888f5a4b73ea51c960959f0d83bf9b6afb554ec38d0934",
+        "metadata_sha256": "46010c94c9e7b5e97e9519663c9763f3621c9bf257590805e79d91263d76db42",
+        "n": 230
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/tile_test.pt",
+        "sha256": "75157762a1f0017d86adbb52190fbd63d77af25e8760740b537101f7a94a66ba",
+        "metadata_sha256": "75e8b720bc0395e89cc7911722b2df391e8cfe29a674c6100c109ed8df251457",
+        "n": 117
+      }
+    },
+    "toothbrush": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/toothbrush_train.pt",
+        "sha256": "560766325f60e01ad8a27a942b86fdd51c1f27b9b9da4667883ea4afae4385a4",
+        "metadata_sha256": "5352e9da89ef451c4c86008484f63860186c81ef5b04501c044c3580ab37a002",
+        "n": 60
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/toothbrush_test.pt",
+        "sha256": "7b5b130db90358ed2f9e04f73e2fd99875fcf2e8a92a135f0e6e4ad03b570084",
+        "metadata_sha256": "b06f6bede938e2f9751f0bed69a1fff0620b4d870a8440003231a2d8f5740c68",
+        "n": 42
+      }
+    },
+    "transistor": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/transistor_train.pt",
+        "sha256": "7cf8bcbaba5bd9dee78610de54abe128662521653952cf66c40b358e86c33edf",
+        "metadata_sha256": "528f545d56ef57db4837862a277bb50a3214a0a472d61158d1b1cb31f2ac9703",
+        "n": 213
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/transistor_test.pt",
+        "sha256": "dea58146c9b8e57a308b7df0612671ad816a7711a927ace85ba564f8d03f5427",
+        "metadata_sha256": "0aea627c3cdf0045e4fcc4d0c504512daf041708bddb8dc6b23f31c33c0407c4",
+        "n": 100
+      }
+    },
+    "wood": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/wood_train.pt",
+        "sha256": "a2382c0299c337313fefe14dc78c4f76656ffb1facd18a40ed6af24786cbd4f8",
+        "metadata_sha256": "1312f354a8d3ca5ac2ac72eca62b6497360cf9276307e9ee4b197ee971fb180c",
+        "n": 247
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/wood_test.pt",
+        "sha256": "220e9d59650530657296ec96f34e17e11eb081fc0ba21ecd5a18ae3720019b4f",
+        "metadata_sha256": "fc5c712c30790d6680208d8d6946a57f26b04a542d36557ff4c6f5a71ee578a4",
+        "n": 79
+      }
+    },
+    "zipper": {
+      "train": {
+        "path": "results/hope_cad/nar_full_15/features/zipper_train.pt",
+        "sha256": "eb41118056061d3cb97569c3bf37f540b17550ea108042c00d6d1e9c46041148",
+        "metadata_sha256": "17d513385231ccb30f03fa3f4d16bfbb4404e0af27fe5fd32abfc35582d3c4af",
+        "n": 240
+      },
+      "test": {
+        "path": "results/hope_cad/nar_full_15/features/zipper_test.pt",
+        "sha256": "d885e365fec23369ba2421071c224c146cdc70a7e8f1363dfb7b8f83d70f6cbc",
+        "metadata_sha256": "bb4993ae2bec6138eca61d006d175e8456d3c706328bd39ebcc3c8ebbaf4598e",
+        "n": 151
+      }
+    }
+  },
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "encoder_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "cfg": {
+    "rank": 8,
+    "steps": 300,
+    "lr": 0.002,
+    "final_ratio": 0.1,
+    "warmup": 20,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0001,
+    "eps": 1e-10,
+    "clip": 0.1,
+    "m": 10,
+    "eta_lam": 0.2,
+    "lam_max": 2.0794415416798357,
+    "beta": 0.5
+  },
+  "seed": 2711,
+  "order": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "arm": "warm",
+  "caps": {
+    "wall_seconds": 2700,
+    "gpu_seconds": 1800,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 700000000
+  },
+  "policy": "previous own endpoint; lambda=0; no Reptile; matched discarded credit",
+  "gate": {
+    "ap_delta": 0.01,
+    "ci_lower": 0,
+    "image_tolerance": 0.01,
+    "acquisition_tolerance": 0.01,
+    "fm_tolerance": 0.01,
+    "bootstrap_seed": 20261117,
+    "bootstrap_B": 2000
+  },
+  "cost": "canonical first20 bottle train/good; batch1; three warmups; no optimized scorer",
+  "torch": "2.10.0+cu126",
+  "cuda_build": "12.6",
+  "projected_wall_seconds": 2200,
+  "projected_gpu_seconds": 1500,
+  "projected_artifact_bytes": 550000000
+}

@@ -1,0 +1,460 @@
+{
+ "storage_before": {
+  "D_free": 315786522624,
+  "E_free": 211824844800,
+  "K_free": 237146136576,
+  "VHDX": 178860851200,
+  "time": "2026-11-22T10:24:46"
+ },
+ "selected": [
+  "visa/pcb3",
+  "visa/macaroni2",
+  "visa/pcb4",
+  "mpdd/bracket_brown"
+ ],
+ "design": [
+  "visa/chewinggum",
+  "visa/fryum",
+  "visa/candle",
+  "visa/cashew"
+ ],
+ "git_head": "6c85597e2b9114396d55420d7eb259dc8e922eb9",
+ "registration_sha256_at_audit": "3cf77676ba91dc3e5cfa0d79d5d95c99045e5c1ef96e5540f3bd9e46497b251b",
+ "code_sha256_at_audit": {
+  "run.py": "b5b026999a3b568e3ccadecf5ced589e6ecd59485b9fc573bbb9d733a8fa5953",
+  "core.py": "031559f5cf5418ea72bda8657cf2055a740b8024d165cd95a3acb0e69c357386",
+  "test_core.py": "45d1e98b88510e949030554254a87d7f3d96a42b2f96c4611468494a6e049b23"
+ },
+ "encoder_checkpoint_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+ "encoder_ok": true,
+ "files": {
+  "visa/pcb3": {
+   "group": "SELECTED",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb3_train.pt",
+   "sha256": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+   "json_sha256": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+   "equal": true,
+   "json_file_sha256": "fc9d0215f354885c47a70aa59451808995230ddec155269968de8f78fe3e36c8",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 905,
+   "roles": {
+    "FIT": [
+     "pcb3/Data/Images/Normal/0213.JPG",
+     "pcb3/Data/Images/Normal/0763.JPG",
+     "pcb3/Data/Images/Normal/0453.JPG",
+     "pcb3/Data/Images/Normal/0388.JPG",
+     "pcb3/Data/Images/Normal/0006.JPG",
+     "pcb3/Data/Images/Normal/0700.JPG",
+     "pcb3/Data/Images/Normal/0337.JPG",
+     "pcb3/Data/Images/Normal/0592.JPG",
+     "pcb3/Data/Images/Normal/0374.JPG",
+     "pcb3/Data/Images/Normal/0896.JPG",
+     "pcb3/Data/Images/Normal/0818.JPG",
+     "pcb3/Data/Images/Normal/0005.JPG",
+     "pcb3/Data/Images/Normal/0917.JPG",
+     "pcb3/Data/Images/Normal/0292.JPG",
+     "pcb3/Data/Images/Normal/0063.JPG",
+     "pcb3/Data/Images/Normal/0534.JPG"
+    ],
+    "FEEDBACK": [
+     "pcb3/Data/Images/Normal/0887.JPG",
+     "pcb3/Data/Images/Normal/0075.JPG",
+     "pcb3/Data/Images/Normal/0094.JPG",
+     "pcb3/Data/Images/Normal/0671.JPG"
+    ],
+    "RESERVE": [
+     "pcb3/Data/Images/Normal/0759.JPG",
+     "pcb3/Data/Images/Normal/0404.JPG",
+     "pcb3/Data/Images/Normal/0905.JPG",
+     "pcb3/Data/Images/Normal/0528.JPG"
+    ],
+    "EVAL": [
+     "pcb3/Data/Images/Normal/0747.JPG",
+     "pcb3/Data/Images/Normal/0723.JPG",
+     "pcb3/Data/Images/Normal/0924.JPG",
+     "pcb3/Data/Images/Normal/0147.JPG",
+     "pcb3/Data/Images/Normal/0823.JPG",
+     "pcb3/Data/Images/Normal/0748.JPG",
+     "pcb3/Data/Images/Normal/0250.JPG",
+     "pcb3/Data/Images/Normal/0782.JPG"
+    ]
+   }
+  },
+  "visa/macaroni2": {
+   "group": "SELECTED",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/macaroni2_train.pt",
+   "sha256": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+   "json_sha256": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+   "equal": true,
+   "json_file_sha256": "88b69f275b45d045ba53d97dd8590edf1f673104d766d33dff36e2fa2debad74",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 900,
+   "roles": {
+    "FIT": [
+     "macaroni2/Data/Images/Normal/0195.JPG",
+     "macaroni2/Data/Images/Normal/0721.JPG",
+     "macaroni2/Data/Images/Normal/0283.JPG",
+     "macaroni2/Data/Images/Normal/0203.JPG",
+     "macaroni2/Data/Images/Normal/0302.JPG",
+     "macaroni2/Data/Images/Normal/0876.JPG",
+     "macaroni2/Data/Images/Normal/0865.JPG",
+     "macaroni2/Data/Images/Normal/0950.JPG",
+     "macaroni2/Data/Images/Normal/0612.JPG",
+     "macaroni2/Data/Images/Normal/0816.JPG",
+     "macaroni2/Data/Images/Normal/0494.JPG",
+     "macaroni2/Data/Images/Normal/0054.JPG",
+     "macaroni2/Data/Images/Normal/0068.JPG",
+     "macaroni2/Data/Images/Normal/0743.JPG",
+     "macaroni2/Data/Images/Normal/0137.JPG",
+     "macaroni2/Data/Images/Normal/0429.JPG"
+    ],
+    "FEEDBACK": [
+     "macaroni2/Data/Images/Normal/0758.JPG",
+     "macaroni2/Data/Images/Normal/0929.JPG",
+     "macaroni2/Data/Images/Normal/0317.JPG",
+     "macaroni2/Data/Images/Normal/0463.JPG"
+    ],
+    "RESERVE": [
+     "macaroni2/Data/Images/Normal/0465.JPG",
+     "macaroni2/Data/Images/Normal/0186.JPG",
+     "macaroni2/Data/Images/Normal/0350.JPG",
+     "macaroni2/Data/Images/Normal/0162.JPG"
+    ],
+    "EVAL": [
+     "macaroni2/Data/Images/Normal/0981.JPG",
+     "macaroni2/Data/Images/Normal/0085.JPG",
+     "macaroni2/Data/Images/Normal/0370.JPG",
+     "macaroni2/Data/Images/Normal/0204.JPG",
+     "macaroni2/Data/Images/Normal/0307.JPG",
+     "macaroni2/Data/Images/Normal/0649.JPG",
+     "macaroni2/Data/Images/Normal/0041.JPG",
+     "macaroni2/Data/Images/Normal/0081.JPG"
+    ]
+   }
+  },
+  "visa/pcb4": {
+   "group": "SELECTED",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/pcb4_train.pt",
+   "sha256": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94",
+   "json_sha256": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94",
+   "equal": true,
+   "json_file_sha256": "519f35cd968e0fccfeb35a77da4ce969bc366b7561a1ef01c01e345cbcfe7865",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 904,
+   "roles": {
+    "FIT": [
+     "pcb4/Data/Images/Normal/0591.JPG",
+     "pcb4/Data/Images/Normal/0375.JPG",
+     "pcb4/Data/Images/Normal/0762.JPG",
+     "pcb4/Data/Images/Normal/0886.JPG",
+     "pcb4/Data/Images/Normal/0391.JPG",
+     "pcb4/Data/Images/Normal/0070.JPG",
+     "pcb4/Data/Images/Normal/0802.JPG",
+     "pcb4/Data/Images/Normal/0557.JPG",
+     "pcb4/Data/Images/Normal/0073.JPG",
+     "pcb4/Data/Images/Normal/0404.JPG",
+     "pcb4/Data/Images/Normal/0874.JPG",
+     "pcb4/Data/Images/Normal/0415.JPG",
+     "pcb4/Data/Images/Normal/0395.JPG",
+     "pcb4/Data/Images/Normal/0555.JPG",
+     "pcb4/Data/Images/Normal/0009.JPG",
+     "pcb4/Data/Images/Normal/0822.JPG"
+    ],
+    "FEEDBACK": [
+     "pcb4/Data/Images/Normal/0658.JPG",
+     "pcb4/Data/Images/Normal/0647.JPG",
+     "pcb4/Data/Images/Normal/0697.JPG",
+     "pcb4/Data/Images/Normal/0609.JPG"
+    ],
+    "RESERVE": [
+     "pcb4/Data/Images/Normal/0010.JPG",
+     "pcb4/Data/Images/Normal/0193.JPG",
+     "pcb4/Data/Images/Normal/0781.JPG",
+     "pcb4/Data/Images/Normal/0262.JPG"
+    ],
+    "EVAL": [
+     "pcb4/Data/Images/Normal/0022.JPG",
+     "pcb4/Data/Images/Normal/0888.JPG",
+     "pcb4/Data/Images/Normal/0551.JPG",
+     "pcb4/Data/Images/Normal/0813.JPG",
+     "pcb4/Data/Images/Normal/0189.JPG",
+     "pcb4/Data/Images/Normal/0093.JPG",
+     "pcb4/Data/Images/Normal/0384.JPG",
+     "pcb4/Data/Images/Normal/0517.JPG"
+    ]
+   }
+  },
+  "mpdd/bracket_brown": {
+   "group": "SELECTED",
+   "file": "$RIGEL_CACHE/nanm_repro_01/bench_g3/features/mpdd_bracket_brown_train.pt",
+   "sha256": "0cb9f6fef950c12c847d2fef3fc5dd7aa89f1a89f581aab640271ebc199adb69",
+   "json_sha256": "0cb9f6fef950c12c847d2fef3fc5dd7aa89f1a89f581aab640271ebc199adb69",
+   "equal": true,
+   "json_file_sha256": "1a5569841b4e62ea01852701e2bc2b01a85b785d6f5780f804c80b0a20483340",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 185,
+   "roles": {
+    "FIT": [
+     "bracket_brown/train/good/117.png",
+     "bracket_brown/train/good/030.png",
+     "bracket_brown/train/good/109.png",
+     "bracket_brown/train/good/004.png",
+     "bracket_brown/train/good/015.png",
+     "bracket_brown/train/good/112.png",
+     "bracket_brown/train/good/111.png",
+     "bracket_brown/train/good/050.png",
+     "bracket_brown/train/good/027.png",
+     "bracket_brown/train/good/036.png",
+     "bracket_brown/train/good/051.png",
+     "bracket_brown/train/good/094.png",
+     "bracket_brown/train/good/026.png",
+     "bracket_brown/train/good/029.png",
+     "bracket_brown/train/good/075.png",
+     "bracket_brown/train/good/076.png"
+    ],
+    "FEEDBACK": [
+     "bracket_brown/train/good/131.png",
+     "bracket_brown/train/good/140.png",
+     "bracket_brown/train/good/056.png",
+     "bracket_brown/train/good/107.png"
+    ],
+    "RESERVE": [
+     "bracket_brown/train/good/091.png",
+     "bracket_brown/train/good/068.png",
+     "bracket_brown/train/good/170.png",
+     "bracket_brown/train/good/071.png"
+    ],
+    "EVAL": [
+     "bracket_brown/train/good/097.png",
+     "bracket_brown/train/good/041.png",
+     "bracket_brown/train/good/160.png",
+     "bracket_brown/train/good/082.png",
+     "bracket_brown/train/good/150.png",
+     "bracket_brown/train/good/169.png",
+     "bracket_brown/train/good/032.png",
+     "bracket_brown/train/good/081.png"
+    ]
+   }
+  },
+  "visa/chewinggum": {
+   "group": "DESIGN",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/chewinggum_train.pt",
+   "sha256": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+   "json_sha256": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+   "equal": true,
+   "json_file_sha256": "e377b7804d73ffdd05991ab6729f3a43c6437a28a184c4f73dc9c11a751cf9bc",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 453,
+   "roles": {
+    "FIT": [
+     "chewinggum/Data/Images/Normal/345.JPG",
+     "chewinggum/Data/Images/Normal/349.JPG",
+     "chewinggum/Data/Images/Normal/358.JPG",
+     "chewinggum/Data/Images/Normal/364.JPG",
+     "chewinggum/Data/Images/Normal/269.JPG",
+     "chewinggum/Data/Images/Normal/150.JPG",
+     "chewinggum/Data/Images/Normal/200.JPG",
+     "chewinggum/Data/Images/Normal/227.JPG",
+     "chewinggum/Data/Images/Normal/322.JPG",
+     "chewinggum/Data/Images/Normal/068.JPG",
+     "chewinggum/Data/Images/Normal/237.JPG",
+     "chewinggum/Data/Images/Normal/010.JPG",
+     "chewinggum/Data/Images/Normal/442.JPG",
+     "chewinggum/Data/Images/Normal/258.JPG",
+     "chewinggum/Data/Images/Normal/318.JPG",
+     "chewinggum/Data/Images/Normal/393.JPG"
+    ],
+    "FEEDBACK": [
+     "chewinggum/Data/Images/Normal/261.JPG",
+     "chewinggum/Data/Images/Normal/062.JPG",
+     "chewinggum/Data/Images/Normal/368.JPG",
+     "chewinggum/Data/Images/Normal/043.JPG"
+    ],
+    "RESERVE": [
+     "chewinggum/Data/Images/Normal/119.JPG",
+     "chewinggum/Data/Images/Normal/037.JPG",
+     "chewinggum/Data/Images/Normal/086.JPG",
+     "chewinggum/Data/Images/Normal/456.JPG"
+    ],
+    "EVAL": [
+     "chewinggum/Data/Images/Normal/053.JPG",
+     "chewinggum/Data/Images/Normal/412.JPG",
+     "chewinggum/Data/Images/Normal/478.JPG",
+     "chewinggum/Data/Images/Normal/048.JPG",
+     "chewinggum/Data/Images/Normal/174.JPG",
+     "chewinggum/Data/Images/Normal/055.JPG",
+     "chewinggum/Data/Images/Normal/326.JPG",
+     "chewinggum/Data/Images/Normal/097.JPG"
+    ]
+   }
+  },
+  "visa/fryum": {
+   "group": "DESIGN",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/fryum_train.pt",
+   "sha256": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+   "json_sha256": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+   "equal": true,
+   "json_file_sha256": "3576cc6e1a07c9dd0c7b8925d8cd34422bafbeebf88fe5d79fc1b59344c92855",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 450,
+   "roles": {
+    "FIT": [
+     "fryum/Data/Images/Normal/107.JPG",
+     "fryum/Data/Images/Normal/056.JPG",
+     "fryum/Data/Images/Normal/399.JPG",
+     "fryum/Data/Images/Normal/168.JPG",
+     "fryum/Data/Images/Normal/404.JPG",
+     "fryum/Data/Images/Normal/489.JPG",
+     "fryum/Data/Images/Normal/253.JPG",
+     "fryum/Data/Images/Normal/427.JPG",
+     "fryum/Data/Images/Normal/316.JPG",
+     "fryum/Data/Images/Normal/059.JPG",
+     "fryum/Data/Images/Normal/222.JPG",
+     "fryum/Data/Images/Normal/119.JPG",
+     "fryum/Data/Images/Normal/024.JPG",
+     "fryum/Data/Images/Normal/129.JPG",
+     "fryum/Data/Images/Normal/406.JPG",
+     "fryum/Data/Images/Normal/451.JPG"
+    ],
+    "FEEDBACK": [
+     "fryum/Data/Images/Normal/080.JPG",
+     "fryum/Data/Images/Normal/302.JPG",
+     "fryum/Data/Images/Normal/216.JPG",
+     "fryum/Data/Images/Normal/233.JPG"
+    ],
+    "RESERVE": [
+     "fryum/Data/Images/Normal/041.JPG",
+     "fryum/Data/Images/Normal/236.JPG",
+     "fryum/Data/Images/Normal/109.JPG",
+     "fryum/Data/Images/Normal/229.JPG"
+    ],
+    "EVAL": [
+     "fryum/Data/Images/Normal/478.JPG",
+     "fryum/Data/Images/Normal/146.JPG",
+     "fryum/Data/Images/Normal/111.JPG",
+     "fryum/Data/Images/Normal/158.JPG",
+     "fryum/Data/Images/Normal/133.JPG",
+     "fryum/Data/Images/Normal/493.JPG",
+     "fryum/Data/Images/Normal/339.JPG",
+     "fryum/Data/Images/Normal/156.JPG"
+    ]
+   }
+  },
+  "visa/candle": {
+   "group": "DESIGN",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/candle_train.pt",
+   "sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+   "json_sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+   "equal": true,
+   "json_file_sha256": "53d9960f4eea614809a14c8c8399ca4261167bfeea24fe2604c716b6fed1c069",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 900,
+   "roles": {
+    "FIT": [
+     "candle/Data/Images/Normal/0088.JPG",
+     "candle/Data/Images/Normal/0747.JPG",
+     "candle/Data/Images/Normal/0605.JPG",
+     "candle/Data/Images/Normal/0316.JPG",
+     "candle/Data/Images/Normal/0436.JPG",
+     "candle/Data/Images/Normal/0383.JPG",
+     "candle/Data/Images/Normal/0677.JPG",
+     "candle/Data/Images/Normal/0273.JPG",
+     "candle/Data/Images/Normal/0539.JPG",
+     "candle/Data/Images/Normal/0300.JPG",
+     "candle/Data/Images/Normal/0218.JPG",
+     "candle/Data/Images/Normal/0575.JPG",
+     "candle/Data/Images/Normal/0991.JPG",
+     "candle/Data/Images/Normal/0323.JPG",
+     "candle/Data/Images/Normal/0243.JPG",
+     "candle/Data/Images/Normal/0202.JPG"
+    ],
+    "FEEDBACK": [
+     "candle/Data/Images/Normal/0641.JPG",
+     "candle/Data/Images/Normal/0090.JPG",
+     "candle/Data/Images/Normal/0777.JPG",
+     "candle/Data/Images/Normal/0521.JPG"
+    ],
+    "RESERVE": [
+     "candle/Data/Images/Normal/0415.JPG",
+     "candle/Data/Images/Normal/0183.JPG",
+     "candle/Data/Images/Normal/0434.JPG",
+     "candle/Data/Images/Normal/0136.JPG"
+    ],
+    "EVAL": [
+     "candle/Data/Images/Normal/0682.JPG",
+     "candle/Data/Images/Normal/0704.JPG",
+     "candle/Data/Images/Normal/0004.JPG",
+     "candle/Data/Images/Normal/0522.JPG",
+     "candle/Data/Images/Normal/0840.JPG",
+     "candle/Data/Images/Normal/0884.JPG",
+     "candle/Data/Images/Normal/0769.JPG",
+     "candle/Data/Images/Normal/0630.JPG"
+    ]
+   }
+  },
+  "visa/cashew": {
+   "group": "DESIGN",
+   "file": "$RIGEL_CACHE/nanm_repro_01/vbench_00/features/cashew_train.pt",
+   "sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+   "json_sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+   "equal": true,
+   "json_file_sha256": "dde7f263bd9b6bf5542061d64ac8e8c466e601b3b3384858e3ff1b136c57fe6a",
+   "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "encoder_ok": true,
+   "n_train_images": 450,
+   "roles": {
+    "FIT": [
+     "cashew/Data/Images/Normal/019.JPG",
+     "cashew/Data/Images/Normal/223.JPG",
+     "cashew/Data/Images/Normal/350.JPG",
+     "cashew/Data/Images/Normal/138.JPG",
+     "cashew/Data/Images/Normal/049.JPG",
+     "cashew/Data/Images/Normal/115.JPG",
+     "cashew/Data/Images/Normal/047.JPG",
+     "cashew/Data/Images/Normal/021.JPG",
+     "cashew/Data/Images/Normal/016.JPG",
+     "cashew/Data/Images/Normal/234.JPG",
+     "cashew/Data/Images/Normal/081.JPG",
+     "cashew/Data/Images/Normal/072.JPG",
+     "cashew/Data/Images/Normal/418.JPG",
+     "cashew/Data/Images/Normal/336.JPG",
+     "cashew/Data/Images/Normal/251.JPG",
+     "cashew/Data/Images/Normal/222.JPG"
+    ],
+    "FEEDBACK": [
+     "cashew/Data/Images/Normal/476.JPG",
+     "cashew/Data/Images/Normal/495.JPG",
+     "cashew/Data/Images/Normal/452.JPG",
+     "cashew/Data/Images/Normal/003.JPG"
+    ],
+    "RESERVE": [
+     "cashew/Data/Images/Normal/206.JPG",
+     "cashew/Data/Images/Normal/077.JPG",
+     "cashew/Data/Images/Normal/048.JPG",
+     "cashew/Data/Images/Normal/073.JPG"
+    ],
+    "EVAL": [
+     "cashew/Data/Images/Normal/180.JPG",
+     "cashew/Data/Images/Normal/466.JPG",
+     "cashew/Data/Images/Normal/387.JPG",
+     "cashew/Data/Images/Normal/158.JPG",
+     "cashew/Data/Images/Normal/009.JPG",
+     "cashew/Data/Images/Normal/038.JPG",
+     "cashew/Data/Images/Normal/112.JPG",
+     "cashew/Data/Images/Normal/090.JPG"
+    ]
+   }
+  }
+ },
+ "roles_problems": [],
+ "custody_pass": true,
+ "storage_ok": true,
+ "pass": true
+}

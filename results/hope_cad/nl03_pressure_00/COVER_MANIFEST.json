@@ -1,0 +1,200 @@
+{
+ "mvtec/bottle": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "1670e75f7c2ccee8cff4df4347fbfcc2e20d24451876a7d2bc7aad7bf64aa030",
+  "excluded_nl02": 0
+ },
+ "mvtec/cable": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "f24d81a938948a3afcc93611dc6c9c1cc3f9a2489a4c2bb70b6b829431913143",
+  "excluded_nl02": 0
+ },
+ "mvtec/capsule": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "8913980b816be2844898f0ca75a770b3031b922a8a3d81d685c87baa2238cc11",
+  "excluded_nl02": 0
+ },
+ "mvtec/carpet": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "f32b58c4ed5824261adc2388fd31c3060ca04b6ec2ae94112a7f1f8b27871fe0",
+  "excluded_nl02": 0
+ },
+ "mvtec/grid": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "872829463c85a9b9f49ecf12cfe8a58d9da32d5bb927a81063f2894975991ec2",
+  "excluded_nl02": 0
+ },
+ "mvtec/hazelnut": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "051b93281b6692f5054c98ee1a4dc31fe104a11c8d2d937936e41f34bfad86b9",
+  "excluded_nl02": 0
+ },
+ "mvtec/leather": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "747879a7defaf164b75330d454434d4025a99d15b399e387ecce8eff7f6a4e05",
+  "excluded_nl02": 0
+ },
+ "mvtec/metal_nut": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "fb684ccde3b8bee74233bd66bce4c0da9c37a6ab00955053cf0ae6f53791ccbb",
+  "excluded_nl02": 0
+ },
+ "mvtec/pill": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "953d049c634d638a47b7c52062131d2bd9c3c36cbd27764d5c57ab7fcdfc2de7",
+  "excluded_nl02": 0
+ },
+ "mvtec/screw": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "7f7704ecb911c79fbe92ebf0c19834d8770fba5a06d93c6b56d896b3db9f9153",
+  "excluded_nl02": 0
+ },
+ "mvtec/tile": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "e164c6375787d2cd87a45b5191c51a8836bd4a1926a129b441d6d7afe2a6b043",
+  "excluded_nl02": 0
+ },
+ "mvtec/toothbrush": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "87ecb43c58e4dfec00ff59244bcd28da858cb9c088f6e7a69f37171105d58caa",
+  "excluded_nl02": 0
+ },
+ "mvtec/transistor": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "83e3616777bae0057fe3fab9783650ca7dcdffa107ad5f95e07759e742462ca4",
+  "excluded_nl02": 0
+ },
+ "mvtec/wood": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "a27447261172c75d7c12340a9c644ac30d75de33d9442211747a8d2101359698",
+  "excluded_nl02": 0
+ },
+ "mvtec/zipper": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "27fa8fe7835df6c18bdfe7b5a99b056542dd1567c6a4c8aa32a3f3dde7a77660",
+  "excluded_nl02": 0
+ },
+ "visa/candle": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "58afe6649040a223755f3abd844af3b9ea62507f910226b085665647af5b19f4",
+  "excluded_nl02": 0
+ },
+ "visa/capsules": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "6f98cbc124ec29878fa5e2f547ca645ad44f62b9433f9fffdaa375951f47337d",
+  "excluded_nl02": 0
+ },
+ "visa/cashew": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "90bfbf10e2a5de933eca3dd0461646b3f4fc1ce7fe38d0d27d3183dc0363e447",
+  "excluded_nl02": 0
+ },
+ "visa/chewinggum": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "9feb545cd955f1a3aa40967c09e61019f2595444c5a28c48d5519e82a851bc5e",
+  "excluded_nl02": 0
+ },
+ "visa/fryum": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "3a395adcc5b58ad5464c6642616d35db63ee702e17bdbb53f17df82903d173f9",
+  "excluded_nl02": 0
+ },
+ "visa/macaroni1": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "0b4d75025957704dd5c7f296351beed5cb321bef07cc250432215bace2f254a6",
+  "excluded_nl02": 0
+ },
+ "visa/macaroni2": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "fe881317a61ac804729978271cb6c55c91e95439b58745aa7458fbebb4d6e92f",
+  "excluded_nl02": 32
+ },
+ "visa/pcb1": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "3778652f95d33ae92a1fb6b06ed84b8a1b683ba77f4a9a85e370961f585b3194",
+  "excluded_nl02": 0
+ },
+ "visa/pcb2": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "df0ff4c1cb41e01d5b6193f39068ff5e2b34de383fccb99bbceb7d112aae8231",
+  "excluded_nl02": 0
+ },
+ "visa/pcb3": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "2c967f69e0afc1b7515d7294ec66fbb3be6fee3bf5e7fe3b447d390d448dfffc",
+  "excluded_nl02": 32
+ },
+ "visa/pcb4": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "10eaf28dec3794aeaa8c1927e3c4b3042e9bf2d3beb9313a7da87b4f02bb4194",
+  "excluded_nl02": 32
+ },
+ "visa/pipe_fryum": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "f99947eb79608292493d10ba8bfa96cc85cec353b1cf52807b8c816cd184d6dd",
+  "excluded_nl02": 0
+ },
+ "mpdd/bracket_black": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "c8af0afd746ed3c2c70a04dceab7ced0affb403f39eb2fbeea317f433fea48f2",
+  "excluded_nl02": 0
+ },
+ "mpdd/bracket_brown": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "94278006a9832e91c712807153e6e4875532afc4ac599056033294133b0439b7",
+  "excluded_nl02": 32
+ },
+ "mpdd/bracket_white": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "fbf712111a07cd837fe656659f63fd54a291b5e8a2fd56a5dfb5adc2f480a0b2",
+  "excluded_nl02": 0
+ },
+ "mpdd/connector": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "c491ee9c4e36dd0281797de72baea73b40c29e3e3209631aa56350c76f0da114",
+  "excluded_nl02": 0
+ },
+ "mpdd/metal_plate": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "6a52fab06ef7d2d76effecf2e60965f13ee6c4238af50cb0648bbf156ad9db35",
+  "excluded_nl02": 0
+ },
+ "mpdd/tubes": {
+  "n_images": 8,
+  "n_tokens": 6272,
+  "sha256": "44db68ca0f494be9ca2337999381934c87803d6af4af395f8a7070236437abfc",
+  "excluded_nl02": 0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "m1_metrics": "ff9eb5df9909def4c14f6cd440aff82d6b0902b4bd6f582ba13b085a4c24d3a3",
+ "m2_decision": "d936cb260d88933b3bc244d8271c3a30f2434d2d6fed950552280fb643f82d05",
+ "m3_lock": "1ddaa58841855f4c481708e126689eb41074a7c96521ef3b4825d27899fa141e",
+ "rerun_check": {
+  "bitwise": true,
+  "max_abs_diff": 0.0,
+  "pass": true,
+  "reference": "965738a348faa38399f6ea1126638a3bc5a0c36517db2c920234cd4d3088f133",
+  "seconds": 740.2461584650009,
+  "utc": "2026-11-05T02:52:52.260361+00:00"
+ },
+ "rule": {
+  "inconclusive": "otherwise",
+  "labels": {
+   "blocked": "EXECUTION_OR_INTEGRITY_BLOCKED",
+   "inconclusive": "FIXED_Q2_REAL_TRANSFER_INCONCLUSIVE",
+   "not_supported": "FIXED_Q2_REAL_TRANSFER_NOT_SUPPORTED",
+   "supported_exploratory": "FIXED_Q2_REAL_TRANSFER_SUPPORTED_EXPLORATORY"
+  },
+  "not_supported": "CI upper(Delta_ID final) < 0.005, or Delta_ID <= 0 with <= 1/3 seeds positive",
+  "note": "same thresholds as the frozen M2 rule; M3 was owner-authorized after M2 = INCONCLUSIVE, so the full-stream result is exploratory and selection-influenced",
+  "primary_endpoint": "final (stage-15) category-balanced macro native Pixel AP over all 15 categories; seed mean; paired whole-image bootstrap (1,000 reps, category x label strata, identical weights)",
+  "secondary_descriptive": [
+   "macro acquisition->final forgetting (signed, positive part, worst) with paired CI",
+   "stage-averaged macro AP over stages 7-15",
+   "per-stage trajectory",
+   "pooled AP",
+   "Image AUROC",
+   "per-category and per-seed effects",
+   "normal-score tails"
+  ],
+  "supported_exploratory": [
+   "Delta_ID(final) >= 0.005 and CI lower > 0",
+   "Delta_ID > 0 in >= 2/3 seeds",
+   "Delta_CN(final) > 0 and CI lower > 0",
+   "no category with final seed-mean Delta_ID < -0.03",
+   "test/good q99 ratio FS_B/ID <= 1.25 in every category at stage 15",
+   "integrity (M3 lock, runner equivalence, seals, ID parity vs M1 fin maps)"
+  ]
+ },
+ "sources": {
+  "exps/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/calm/stats.py": "1c9316863d87b1f49761c2dd8ed8dded3472ee0d5bec4bb2c898f067fda68f01",
+  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/nl_align_02/m.py": "b5f9ae0f71e54de9cd38e0d07e6f392084463133c332e28de9bb04a948cec086",
+  "exps/nl_align_02/m3.py": "26b9994af9a3f4ff731a2d9b4e8593223447ae27fb1761ea6137251013d98575",
+  "exps/nl_align_02/m4.py": "ab7facb55403cb5bbb089b33323ec8fa628539e0304ed2ba6778fa550ccac6cf"
+ },
+ "utc": "2026-11-05T10:54:52Z"
+}

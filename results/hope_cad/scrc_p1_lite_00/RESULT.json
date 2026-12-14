@@ -1,0 +1,6408 @@
+{
+  "fold_selection": {
+    "F1": {
+      "selected": "M04",
+      "selection_categories": [
+        "cable",
+        "capsule",
+        "carpet",
+        "grid",
+        "hazelnut",
+        "pill",
+        "screw",
+        "tile",
+        "toothbrush",
+        "transistor"
+      ],
+      "selection_means": {
+        "M01": 0.4917686294894003,
+        "M02": 0.49183017517154176,
+        "M03": 0.49191963878024875,
+        "M04": 0.4919851261657845,
+        "M05": 0.4918136099903189,
+        "M06": 0.4919048206691768,
+        "M07": 0.49197332242179853,
+        "M08": 0.49195397746202074,
+        "M09": 0.4918802582268992,
+        "M10": 0.49195269785683393,
+        "M11": 0.49191849323350495,
+        "M12": 0.49167470752110615
+      },
+      "held_out": [
+        "bottle",
+        "leather",
+        "wood",
+        "metal_nut",
+        "zipper"
+      ]
+    },
+    "F2": {
+      "selected": "M12",
+      "selection_categories": [
+        "bottle",
+        "cable",
+        "grid",
+        "hazelnut",
+        "leather",
+        "metal_nut",
+        "screw",
+        "toothbrush",
+        "wood",
+        "zipper"
+      ],
+      "selection_means": {
+        "M01": 0.5096033878063639,
+        "M02": 0.5098551851540444,
+        "M03": 0.5102410004576348,
+        "M04": 0.5106599889804377,
+        "M05": 0.5098085710335808,
+        "M06": 0.5102554435540884,
+        "M07": 0.5108158832385067,
+        "M08": 0.5112839858749296,
+        "M09": 0.5101775432211489,
+        "M10": 0.5108361690997661,
+        "M11": 0.5114227501589477,
+        "M12": 0.511612098174226
+      },
+      "held_out": [
+        "tile",
+        "capsule",
+        "pill",
+        "carpet",
+        "transistor"
+      ]
+    },
+    "F3": {
+      "selected": "M11",
+      "selection_categories": [
+        "bottle",
+        "capsule",
+        "carpet",
+        "leather",
+        "metal_nut",
+        "pill",
+        "tile",
+        "transistor",
+        "wood",
+        "zipper"
+      ],
+      "selection_means": {
+        "M01": 0.5980659223540064,
+        "M02": 0.598229099669721,
+        "M03": 0.5984559378555592,
+        "M04": 0.5986442896861185,
+        "M05": 0.5982021708756193,
+        "M06": 0.598478708810306,
+        "M07": 0.598760451935769,
+        "M08": 0.5988622768421166,
+        "M09": 0.5984380963605818,
+        "M10": 0.5988069905958776,
+        "M11": 0.5989656152533893,
+        "M12": 0.5985988926471397
+      },
+      "held_out": [
+        "cable",
+        "toothbrush",
+        "grid",
+        "screw",
+        "hazelnut"
+      ]
+    }
+  },
+  "deltas_per_category": {
+    "net": {
+      "bottle": -0.0017437756399387716,
+      "cable": -0.0034837284824909,
+      "capsule": 0.0002812559003731452,
+      "carpet": -0.0027619205167509486,
+      "grid": 0.003106312525249677,
+      "hazelnut": -0.001703276579642754,
+      "leather": 0.003431363620888944,
+      "metal_nut": -0.001715871545942993,
+      "pill": 0.00854326123742688,
+      "screw": 0.007641404922897929,
+      "tile": 0.002310454562915565,
+      "toothbrush": -0.00040804747284994836,
+      "transistor": -0.01666855727811034,
+      "wood": 0.0015727689447347926,
+      "zipper": 0.006247703827390039
+    },
+    "mech": {
+      "bottle": -0.0016337241143832282,
+      "cable": -0.0031778798382603446,
+      "capsule": 9.190298262734542e-05,
+      "carpet": -0.0027361813134099133,
+      "grid": 0.0031150545377984784,
+      "hazelnut": -0.0011436199526213553,
+      "leather": 0.003460886996284579,
+      "metal_nut": -0.0016431986846890956,
+      "pill": 0.0086533639343086,
+      "screw": 0.007580742538765853,
+      "tile": 0.002374668149751069,
+      "toothbrush": -0.0003766539893922394,
+      "transistor": -0.01631328528318221,
+      "wood": 0.001668311911278475,
+      "zipper": 0.006790706566053684
+    },
+    "auc": {
+      "bottle": 0.0,
+      "cable": 0.0014992503748126884,
+      "capsule": 0.0003988831272437876,
+      "carpet": -0.0008025682182984939,
+      "grid": 0.0,
+      "hazelnut": 0.011071428571428621,
+      "leather": 0.0,
+      "metal_nut": 0.0009775171065493637,
+      "pill": -0.002454991816694063,
+      "screw": -0.006558721049395366,
+      "tile": 0.0003607503607503393,
+      "toothbrush": 0.0,
+      "transistor": 0.004166666666666763,
+      "wood": 0.0,
+      "zipper": 0.0015756302521008347
+    },
+    "rows": {
+      "bottle": -0.00011005152555554343,
+      "cable": -0.00030584864423055524,
+      "capsule": 0.00018935291774579976,
+      "carpet": -2.57392033410353e-05,
+      "grid": -8.742012548801359e-06,
+      "hazelnut": -0.0005596566270213987,
+      "leather": -2.9523375395634766e-05,
+      "metal_nut": -7.267286125389738e-05,
+      "pill": -0.00011010269688171981,
+      "screw": 6.0662384132076363e-05,
+      "tile": -6.421358683550427e-05,
+      "toothbrush": -3.139348345770898e-05,
+      "transistor": -0.0003552719949281302,
+      "wood": -9.554296654368244e-05,
+      "zipper": -0.0005430027386636449
+    }
+  },
+  "S_net": 0.0003099565350766877,
+  "S_mech": 0.00044740629606197975,
+  "S_auc": 0.0006822563583442983,
+  "S_rows_descriptive": -0.00013744976098529205,
+  "fold_means_net": {
+    "F1": 0.0015584378414264023,
+    "F2": -0.0016591012188291398,
+    "F3": 0.0010305329826328009
+  },
+  "folds_positive": 2,
+  "bootstrap": {
+    "S_net": {
+      "point": 0.0003099565350766877,
+      "lo95": -0.0029240265544160523,
+      "hi95": 0.003048611478683356,
+      "B": 10000,
+      "seed": 3665988086,
+      "unit": "category"
+    },
+    "S_mech": {
+      "point": 0.00044740629606197975,
+      "lo95": -0.0027687904558055857,
+      "hi95": 0.0031634103978991405,
+      "B": 10000,
+      "seed": 3665988086,
+      "unit": "category"
+    },
+    "S_auc": {
+      "point": 0.0006822563583442983,
+      "lo95": -0.0010439021722276013,
+      "hi95": 0.0026034880746436135,
+      "B": 10000,
+      "seed": 3665988086,
+      "unit": "category"
+    },
+    "S_rows": {
+      "point": -0.00013744976098529205,
+      "lo95": -0.0002498955507170083,
+      "hi95": -3.8226453182870865e-05,
+      "B": 10000,
+      "seed": 3665988086,
+      "unit": "category"
+    }
+  },
+  "sign_flip_one_sided_p": 0.430633544921875,
+  "sign_flip_vectors": 32768,
+  "categories_net_positive": 8,
+  "selection_biased_descriptive": {
+    "R0": {
+      "macro_pixel_ap_all15": 0.5331421376762083,
+      "macro_image_auroc_all15": 0.913924488329113
+    },
+    "C0": {
+      "macro_pixel_ap_all15": 0.5330046879152229,
+      "macro_image_auroc_all15": 0.9138689327735574
+    },
+    "M01": {
+      "macro_pixel_ap_all15": 0.5331459798832568,
+      "macro_image_auroc_all15": 0.9139505305080754
+    },
+    "M02": {
+      "macro_pixel_ap_all15": 0.5333048199984357,
+      "macro_image_auroc_all15": 0.9137201717265422
+    },
+    "M03": {
+      "macro_pixel_ap_all15": 0.5335388590311474,
+      "macro_image_auroc_all15": 0.9137895946224516
+    },
+    "M04": {
+      "macro_pixel_ap_all15": 0.5337631349441135,
+      "macro_image_auroc_all15": 0.9138682823210643
+    },
+    "M05": {
+      "macro_pixel_ap_all15": 0.5332747839665063,
+      "macro_image_auroc_all15": 0.9135985345822649
+    },
+    "M06": {
+      "macro_pixel_ap_all15": 0.5335463243445238,
+      "macro_image_auroc_all15": 0.9137708623531151
+    },
+    "M07": {
+      "macro_pixel_ap_all15": 0.5338498858653581,
+      "macro_image_auroc_all15": 0.9141367509885894
+    },
+    "M08": {
+      "macro_pixel_ap_all15": 0.5340334133930223,
+      "macro_image_auroc_all15": 0.9148138181436849
+    },
+    "M09": {
+      "macro_pixel_ap_all15": 0.5334986326028766,
+      "macro_image_auroc_all15": 0.9137980248838038
+    },
+    "M10": {
+      "macro_pixel_ap_all15": 0.5338652858508258,
+      "macro_image_auroc_all15": 0.914150248402624
+    },
+    "M11": {
+      "macro_pixel_ap_all15": 0.5341022862152806,
+      "macro_image_auroc_all15": 0.9147300731339892
+    },
+    "M12": {
+      "macro_pixel_ap_all15": 0.5339618994474906,
+      "macro_image_auroc_all15": 0.9151878836665379
+    }
+  },
+  "thresholds": {
+    "screen_exploratory_S_net": 0.005,
+    "S_mech": 0.005,
+    "S_auc_noninferiority": -0.01,
+    "note": "exploratory screen; NOT G-C1 (+0.010, 95% LB>0, VisA-DEV) and NOT Gate P1"
+  },
+  "outcome": "SCREEN_FAIL",
+  "schema": "scrc_p1_lite_00_result_v1",
+  "mode": "real",
+  "label": "EXPOSED_SOURCE_EXPLORATORY",
+  "scores_lock_sha256": "15f6662c6bb0a32c47538f8428f91882aea6916be6751223afe6cacb6f39ad7b",
+  "macro": {
+    "R0": {
+      "pixel_ap": 0.5331421376762083,
+      "image_auroc": 0.913924488329113
+    },
+    "C0": {
+      "pixel_ap": 0.5330046879152229,
+      "image_auroc": 0.9138689327735574
+    },
+    "M01": {
+      "pixel_ap": 0.5331459798832568,
+      "image_auroc": 0.9139505305080754
+    },
+    "M02": {
+      "pixel_ap": 0.5333048199984357,
+      "image_auroc": 0.9137201717265422
+    },
+    "M03": {
+      "pixel_ap": 0.5335388590311474,
+      "image_auroc": 0.9137895946224516
+    },
+    "M04": {
+      "pixel_ap": 0.5337631349441135,
+      "image_auroc": 0.9138682823210643
+    },
+    "M05": {
+      "pixel_ap": 0.5332747839665063,
+      "image_auroc": 0.9135985345822649
+    },
+    "M06": {
+      "pixel_ap": 0.5335463243445238,
+      "image_auroc": 0.9137708623531151
+    },
+    "M07": {
+      "pixel_ap": 0.5338498858653581,
+      "image_auroc": 0.9141367509885894
+    },
+    "M08": {
+      "pixel_ap": 0.5340334133930223,
+      "image_auroc": 0.9148138181436849
+    },
+    "M09": {
+      "pixel_ap": 0.5334986326028766,
+      "image_auroc": 0.9137980248838038
+    },
+    "M10": {
+      "pixel_ap": 0.5338652858508258,
+      "image_auroc": 0.914150248402624
+    },
+    "M11": {
+      "pixel_ap": 0.5341022862152806,
+      "image_auroc": 0.9147300731339892
+    },
+    "M12": {
+      "pixel_ap": 0.5339618994474906,
+      "image_auroc": 0.9151878836665379
+    }
+  },
+  "pooled_pixel_ap_hist65536": {
+    "R0": 0.29842055332411055,
+    "C0": 0.29829267222040656,
+    "M01": 0.29844999538101413,
+    "M02": 0.2986117247936988,
+    "M03": 0.29882830960775947,
+    "M04": 0.29900244192694125,
+    "M05": 0.29859740913242155,
+    "M06": 0.29888867251150236,
+    "M07": 0.2991858710611633,
+    "M08": 0.2993112583534795,
+    "M09": 0.29886754432183454,
+    "M10": 0.2992943839875998,
+    "M11": 0.299533247478231,
+    "M12": 0.2992934421697692
+  },
+  "pooled_binning_error_max": {
+    "R0": 3.6416581518594615e-05,
+    "C0": 3.641196106579647e-05,
+    "M01": 3.6477439539495116e-05,
+    "M02": 3.655427077586815e-05,
+    "M03": 3.663264716619041e-05,
+    "M04": 3.667207019580898e-05,
+    "M05": 3.6541880484075584e-05,
+    "M06": 3.6633620392745314e-05,
+    "M07": 3.6737565629996194e-05,
+    "M08": 3.687812060121365e-05,
+    "M09": 3.65933798854301e-05,
+    "M10": 3.6701785915527196e-05,
+    "M11": 3.6934123198772983e-05,
+    "M12": 3.7073408787502427e-05
+  },
+  "phase_L_wall_s": 1020.4274346828461,
+  "cuda_initialized": false,
+  "access_log": [
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/SCORES_LOCK.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/bottle.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/cable.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/capsule.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/carpet.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/grid.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/hazelnut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/leather.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/metal_nut.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/pill.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/screw.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/tile.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/toothbrush.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/transistor.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/wood.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/R0/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/C0/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M01/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M02/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M03/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M04/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M05/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M06/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M07/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M08/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M09/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M10/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M11/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/scores/M12/zipper.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/ENGINEERING_LOCK.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/ENGINEERING_AMENDMENT_01.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/scrc_p1_lite_00/ENGINEERING_AMENDMENT_02.json"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/plans/scrc_p1_lite_00_prereg.md"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/plans/scrc_p1_lite_00_implementation_plan.md"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/plans/scrc_p1_lite_00_lock.json"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/plans/scrc_p1_lite_00_prereg_amendment_01.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t14.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t13.pt"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/boundary_t14.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/boundary_t13.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_cad_pilot_00/p0/residuals/state_cumulative_t15.pt"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/plans/nl_cad_design_00_pilot_prereg.md"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/plans/nl_cad_design_00_spec.md"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/reports/nl_cad_pilot_00_p0.md"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/reports/nl_cad_pilot_00_p0_decision.json"
+    },
+    {
+      "phase": "L",
+      "path": "protocols/reports/cad_final_benchmark_protocol.md"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_c2_dom_sweep/LOCK.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_c2_dom_sweep/PROTOCOL.json"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/nl_sgm_01a_am03/DATASET_MANIFEST.json"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_large/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/broken_small/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/bottle/ground_truth/contamination/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/bottle_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/bent_wire/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cable_swap/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/combined/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_inner_insulation/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/cut_outer_insulation/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_cable/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/missing_wire/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/cable/ground_truth/poke_insulation/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/cable_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/crack/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/faulty_imprint/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/poke/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/scratch/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/capsule/ground_truth/squeeze/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/capsule_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/color/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/cut/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/hole/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/metal_contamination/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/carpet/ground_truth/thread/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/carpet_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/bent/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/broken/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/glue/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/metal_contamination/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/grid/ground_truth/thread/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/grid_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/crack/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/cut/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/hole/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/hazelnut/ground_truth/print/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/hazelnut_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/color/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/cut/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/fold/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/glue/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/leather/ground_truth/poke/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/leather_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/bent/024_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/color/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/flip/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/metal_nut/ground_truth/scratch/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/metal_nut_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/color/024_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/combined/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/contamination/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/024_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/crack/025_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/faulty_imprint/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/pill_type/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/pill/ground_truth/scratch/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/pill_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/manipulated_front/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_head/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/scratch_neck/024_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_side/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/screw/ground_truth/thread_top/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/screw_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/crack/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/glue_strip/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/gray_stroke/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/oil/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/tile/ground_truth/rough/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/tile_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/021_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/022_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/023_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/024_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/025_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/026_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/027_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/028_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/toothbrush/ground_truth/defective/029_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/toothbrush_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/bent_lead/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/cut_lead/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/damaged_case/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/transistor/ground_truth/misplaced/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/transistor_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/color/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/combined/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/hole/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/liquid/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/019_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/wood/ground_truth/scratch/020_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/wood_test.pt"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/broken_teeth/018_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/combined/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_border/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/fabric_interior/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/rough/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/016_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/split_teeth/017_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/000_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/001_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/002_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/003_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/004_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/005_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/006_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/007_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/008_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/009_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/010_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/011_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/012_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/013_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/014_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "data/mvtec/zipper/ground_truth/squeezed_teeth/015_mask.png"
+    },
+    {
+      "phase": "L",
+      "path": "results/hope_cad/calm02/features/mvtec/zipper_test.pt"
+    }
+  ]
+}

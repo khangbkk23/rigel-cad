@@ -1,0 +1,59 @@
+{
+ "registration_v2_sha256": "32979081507db93d553e0cf6107bcf33c14c3ce794ee991e7b6653125bd08f4e",
+ "registration_v1_sha256": "3cf77676ba91dc3e5cfa0d79d5d95c99045e5c1ef96e5540f3bd9e46497b251b",
+ "code_v2_sha256": {
+  "run.py": "2bb6844e677bb57bc2fd95afeaebc31b020787441173bb83c2b56a8aa20cb3a3",
+  "core_v2.py": "ad46f10286d57a125cd7f4db6b4035bdc94895b35771b092c3046ec0b79cf6a8",
+  "test_v2.py": "9841f38b6d7bd9becfbebd5ae25920862d046f2a68cadc41409e5672ef5c3178"
+ },
+ "v1_lock": {
+  "prereg_lock_sha256": "fb949f348be6e724dc3b7c1d6533da922c29d358d6a829c52665af73e365a7a9",
+  "mismatches": [],
+  "ok": true
+ },
+ "design_custody": {
+  "visa/chewinggum": {
+   "sha256": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+   "expected": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+   "json_sha256": "e377b7804d73ffdd05991ab6729f3a43c6437a28a184c4f73dc9c11a751cf9bc",
+   "json_expected": "e377b7804d73ffdd05991ab6729f3a43c6437a28a184c4f73dc9c11a751cf9bc",
+   "ok": true
+  },
+  "visa/fryum": {
+   "sha256": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+   "expected": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+   "json_sha256": "3576cc6e1a07c9dd0c7b8925d8cd34422bafbeebf88fe5d79fc1b59344c92855",
+   "json_expected": "3576cc6e1a07c9dd0c7b8925d8cd34422bafbeebf88fe5d79fc1b59344c92855",
+   "ok": true
+  },
+  "visa/candle": {
+   "sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+   "expected": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+   "json_sha256": "53d9960f4eea614809a14c8c8399ca4261167bfeea24fe2604c716b6fed1c069",
+   "json_expected": "53d9960f4eea614809a14c8c8399ca4261167bfeea24fe2604c716b6fed1c069",
+   "ok": true
+  },
+  "visa/cashew": {
+   "sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+   "expected": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+   "json_sha256": "dde7f263bd9b6bf5542061d64ac8e8c466e601b3b3384858e3ff1b136c57fe6a",
+   "json_expected": "dde7f263bd9b6bf5542061d64ac8e8c466e601b3b3384858e3ff1b136c57fe6a",
+   "ok": true
+  }
+ },
+ "v1_roles_problems": [],
+ "encoder_ok_v1_audit": true,
+ "git_head": "6c85597e2b9114396d55420d7eb259dc8e922eb9",
+ "git_status_short": "?? exps/nanm_nl_01_d/\n?? exps/nanm_nl_02/\n?? exps/nanm_nl_02_forensics/\n?? exps/nanm_nl_02_v2/\n",
+ "storage": {
+  "D_free": 315786522624,
+  "E_free": 211751841792,
+  "K_free": 237146136576,
+  "VHDX": 178860851200,
+  "time": "2026-11-22T19:13:34"
+ },
+ "storage_ok": true,
+ "torch": "2.10.0+cu126",
+ "threads": 6,
+ "pass": true
+}

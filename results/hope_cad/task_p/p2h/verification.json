@@ -1,0 +1,196 @@
+{
+  "G3_untouched": true,
+  "artifact_manifest_sha256": "2d754944570edd92ebc57cc4afa18b5239204498e14e19a4995b6051baeb5501",
+  "canonical_source_pins": 41,
+  "first_failed_gate": {
+    "detail": "wall_time_above_10x_stripped_E",
+    "gate": "G2"
+  },
+  "historical_files": 165,
+  "manifest_files": 132,
+  "passed": true,
+  "replay_draws": 3840,
+  "runs": [
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1901
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1902
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1903
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1904
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1905
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1906
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1907
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1908
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1909
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D16",
+      "seed": 1910
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1901
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1901
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1902
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1902
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1903
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1903
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1904
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1904
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1905
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1905
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1906
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1906
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1907
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1907
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1908
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1908
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1909
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1909
+    },
+    {
+      "arm": "candidate",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1910
+    },
+    {
+      "arm": "relaxed_cap",
+      "cycles": 128,
+      "regime": "D8",
+      "seed": 1910
+    }
+  ],
+  "verdict": "RESOURCE_INFEASIBLE"
+}

@@ -1,0 +1,16 @@
+{
+  "synthetic_only": true,
+  "neural_step_seconds": 0.003625324799986629,
+  "ridge_update_and_solve_seconds": 0.042417804000251635,
+  "projected_compute_seconds": 14.173259939962009,
+  "threefold_allowance_seconds": 42.519779819886026,
+  "environment": {
+    "torch": "2.10.0",
+    "numpy": "2.4.3",
+    "python": "3.11.15",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "threads": 4,
+    "device": "cpu",
+    "deterministic_algorithms": true
+  }
+}

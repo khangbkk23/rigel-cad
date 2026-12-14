@@ -1,0 +1,29 @@
+{
+ "all_ok": true,
+ "spot": [
+  {
+   "abs_diff": 0.0,
+   "category": "bottle",
+   "ok": true,
+   "pixel_ap": 0.8087297635571906,
+   "pixel_ap_ref": 0.8087297635571906,
+   "stage": 1
+  },
+  {
+   "abs_diff": 0.0,
+   "category": "grid",
+   "ok": true,
+   "pixel_ap": 0.3596407492320164,
+   "pixel_ap_ref": 0.3596407492320164,
+   "stage": 5
+  },
+  {
+   "abs_diff": 0.0,
+   "category": "zipper",
+   "ok": true,
+   "pixel_ap": 0.41280959668697953,
+   "pixel_ap_ref": 0.41280959668697953,
+   "stage": 15
+  }
+ ]
+}

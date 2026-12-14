@@ -1,0 +1,63 @@
+{
+  "diagnostic_scope": "direct normal-q99/anomaly-score summaries measured at final boundary; earlier stage cells retain primary AP/AUROC only because the first score pass failed before diagnostic persistence; AM02 R/A are the locked acquisition/retention normal proxy.",
+  "lock_sha256": "21f9809242e2169fa6615a1d2c3e7ee282377e742358ccb72f46f93b8350f481",
+  "normal_proxy_alignment": {
+    "C1_FPS_FP32": {
+      "AM02_A_mean": 0.9397922857142859,
+      "AM02_R_mean": 0.2966061571428571,
+      "A_vs_acquisition_pixel_AP_pearson": 0.1569991815305911,
+      "A_vs_acquisition_pixel_AP_spearman": 0.12087912087912088,
+      "R_vs_real_pixel_FM_pearson": 0.7095689044701612,
+      "R_vs_real_pixel_FM_spearman": 0.5868131868131868
+    },
+    "C2_FPS_PQ": {
+      "AM02_A_mean": 1.4806888571428574,
+      "AM02_R_mean": 0.030341507857142857,
+      "A_vs_acquisition_pixel_AP_pearson": -0.25997708994186514,
+      "A_vs_acquisition_pixel_AP_spearman": -0.3230769230769231,
+      "R_vs_real_pixel_FM_pearson": 0.3355843567995136,
+      "R_vs_real_pixel_FM_spearman": 0.5821694844085192
+    },
+    "C4_SAMEID_PQ": {
+      "AM02_A_mean": 1.7251482142857142,
+      "AM02_R_mean": 0.12604728571428572,
+      "A_vs_acquisition_pixel_AP_pearson": -0.0648278739958583,
+      "A_vs_acquisition_pixel_AP_spearman": -0.2175824175824176,
+      "R_vs_real_pixel_FM_pearson": 0.4658505731875968,
+      "R_vs_real_pixel_FM_spearman": 0.6267053533763782
+    }
+  },
+  "schema": "nl_sgm_01a_am03_analysis_v1",
+  "summary": {
+    "C1_FPS_FP32": {
+      "acq_ap": 0.5060033638729816,
+      "acq_au": 0.9194172453781513,
+      "anomaly_mean_final": 18.016404081981882,
+      "final_ap": 0.4755252444178989,
+      "final_au": 0.8982599510314196,
+      "fm_ap_pp": 3.386148513044572,
+      "fm_au_pp": 2.542538680006952,
+      "normal_q99_final": 17.373294206178635
+    },
+    "C2_FPS_PQ": {
+      "acq_ap": 0.33733276612392965,
+      "acq_au": 0.629383189642366,
+      "anomaly_mean_final": 17.80376589539397,
+      "final_ap": 0.32765951504620894,
+      "final_au": 0.6258849279700455,
+      "fm_ap_pp": 1.0956242909328682,
+      "fm_au_pp": 0.6074584544712174,
+      "normal_q99_final": 18.015710045711522
+    },
+    "C4_SAMEID_PQ": {
+      "acq_ap": 0.3131102300122052,
+      "acq_au": 0.6225610845938374,
+      "anomaly_mean_final": 18.626532579724895,
+      "final_ap": 0.29713281183814,
+      "final_au": 0.6218318859372364,
+      "fm_ap_pp": 1.7901876615069898,
+      "fm_au_pp": 1.2099927132072563,
+      "normal_q99_final": 18.980393378091602
+    }
+  }
+}

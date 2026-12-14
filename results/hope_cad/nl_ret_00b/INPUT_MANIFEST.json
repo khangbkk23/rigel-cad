@@ -1,0 +1,1465 @@
+{
+ "cells": {
+  "FS_B|2711|bottle|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_00.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.8428649255217145,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e5d7ab1c6b8356da8fd06c89f52be0beee262fd48ed9d1dc09b7d081845a355e",
+   "stage": 1
+  },
+  "FS_B|2711|bottle|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_bottle.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.8588786391393105,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "8182fe7f95e606d9dd0aed4bb7160f4cdd385bd44bfe5fc622075e92d882e245",
+   "stage": 15
+  },
+  "FS_B|2711|cable|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_01.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7260190293461509,
+   "sealed_by": "M1_LOCK",
+   "sha256": "75f4906a5b140b9542badfdfc4fec6e929ea6b6b598ea704d1f78b257ac827db",
+   "stage": 2
+  },
+  "FS_B|2711|cable|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_cable.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.44391885575265,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "5d00042a68977d38e6007b825051c18477c7543a952e20829b27fe279c12abe3",
+   "stage": 15
+  },
+  "FS_B|2711|capsule|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_02.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5985760962757126,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e33f234e51adc0f1516fbea77e7773c5c7ead84ca5251e1051f733ecdfb97248",
+   "stage": 3
+  },
+  "FS_B|2711|capsule|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_capsule.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.43628574601439263,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "5b92732973970f20757e5c38fcfe73459dbaf939c5cf820c10b94df902ef4e30",
+   "stage": 15
+  },
+  "FS_B|2711|carpet|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_03.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6924208319347664,
+   "sealed_by": "M1_LOCK",
+   "sha256": "12e7ebdb11ee937b8abf7bf1129afd7832b09f674df2a518ef21bc43d7435142",
+   "stage": 4
+  },
+  "FS_B|2711|carpet|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_carpet.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6845883087666439,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "572aa312bd4b41d19d852db1b3c979af07700acbde2173e072806b17b17be470",
+   "stage": 15
+  },
+  "FS_B|2711|grid|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_04.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.4723397886913029,
+   "sealed_by": "M1_LOCK",
+   "sha256": "0d3e01ff9700f8be98de2faadfb643bd1500995b9b72c63da4a12ee4b3e82f51",
+   "stage": 5
+  },
+  "FS_B|2711|grid|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_grid.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.4119641127884471,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "b7e125a907139775e60c358f20ffb0b8ba6b12b939d163aa5e68edaabb434c51",
+   "stage": 15
+  },
+  "FS_B|2711|hazelnut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_05.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7695957441527277,
+   "sealed_by": "M1_LOCK",
+   "sha256": "1c92eb8d29ca2fc1ac2c076b2804daf7b99bc615bbeec8631dac50d4fd4857a7",
+   "stage": 6
+  },
+  "FS_B|2711|hazelnut|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_hazelnut.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.7051882808695239,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "8a5a3cecd5f969520133c3483d73fbee8fa939fa3cc6c135e4566f18b35f7614",
+   "stage": 15
+  },
+  "FS_B|2711|leather|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2711/FS_B_s7_leather.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 7",
+   "sealed_ap": 0.5657553307091415,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "335ab541d865ffdcfbe102b65b2b973a649ff1b2b39aa282f6332a570df3eb15",
+   "stage": 7
+  },
+  "FS_B|2711|leather|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_leather.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.5607165552062904,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "6f5e9b6a3f2703eaf0d316fcd6f1b4f45ff56eab8e9dc814b84ef5c5debefd15",
+   "stage": 15
+  },
+  "FS_B|2711|metal_nut|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2711/FS_B_s8_metal_nut.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 8",
+   "sealed_ap": 0.7499654734875998,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "5c269f90f66496ec7b6bf549b6afabfbb0525de5c30e60f4c023975ba3a80017",
+   "stage": 8
+  },
+  "FS_B|2711|metal_nut|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_metal_nut.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.711566910019693,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "663c52e14dd67f277f837908ab477fb074fa17d36b3989ce66a61ecf010a3a53",
+   "stage": 15
+  },
+  "FS_B|2711|pill|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2711/FS_B_s9_pill.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 9",
+   "sealed_ap": 0.7409611800826393,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "17edb2afda91ca4879bf49748e1366cdc2b068200c626adbacd6b73eba319d9a",
+   "stage": 9
+  },
+  "FS_B|2711|pill|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_pill.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6402621887578074,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "c1f7f1337acff6567ffe07b94beb52c266c098fe8e1d73c3b8289edf5d61002d",
+   "stage": 15
+  },
+  "FS_B|2711|screw|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s10_screw.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 10",
+   "sealed_ap": 0.5679609920871215,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "ba8172cdd6fb9411742d3dce600a3d0e66498c0d13c2cc46c38944b2e471a594",
+   "stage": 10
+  },
+  "FS_B|2711|screw|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_screw.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.11084187569745639,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "a8195c1fa0317e0feaeab8a8013e5d3bb425d312f3952e02ae79fb2d65648080",
+   "stage": 15
+  },
+  "FS_B|2711|tile|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s11_tile.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 11",
+   "sealed_ap": 0.743899976071925,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "8182e9e95b2091dcbbc09e79f2d959253d80f5bbed1a4c227968f10a8fecd55b",
+   "stage": 11
+  },
+  "FS_B|2711|tile|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_tile.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.794668164097352,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "10e8f3c8539631c1bdd90f8bd86ef80eea9c6d4936edd4bd57df931ec6498b79",
+   "stage": 15
+  },
+  "FS_B|2711|toothbrush|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s12_toothbrush.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 12",
+   "sealed_ap": 0.4702256683148521,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "09b08c4b006bc354bad3f796a419990a3e50307263c1cb2665202c7c607f7c50",
+   "stage": 12
+  },
+  "FS_B|2711|toothbrush|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_toothbrush.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.5353687665039062,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "4d5d5f461ba0779509db549b416296be2dc783dc5dcdd66ce652faef4d0191fc",
+   "stage": 15
+  },
+  "FS_B|2711|transistor|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s13_transistor.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 13",
+   "sealed_ap": 0.5853192543989093,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "b60a912ccee0300f0f3b224527e4a7903632656fbd0041293a09f8fc2f67e09c",
+   "stage": 13
+  },
+  "FS_B|2711|transistor|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_transistor.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.45317182011147344,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "4c2ba06b8e9f9ea9e555c5da023a03c892130b0269319d887a5d6a0fd94a34d9",
+   "stage": 15
+  },
+  "FS_B|2711|wood|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s14_wood.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 14",
+   "sealed_ap": 0.6881547293465599,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "51698d0b3391143d0d5ff11028209f3c60e0f7882d6598552908a2c23ac3aacf",
+   "stage": 14
+  },
+  "FS_B|2711|wood|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_wood.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6999929033903369,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "aec3f39b086beb10a700e24adbf8a8a2064f2e98028eef950e5647a5397b5414",
+   "stage": 15
+  },
+  "FS_B|2711|zipper|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_zipper.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 15",
+   "sealed_ap": 0.703026464058206,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "006de5cbe32c7802353ae546a0b0d4b01153ba9d3371ceb7430041c7d7373d44",
+   "stage": 15
+  },
+  "FS_B|2711|zipper|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2711/FS_B_s15_zipper.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.703026464058206,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "006de5cbe32c7802353ae546a0b0d4b01153ba9d3371ceb7430041c7d7373d44",
+   "stage": 15
+  },
+  "FS_B|2712|bottle|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_00.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.83736535820259,
+   "sealed_by": "M1_LOCK",
+   "sha256": "f5eda44eb3ca1377258638f1133690d614869834171921e47087785085b44233",
+   "stage": 1
+  },
+  "FS_B|2712|bottle|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_bottle.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.8163349284798052,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "8520b9b8be88ac7c4f921ac01298e8304b766a3d6bafc6725eb7dcbe7ee7d286",
+   "stage": 15
+  },
+  "FS_B|2712|cable|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_01.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6585853606395053,
+   "sealed_by": "M1_LOCK",
+   "sha256": "862e3dda83004495be8f1512e185679a5ae352d79bb298963cce8df5e86ad1f1",
+   "stage": 2
+  },
+  "FS_B|2712|cable|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_cable.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.4247047104381695,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "926154e82056f6c9eb831b5ba4e3f95eaf04417536ef363ffdf1b6d3ae596b97",
+   "stage": 15
+  },
+  "FS_B|2712|capsule|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_02.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5909122726254726,
+   "sealed_by": "M1_LOCK",
+   "sha256": "9a889ba2b28b6e555320bcce5c5bc607cd3e294aed4e4cd8ee024f14e384383c",
+   "stage": 3
+  },
+  "FS_B|2712|capsule|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_capsule.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.39154905589361244,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "e57093c2f1113791b6d6af744ed589df3f70d0d584e2aa1dce7d8f73c8912444",
+   "stage": 15
+  },
+  "FS_B|2712|carpet|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_03.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6922893667388262,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4a25dba24e5cb56e20a34d0034429ba55b222953b73280c0da2704d9d48b16f8",
+   "stage": 4
+  },
+  "FS_B|2712|carpet|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_carpet.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.7479388666187227,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "612a714ef3bcad9c9108916fb31900f4bc8b6f350f2244b67b3a41da51f36652",
+   "stage": 15
+  },
+  "FS_B|2712|grid|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_04.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.46363351413640785,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e4f4687ef31d45f3b507184f171db3f79b7b7c7291fc62aa7164b3af5be6e40b",
+   "stage": 5
+  },
+  "FS_B|2712|grid|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_grid.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.37968925414610283,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "1795d904a31dc1b80767475d4394785ce74ff03546057b8fabcb1c3acfafecce",
+   "stage": 15
+  },
+  "FS_B|2712|hazelnut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_05.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7743557032518048,
+   "sealed_by": "M1_LOCK",
+   "sha256": "21c5c2b4bdec8ec395bb8e310c56a008cc5d41c6d0c87825d1b124114065a8fa",
+   "stage": 6
+  },
+  "FS_B|2712|hazelnut|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_hazelnut.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.7260240561034743,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "3b575e6776fb4f075a1171bd6b9c537e13858f998ea250d019b351055b589187",
+   "stage": 15
+  },
+  "FS_B|2712|leather|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2712/FS_B_s7_leather.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 7",
+   "sealed_ap": 0.5337684901321188,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "60f5ac8e35bd0086cc8303eae52e6f9f3367429cbca5068233ae4323cccdd9f9",
+   "stage": 7
+  },
+  "FS_B|2712|leather|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_leather.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.5578072700945468,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "b11b2a803ef2533ed20d63d578615ee0d97127fa019727223ec4bce0c1e0cf32",
+   "stage": 15
+  },
+  "FS_B|2712|metal_nut|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2712/FS_B_s8_metal_nut.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 8",
+   "sealed_ap": 0.728519853608937,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "899d8df669019830ee8458fc3ff18c8e080ababf82601ddfa4fb19723172fa36",
+   "stage": 8
+  },
+  "FS_B|2712|metal_nut|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_metal_nut.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6815564888207656,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "78fbec8710dd0a95825c206b206f5f8c1651cc57197f58cdb3fd15ba82b32ade",
+   "stage": 15
+  },
+  "FS_B|2712|pill|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2712/FS_B_s9_pill.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 9",
+   "sealed_ap": 0.7529114079354787,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "20aa69a0d27d0ec9bb6f18b03e946b3f808c7a3f08ce60124028a357c425e054",
+   "stage": 9
+  },
+  "FS_B|2712|pill|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_pill.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6654062384169972,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "a994d478c537f7d8a0bb57e0dbcbc82154b08027998517fccc934bf2cbe334ac",
+   "stage": 15
+  },
+  "FS_B|2712|screw|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s10_screw.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 10",
+   "sealed_ap": 0.5616835091330017,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "204b6228b87842086b9487d0d8991e786f521051afd53e49f76cfc789bf8953a",
+   "stage": 10
+  },
+  "FS_B|2712|screw|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_screw.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.2018473568883282,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "54acaac8f387016798ff6f33de81f02d7662165aa1e8beeeae5b2c0804bc3a41",
+   "stage": 15
+  },
+  "FS_B|2712|tile|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s11_tile.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 11",
+   "sealed_ap": 0.7279880903945921,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "2a589e136d0d083bc69c7ceed4a3588b006774e77079f9902a8c600e5387befb",
+   "stage": 11
+  },
+  "FS_B|2712|tile|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_tile.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.7764856475027034,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "6cb23168a6bc58d3218fbadd0109417edebe276afd53d718cf364f7d5aca4c41",
+   "stage": 15
+  },
+  "FS_B|2712|toothbrush|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s12_toothbrush.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 12",
+   "sealed_ap": 0.4541415593910502,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "febb459b08d2b77d1951a623d39d5692be47f5772350fdf5d97520e908139714",
+   "stage": 12
+  },
+  "FS_B|2712|toothbrush|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_toothbrush.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.479771743721509,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "6587128bd4bffad321f2dba3003d97106a52d07c888f946ef12b728102dd01a8",
+   "stage": 15
+  },
+  "FS_B|2712|transistor|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s13_transistor.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 13",
+   "sealed_ap": 0.5850028920548853,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "2eadf9e9f8182aaef2d0666f7f67b9903e225c8cd0f4ead7b9fb19e7f1afa346",
+   "stage": 13
+  },
+  "FS_B|2712|transistor|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_transistor.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.4829022435975429,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "b3566adef32490cee4fac4064286911f95b490eb258c7ab7b6520f928b2686f6",
+   "stage": 15
+  },
+  "FS_B|2712|wood|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s14_wood.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 14",
+   "sealed_ap": 0.6903348312468776,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "b415a5bd76b1fa14d715df69977921716c26e7aef9723b23c8c58c205b32030f",
+   "stage": 14
+  },
+  "FS_B|2712|wood|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_wood.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6648577825310529,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "60aa62920a3bc7a567f484ca0ff235ee805bf071d7f5f18982e9a6dab04275e3",
+   "stage": 15
+  },
+  "FS_B|2712|zipper|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_zipper.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 15",
+   "sealed_ap": 0.6942599830398539,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "33649887a587eff82660b21d03bc04eb695339dede6a58d101ac95991a5d2da9",
+   "stage": 15
+  },
+  "FS_B|2712|zipper|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2712/FS_B_s15_zipper.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6942599830398539,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "33649887a587eff82660b21d03bc04eb695339dede6a58d101ac95991a5d2da9",
+   "stage": 15
+  },
+  "FS_B|2713|bottle|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_00.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.8403565847324435,
+   "sealed_by": "M1_LOCK",
+   "sha256": "6f1a317a079a7829b065e0890a675d7343d5479d855436f117faa29079d824a4",
+   "stage": 1
+  },
+  "FS_B|2713|bottle|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_bottle.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.85562774886929,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "a3e2163eb9692a8f07683c482452c5d9f1c0e1c488f78e982a7d57fe0ab93b93",
+   "stage": 15
+  },
+  "FS_B|2713|cable|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_01.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7021878037085129,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4a113bceb608126f2541496ef46e22b008bb0d4683d9163096a23b9b92fcfe61",
+   "stage": 2
+  },
+  "FS_B|2713|cable|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_cable.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.4423522420458722,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "9cb324bee9a2992b60652e95562131311a79233460e07517222d057535befc7f",
+   "stage": 15
+  },
+  "FS_B|2713|capsule|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_02.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5862285338898742,
+   "sealed_by": "M1_LOCK",
+   "sha256": "fb10b6bc076a97c709e7b8437f09cd5f4e7c6fdaf24f780ec8f7a2de36325733",
+   "stage": 3
+  },
+  "FS_B|2713|capsule|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_capsule.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.5218096666431477,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "7372628ff6796286f28c71ebd9b121aa4eab6c323862012f48efdec419e0dfd3",
+   "stage": 15
+  },
+  "FS_B|2713|carpet|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_03.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6771117074780484,
+   "sealed_by": "M1_LOCK",
+   "sha256": "d57e50bb463c072fb003798e00e27938d623be462dab7b25e1ce393cd7c52a06",
+   "stage": 4
+  },
+  "FS_B|2713|carpet|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_carpet.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.723951674958881,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "eb47b68ae32fd40064f62437ba337df7548a71eee4402b4d002233526b897cb2",
+   "stage": 15
+  },
+  "FS_B|2713|grid|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_04.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.4499055444178642,
+   "sealed_by": "M1_LOCK",
+   "sha256": "38665c0d885d40071b4739c9d6ade6aff773dcd67b5591375ac0b78543e29682",
+   "stage": 5
+  },
+  "FS_B|2713|grid|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_grid.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.3716954741803935,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "556a95c31efc71872bbf5bff074564d2bc5a0a15be4b3c2252d45f75b7ad5658",
+   "stage": 15
+  },
+  "FS_B|2713|hazelnut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_05.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7853566414401,
+   "sealed_by": "M1_LOCK",
+   "sha256": "93d4db93a09eba2e8dfc25cfab4169482e900b407ff044460e21b87d631b6102",
+   "stage": 6
+  },
+  "FS_B|2713|hazelnut|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_hazelnut.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.7106488864810262,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "27b89375c668d5bcc0df5a7a01017ad2e308b10e6f00a08215f5057a00b14dee",
+   "stage": 15
+  },
+  "FS_B|2713|leather|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2713/FS_B_s7_leather.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 7",
+   "sealed_ap": 0.5391284919337695,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "0bc3c7ed5f740529da5043c2db53e89e3688d06de6dcc4e0aaaa87974e4165f0",
+   "stage": 7
+  },
+  "FS_B|2713|leather|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_leather.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.48852237467805115,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "002df5b56ce0acc2aef9662bfb3e0fa79474a1283962f0d70a99b6bd3d0da354",
+   "stage": 15
+  },
+  "FS_B|2713|metal_nut|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2713/FS_B_s8_metal_nut.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 8",
+   "sealed_ap": 0.7291278108309109,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "1c152ca44f0c5d96703cdc173116c01ff4012f1c099d313da0492772252adc43",
+   "stage": 8
+  },
+  "FS_B|2713|metal_nut|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_metal_nut.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6775277621682301,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "10e910f00149f9893181f9ba2cb40bb0aa0a1d19df54c15855cbb4cf5ebecfa6",
+   "stage": 15
+  },
+  "FS_B|2713|pill|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions/seed2713/FS_B_s9_pill.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 9",
+   "sealed_ap": 0.7536028538083963,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "74143287a54a102ae696d4ee7a9de6802e16cd49cbdd65e13ccca9251b84cfd2",
+   "stage": 9
+  },
+  "FS_B|2713|pill|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_pill.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6519117100007307,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "72f05ced210ec6b3e40096646d0b888da9e5105111c94d6275b50d77b4bbeb05",
+   "stage": 15
+  },
+  "FS_B|2713|screw|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s10_screw.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 10",
+   "sealed_ap": 0.5626080914647608,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "d1d789671839dbcad0484decbbc9d959563382223e9cf1c0f97976c813fbd176",
+   "stage": 10
+  },
+  "FS_B|2713|screw|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_screw.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.13392822543134866,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "618598e6224f4b37e27197511502aceeeca516ceb2c7ec1cdfe217a46e57b097",
+   "stage": 15
+  },
+  "FS_B|2713|tile|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s11_tile.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 11",
+   "sealed_ap": 0.7407016315891539,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "e2504fbdeef5badee521309bd4da5e0016508910866d33cf80852cb7d65b750d",
+   "stage": 11
+  },
+  "FS_B|2713|tile|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_tile.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.745724546335798,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "cdc45927e63328a921c8e5a82ba5f780024f1bcbfddc6ff3280e0325e1d2d7bd",
+   "stage": 15
+  },
+  "FS_B|2713|toothbrush|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s12_toothbrush.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 12",
+   "sealed_ap": 0.4621384264828903,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "07268e015e0f78625a71afb2415d3cb7cf097eac2008193d66af6e945bbae151",
+   "stage": 12
+  },
+  "FS_B|2713|toothbrush|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_toothbrush.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.5166530384599396,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "1c66c1a1828dbc547f82248a9b0102af6254d9de10841d6af862a6acb26ff2a8",
+   "stage": 15
+  },
+  "FS_B|2713|transistor|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s13_transistor.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 13",
+   "sealed_ap": 0.5848434884493178,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "909fc7c1b72d5d1dca991e418f895d44b10eca2b947b6dff889d534013cda777",
+   "stage": 13
+  },
+  "FS_B|2713|transistor|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_transistor.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.41060147284668674,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "773ad0803b8ed1076bbcaebbadc48f7cac93040845989ff43e85ca7e5098bbab",
+   "stage": 15
+  },
+  "FS_B|2713|wood|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s14_wood.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 14",
+   "sealed_ap": 0.6802950071071527,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "8b76ac4960fe3f0e9675144455cafcd51ba9fcb3eec45bdcc420700137f8bf77",
+   "stage": 14
+  },
+  "FS_B|2713|wood|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_wood.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6681411638072003,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "574d511d7418d49972f0423824ade38cf8d0a6adfab44947aa71232222de49f0",
+   "stage": 15
+  },
+  "FS_B|2713|zipper|acq": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_zipper.pt",
+   "provenance": "NL-ALIGN-02 FS_B own stage 15",
+   "sealed_ap": 0.6996277829705446,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "a6c899f2876b3e57b63fb13c05b6d7c489ef855f5a73f9213f0e84a24faf9c3f",
+   "stage": 15
+  },
+  "FS_B|2713|zipper|fin": {
+   "path": "results/hope_cad/nl_align_02_mvtec/predictions_m4/seed2713/FS_B_s15_zipper.pt",
+   "provenance": "NL-ALIGN-02 M4 FS_B stage 15",
+   "sealed_ap": 0.6996277829705446,
+   "sealed_by": "PRED_SEAL/M4_PRED_SEAL",
+   "sha256": "a6c899f2876b3e57b63fb13c05b6d7c489ef855f5a73f9213f0e84a24faf9c3f",
+   "stage": 15
+  },
+  "ID|2711|bottle|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_00.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.8428649255217145,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e5d7ab1c6b8356da8fd06c89f52be0beee262fd48ed9d1dc09b7d081845a355e",
+   "stage": 1
+  },
+  "ID|2711|bottle|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_00.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.8645817553198774,
+   "sealed_by": "M1_LOCK",
+   "sha256": "20036c7d701dcd6dea3e577fe6ff02c2c6a7fb41c82ce67dd648e5ed04cee0b3",
+   "stage": 15
+  },
+  "ID|2711|cable|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_01.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7260190293461509,
+   "sealed_by": "M1_LOCK",
+   "sha256": "75f4906a5b140b9542badfdfc4fec6e929ea6b6b598ea704d1f78b257ac827db",
+   "stage": 2
+  },
+  "ID|2711|cable|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_01.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.44696799063074266,
+   "sealed_by": "M1_LOCK",
+   "sha256": "33c31aab06bd5f3f0d8dbe8db950e85ccf4de55cd5739c077e30befd16ed7aeb",
+   "stage": 15
+  },
+  "ID|2711|capsule|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_02.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5985760962757126,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e33f234e51adc0f1516fbea77e7773c5c7ead84ca5251e1051f733ecdfb97248",
+   "stage": 3
+  },
+  "ID|2711|capsule|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_02.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.4418584923221791,
+   "sealed_by": "M1_LOCK",
+   "sha256": "493aa294b715d1021516118661f429407e45af064415cbd247753a750ca70cbd",
+   "stage": 15
+  },
+  "ID|2711|carpet|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_03.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6924208319347664,
+   "sealed_by": "M1_LOCK",
+   "sha256": "12e7ebdb11ee937b8abf7bf1129afd7832b09f674df2a518ef21bc43d7435142",
+   "stage": 4
+  },
+  "ID|2711|carpet|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_03.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7253277918155296,
+   "sealed_by": "M1_LOCK",
+   "sha256": "0ab15ee7e69ab78e09058361d4df3f489db6c11efafd1f022ad6c08084fde746",
+   "stage": 15
+  },
+  "ID|2711|grid|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_04.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.4723397886913029,
+   "sealed_by": "M1_LOCK",
+   "sha256": "0d3e01ff9700f8be98de2faadfb643bd1500995b9b72c63da4a12ee4b3e82f51",
+   "stage": 5
+  },
+  "ID|2711|grid|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_04.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.31507847069090106,
+   "sealed_by": "M1_LOCK",
+   "sha256": "d6b9778f2326bcf7231a843af5fa7b0104f3611555a3b48b2fd7a883a15c006f",
+   "stage": 15
+  },
+  "ID|2711|hazelnut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_05.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7695957441527277,
+   "sealed_by": "M1_LOCK",
+   "sha256": "1c92eb8d29ca2fc1ac2c076b2804daf7b99bc615bbeec8631dac50d4fd4857a7",
+   "stage": 6
+  },
+  "ID|2711|hazelnut|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_05.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6633444332966033,
+   "sealed_by": "M1_LOCK",
+   "sha256": "75d2bb0346d974e55ccbd12fee15cfad57720c8dd6ea03e8eaad08761c292464",
+   "stage": 15
+  },
+  "ID|2711|leather|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_06.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.49041969083362585,
+   "sealed_by": "M1_LOCK",
+   "sha256": "8eef66c40ae7e7c8ff094680fe97896e8fb24e13197b99c51de00f0b951aecc4",
+   "stage": 7
+  },
+  "ID|2711|leather|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_06.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.5298870517054636,
+   "sealed_by": "M1_LOCK",
+   "sha256": "5f287e5d59f5e05c4e074760f9108e322c669788db215e3bb56242320dea398f",
+   "stage": 15
+  },
+  "ID|2711|metal_nut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_07.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7530033831323983,
+   "sealed_by": "M1_LOCK",
+   "sha256": "a9e4a35be74b3db82e25e14158e4e24e2eb01e959f63b7d4b233489133bed5f6",
+   "stage": 8
+  },
+  "ID|2711|metal_nut|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_07.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7193167720188701,
+   "sealed_by": "M1_LOCK",
+   "sha256": "017871d169aaecb461e76d40d5c74e5539c56f87ebb0c56de3c1f0d2d72fdae4",
+   "stage": 15
+  },
+  "ID|2711|pill|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_08.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.738847639274716,
+   "sealed_by": "M1_LOCK",
+   "sha256": "5779554bf3328796c7f4746b43dc2741d1dda10c52412628a1f4d6ed6771fca5",
+   "stage": 9
+  },
+  "ID|2711|pill|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_08.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6563652709285823,
+   "sealed_by": "M1_LOCK",
+   "sha256": "459a1c7b91c53a67d5a38ad86a49f3e2ee0216ed335ab53b9071745fc6a3ab9e",
+   "stage": 15
+  },
+  "ID|2711|screw|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_09.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5628687880157058,
+   "sealed_by": "M1_LOCK",
+   "sha256": "bc339326270e0ddb4477460df2d447a587c022c555ed7618b0daec6c85dfc833",
+   "stage": 10
+  },
+  "ID|2711|screw|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_09.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.15565163260474554,
+   "sealed_by": "M1_LOCK",
+   "sha256": "3571f55bf848da21b8c8ba46165dfb5caf9d72bbdef10c0af0a9ec2b35a1ee26",
+   "stage": 15
+  },
+  "ID|2711|tile|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_10.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6874233715247092,
+   "sealed_by": "M1_LOCK",
+   "sha256": "9013dc1627dc34f417c41f773fc908c3762e1e8ca9bdce3b095a34f11ba54f3d",
+   "stage": 11
+  },
+  "ID|2711|tile|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_10.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.770777790270518,
+   "sealed_by": "M1_LOCK",
+   "sha256": "ac8977f614d034632293a3e4b3ef7df3c4f1a3e65bcdc7c93578abb2cdf1c2ed",
+   "stage": 15
+  },
+  "ID|2711|toothbrush|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_11.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.4471798524306113,
+   "sealed_by": "M1_LOCK",
+   "sha256": "d766bfe7697f5307eb412cc0d4ba949e7d0303d41d38619318da816b8da771c9",
+   "stage": 12
+  },
+  "ID|2711|toothbrush|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_11.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.49601947507459493,
+   "sealed_by": "M1_LOCK",
+   "sha256": "dcb5a2c3dd3e12b9db81ea5bde0350aa7b766ae165245ef63b88f43fe0abfe15",
+   "stage": 15
+  },
+  "ID|2711|transistor|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_12.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5874133539031245,
+   "sealed_by": "M1_LOCK",
+   "sha256": "5bcae59721010d2da97efc4368ddbf9106af82a5e4a90fc4a96179200f035ea7",
+   "stage": 13
+  },
+  "ID|2711|transistor|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_12.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.45418243385674995,
+   "sealed_by": "M1_LOCK",
+   "sha256": "f6db2c7da367d1e534eab52500679eb50b24205b5c104de697b27c47445be335",
+   "stage": 15
+  },
+  "ID|2711|wood|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_13.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6860286507006095,
+   "sealed_by": "M1_LOCK",
+   "sha256": "7884e2477ab03945d083c4ce1e2d0861d1197f8113822fb6ecf0734010f6a8a9",
+   "stage": 14
+  },
+  "ID|2711|wood|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_13.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6803478163693834,
+   "sealed_by": "M1_LOCK",
+   "sha256": "d70adfe5fa79f39852339167957df394d258d216f3da1bb098c961065b68e969",
+   "stage": 15
+  },
+  "ID|2711|zipper|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/acq_14.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6667491067990885,
+   "sealed_by": "M1_LOCK",
+   "sha256": "24df5f653ca9cae26885fcbd5d8fc845e876a0f38714ba30174d457d90937a7e",
+   "stage": 15
+  },
+  "ID|2711|zipper|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2711/fin_14.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6667491067990885,
+   "sealed_by": "M1_LOCK",
+   "sha256": "90119354b6573356f24f32b3bcdf6633590e3aa0c730706404bcb2dc6f41c74c",
+   "stage": 15
+  },
+  "ID|2712|bottle|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_00.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.83736535820259,
+   "sealed_by": "M1_LOCK",
+   "sha256": "f5eda44eb3ca1377258638f1133690d614869834171921e47087785085b44233",
+   "stage": 1
+  },
+  "ID|2712|bottle|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_00.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.8474782760454512,
+   "sealed_by": "M1_LOCK",
+   "sha256": "bff07380461549eb7f55b10bd957633969d0c73097cc4cb0c5f8574393d1de05",
+   "stage": 15
+  },
+  "ID|2712|cable|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_01.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6585853606395053,
+   "sealed_by": "M1_LOCK",
+   "sha256": "862e3dda83004495be8f1512e185679a5ae352d79bb298963cce8df5e86ad1f1",
+   "stage": 2
+  },
+  "ID|2712|cable|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_01.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.4658063537448129,
+   "sealed_by": "M1_LOCK",
+   "sha256": "147135f127d35548cf93ad931cd2c706346d098abded5630e978beac78900f31",
+   "stage": 15
+  },
+  "ID|2712|capsule|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_02.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5909122726254726,
+   "sealed_by": "M1_LOCK",
+   "sha256": "9a889ba2b28b6e555320bcce5c5bc607cd3e294aed4e4cd8ee024f14e384383c",
+   "stage": 3
+  },
+  "ID|2712|capsule|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_02.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.35363987392717317,
+   "sealed_by": "M1_LOCK",
+   "sha256": "072e6c30f12490d1aea9dc001c4b9f6e76f7bba28344d724dbad9bad6e40658a",
+   "stage": 15
+  },
+  "ID|2712|carpet|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_03.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6922893667388262,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4a25dba24e5cb56e20a34d0034429ba55b222953b73280c0da2704d9d48b16f8",
+   "stage": 4
+  },
+  "ID|2712|carpet|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_03.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6999437778302237,
+   "sealed_by": "M1_LOCK",
+   "sha256": "7f7272dc48a72ea6c418378c0037ada61645425e13fe311b07f41989d9a3ca84",
+   "stage": 15
+  },
+  "ID|2712|grid|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_04.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.46363351413640785,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e4f4687ef31d45f3b507184f171db3f79b7b7c7291fc62aa7164b3af5be6e40b",
+   "stage": 5
+  },
+  "ID|2712|grid|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_04.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.35841791483692825,
+   "sealed_by": "M1_LOCK",
+   "sha256": "0b59d036903394f31b460c6aee7e86bf3f34618ee02adafb36657729f53fcc9f",
+   "stage": 15
+  },
+  "ID|2712|hazelnut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_05.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7743557032518048,
+   "sealed_by": "M1_LOCK",
+   "sha256": "21c5c2b4bdec8ec395bb8e310c56a008cc5d41c6d0c87825d1b124114065a8fa",
+   "stage": 6
+  },
+  "ID|2712|hazelnut|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_05.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7297047394319781,
+   "sealed_by": "M1_LOCK",
+   "sha256": "59573fab209cbb76e0a97d8f8989b4850ab672b0bfe92bd8dd2ce9734b57b716",
+   "stage": 15
+  },
+  "ID|2712|leather|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_06.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5111981971940899,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4a0352822172449d976589b397738613d0c0daa006f163db87a6748699a001b7",
+   "stage": 7
+  },
+  "ID|2712|leather|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_06.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.5281287079006215,
+   "sealed_by": "M1_LOCK",
+   "sha256": "3cf8a6f54afbc39ec26522844126d2e52317bb3c0ae8f4d1fdf65c7a25dce067",
+   "stage": 15
+  },
+  "ID|2712|metal_nut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_07.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7508008551440118,
+   "sealed_by": "M1_LOCK",
+   "sha256": "ec794cea045c50bfbb49b8ef722221a4d1c3db361d4105eea50ef0bb7ed4a2aa",
+   "stage": 8
+  },
+  "ID|2712|metal_nut|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_07.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6844296927120187,
+   "sealed_by": "M1_LOCK",
+   "sha256": "c399e64523211b8dc891885be9622d7191ba9cff5825e85361f695e557ff0a41",
+   "stage": 15
+  },
+  "ID|2712|pill|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_08.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7416984461657495,
+   "sealed_by": "M1_LOCK",
+   "sha256": "27397183fb5098bd9e55c34c1f91b5bd9d6f5676accadc5c3c3eee5eebea0c48",
+   "stage": 9
+  },
+  "ID|2712|pill|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_08.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6478460314359464,
+   "sealed_by": "M1_LOCK",
+   "sha256": "f3081774a9066a309a1d49ac12a964cc359cc390d730015b6fb2fd66701a59c9",
+   "stage": 15
+  },
+  "ID|2712|screw|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_09.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5546656717987142,
+   "sealed_by": "M1_LOCK",
+   "sha256": "99c3375179e34b2a647472df2170c51b4829126eda83e5b86e4a9547d4ed5f3c",
+   "stage": 10
+  },
+  "ID|2712|screw|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_09.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.19637598242311705,
+   "sealed_by": "M1_LOCK",
+   "sha256": "44624b28012c29bd489b7e2d6a836485eb58c20605ba7e1edc2768ef7e4eda5b",
+   "stage": 15
+  },
+  "ID|2712|tile|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_10.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6750866468494761,
+   "sealed_by": "M1_LOCK",
+   "sha256": "2c8612d27301b55e3e15adfa775b0e46f17acae28bb72fcb981935bdc858ac5d",
+   "stage": 11
+  },
+  "ID|2712|tile|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_10.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7658574371315107,
+   "sealed_by": "M1_LOCK",
+   "sha256": "d6da9a97c3b98c92243e890ff318d3db50166e93a517477b24b99e5effe5a38b",
+   "stage": 15
+  },
+  "ID|2712|toothbrush|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_11.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.44576769295261826,
+   "sealed_by": "M1_LOCK",
+   "sha256": "a692292af3b651a8e9020acfb17c7400f374d0af3901876fd3f9ffa48592f9ac",
+   "stage": 12
+  },
+  "ID|2712|toothbrush|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_11.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.4549022200938389,
+   "sealed_by": "M1_LOCK",
+   "sha256": "ceb1d1a975a8475e628fee5a964d3dd8cd84f9db11915d295182c8919f436a92",
+   "stage": 15
+  },
+  "ID|2712|transistor|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_12.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5888554899138091,
+   "sealed_by": "M1_LOCK",
+   "sha256": "448e8dabc05be2dccb43c31ff9ce4ee8605aad82b4c4fb3433007d96b5144375",
+   "stage": 13
+  },
+  "ID|2712|transistor|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_12.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.4953165471957777,
+   "sealed_by": "M1_LOCK",
+   "sha256": "0f40a99f7114dba5d16ba27b53ab4a7cc30fec88f42e4a0a2ecf9a64213c0a21",
+   "stage": 15
+  },
+  "ID|2712|wood|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_13.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6810386524571325,
+   "sealed_by": "M1_LOCK",
+   "sha256": "95428d543345d38beed5edf3c98627b21aef606265024b81bb721bf059afca38",
+   "stage": 14
+  },
+  "ID|2712|wood|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_13.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6918804205986134,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4cc56cdc6c9e0e669d483d9fec64282f4dfd95263a96ec6c5b9ec24dd9eae80c",
+   "stage": 15
+  },
+  "ID|2712|zipper|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/acq_14.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6700706505252298,
+   "sealed_by": "M1_LOCK",
+   "sha256": "3634aed0baead8c44d5af26c1c98da1faaa76197e01c736ea7819a6349731613",
+   "stage": 15
+  },
+  "ID|2712|zipper|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2712/fin_14.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6700706505252298,
+   "sealed_by": "M1_LOCK",
+   "sha256": "ac24f7d36effd6e7cecd5b5de11dc4ad338eea949d475d30a60fdb55f05811e3",
+   "stage": 15
+  },
+  "ID|2713|bottle|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_00.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.8403565847324435,
+   "sealed_by": "M1_LOCK",
+   "sha256": "6f1a317a079a7829b065e0890a675d7343d5479d855436f117faa29079d824a4",
+   "stage": 1
+  },
+  "ID|2713|bottle|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_00.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.852319308730698,
+   "sealed_by": "M1_LOCK",
+   "sha256": "feb0299562d35e684c8a13cdcf2843a9b7e4ab9ce001e9c61ce1cc3c8ba0df09",
+   "stage": 15
+  },
+  "ID|2713|cable|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_01.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7021878037085129,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4a113bceb608126f2541496ef46e22b008bb0d4683d9163096a23b9b92fcfe61",
+   "stage": 2
+  },
+  "ID|2713|cable|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_01.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.4441267845044513,
+   "sealed_by": "M1_LOCK",
+   "sha256": "64f55e5d6469a5dd0ab49fcd2783c77c86ab973450c8ecf2347bbaa07bbe8728",
+   "stage": 15
+  },
+  "ID|2713|capsule|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_02.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5862285338898742,
+   "sealed_by": "M1_LOCK",
+   "sha256": "fb10b6bc076a97c709e7b8437f09cd5f4e7c6fdaf24f780ec8f7a2de36325733",
+   "stage": 3
+  },
+  "ID|2713|capsule|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_02.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.5274593063814343,
+   "sealed_by": "M1_LOCK",
+   "sha256": "61f2efe493404644649a9df34e06fdc53c2cf38b8cf2e2c53ca8fb188d16795a",
+   "stage": 15
+  },
+  "ID|2713|carpet|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_03.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6771117074780484,
+   "sealed_by": "M1_LOCK",
+   "sha256": "d57e50bb463c072fb003798e00e27938d623be462dab7b25e1ce393cd7c52a06",
+   "stage": 4
+  },
+  "ID|2713|carpet|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_03.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7035595064926602,
+   "sealed_by": "M1_LOCK",
+   "sha256": "587a4b57a2ab593e6f5c2399cff9484ec7c40659d910593e4d21c6c0f691d546",
+   "stage": 15
+  },
+  "ID|2713|grid|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_04.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.4499055444178642,
+   "sealed_by": "M1_LOCK",
+   "sha256": "38665c0d885d40071b4739c9d6ade6aff773dcd67b5591375ac0b78543e29682",
+   "stage": 5
+  },
+  "ID|2713|grid|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_04.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.28326474731849893,
+   "sealed_by": "M1_LOCK",
+   "sha256": "226cc069808864b00ef69c74936f8b8a9d3390608678dbe398cc0457cf0f1d59",
+   "stage": 15
+  },
+  "ID|2713|hazelnut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_05.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7853566414401,
+   "sealed_by": "M1_LOCK",
+   "sha256": "93d4db93a09eba2e8dfc25cfab4169482e900b407ff044460e21b87d631b6102",
+   "stage": 6
+  },
+  "ID|2713|hazelnut|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_05.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7454366110174446,
+   "sealed_by": "M1_LOCK",
+   "sha256": "8d27f7d3ac52bd24cd0fae8a7ddc6e784ecfa54a4c957fd6f97651805ac1ad52",
+   "stage": 15
+  },
+  "ID|2713|leather|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_06.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5050256607265465,
+   "sealed_by": "M1_LOCK",
+   "sha256": "89927dd4009a52d664b230442631f528e41531b86541921c8a53557b1ddd367b",
+   "stage": 7
+  },
+  "ID|2713|leather|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_06.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.5433989394657467,
+   "sealed_by": "M1_LOCK",
+   "sha256": "f6850a3294e49aad78e0565a2bffc284d97fbd2ae1fe0621892b2cb90ebbcb40",
+   "stage": 15
+  },
+  "ID|2713|metal_nut|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_07.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7543313001620724,
+   "sealed_by": "M1_LOCK",
+   "sha256": "4f26137638de60fafdabbd09db99f9bbc9eb10e30cd1cd702ac099449c369ab2",
+   "stage": 8
+  },
+  "ID|2713|metal_nut|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_07.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6949773894954275,
+   "sealed_by": "M1_LOCK",
+   "sha256": "b12d4688ec6e99b0fc30eb44a62a15625429947f1f6def8c2e571a8a6412e435",
+   "stage": 15
+  },
+  "ID|2713|pill|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_08.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7480485908644321,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e224e139f1d84bb6fc50575ffa3caadf157fdeb1810efadf0a11f53a89811156",
+   "stage": 9
+  },
+  "ID|2713|pill|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_08.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6729205790943905,
+   "sealed_by": "M1_LOCK",
+   "sha256": "f3559f7bf39d7bb517a8976b05c841805aeb9ba103a9e63f9ef44309d85c44bc",
+   "stage": 15
+  },
+  "ID|2713|screw|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_09.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5529436530922469,
+   "sealed_by": "M1_LOCK",
+   "sha256": "8fb34f944d9ff96517a55bf69f09c2087435e726510f2503a12ef476b1f43647",
+   "stage": 10
+  },
+  "ID|2713|screw|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_09.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.09628375651463089,
+   "sealed_by": "M1_LOCK",
+   "sha256": "e60a1f9d89c05a8154c505b0c4dbcae2a5fea24333ce0ec0b23db3d8d8bbe923",
+   "stage": 15
+  },
+  "ID|2713|tile|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_10.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.7080987480628655,
+   "sealed_by": "M1_LOCK",
+   "sha256": "c0146b0fe957a64c1bedd631acf8cc74dcf665585af2d049dd26d64b2965948a",
+   "stage": 11
+  },
+  "ID|2713|tile|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_10.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.7282207447764505,
+   "sealed_by": "M1_LOCK",
+   "sha256": "2ef42b953af30a6c8624daad199366b50e45af03d110ee17bbec1bb1ab36f662",
+   "stage": 15
+  },
+  "ID|2713|toothbrush|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_11.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.43065619922873416,
+   "sealed_by": "M1_LOCK",
+   "sha256": "284638e71e842e9ef66b495bc69bc63695bd1ff3de8848b609b5ecd08ea53e19",
+   "stage": 12
+  },
+  "ID|2713|toothbrush|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_11.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.5034640715647969,
+   "sealed_by": "M1_LOCK",
+   "sha256": "5d0f3e305a0d05d3e7dc55cc891c7507372d7892322121b4a39a4117db7e1693",
+   "stage": 15
+  },
+  "ID|2713|transistor|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_12.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.5842461199300506,
+   "sealed_by": "M1_LOCK",
+   "sha256": "a3705f3d48307e25209da64b63841f4a153e7dc4eef33271faa9d5343bd91f6f",
+   "stage": 13
+  },
+  "ID|2713|transistor|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_12.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.39253060074095586,
+   "sealed_by": "M1_LOCK",
+   "sha256": "44937258d09b072c4c4f8be51f23a79980b0bba5b45573d7adc15e52cdefb840",
+   "stage": 15
+  },
+  "ID|2713|wood|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_13.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6854068582081242,
+   "sealed_by": "M1_LOCK",
+   "sha256": "7a113d16fd86507d5375a28bbb5533ba368136bc924c0a7974ceb5c97eef3509",
+   "stage": 14
+  },
+  "ID|2713|wood|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_13.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6992017694462175,
+   "sealed_by": "M1_LOCK",
+   "sha256": "9277e2741eaa1f9bda2ba41d9816d194d31ed1ed7fcd1f31aa2da070cd49469b",
+   "stage": 15
+  },
+  "ID|2713|zipper|acq": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/acq_14.pt",
+   "provenance": "M1 acq (R15 lineage; shared by FS_B for j<=6)",
+   "sealed_ap": 0.6728689573385369,
+   "sealed_by": "M1_LOCK",
+   "sha256": "6441741c644d44ad7e7d28bde5083ed30f062346777c0c3eaf1d84ffdc09d632",
+   "stage": 15
+  },
+  "ID|2713|zipper|fin": {
+   "path": "results/hope_cad/cad_final_v1/scores/mvtec/DINOMALY_R_seed2713/fin_14.pt",
+   "provenance": "M1 fin (R15 stage 15)",
+   "sealed_ap": 0.6728689573385369,
+   "sealed_by": "M1_LOCK",
+   "sha256": "fe4013fcb413fcbf9e6aed0e49fe514efe731010a7a892b65beeffe64dc6ec29",
+   "stage": 15
+  }
+ },
+ "fsb_start": {
+  "2711": {
+   "g1_start": "exps.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
+   "m1_acq05_ckpt": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4",
+   "match": true,
+   "r15_stage6_ckpt": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4"
+  },
+  "2712": {
+   "g1_start": "exps.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
+   "m1_acq05_ckpt": "dd1df712d12137c457202c37ca1faa7954da3cdcb40763a06dc6b1c6724e0f4a",
+   "match": true,
+   "r15_stage6_ckpt": "dd1df712d12137c457202c37ca1faa7954da3cdcb40763a06dc6b1c6724e0f4a"
+  },
+  "2713": {
+   "g1_start": "exps.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
+   "m1_acq05_ckpt": "280d9b6549751690e15a357cba173034003745ed5bcf13fd74c04d47a61aaef5",
+   "match": true,
+   "r15_stage6_ckpt": "280d9b6549751690e15a357cba173034003745ed5bcf13fd74c04d47a61aaef5"
+  }
+ },
+ "utc": "2026-11-05T16:35:54Z"
+}

@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "task": "bottle",
+      "steps": 300,
+      "before": 0.9965220093727112,
+      "after": 0.0938216894865036,
+      "seconds": 35.173886271019,
+      "fit_first": [
+        0.9959725141525269,
+        0.988332211971283,
+        0.9774768948554993,
+        0.9539093375205994,
+        0.9123367071151733
+      ],
+      "fit_last": [
+        0.10825300216674805,
+        0.10389184951782227,
+        0.09191834926605225,
+        0.10938549041748047,
+        0.09530019760131836
+      ],
+      "adapter_changed": true,
+      "phi_changed": true,
+      "lambda_changed": true,
+      "lambda_max": 0.6670001076687806
+    },
+    {
+      "task": "cable",
+      "steps": 30,
+      "before": 0.6042113453149796,
+      "after": 0.24940049648284912,
+      "seconds": 3.7104727719561197,
+      "fit_first": [
+        0.6292952299118042,
+        0.6263351440429688,
+        0.5844019651412964,
+        0.5779377222061157,
+        0.5215867757797241
+      ],
+      "fit_last": [
+        0.2610471248626709,
+        0.259893000125885,
+        0.2750425338745117,
+        0.26578813791275024,
+        0.2798963785171509
+      ],
+      "adapter_changed": true,
+      "phi_changed": true,
+      "lambda_changed": true,
+      "lambda_max": 0.7093089070146256
+    }
+  ],
+  "checkpoint_predictions_bitwise": true,
+  "prefix_reuse_bitwise": true,
+  "map_std": 0.09307074546813965,
+  "map_min": 0.015598991885781288,
+  "map_max": 0.6635520458221436,
+  "seconds": 47.32588201703038,
+  "forward_per_image_s": 0.026072757752262987,
+  "cuda_peak": 1105155072,
+  "rss_peak": 3836583936,
+  "source_lock_sha256": "344cd9304184afff8f0fa897cd94950dfd5e4a0102d374ba2fee5f7781cbce83",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

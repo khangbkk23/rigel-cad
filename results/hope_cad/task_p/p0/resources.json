@@ -1,0 +1,45 @@
+{
+  "methods": {
+    "FROZEN_FIRST": {
+      "update_seconds": 6.818338970007062,
+      "read_seconds": 1.1781524890011497,
+      "read_images": 180,
+      "max_persistent_bytes": 8386832,
+      "update_ms_per_arrival": 19.48096848573446,
+      "inference_ms_per_image": 6.545291605561943
+    },
+    "RESERVOIR": {
+      "update_seconds": 0.17239746299674152,
+      "read_seconds": 2.540842239001904,
+      "read_images": 180,
+      "max_persistent_bytes": 8386720,
+      "update_ms_per_arrival": 0.4925641799906901,
+      "inference_ms_per_image": 14.115790216677246
+    },
+    "STREAM_GREEDY": {
+      "update_seconds": 44.034605154005476,
+      "read_seconds": 2.0010474300079295,
+      "read_images": 180,
+      "max_persistent_bytes": 8386832,
+      "update_ms_per_arrival": 125.81315758287279,
+      "inference_ms_per_image": 11.11693016671072
+    },
+    "WITNESS_PROTECTED": {
+      "update_seconds": 85.4804454149953,
+      "read_seconds": 1.6846816300012506,
+      "read_images": 180,
+      "max_persistent_bytes": 7691280,
+      "update_ms_per_arrival": 244.22984404284375,
+      "inference_ms_per_image": 9.359342388895836
+    }
+  },
+  "shared": {
+    "runtime_seconds": 218.88588741399963,
+    "peak_rss_bytes": 689319936,
+    "checkpoint_file_bytes": 343282995,
+    "clean_cache_file_bytes": 2119609073,
+    "per_image_input_bytes": 49152,
+    "scale_evaluator_max_float_count": 150,
+    "timing_scope": "CPU support heads only; update includes selector guard tracing, excludes SHA ledger checks; read includes one distance call, excludes repeated-read checks"
+  }
+}

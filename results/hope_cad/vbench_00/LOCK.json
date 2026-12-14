@@ -1,0 +1,134 @@
+{
+  "sources": {
+    "exps/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+    "exps/vbench_00/test_run.py": "a48ee1dcf8503645a0be6410421ff796cf66f3fbd08f814ac4f9b35c87850dd7",
+    "exps/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+    "exps/hope_s_01/run.py": "56be38c56095b1444203267e4b0f1a7eec0b020b5bc41e51843cc6df97c955d7",
+    "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+    "exps/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+    "exps/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "exps/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+    "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+    "exps/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+    "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+    "protocols/task_vbench_00.md": "89744190d7d74e8725dec052e215caecc020e9ce5484dedb4ccb1a59086ad7d6"
+  },
+  "inputs": {
+    "candle": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/candle_train.pt",
+      "sha256": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+      "n": 900
+    },
+    "capsules": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/capsules_train.pt",
+      "sha256": "105bd497ca784b7c87c769af5057a4bb0e226f98b33a23a5b32cfc814bb8057c",
+      "n": 542
+    },
+    "cashew": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/cashew_train.pt",
+      "sha256": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+      "n": 450
+    },
+    "chewinggum": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/chewinggum_train.pt",
+      "sha256": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+      "n": 453
+    },
+    "fryum": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/fryum_train.pt",
+      "sha256": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+      "n": 450
+    },
+    "macaroni1": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/macaroni1_train.pt",
+      "sha256": "a81ce5c9134301cc169d2001aeae5cfa48e5d10dfbd5d9f293450183469896e2",
+      "n": 900
+    },
+    "macaroni2": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/macaroni2_train.pt",
+      "sha256": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+      "n": 900
+    },
+    "pcb1": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/pcb1_train.pt",
+      "sha256": "55a8c58ac49cbbd1132f1a80c801859d89bf0f3895b96dc16c806b28ea06facc",
+      "n": 904
+    },
+    "pcb2": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/pcb2_train.pt",
+      "sha256": "16d93b36c27e832d41baf6ae7a9c13502e4fba8463631db7f255c162139e2aac",
+      "n": 901
+    },
+    "pcb3": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/pcb3_train.pt",
+      "sha256": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+      "n": 905
+    },
+    "pcb4": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/pcb4_train.pt",
+      "sha256": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94",
+      "n": 904
+    },
+    "pipe_fryum": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/vbench_00/features/pipe_fryum_train.pt",
+      "sha256": "8bf64b6e71d20aba347fed4e47e08e859974ef6bf72b2c416c1b985c8b0f3afa",
+      "n": 450
+    }
+  },
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "cfg": {
+    "rank": 8,
+    "steps": 300,
+    "lr": 0.002,
+    "final_ratio": 0.1,
+    "warmup": 20,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0001,
+    "eps": 1e-10,
+    "clip": 0.1,
+    "m": 10,
+    "eta_lam": 0.2,
+    "lam_max": 2.0794415416798357,
+    "beta": 0.5
+  },
+  "gamma": 2.1,
+  "seed": 2711,
+  "lambda": 0,
+  "order": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "macaroni1",
+    "macaroni2",
+    "pcb1",
+    "pcb2",
+    "pcb3",
+    "pcb4",
+    "pipe_fryum"
+  ],
+  "caps": {
+    "wall_seconds": 16200,
+    "gpu_seconds": 5400,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 400000000
+  },
+  "test_manifest_sha256": "3e94102bae2ab47838e653ffd4d1a625e775ef60678effc5db28ff4ae9e0895f",
+  "dev_sha256": "5e54063005d6ed038439e7799dcda07e82ef4317f67d8baa6ac417fb72d80d4c",
+  "tcs_00_result_exists_at_lock": false,
+  "configuration_provenance": "F = HOPE-S-02 fixed-gamma detector, frozen before any VisA test access; not selected on VisA",
+  "metrics": {
+    "primary": "native Pixel AP (A1 readout) and Image AUROC (top-1% mean), final after task 12",
+    "also": "acquisition AP, signed Eq.8 FM (pixel, image); full test (paper) and VisA-FINAL only"
+  },
+  "torch": "2.10.0+cu126"
+}

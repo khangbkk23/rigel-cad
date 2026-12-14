@@ -1,0 +1,125 @@
+{
+  "task": "NL-RET-00",
+  "status": "G0_LOCKED_READ_ONLY",
+  "branch": "dikhang_space",
+  "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
+  "git_status": [
+    "?? exps/cadfinal/",
+    "?? exps/nl_align_01/",
+    "?? exps/nl_align_02/"
+  ],
+  "python": "python",
+  "python_version": "3.11.17 (main, Oct  1 2026, 20:17:42) [GCC 14.3.0]",
+  "torch_version": "2.10.0+cu126",
+  "cuda_available": true,
+  "source_artifacts": {
+    "PROTOCOL.md": {
+      "exists": true,
+      "sha256": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622"
+    },
+    "PROTOCOL.local.md": {
+      "exists": true,
+      "sha256": "95e561e425e712953785d7e1d4beb3ab132cc995cc2aa1d5c32523ef8b25c41f"
+    },
+    "protocols/current_task_nl_ret_00.md": {
+      "exists": true,
+      "sha256": "f41a6ce76ecd872fbf124aa438463c38cea7b8748c2d3833399a53b2efdf42e0"
+    },
+    "protocols/task_nl_ret_00.md": {
+      "exists": true,
+      "sha256": "aef77e226a953a77e89a507015a6f893a0d0aea6d67ab134b30c0ac2fa118553"
+    },
+    "protocols/reports/cad_research_evidence_ledger.md": {
+      "exists": true,
+      "sha256": "303451681cd7501e44271c5c1f95c71466c46ef68f108de74a823c7155c6f3a5"
+    },
+    "protocols/reports/cad_final_benchmark_protocol.md": {
+      "exists": true,
+      "sha256": "68dd880d577ffba0fb100a4a33bb9a774f8f01fc146b0ab063db0ccb7ede9a14"
+    },
+    "protocols/reports/task_nl_align_01_goodhart.md": {
+      "exists": true,
+      "sha256": "6e5ff6ccf60c057fbf668f912750769cbe69b4b013dea394eb7254d6d4fb3bac"
+    },
+    "protocols/reports/task_nl_align_01_g1_root_cause_audit.md": {
+      "exists": true,
+      "sha256": "e7892528776e4753bdc650dbc396256a6b9d3f6103bc423588773e15ebaf3e98"
+    },
+    "protocols/reports/task_nl_align_02_mvtec.md": {
+      "exists": true,
+      "sha256": "131edb5922b609b936447557215a229957c2b09933e8cd0d04996407fce3ecea"
+    },
+    "protocols/reports/task_rh_01b_replay_headroom_fp32core.md": {
+      "exists": true,
+      "sha256": "6ac99c48c46ed52c8faaa33e3d61e46bf6fe955470c8f0d9c4aa3d5e5b34cd59"
+    },
+    "results/hope_cad/rh01b/PROTOCOL.json": {
+      "exists": true,
+      "sha256": "390f2c26bbc28f370772a5baa28f42728688c3410c257cc0c4de109f1c4b2b73"
+    },
+    "results/hope_cad/rh01b/PREREG_LOCK.json": {
+      "exists": true,
+      "sha256": "22b5a1eb31fc667f5f1488c819c920f84467786547cfea77f5b296b1c8c582dc"
+    },
+    "results/hope_cad/nl_align_01/g1/G1_PREREG.json": {
+      "exists": true,
+      "sha256": "928e2674abd30ae78689945b70308b6e358d3d26c0dc745195e18f6556e265a0"
+    },
+    "results/hope_cad/nl_align_01/g1/G1_SEAL.json": {
+      "exists": true,
+      "sha256": "c4d7067377bdfc030511f1a54c2020975c384c1458ef4706d9cd6281ad30e9e7"
+    },
+    "results/hope_cad/nl_align_01/g1/G1_DECISION.json": {
+      "exists": true,
+      "sha256": "151324a1446a7721d89d0b3e7bdc628b52b346b2184f65b702836c1551d5c8bb"
+    },
+    "results/hope_cad/nl_align_02_mvtec/M4_PREREG.json": {
+      "exists": true,
+      "sha256": "511b38792b22568e3723ebbffbfeed1f00d9c03806c29321ebc1378acabad1a9"
+    },
+    "results/hope_cad/nl_align_02_mvtec/M4_PRED_SEAL.json": {
+      "exists": true,
+      "sha256": "a197c9902e73b532268bcd08fa5142b02d743c29c853eec332a3bed7133b17e3"
+    },
+    "results/hope_cad/nl_align_02_mvtec/M4_METRICS.json": {
+      "exists": true,
+      "sha256": "4e3039d9b53fc2b7b01858dcc3bbcecc1cc8132aa6de56acf22c5ca529a9e9df"
+    },
+    "results/hope_cad/nl_align_02_mvtec/FINAL_VERDICT.json": {
+      "exists": true,
+      "sha256": "3fc6c965bed72e901a441fa7a7f0dca4ddc40713130da74d6859b959db9bff40"
+    },
+    "exps/rh01b/analysis.py": {
+      "exists": true,
+      "sha256": "b19b2ef13ce4cfe95944af1ba4ac5ad485422df131ee712141c81db3f32678e1"
+    },
+    "exps/rh01b/common.py": {
+      "exists": true,
+      "sha256": "cb78a7589498fd47b49cebf6025c7912e8e3e5a39ebbc07a90fc18265726b9de"
+    },
+    "exps/nl_align_01/g1_forensics.py": {
+      "exists": true,
+      "sha256": "ebd96f47c1a3d968cd15780e4e339ff987138fde9adfee940e4559277d97012e"
+    },
+    "exps/nl_align_02/m4.py": {
+      "exists": true,
+      "sha256": "ab7facb55403cb5bbb089b33323ec8fa628539e0304ed2ba6778fa550ccac6cf"
+    },
+    "exps/cadfinal/metrics.py": {
+      "exists": true,
+      "sha256": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e"
+    }
+  },
+  "cohorts": {
+    "Tier_L": "R15 train/good and declared Replay-24 only; no new lawful extraction",
+    "Tier_D": "MVTec test/masks read-only post-hoc descriptive; never used for updates or selection",
+    "shadow": "not preregistered/run"
+  },
+  "preplanned_analysis": [
+    "exact native Pixel AP/Image AUROC from stored maps",
+    "positive/background score distributions and within-image versus pooled AP",
+    "acquisition-to-final signed and positive-part forgetting",
+    "existing optimizer/replay telemetry and prospective-signal feasibility"
+  ],
+  "historical_files_immutable": true
+}

@@ -1,0 +1,11 @@
+{
+ "amended_source_sha256": "74920a368a8d837a839873efd1bd42d31a32c68125da91c73428ff5c0ee4080f",
+ "forensic_06a_sha256": "e15bb7928b6b5d3153e09a5e0c7e835bbec464ec19aeaa3860aa0791d95ed276",
+ "locked_source_sha256": "bd89cddebf3be9f876ebdfad4ee0a66e3b2eda96d07b5a1a6277c735a014dabf",
+ "plan": "FORENSIC_06A_X_PLAN.json",
+ "plan_sha256": "1b1ea6b0c5379689dee55e16df5beb11db36dbfac09ae29732acfb1b42cd604a",
+ "reason": "engineering only: progress checkpoint now overwritable (same defect as FORENSIC_06A amendment 1)",
+ "results_seen_before_amendment": "none",
+ "unchanged": "all computations, configs and readings",
+ "utc": "2026-10-28T01:18:30Z"
+}

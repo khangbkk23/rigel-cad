@@ -1,0 +1,70 @@
+{
+ "best_lawful_baseline_LOCO": "B5_fixed_schedule",
+ "chosen_model_for_alignment": "family_G_history",
+ "gate_Y1": {
+  "A_replay_tail": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "temporal_ok": false,
+   "v_categories_beating": 5
+  },
+  "C_synthetic_Q2": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "temporal_ok": false,
+   "v_categories_beating": 5
+  },
+  "D_coverage": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 2,
+   "temporal_ok": false,
+   "v_categories_beating": 6
+  },
+  "E_function_drift": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 1,
+   "temporal_ok": false,
+   "v_categories_beating": 6
+  },
+  "F_optimization": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 2,
+   "temporal_ok": false,
+   "v_categories_beating": 6
+  },
+  "G_history": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "temporal_ok": false,
+   "v_categories_beating": 5
+  }
+ },
+ "missing_primary": 0,
+ "n_events": 187,
+ "predictions_sha256": "2e7f1794cd9964cc630225ae9508f53fb491d88c617e92f9d4953825b4fc814a",
+ "utc": "2026-11-05T19:23:25Z"
+}

@@ -1,0 +1,2162 @@
+{
+  "alternate/2711/100/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7703438587011107,
+    "pixel_auroc": 0.9858765733063823,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/100/bottle/C": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6407852593770558,
+    "pixel_auroc": 0.9782580379924819,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/100/bottle/C2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6587614839637068,
+    "pixel_auroc": 0.979713874889556,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/100/bottle/D": {
+    "image_auroc": 0.68,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7020689463036561,
+    "pixel_auroc": 0.9808095250339534,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/100/bottle/D2": {
+    "image_auroc": 0.94,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7551271418304428,
+    "pixel_auroc": 0.9843053450960072,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/200/bottle/B": {
+    "image_auroc": 0.62,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6530193662313117,
+    "pixel_auroc": 0.977004675300672,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/200/bottle/C": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.05941129420922213,
+    "pixel_auroc": 0.5045861759385865,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/200/bottle/C2": {
+    "image_auroc": 0.59,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.40574241090922014,
+    "pixel_auroc": 0.9400155235124958,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/200/bottle/D": {
+    "image_auroc": 0.51,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.14196243665855754,
+    "pixel_auroc": 0.7487086238762104,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/200/bottle/D2": {
+    "image_auroc": 0.57,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.4354942829378534,
+    "pixel_auroc": 0.9413487701812304,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/200/hazelnut/B": {
+    "image_auroc": 0.58,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.48493189323328545,
+    "pixel_auroc": 0.9856231529592878,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/200/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.24156415866689038,
+    "pixel_auroc": 0.9674624748850815,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/200/hazelnut/C2": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2662317304236813,
+    "pixel_auroc": 0.9691916047866117,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/200/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.20934038794091414,
+    "pixel_auroc": 0.9638389456069987,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/200/hazelnut/D2": {
+    "image_auroc": 0.25,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.39338305155380726,
+    "pixel_auroc": 0.9777510506677942,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/300/bottle/B": {
+    "image_auroc": 0.87,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6682336636699886,
+    "pixel_auroc": 0.9760310476151133,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/300/bottle/C": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.2542418613597167,
+    "pixel_auroc": 0.8678524801656605,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/300/bottle/C2": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.45828788460381065,
+    "pixel_auroc": 0.9513645040393467,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/300/bottle/D": {
+    "image_auroc": 0.51,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.3622094643548475,
+    "pixel_auroc": 0.9234531899233829,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/300/bottle/D2": {
+    "image_auroc": 0.52,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.4722660750605775,
+    "pixel_auroc": 0.9506115168695938,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/300/carpet/B": {
+    "image_auroc": 0.97,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6600529889055688,
+    "pixel_auroc": 0.9866145169924186,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/300/carpet/C": {
+    "image_auroc": 0.35,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5550068241314023,
+    "pixel_auroc": 0.9896713335651182,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/300/carpet/C2": {
+    "image_auroc": 0.33,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4753585537166659,
+    "pixel_auroc": 0.9883239624164285,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/300/carpet/D": {
+    "image_auroc": 0.32,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.24704497378811263,
+    "pixel_auroc": 0.9785908715493752,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/300/carpet/D2": {
+    "image_auroc": 0.43,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6093612307248849,
+    "pixel_auroc": 0.9908902385250336,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/300/hazelnut/B": {
+    "image_auroc": 0.54,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.47761358071479393,
+    "pixel_auroc": 0.9823124170636901,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/300/hazelnut/C": {
+    "image_auroc": 0.27,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.17411511261579726,
+    "pixel_auroc": 0.8999961135616287,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/300/hazelnut/C2": {
+    "image_auroc": 0.24,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3144345319652013,
+    "pixel_auroc": 0.9611176199453656,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/300/hazelnut/D": {
+    "image_auroc": 0.18,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.13974217768493724,
+    "pixel_auroc": 0.9069019249404944,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/300/hazelnut/D2": {
+    "image_auroc": 0.35,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3456286116290149,
+    "pixel_auroc": 0.9641810517136467,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/350/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7472393567273139,
+    "pixel_auroc": 0.9841781145448028,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/350/bottle/C": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5871528096459425,
+    "pixel_auroc": 0.9735481177051984,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/350/bottle/C2": {
+    "image_auroc": 0.77,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6640814652826743,
+    "pixel_auroc": 0.9755138562756227,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/350/bottle/D": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.4889268931907376,
+    "pixel_auroc": 0.9604560483353901,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/350/bottle/D2": {
+    "image_auroc": 0.89,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.706259178611674,
+    "pixel_auroc": 0.9804849174118284,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2711/350/carpet/B": {
+    "image_auroc": 0.98,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.661044913620956,
+    "pixel_auroc": 0.9899762288591301,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/350/carpet/C": {
+    "image_auroc": 0.4,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.009988904165229158,
+    "pixel_auroc": 0.5072262744886338,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/350/carpet/C2": {
+    "image_auroc": 0.45,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.30874876296350995,
+    "pixel_auroc": 0.9803462699972441,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/350/carpet/D": {
+    "image_auroc": 0.28,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.009705698752434738,
+    "pixel_auroc": 0.5058189332350741,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/350/carpet/D2": {
+    "image_auroc": 0.47,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.40217947605196186,
+    "pixel_auroc": 0.9846116758784266,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2711/350/hazelnut/B": {
+    "image_auroc": 0.53,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.46006244330111706,
+    "pixel_auroc": 0.9807673112595527,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/350/hazelnut/C": {
+    "image_auroc": 0.12,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.12521089688190729,
+    "pixel_auroc": 0.9049218552766652,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/350/hazelnut/C2": {
+    "image_auroc": 0.5,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3181306453004567,
+    "pixel_auroc": 0.9567432507145613,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/350/hazelnut/D": {
+    "image_auroc": 0.14,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.11884559330311427,
+    "pixel_auroc": 0.9114719580810633,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2711/350/hazelnut/D2": {
+    "image_auroc": 0.52,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3215320302521689,
+    "pixel_auroc": 0.9575918717826175,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/100/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7694871869718676,
+    "pixel_auroc": 0.9859795493896948,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/100/bottle/C": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5974040547858348,
+    "pixel_auroc": 0.9765457296278769,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/100/bottle/C2": {
+    "image_auroc": 0.57,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.619417611288394,
+    "pixel_auroc": 0.979033679931253,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/100/bottle/D": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.652906025925116,
+    "pixel_auroc": 0.9789592820175729,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/100/bottle/D2": {
+    "image_auroc": 0.95,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7474966112545307,
+    "pixel_auroc": 0.983747523881882,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/200/bottle/B": {
+    "image_auroc": 0.81,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7008664924539909,
+    "pixel_auroc": 0.9803054809622102,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/200/bottle/C": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.15013301321567266,
+    "pixel_auroc": 0.7240920463447833,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/200/bottle/C2": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.46893038817611243,
+    "pixel_auroc": 0.9573873872725321,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/200/bottle/D": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.315947775270493,
+    "pixel_auroc": 0.919339531657493,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/200/bottle/D2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5037937618790007,
+    "pixel_auroc": 0.9569444923360166,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/200/hazelnut/B": {
+    "image_auroc": 0.57,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.47342956199304453,
+    "pixel_auroc": 0.9850220881077121,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/200/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.20565447209580645,
+    "pixel_auroc": 0.9664475155633614,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/200/hazelnut/C2": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.22419209242551164,
+    "pixel_auroc": 0.9646479454221212,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/200/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1533236748039103,
+    "pixel_auroc": 0.9578417770812645,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/200/hazelnut/D2": {
+    "image_auroc": 0.16,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.36168788446065187,
+    "pixel_auroc": 0.9753441419108342,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/300/bottle/B": {
+    "image_auroc": 0.84,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6722008250318997,
+    "pixel_auroc": 0.977580226127365,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/300/bottle/C": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.3777054912621022,
+    "pixel_auroc": 0.9255290352519672,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/300/bottle/C2": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.4945246427717634,
+    "pixel_auroc": 0.9581775815410876,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/300/bottle/D": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.410095804518971,
+    "pixel_auroc": 0.9445356562142724,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/300/bottle/D2": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.4918624215524221,
+    "pixel_auroc": 0.9559004256348338,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/300/carpet/B": {
+    "image_auroc": 0.97,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6601270267433412,
+    "pixel_auroc": 0.9867602848701313,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/300/carpet/C": {
+    "image_auroc": 0.36,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5679291108025519,
+    "pixel_auroc": 0.9893822552079574,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/300/carpet/C2": {
+    "image_auroc": 0.32,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.47217812620081046,
+    "pixel_auroc": 0.9874842309306975,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/300/carpet/D": {
+    "image_auroc": 0.36,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.21438709743173961,
+    "pixel_auroc": 0.9747064990161898,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/300/carpet/D2": {
+    "image_auroc": 0.49,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6191528113007468,
+    "pixel_auroc": 0.9902259424997566,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/300/hazelnut/B": {
+    "image_auroc": 0.56,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4475380568531945,
+    "pixel_auroc": 0.9801342145222387,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/300/hazelnut/C": {
+    "image_auroc": 0.3,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.14860902644354204,
+    "pixel_auroc": 0.8938938967946752,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/300/hazelnut/C2": {
+    "image_auroc": 0.23,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.28824161094255907,
+    "pixel_auroc": 0.9571155823130073,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/300/hazelnut/D": {
+    "image_auroc": 0.2,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.13346163417488366,
+    "pixel_auroc": 0.9075319591822701,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/300/hazelnut/D2": {
+    "image_auroc": 0.39,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.33352013829063093,
+    "pixel_auroc": 0.9609890712569671,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/350/bottle/B": {
+    "image_auroc": 0.98,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7335150329084736,
+    "pixel_auroc": 0.9836945038293756,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/350/bottle/C": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5750076859274784,
+    "pixel_auroc": 0.9736776891386586,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/350/bottle/C2": {
+    "image_auroc": 0.78,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6729334334524135,
+    "pixel_auroc": 0.9771856209524898,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/350/bottle/D": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5130711244540815,
+    "pixel_auroc": 0.9669408905262347,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/350/bottle/D2": {
+    "image_auroc": 0.9,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7119652447656173,
+    "pixel_auroc": 0.9805350964632452,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2712/350/carpet/B": {
+    "image_auroc": 0.97,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6601624049286949,
+    "pixel_auroc": 0.9910562182056584,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/350/carpet/C": {
+    "image_auroc": 0.36,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.011454026552888595,
+    "pixel_auroc": 0.5457069565260633,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/350/carpet/C2": {
+    "image_auroc": 0.44,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.17329639167331437,
+    "pixel_auroc": 0.964793313500475,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/350/carpet/D": {
+    "image_auroc": 0.29,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.010939157736207057,
+    "pixel_auroc": 0.5475670795599175,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/350/carpet/D2": {
+    "image_auroc": 0.43,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2582421786280673,
+    "pixel_auroc": 0.9780332806199483,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2712/350/hazelnut/B": {
+    "image_auroc": 0.58,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.44347115120815356,
+    "pixel_auroc": 0.9797703511361594,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/350/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.09082400300701605,
+    "pixel_auroc": 0.8907836751803953,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/350/hazelnut/C2": {
+    "image_auroc": 0.44,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.33088735969185057,
+    "pixel_auroc": 0.9624570939236021,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/350/hazelnut/D": {
+    "image_auroc": 0.16,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1153696308329554,
+    "pixel_auroc": 0.9094688144023986,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2712/350/hazelnut/D2": {
+    "image_auroc": 0.47,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.34360952058453176,
+    "pixel_auroc": 0.9634007449706302,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/100/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7648179546808244,
+    "pixel_auroc": 0.9855526304190532,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/100/bottle/C": {
+    "image_auroc": 0.61,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6484818306417752,
+    "pixel_auroc": 0.9784002254213606,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/100/bottle/C2": {
+    "image_auroc": 0.62,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6195114140914126,
+    "pixel_auroc": 0.9785417197552564,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/100/bottle/D": {
+    "image_auroc": 0.63,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6838358635075616,
+    "pixel_auroc": 0.9800427506494378,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/100/bottle/D2": {
+    "image_auroc": 0.96,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7452317147158829,
+    "pixel_auroc": 0.9832928045735438,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/200/bottle/B": {
+    "image_auroc": 0.81,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6815353226735894,
+    "pixel_auroc": 0.9782295268471006,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/200/bottle/C": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.09477969341242501,
+    "pixel_auroc": 0.6515582406718581,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/200/bottle/C2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.44867670574768204,
+    "pixel_auroc": 0.9521084777720394,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/200/bottle/D": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.27368328934522124,
+    "pixel_auroc": 0.89550906035532,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/200/bottle/D2": {
+    "image_auroc": 0.59,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.48545499662538527,
+    "pixel_auroc": 0.9521473779162677,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/200/hazelnut/B": {
+    "image_auroc": 0.55,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.48191697565158864,
+    "pixel_auroc": 0.9849936462557201,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/200/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.21831079823886768,
+    "pixel_auroc": 0.9663771133330129,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/200/hazelnut/C2": {
+    "image_auroc": 0.11,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2386662842953147,
+    "pixel_auroc": 0.9681160204714954,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/200/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.15587007204938313,
+    "pixel_auroc": 0.9561950170720842,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/200/hazelnut/D2": {
+    "image_auroc": 0.15,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.36408337110882905,
+    "pixel_auroc": 0.9765694098081553,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/300/bottle/B": {
+    "image_auroc": 0.78,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6182255310224528,
+    "pixel_auroc": 0.9678874829577164,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/300/bottle/C": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.31652260906424956,
+    "pixel_auroc": 0.9040331326929945,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/300/bottle/C2": {
+    "image_auroc": 0.5,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.41914678646005066,
+    "pixel_auroc": 0.9439145029298215,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/300/bottle/D": {
+    "image_auroc": 0.52,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.3864081961684376,
+    "pixel_auroc": 0.9378867630909555,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/300/bottle/D2": {
+    "image_auroc": 0.51,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.4076345359595837,
+    "pixel_auroc": 0.9374135608157799,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/300/carpet/B": {
+    "image_auroc": 0.98,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6626728931824775,
+    "pixel_auroc": 0.9865037670202721,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/300/carpet/C": {
+    "image_auroc": 0.35,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5585021234119545,
+    "pixel_auroc": 0.9896258247642178,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/300/carpet/C2": {
+    "image_auroc": 0.36,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5256325910338807,
+    "pixel_auroc": 0.9890610220311273,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/300/carpet/D": {
+    "image_auroc": 0.34,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2911413440311116,
+    "pixel_auroc": 0.9812002385576974,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/300/carpet/D2": {
+    "image_auroc": 0.53,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6373011698739871,
+    "pixel_auroc": 0.9919425216308901,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/300/hazelnut/B": {
+    "image_auroc": 0.53,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4656573716132748,
+    "pixel_auroc": 0.9823880056565939,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/300/hazelnut/C": {
+    "image_auroc": 0.23,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.15605011228436697,
+    "pixel_auroc": 0.8956162482804795,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/300/hazelnut/C2": {
+    "image_auroc": 0.21,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.31543043657348274,
+    "pixel_auroc": 0.9619966907307873,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/300/hazelnut/D": {
+    "image_auroc": 0.2,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1568609084687397,
+    "pixel_auroc": 0.9121410466546916,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/300/hazelnut/D2": {
+    "image_auroc": 0.45,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3386359160188839,
+    "pixel_auroc": 0.9634288583534176,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/350/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7324394582540121,
+    "pixel_auroc": 0.9833401624863438,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/350/bottle/C": {
+    "image_auroc": 0.59,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5934102980516551,
+    "pixel_auroc": 0.9736702426299739,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/350/bottle/C2": {
+    "image_auroc": 0.78,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6592809296203853,
+    "pixel_auroc": 0.974747161293361,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/350/bottle/D": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5125409180468472,
+    "pixel_auroc": 0.9642827361494626,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/350/bottle/D2": {
+    "image_auroc": 0.91,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6933630121992176,
+    "pixel_auroc": 0.9791173838455907,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "alternate/2713/350/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6538915583076418,
+    "pixel_auroc": 0.9905124776467377,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/350/carpet/C": {
+    "image_auroc": 0.34,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.020324059583096833,
+    "pixel_auroc": 0.6660451664889592,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/350/carpet/C2": {
+    "image_auroc": 0.47,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2855576598454278,
+    "pixel_auroc": 0.9807391875686315,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/350/carpet/D": {
+    "image_auroc": 0.33,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.015925930257733388,
+    "pixel_auroc": 0.6334142055276697,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/350/carpet/D2": {
+    "image_auroc": 0.5,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4138617159599671,
+    "pixel_auroc": 0.986421064734438,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "alternate/2713/350/hazelnut/B": {
+    "image_auroc": 0.53,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4451608826599339,
+    "pixel_auroc": 0.9796617790696813,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/350/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.11138871980944187,
+    "pixel_auroc": 0.8897581376037313,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/350/hazelnut/C2": {
+    "image_auroc": 0.46,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3344009271925518,
+    "pixel_auroc": 0.9609784359064577,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/350/hazelnut/D": {
+    "image_auroc": 0.17,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.14925971761690793,
+    "pixel_auroc": 0.920056314855315,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "alternate/2713/350/hazelnut/D2": {
+    "image_auroc": 0.53,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.33659150449217323,
+    "pixel_auroc": 0.9604036846463955,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/100/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7703438587011107,
+    "pixel_auroc": 0.9858765733063823,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/100/bottle/C": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6407852593770558,
+    "pixel_auroc": 0.9782580379924819,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/100/bottle/C2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6587614839637068,
+    "pixel_auroc": 0.979713874889556,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/100/bottle/D": {
+    "image_auroc": 0.68,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7020689463036561,
+    "pixel_auroc": 0.9808095250339534,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/100/bottle/D2": {
+    "image_auroc": 0.94,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7551271418304428,
+    "pixel_auroc": 0.9843053450960072,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/200/bottle/B": {
+    "image_auroc": 0.93,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7156063493584965,
+    "pixel_auroc": 0.9808940913119252,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/200/bottle/C": {
+    "image_auroc": 0.52,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.07202798086940457,
+    "pixel_auroc": 0.6183417414244502,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/200/bottle/C2": {
+    "image_auroc": 0.51,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.47592244088645175,
+    "pixel_auroc": 0.950959025377224,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/200/bottle/D": {
+    "image_auroc": 0.5,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.18906755244409051,
+    "pixel_auroc": 0.8157181501791507,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/200/bottle/D2": {
+    "image_auroc": 0.51,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5072132122370103,
+    "pixel_auroc": 0.954223850253975,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/200/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6711994769394439,
+    "pixel_auroc": 0.9882753456204049,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/200/carpet/C": {
+    "image_auroc": 0.38,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5850280167578811,
+    "pixel_auroc": 0.9900253089369517,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/200/carpet/C2": {
+    "image_auroc": 0.35,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5207785474743006,
+    "pixel_auroc": 0.989292460809807,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/200/carpet/D": {
+    "image_auroc": 0.4,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2907041155166106,
+    "pixel_auroc": 0.9820939959732571,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/200/carpet/D2": {
+    "image_auroc": 0.41,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6082080233574503,
+    "pixel_auroc": 0.9904916558354215,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/300/bottle/B": {
+    "image_auroc": 0.85,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6647588404952034,
+    "pixel_auroc": 0.9758307318534641,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/300/bottle/C": {
+    "image_auroc": 0.58,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.1169041990006969,
+    "pixel_auroc": 0.7020358022273454,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/300/bottle/C2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.44503224851962,
+    "pixel_auroc": 0.9496093336143102,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/300/bottle/D": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.22158253797259492,
+    "pixel_auroc": 0.850906093923173,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/300/bottle/D2": {
+    "image_auroc": 0.57,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.44381139301001893,
+    "pixel_auroc": 0.9438249058005254,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/300/carpet/B": {
+    "image_auroc": 0.95,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6619643951447081,
+    "pixel_auroc": 0.9912618349245299,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/300/carpet/C": {
+    "image_auroc": 0.37,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.031028590998145773,
+    "pixel_auroc": 0.7736879954103182,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/300/carpet/C2": {
+    "image_auroc": 0.44,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2637068063566256,
+    "pixel_auroc": 0.98103599124198,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/300/carpet/D": {
+    "image_auroc": 0.25,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.02150271916854032,
+    "pixel_auroc": 0.7295477808977612,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/300/carpet/D2": {
+    "image_auroc": 0.47,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2793961873978872,
+    "pixel_auroc": 0.982586105942272,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/300/hazelnut/B": {
+    "image_auroc": 0.58,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4923267299159118,
+    "pixel_auroc": 0.9848680894389537,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/300/hazelnut/C": {
+    "image_auroc": 0.17,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.28118333731075984,
+    "pixel_auroc": 0.967732257887499,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/300/hazelnut/C2": {
+    "image_auroc": 0.22,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3404600800213587,
+    "pixel_auroc": 0.96643586846652,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/300/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.15988157013389348,
+    "pixel_auroc": 0.950494108111346,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/300/hazelnut/D2": {
+    "image_auroc": 0.43,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.403950831314671,
+    "pixel_auroc": 0.9764199229688606,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/350/bottle/B": {
+    "image_auroc": 0.98,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7431337554469347,
+    "pixel_auroc": 0.9843330218674424,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/350/bottle/C": {
+    "image_auroc": 0.58,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6296512311526334,
+    "pixel_auroc": 0.9728745234696559,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/350/bottle/C2": {
+    "image_auroc": 0.81,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6838263076165912,
+    "pixel_auroc": 0.9765683722727614,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/350/bottle/D": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5459935875592498,
+    "pixel_auroc": 0.9657435562538383,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/350/bottle/D2": {
+    "image_auroc": 0.94,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7205321764635175,
+    "pixel_auroc": 0.9811799916246842,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2711/350/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.656310433269801,
+    "pixel_auroc": 0.9892924538932594,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/350/carpet/C": {
+    "image_auroc": 0.41,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.09386494529066787,
+    "pixel_auroc": 0.9388840265480217,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/350/carpet/C2": {
+    "image_auroc": 0.44,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.22245619540053652,
+    "pixel_auroc": 0.9724419796903587,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/350/carpet/D": {
+    "image_auroc": 0.41,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.08789888626124759,
+    "pixel_auroc": 0.9336677956872723,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/350/carpet/D2": {
+    "image_auroc": 0.45,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.20977267983049835,
+    "pixel_auroc": 0.9724564675526619,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2711/350/hazelnut/B": {
+    "image_auroc": 0.57,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4535165617964797,
+    "pixel_auroc": 0.9795100025143773,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/350/hazelnut/C": {
+    "image_auroc": 0.17,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.13690276169792495,
+    "pixel_auroc": 0.8872786317067185,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/350/hazelnut/C2": {
+    "image_auroc": 0.52,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.32381615691766824,
+    "pixel_auroc": 0.9573043027847771,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/350/hazelnut/D": {
+    "image_auroc": 0.15,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.12623345207517883,
+    "pixel_auroc": 0.9001246658885246,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2711/350/hazelnut/D2": {
+    "image_auroc": 0.52,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.34396407800563156,
+    "pixel_auroc": 0.9627802936482192,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/100/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7694871869718676,
+    "pixel_auroc": 0.9859795493896948,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/100/bottle/C": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5974040547858348,
+    "pixel_auroc": 0.9765457296278769,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/100/bottle/C2": {
+    "image_auroc": 0.57,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.619417611288394,
+    "pixel_auroc": 0.979033679931253,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/100/bottle/D": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.652906025925116,
+    "pixel_auroc": 0.9789592820175729,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/100/bottle/D2": {
+    "image_auroc": 0.95,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7474966112545307,
+    "pixel_auroc": 0.983747523881882,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/200/bottle/B": {
+    "image_auroc": 0.94,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7399762206493898,
+    "pixel_auroc": 0.9833051505016219,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/200/bottle/C": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.21893848124836765,
+    "pixel_auroc": 0.8106741346358757,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/200/bottle/C2": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5587614467913504,
+    "pixel_auroc": 0.9649090637923148,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/200/bottle/D": {
+    "image_auroc": 0.52,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.35067497672749287,
+    "pixel_auroc": 0.919766746991119,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/200/bottle/D2": {
+    "image_auroc": 0.5,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.557246418387334,
+    "pixel_auroc": 0.9647811702279461,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/200/carpet/B": {
+    "image_auroc": 0.98,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6743659538306548,
+    "pixel_auroc": 0.9875560464344728,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/200/carpet/C": {
+    "image_auroc": 0.37,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5898083924934548,
+    "pixel_auroc": 0.989112802776557,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/200/carpet/C2": {
+    "image_auroc": 0.29,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5274316907828427,
+    "pixel_auroc": 0.988116674067929,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/200/carpet/D": {
+    "image_auroc": 0.33,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.16202909483537492,
+    "pixel_auroc": 0.9700962382366478,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/200/carpet/D2": {
+    "image_auroc": 0.4,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6069317258067938,
+    "pixel_auroc": 0.9890236464621829,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/300/bottle/B": {
+    "image_auroc": 0.85,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6680268003707024,
+    "pixel_auroc": 0.975703067474214,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/300/bottle/C": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.22595666073325552,
+    "pixel_auroc": 0.8543917516101023,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/300/bottle/C2": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.478427251121705,
+    "pixel_auroc": 0.9594451089632337,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/300/bottle/D": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.3311762993894178,
+    "pixel_auroc": 0.9236189556859874,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/300/bottle/D2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.42531247163611385,
+    "pixel_auroc": 0.9435550669574112,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/300/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6622107315141306,
+    "pixel_auroc": 0.9908553530825712,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/300/carpet/C": {
+    "image_auroc": 0.37,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.021269483256813264,
+    "pixel_auroc": 0.7139598500499866,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/300/carpet/C2": {
+    "image_auroc": 0.42,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.23772165048167476,
+    "pixel_auroc": 0.9776780794636022,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/300/carpet/D": {
+    "image_auroc": 0.27,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.021342646415508763,
+    "pixel_auroc": 0.7338489787346008,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/300/carpet/D2": {
+    "image_auroc": 0.44,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.273156660722351,
+    "pixel_auroc": 0.9791577207741289,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/300/hazelnut/B": {
+    "image_auroc": 0.58,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.48289361764237965,
+    "pixel_auroc": 0.9845927131248513,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/300/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.19329295399778834,
+    "pixel_auroc": 0.9641593555451996,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/300/hazelnut/C2": {
+    "image_auroc": 0.2,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3324477612065727,
+    "pixel_auroc": 0.9682373925067455,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/300/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.15133889339320722,
+    "pixel_auroc": 0.9483422046076989,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/300/hazelnut/D2": {
+    "image_auroc": 0.36,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.38608202024214155,
+    "pixel_auroc": 0.9756507640306018,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/350/bottle/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.741967292027276,
+    "pixel_auroc": 0.9841383356432706,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/350/bottle/C": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5874569903147268,
+    "pixel_auroc": 0.971828991319261,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/350/bottle/C2": {
+    "image_auroc": 0.71,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6733968084069053,
+    "pixel_auroc": 0.9772580149485479,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/350/bottle/D": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5360371114553053,
+    "pixel_auroc": 0.9639894870548753,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/350/bottle/D2": {
+    "image_auroc": 0.85,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7034363715989269,
+    "pixel_auroc": 0.9807385496935961,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2712/350/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6613071904190075,
+    "pixel_auroc": 0.9895178833611229,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/350/carpet/C": {
+    "image_auroc": 0.37,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.06266274675664296,
+    "pixel_auroc": 0.9014254481381461,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/350/carpet/C2": {
+    "image_auroc": 0.47,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.37570975729773026,
+    "pixel_auroc": 0.9842689456957437,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/350/carpet/D": {
+    "image_auroc": 0.41,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.05957810096429378,
+    "pixel_auroc": 0.875731664996493,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/350/carpet/D2": {
+    "image_auroc": 0.48,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.39204898970100854,
+    "pixel_auroc": 0.9849218336707545,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2712/350/hazelnut/B": {
+    "image_auroc": 0.55,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4550573280724537,
+    "pixel_auroc": 0.9817176265044529,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/350/hazelnut/C": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.0974170380103693,
+    "pixel_auroc": 0.8835926243273321,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/350/hazelnut/C2": {
+    "image_auroc": 0.45,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.29376502514407854,
+    "pixel_auroc": 0.9450179274245019,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/350/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.142019806749107,
+    "pixel_auroc": 0.9083039094103327,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2712/350/hazelnut/D2": {
+    "image_auroc": 0.46,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.332153546745222,
+    "pixel_auroc": 0.9566391294391623,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/100/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7648179546808244,
+    "pixel_auroc": 0.9855526304190532,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/100/bottle/C": {
+    "image_auroc": 0.61,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6484818306417752,
+    "pixel_auroc": 0.9784002254213606,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/100/bottle/C2": {
+    "image_auroc": 0.62,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6195114140914126,
+    "pixel_auroc": 0.9785417197552564,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/100/bottle/D": {
+    "image_auroc": 0.63,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6838358635075616,
+    "pixel_auroc": 0.9800427506494378,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/100/bottle/D2": {
+    "image_auroc": 0.96,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7452317147158829,
+    "pixel_auroc": 0.9832928045735438,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/200/bottle/B": {
+    "image_auroc": 0.96,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.728679583754632,
+    "pixel_auroc": 0.9816083253758088,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/200/bottle/C": {
+    "image_auroc": 0.53,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.09254892036453591,
+    "pixel_auroc": 0.6456788388593557,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/200/bottle/C2": {
+    "image_auroc": 0.49,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5393594051591544,
+    "pixel_auroc": 0.9629569089069459,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/200/bottle/D": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.22873695356902765,
+    "pixel_auroc": 0.8561520936399161,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/200/bottle/D2": {
+    "image_auroc": 0.5,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.562163278027177,
+    "pixel_auroc": 0.9644085233435309,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/200/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6718897801401236,
+    "pixel_auroc": 0.9875497094533022,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/200/carpet/C": {
+    "image_auroc": 0.36,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5873513024182813,
+    "pixel_auroc": 0.9902897432511896,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/200/carpet/C2": {
+    "image_auroc": 0.35,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.5364203349917045,
+    "pixel_auroc": 0.9890947310869902,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/200/carpet/D": {
+    "image_auroc": 0.37,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.45197156818897755,
+    "pixel_auroc": 0.9868362198713067,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/200/carpet/D2": {
+    "image_auroc": 0.41,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6141982938023534,
+    "pixel_auroc": 0.990618494930303,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/300/bottle/B": {
+    "image_auroc": 0.8,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.61660699037335,
+    "pixel_auroc": 0.9676112991817415,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/300/bottle/C": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.15454694408871777,
+    "pixel_auroc": 0.7835554583407973,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/300/bottle/C2": {
+    "image_auroc": 0.55,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.3742713781549595,
+    "pixel_auroc": 0.9293027587532756,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/300/bottle/D": {
+    "image_auroc": 0.54,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.2582298370029243,
+    "pixel_auroc": 0.8793564280589954,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/300/bottle/D2": {
+    "image_auroc": 0.56,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.33915951572904923,
+    "pixel_auroc": 0.9085544281979534,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/300/carpet/B": {
+    "image_auroc": 0.98,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6667680320794068,
+    "pixel_auroc": 0.9914701498883325,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/300/carpet/C": {
+    "image_auroc": 0.37,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.07462181503187576,
+    "pixel_auroc": 0.9214428179711524,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/300/carpet/C2": {
+    "image_auroc": 0.42,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.2583566618006997,
+    "pixel_auroc": 0.9797232844921053,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/300/carpet/D": {
+    "image_auroc": 0.34,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.054292821898188307,
+    "pixel_auroc": 0.8938257863859813,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/300/carpet/D2": {
+    "image_auroc": 0.43,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.27343268187320513,
+    "pixel_auroc": 0.98144469295674,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/300/hazelnut/B": {
+    "image_auroc": 0.56,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4954511134138446,
+    "pixel_auroc": 0.9853260854934192,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/300/hazelnut/C": {
+    "image_auroc": 0.14,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.25012660071154535,
+    "pixel_auroc": 0.9659783092402918,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/300/hazelnut/C2": {
+    "image_auroc": 0.22,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.3494660778278591,
+    "pixel_auroc": 0.9711493268935055,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/300/hazelnut/D": {
+    "image_auroc": 0.13,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1765145160390162,
+    "pixel_auroc": 0.9534005988813297,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/300/hazelnut/D2": {
+    "image_auroc": 0.42,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.40550913404962735,
+    "pixel_auroc": 0.9783332488717189,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/350/bottle/B": {
+    "image_auroc": 1.0,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7337323980278314,
+    "pixel_auroc": 0.9834192307955899,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/350/bottle/C": {
+    "image_auroc": 0.69,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6461246162265454,
+    "pixel_auroc": 0.9745506043244823,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/350/bottle/C2": {
+    "image_auroc": 0.82,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.6619177238383525,
+    "pixel_auroc": 0.9755419144924657,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/350/bottle/D": {
+    "image_auroc": 0.62,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.5948733700449785,
+    "pixel_auroc": 0.9691724382151482,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/350/bottle/D2": {
+    "image_auroc": 0.91,
+    "native_pixels": 16200000,
+    "pixel_ap": 0.7014239982034745,
+    "pixel_auroc": 0.9796962550048816,
+    "positive_pixels": 693088,
+    "prevalence": 0.04278320987654321
+  },
+  "canonical/2713/350/carpet/B": {
+    "image_auroc": 0.99,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.6545773898393905,
+    "pixel_auroc": 0.9890665898193038,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/350/carpet/C": {
+    "image_auroc": 0.42,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.12116889972380307,
+    "pixel_auroc": 0.9547405252156509,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/350/carpet/C2": {
+    "image_auroc": 0.46,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.32840305869854,
+    "pixel_auroc": 0.9817936203218257,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/350/carpet/D": {
+    "image_auroc": 0.41,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1259624217270599,
+    "pixel_auroc": 0.956827572718159,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/350/carpet/D2": {
+    "image_auroc": 0.46,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.32344462106475075,
+    "pixel_auroc": 0.9815949235294945,
+    "positive_pixels": 213331,
+    "prevalence": 0.010172414779663085
+  },
+  "canonical/2713/350/hazelnut/B": {
+    "image_auroc": 0.56,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.4515709364251292,
+    "pixel_auroc": 0.9817669279837815,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/350/hazelnut/C": {
+    "image_auroc": 0.18,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1395506434392942,
+    "pixel_auroc": 0.8790449499759394,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/350/hazelnut/C2": {
+    "image_auroc": 0.51,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.32777705945820956,
+    "pixel_auroc": 0.9584376045618048,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/350/hazelnut/D": {
+    "image_auroc": 0.1,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.1512684779100554,
+    "pixel_auroc": 0.8874915484189421,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  },
+  "canonical/2713/350/hazelnut/D2": {
+    "image_auroc": 0.49,
+    "native_pixels": 20971520,
+    "pixel_ap": 0.35364004723412856,
+    "pixel_auroc": 0.965511522345416,
+    "positive_pixels": 258350,
+    "prevalence": 0.012319087982177734
+  }
+}

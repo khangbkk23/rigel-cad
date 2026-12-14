@@ -1,0 +1,565 @@
+{
+ "capacity_semantics": "24 images in TOTAL over all completed tasks: 24 // k per completed task plus the remainder to the first completed tasks in a seed-fixed priority order (exps.rh01.common.allocation); members are prefixes of a seed-fixed per-class permutation, so later buffers are subsets of earlier ones; FS_B uses the identical buffer_index call (exps/nl_align_01/g1.py train(), lines ~411-413)",
+ "eval_only_note": "nonmembers were trained on at their acquisition stage (seen-but-not-replayed normals)",
+ "exposed_defect_eval": "only results/hope_cad/nl_ret_00b/STAGE_TRAJECTORY.json (sealed real AP per stage)",
+ "per_seed": {
+  "2711": {
+   "bottle": {
+    "ever_members": [
+     34,
+     3,
+     121,
+     45,
+     93,
+     100,
+     78,
+     26,
+     65,
+     11,
+     60,
+     39,
+     109,
+     91,
+     95,
+     137,
+     107,
+     2,
+     81,
+     52,
+     56,
+     101,
+     105,
+     17
+    ],
+    "n_train": 150,
+    "nonmembers_fixed": 126,
+    "train_paths_sha256": "6160e7b4164537b6ba7b0e77fa6b8554882697481ac8ad7f361d046b46275520"
+   },
+   "cable": {
+    "ever_members": [
+     192,
+     113,
+     213,
+     171,
+     79,
+     142,
+     71,
+     13,
+     12,
+     196,
+     69,
+     169
+    ],
+    "n_train": 224,
+    "nonmembers_fixed": 212,
+    "train_paths_sha256": "a446d09891d8d0c2e686a2dbb6dda3b2addb793574d624ee56d37ca776cc510c"
+   },
+   "capsule": {
+    "ever_members": [
+     26,
+     193,
+     143,
+     71,
+     136,
+     162,
+     151,
+     188
+    ],
+    "n_train": 219,
+    "nonmembers_fixed": 211,
+    "train_paths_sha256": "8292ace26ce06fc667f55d4544a94d4251a8b8267db505ab9a4cef07eb8eae8c"
+   },
+   "carpet": {
+    "ever_members": [
+     99,
+     5,
+     34,
+     90,
+     77,
+     75
+    ],
+    "n_train": 100,
+    "nonmembers_fixed": 94,
+    "train_paths_sha256": "35ec0aaf6f99b6e3e034bbcd108e53f458595e36eb5bb4b7e133f3bb66017aa9"
+   },
+   "grid": {
+    "ever_members": [
+     100,
+     167,
+     223,
+     259,
+     35
+    ],
+    "n_train": 264,
+    "nonmembers_fixed": 259,
+    "train_paths_sha256": "281131ab5867a91a22ee197660493da9c57c0146cee2310108ec860e8a0ec9ff"
+   },
+   "hazelnut": {
+    "ever_members": [
+     77,
+     25,
+     31,
+     46
+    ],
+    "n_train": 100,
+    "nonmembers_fixed": 96,
+    "train_paths_sha256": "e3f8ac82522beb332565ce80df29df6b03fabc42e638c04500017fb8649c0a36"
+   },
+   "leather": {
+    "ever_members": [
+     198,
+     33,
+     137,
+     91
+    ],
+    "n_train": 245,
+    "nonmembers_fixed": 241,
+    "train_paths_sha256": "380508ac6d66940eb26aac166a15c84baec22f3d72bae1d16c263c8504c3c356"
+   },
+   "metal_nut": {
+    "ever_members": [
+     74,
+     38,
+     87
+    ],
+    "n_train": 220,
+    "nonmembers_fixed": 217,
+    "train_paths_sha256": "35158bc60a574bd7e36b8f5a4596d70c534b4aeb4d38fb00551566f21fcd8f74"
+   },
+   "pill": {
+    "ever_members": [
+     12,
+     202,
+     103
+    ],
+    "n_train": 267,
+    "nonmembers_fixed": 264,
+    "train_paths_sha256": "561d8b6b39999b31ffb2af729a652ca9b85b29d7ce0138cd98d0ff555476e4d6"
+   },
+   "screw": {
+    "ever_members": [
+     304,
+     273
+    ],
+    "n_train": 320,
+    "nonmembers_fixed": 318,
+    "train_paths_sha256": "ac583163dcfdb58c1dc11af674a808becf14d2c9cba79cd776410b15d5fc9f06"
+   },
+   "tile": {
+    "ever_members": [
+     136,
+     79,
+     145
+    ],
+    "n_train": 230,
+    "nonmembers_fixed": 227,
+    "train_paths_sha256": "d1c7f5b24a5da480b902d93910d241b6d4ca4403567738df7ddd2237f058831f"
+   },
+   "toothbrush": {
+    "ever_members": [
+     29,
+     37
+    ],
+    "n_train": 60,
+    "nonmembers_fixed": 58,
+    "train_paths_sha256": "290a7642c201bdb23c383f737a5d3d092664b2b26c000f3924ad18ceccdfd784"
+   },
+   "transistor": {
+    "ever_members": [
+     152
+    ],
+    "n_train": 213,
+    "nonmembers_fixed": 212,
+    "train_paths_sha256": "b02402ab7d207c1c20c69baa01a4d63f73296a430bfaa8f3a9d121ca3415bcba"
+   },
+   "wood": {
+    "ever_members": [
+     75
+    ],
+    "n_train": 247,
+    "nonmembers_fixed": 246,
+    "train_paths_sha256": "065fa8db6e708153ba411dd6a704c5e46a130c096391adfbe583adf3f28536e5"
+   },
+   "zipper": {
+    "ever_members": [
+     184,
+     205
+    ],
+    "n_train": 240,
+    "nonmembers_fixed": 238,
+    "train_paths_sha256": "c34fef39df14d5c334d7a2fb9ddf21e0aef582fc0526ff31b2f0c2606fd41fe4"
+   }
+  },
+  "2712": {
+   "bottle": {
+    "ever_members": [
+     134,
+     123,
+     31,
+     140,
+     27,
+     94,
+     124,
+     65,
+     57,
+     68,
+     129,
+     119,
+     50,
+     23,
+     75,
+     21,
+     30,
+     118,
+     136,
+     102,
+     81,
+     125,
+     2,
+     147
+    ],
+    "n_train": 150,
+    "nonmembers_fixed": 126,
+    "train_paths_sha256": "6160e7b4164537b6ba7b0e77fa6b8554882697481ac8ad7f361d046b46275520"
+   },
+   "cable": {
+    "ever_members": [
+     62,
+     183,
+     74,
+     207,
+     185,
+     75,
+     177,
+     68,
+     131,
+     187,
+     126,
+     145
+    ],
+    "n_train": 224,
+    "nonmembers_fixed": 212,
+    "train_paths_sha256": "a446d09891d8d0c2e686a2dbb6dda3b2addb793574d624ee56d37ca776cc510c"
+   },
+   "capsule": {
+    "ever_members": [
+     169,
+     187,
+     189,
+     68,
+     30,
+     58,
+     163,
+     131
+    ],
+    "n_train": 219,
+    "nonmembers_fixed": 211,
+    "train_paths_sha256": "8292ace26ce06fc667f55d4544a94d4251a8b8267db505ab9a4cef07eb8eae8c"
+   },
+   "carpet": {
+    "ever_members": [
+     23,
+     90,
+     80,
+     10,
+     76,
+     77
+    ],
+    "n_train": 100,
+    "nonmembers_fixed": 94,
+    "train_paths_sha256": "35ec0aaf6f99b6e3e034bbcd108e53f458595e36eb5bb4b7e133f3bb66017aa9"
+   },
+   "grid": {
+    "ever_members": [
+     8,
+     183,
+     33,
+     192,
+     112
+    ],
+    "n_train": 264,
+    "nonmembers_fixed": 259,
+    "train_paths_sha256": "281131ab5867a91a22ee197660493da9c57c0146cee2310108ec860e8a0ec9ff"
+   },
+   "hazelnut": {
+    "ever_members": [
+     32,
+     45,
+     41,
+     7
+    ],
+    "n_train": 100,
+    "nonmembers_fixed": 96,
+    "train_paths_sha256": "e3f8ac82522beb332565ce80df29df6b03fabc42e638c04500017fb8649c0a36"
+   },
+   "leather": {
+    "ever_members": [
+     229,
+     135,
+     36
+    ],
+    "n_train": 245,
+    "nonmembers_fixed": 242,
+    "train_paths_sha256": "380508ac6d66940eb26aac166a15c84baec22f3d72bae1d16c263c8504c3c356"
+   },
+   "metal_nut": {
+    "ever_members": [
+     78,
+     94,
+     109
+    ],
+    "n_train": 220,
+    "nonmembers_fixed": 217,
+    "train_paths_sha256": "35158bc60a574bd7e36b8f5a4596d70c534b4aeb4d38fb00551566f21fcd8f74"
+   },
+   "pill": {
+    "ever_members": [
+     262,
+     23,
+     205
+    ],
+    "n_train": 267,
+    "nonmembers_fixed": 264,
+    "train_paths_sha256": "561d8b6b39999b31ffb2af729a652ca9b85b29d7ce0138cd98d0ff555476e4d6"
+   },
+   "screw": {
+    "ever_members": [
+     208,
+     73
+    ],
+    "n_train": 320,
+    "nonmembers_fixed": 318,
+    "train_paths_sha256": "ac583163dcfdb58c1dc11af674a808becf14d2c9cba79cd776410b15d5fc9f06"
+   },
+   "tile": {
+    "ever_members": [
+     137,
+     221
+    ],
+    "n_train": 230,
+    "nonmembers_fixed": 228,
+    "train_paths_sha256": "d1c7f5b24a5da480b902d93910d241b6d4ca4403567738df7ddd2237f058831f"
+   },
+   "toothbrush": {
+    "ever_members": [
+     47,
+     0
+    ],
+    "n_train": 60,
+    "nonmembers_fixed": 58,
+    "train_paths_sha256": "290a7642c201bdb23c383f737a5d3d092664b2b26c000f3924ad18ceccdfd784"
+   },
+   "transistor": {
+    "ever_members": [
+     189,
+     134
+    ],
+    "n_train": 213,
+    "nonmembers_fixed": 211,
+    "train_paths_sha256": "b02402ab7d207c1c20c69baa01a4d63f73296a430bfaa8f3a9d121ca3415bcba"
+   },
+   "wood": {
+    "ever_members": [
+     168,
+     83
+    ],
+    "n_train": 247,
+    "nonmembers_fixed": 245,
+    "train_paths_sha256": "065fa8db6e708153ba411dd6a704c5e46a130c096391adfbe583adf3f28536e5"
+   },
+   "zipper": {
+    "ever_members": [
+     36
+    ],
+    "n_train": 240,
+    "nonmembers_fixed": 239,
+    "train_paths_sha256": "c34fef39df14d5c334d7a2fb9ddf21e0aef582fc0526ff31b2f0c2606fd41fe4"
+   }
+  },
+  "2713": {
+   "bottle": {
+    "ever_members": [
+     147,
+     100,
+     17,
+     26,
+     91,
+     35,
+     46,
+     33,
+     129,
+     118,
+     144,
+     25,
+     121,
+     41,
+     54,
+     139,
+     44,
+     86,
+     0,
+     111,
+     72,
+     24,
+     122,
+     8
+    ],
+    "n_train": 150,
+    "nonmembers_fixed": 126,
+    "train_paths_sha256": "6160e7b4164537b6ba7b0e77fa6b8554882697481ac8ad7f361d046b46275520"
+   },
+   "cable": {
+    "ever_members": [
+     159,
+     8,
+     192,
+     77,
+     209,
+     47,
+     199,
+     174,
+     57,
+     172,
+     169,
+     85
+    ],
+    "n_train": 224,
+    "nonmembers_fixed": 212,
+    "train_paths_sha256": "a446d09891d8d0c2e686a2dbb6dda3b2addb793574d624ee56d37ca776cc510c"
+   },
+   "capsule": {
+    "ever_members": [
+     162,
+     110,
+     53,
+     30,
+     27,
+     102,
+     86,
+     155
+    ],
+    "n_train": 219,
+    "nonmembers_fixed": 211,
+    "train_paths_sha256": "8292ace26ce06fc667f55d4544a94d4251a8b8267db505ab9a4cef07eb8eae8c"
+   },
+   "carpet": {
+    "ever_members": [
+     6,
+     20,
+     81,
+     30,
+     85,
+     46
+    ],
+    "n_train": 100,
+    "nonmembers_fixed": 94,
+    "train_paths_sha256": "35ec0aaf6f99b6e3e034bbcd108e53f458595e36eb5bb4b7e133f3bb66017aa9"
+   },
+   "grid": {
+    "ever_members": [
+     167,
+     65,
+     183,
+     140
+    ],
+    "n_train": 264,
+    "nonmembers_fixed": 260,
+    "train_paths_sha256": "281131ab5867a91a22ee197660493da9c57c0146cee2310108ec860e8a0ec9ff"
+   },
+   "hazelnut": {
+    "ever_members": [
+     33,
+     14,
+     74,
+     3
+    ],
+    "n_train": 100,
+    "nonmembers_fixed": 96,
+    "train_paths_sha256": "e3f8ac82522beb332565ce80df29df6b03fabc42e638c04500017fb8649c0a36"
+   },
+   "leather": {
+    "ever_members": [
+     9,
+     240,
+     234
+    ],
+    "n_train": 245,
+    "nonmembers_fixed": 242,
+    "train_paths_sha256": "380508ac6d66940eb26aac166a15c84baec22f3d72bae1d16c263c8504c3c356"
+   },
+   "metal_nut": {
+    "ever_members": [
+     21,
+     111,
+     210
+    ],
+    "n_train": 220,
+    "nonmembers_fixed": 217,
+    "train_paths_sha256": "35158bc60a574bd7e36b8f5a4596d70c534b4aeb4d38fb00551566f21fcd8f74"
+   },
+   "pill": {
+    "ever_members": [
+     90,
+     185
+    ],
+    "n_train": 267,
+    "nonmembers_fixed": 265,
+    "train_paths_sha256": "561d8b6b39999b31ffb2af729a652ca9b85b29d7ce0138cd98d0ff555476e4d6"
+   },
+   "screw": {
+    "ever_members": [
+     142,
+     90
+    ],
+    "n_train": 320,
+    "nonmembers_fixed": 318,
+    "train_paths_sha256": "ac583163dcfdb58c1dc11af674a808becf14d2c9cba79cd776410b15d5fc9f06"
+   },
+   "tile": {
+    "ever_members": [
+     101,
+     160
+    ],
+    "n_train": 230,
+    "nonmembers_fixed": 228,
+    "train_paths_sha256": "d1c7f5b24a5da480b902d93910d241b6d4ca4403567738df7ddd2237f058831f"
+   },
+   "toothbrush": {
+    "ever_members": [
+     33,
+     12
+    ],
+    "n_train": 60,
+    "nonmembers_fixed": 58,
+    "train_paths_sha256": "290a7642c201bdb23c383f737a5d3d092664b2b26c000f3924ad18ceccdfd784"
+   },
+   "transistor": {
+    "ever_members": [
+     149
+    ],
+    "n_train": 213,
+    "nonmembers_fixed": 212,
+    "train_paths_sha256": "b02402ab7d207c1c20c69baa01a4d63f73296a430bfaa8f3a9d121ca3415bcba"
+   },
+   "wood": {
+    "ever_members": [
+     161,
+     5
+    ],
+    "n_train": 247,
+    "nonmembers_fixed": 245,
+    "train_paths_sha256": "065fa8db6e708153ba411dd6a704c5e46a130c096391adfbe583adf3f28536e5"
+   },
+   "zipper": {
+    "ever_members": [
+     206,
+     40
+    ],
+    "n_train": 240,
+    "nonmembers_fixed": 238,
+    "train_paths_sha256": "c34fef39df14d5c334d7a2fb9ddf21e0aef582fc0526ff31b2f0c2606fd41fe4"
+   }
+  }
+ },
+ "pools": "NL-RET-01A shared definitions: stream, eligibility, Replay-24 membership, cohorts, checkpoint lineage.\n\nCustody pools\n  ONLINE_LEGAL      at the end of stage s: current-task (task s) train normals; the Replay-24 members chosen for stage s+1\n                    (buffer_index(done = tasks 1..s), a deterministic function of the seed and completed tasks only);\n                    Q2 synthetic items whose host is such a member; the stage-s decoder and its archived logs.\n  EVAL_ONLY_NORMAL  train/good identities of an old category that are NEVER Replay-24 members at any stage (fixed cohort),\n                    and Q2 items whose host is such a nonmember. Targets / oracle diagnostics only.\n  EXPOSED_DEFECT_EVAL  MVTec test anomalies + masks: only the sealed NL-RET-00B stage AP trajectories (Y4), post hoc.\n"
+}

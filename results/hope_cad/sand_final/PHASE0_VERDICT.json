@@ -1,0 +1,27 @@
+{
+ "A1": {
+  "final_image_auroc": 0.919951919418113,
+  "final_pixel_ap": 0.5312241425306976
+ },
+ "A2": {
+  "final_image_auroc": 0.9088841782225171,
+  "final_pixel_ap": 0.5322794415889963
+ },
+ "A3": {
+  "final_image_auroc": 0.9145194873599384,
+  "final_pixel_ap": 0.5366357177250488
+ },
+ "gate_G0": {
+  "final_image_auroc_diff_to_best_single": -0.005432432058174674,
+  "final_pixel_ap_gain_over_best_single": 0.004356276136052495,
+  "pass": false,
+  "thresholds": {
+   "max_final_image_auroc_loss": 0.01,
+   "min_final_pixel_ap_gain": 0.01
+  },
+  "verdict": "FUSION_NOT_SUPPORTED"
+ },
+ "phase": 0,
+ "results_sha256": "1da1f0cbf1fa88c937e496d1871c34ec195c1e6d773784d51805d8ab9894340a",
+ "utc": "2026-11-13T20:49:36Z"
+}

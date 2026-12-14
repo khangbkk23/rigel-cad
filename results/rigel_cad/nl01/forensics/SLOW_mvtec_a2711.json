@@ -1,0 +1,163 @@
+{
+ "tasks": {
+  "mvtec/bottle": {
+   "n_t": 162217,
+   "images": 209,
+   "weight_pooled": 0.057591602590001414,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.2875883844626767,
+   "rel_fro_Ct_vs_pooled": 0.8838351753634469,
+   "whitened_trace_pooled": 0.5787576322415376,
+   "whitened_trace_uniform": 0.5668663651875003
+  },
+  "mvtec/cable": {
+   "n_t": 173859,
+   "images": 224,
+   "weight_pooled": 0.06172484039709189,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.5292346433149134,
+   "rel_fro_Ct_vs_pooled": 0.9720013012302772,
+   "whitened_trace_pooled": 1.1104559442695214,
+   "whitened_trace_uniform": 1.095570431586905
+  },
+  "mvtec/capsule": {
+   "n_t": 169979,
+   "images": 219,
+   "weight_pooled": 0.06034733114683326,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.252771060428533,
+   "rel_fro_Ct_vs_pooled": 0.717617342815622,
+   "whitened_trace_pooled": 0.47964047024520506,
+   "whitened_trace_uniform": 0.4764356746279723
+  },
+  "mvtec/carpet": {
+   "n_t": 217324,
+   "images": 280,
+   "weight_pooled": 0.07715613925340419,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.38902591925183466,
+   "rel_fro_Ct_vs_pooled": 1.0456077528761916,
+   "whitened_trace_pooled": 0.7132152049449667,
+   "whitened_trace_uniform": 0.7150980261378529
+  },
+  "mvtec/grid": {
+   "n_t": 204906,
+   "images": 264,
+   "weight_pooled": 0.07274739959626197,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.3804646355577171,
+   "rel_fro_Ct_vs_pooled": 1.0664062298751877,
+   "whitened_trace_pooled": 0.7351854754674757,
+   "whitened_trace_uniform": 0.7338839870758253
+  },
+  "mvtec/hazelnut": {
+   "n_t": 303478,
+   "images": 391,
+   "weight_pooled": 0.10774323511597705,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.41442739669061845,
+   "rel_fro_Ct_vs_pooled": 0.8484269650760844,
+   "whitened_trace_pooled": 0.7858506219566396,
+   "whitened_trace_uniform": 0.7965575813014573
+  },
+  "mvtec/leather": {
+   "n_t": 190159,
+   "images": 245,
+   "weight_pooled": 0.06751179936080731,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.333787712987641,
+   "rel_fro_Ct_vs_pooled": 0.9685384542661113,
+   "whitened_trace_pooled": 0.6136777373302905,
+   "whitened_trace_uniform": 0.6117058124224265
+  },
+  "mvtec/metal_nut": {
+   "n_t": 170755,
+   "images": 220,
+   "weight_pooled": 0.060622832996884986,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.4439488463995636,
+   "rel_fro_Ct_vs_pooled": 0.8961165240398613,
+   "whitened_trace_pooled": 0.878521833730077,
+   "whitened_trace_uniform": 0.8665474549681419
+  },
+  "mvtec/pill": {
+   "n_t": 207234,
+   "images": 267,
+   "weight_pooled": 0.07357390514641717,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.34744369614011283,
+   "rel_fro_Ct_vs_pooled": 0.6353685832115576,
+   "whitened_trace_pooled": 0.6778329998881841,
+   "whitened_trace_uniform": 0.6697975736510074
+  },
+  "mvtec/screw": {
+   "n_t": 248371,
+   "images": 320,
+   "weight_pooled": 0.08817869845257427,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.33950545633773527,
+   "rel_fro_Ct_vs_pooled": 0.7358797731023402,
+   "whitened_trace_pooled": 0.6498550997350394,
+   "whitened_trace_uniform": 0.650681161383063
+  },
+  "mvtec/tile": {
+   "n_t": 178516,
+   "images": 230,
+   "weight_pooled": 0.06337820652555955,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.5099833778504448,
+   "rel_fro_Ct_vs_pooled": 1.2211640687407925,
+   "whitened_trace_pooled": 0.9833625553696459,
+   "whitened_trace_uniform": 0.9723192432501152
+  },
+  "mvtec/toothbrush": {
+   "n_t": 46569,
+   "images": 60,
+   "weight_pooled": 0.016533306256519206,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.46411247272146405,
+   "rel_fro_Ct_vs_pooled": 1.3909686899198157,
+   "whitened_trace_pooled": 0.8973353674469055,
+   "whitened_trace_uniform": 0.8376638437684313
+  },
+  "mvtec/transistor": {
+   "n_t": 165322,
+   "images": 213,
+   "weight_pooled": 0.05869396501836561,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.4167860858952907,
+   "rel_fro_Ct_vs_pooled": 0.7687119466646843,
+   "whitened_trace_pooled": 0.8702541507660483,
+   "whitened_trace_uniform": 0.8571717832783315
+  },
+  "mvtec/wood": {
+   "n_t": 191711,
+   "images": 247,
+   "weight_pooled": 0.06806280306091077,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.573649335947098,
+   "rel_fro_Ct_vs_pooled": 1.2549820776946925,
+   "whitened_trace_pooled": 1.1080342512591739,
+   "whitened_trace_uniform": 1.1028767240011614
+  },
+  "mvtec/zipper": {
+   "n_t": 186278,
+   "images": 240,
+   "weight_pooled": 0.06613393508239139,
+   "weight_uniform": 0.06666666666666667,
+   "trace_Ct": 0.27879438320181776,
+   "rel_fro_Ct_vs_pooled": 0.7457350702452857,
+   "whitened_trace_pooled": 0.5477328585451179,
+   "whitened_trace_uniform": 0.5427808663344734
+  }
+ },
+ "T": 15,
+ "n_total": 2816678,
+ "weight_max_over_min": 6.516738602933281,
+ "weight_effective_tasks": 13.93041849944303,
+ "trace_pooled": 0.39371686758396085,
+ "cond_pooled_shrunk": 19.014195946120847,
+ "eig_top10_share": 0.14384146459841682,
+ "rel_fro_uniform_vs_pooled_moment": 0.07815625629247623,
+ "rel_fro_W_uniform_vs_pooled": 0.018229759560048197
+}
