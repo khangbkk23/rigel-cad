@@ -1,11 +1,11 @@
 {
   "schema": "nar_systems_01_complete",
   "sources": {
-    "exps/nar_systems_01/audit.py": "7fa09bfc89235d15ed7e489cf3467296571f7685237fd7643c1dc677740fc664",
-    "exps/nar_systems_01/forensics.py": "7139f3f26c2e6d7c28797bfadcfb730f3ad277d368056a23dc72d7a2788b9b6b",
-    "exps/nar_systems_01/inference_profile.py": "eff02e6d27de65765f11fa2353add06bf56a7971dcf708b86221f9edba6f161a",
-    "exps/nar_systems_01/resident.py": "4d3f60135cfd13d09a56a088bd66beefc0a1cb30136932588fd3436c25b5be10",
-    "exps/nar_systems_01/test_resident.py": "526852531b63f476a2b72f8ac1727aff3284c8f23728d79374791732dc7aebc9",
+    "exps/khang/nar_systems_01/audit.py": "7fa09bfc89235d15ed7e489cf3467296571f7685237fd7643c1dc677740fc664",
+    "exps/khang/nar_systems_01/forensics.py": "7139f3f26c2e6d7c28797bfadcfb730f3ad277d368056a23dc72d7a2788b9b6b",
+    "exps/khang/nar_systems_01/inference_profile.py": "eff02e6d27de65765f11fa2353add06bf56a7971dcf708b86221f9edba6f161a",
+    "exps/khang/nar_systems_01/resident.py": "4d3f60135cfd13d09a56a088bd66beefc0a1cb30136932588fd3436c25b5be10",
+    "exps/khang/nar_systems_01/test_resident.py": "526852531b63f476a2b72f8ac1727aff3284c8f23728d79374791732dc7aebc9",
     "protocols/task_nar_systems_01.md": "675fdadf1ea2657f82f72dcde479d1af1360b3afd9abf583e886e4918f56eb72",
     "protocols/plans/nar_systems_01_protocol.md": "ef4d6f8e75e8b10979fd4dff7d23cf3224a2b3e79285ecf634e4ca8960b8bb06",
     "protocols/reports/nar_systems_01.md": "368e8913d2a81c693079c138b1a17d424503a74bdc7b92e95b888d27d9ca02f7"

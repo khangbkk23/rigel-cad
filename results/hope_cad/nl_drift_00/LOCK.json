@@ -38,12 +38,12 @@
  "prereg": "protocols/plans/nl_drift_00_prereg.md",
  "prereg_sha256": "0d357e6c4539e69943f5be6e7db3f1a63d5d0ab8f9192ddce92ccceb84f90893",
  "sources": {
-  "exps/nl_drift_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "exps/nl_drift_00/analyze.py": "826f66568fa9970b92abf777a7345958ea32ed5e290c0ab66055e34d7386584d",
-  "exps/nl_drift_00/common.py": "3ce1e1afaf7afca0e1d53b5136a9ca15d3aad2db2c20a941845f8b357e272cb1",
-  "exps/nl_drift_00/estimators.py": "bde7de7b9f1d4bb81174d9cddde0eaa42fef7e0ea201b12304a511db30160528",
-  "exps/nl_drift_00/stats.py": "5695b33faf0854828b764474e0637294259bf58a605accfead8c302769d99e0f",
-  "exps/nl_drift_00/test_drift.py": "03f0ca42103845dca3662851a5e8a765010e812365594986d660604b511a00cb"
+  "exps/khang/nl_drift_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/khang/nl_drift_00/analyze.py": "826f66568fa9970b92abf777a7345958ea32ed5e290c0ab66055e34d7386584d",
+  "exps/khang/nl_drift_00/common.py": "3ce1e1afaf7afca0e1d53b5136a9ca15d3aad2db2c20a941845f8b357e272cb1",
+  "exps/khang/nl_drift_00/estimators.py": "bde7de7b9f1d4bb81174d9cddde0eaa42fef7e0ea201b12304a511db30160528",
+  "exps/khang/nl_drift_00/stats.py": "5695b33faf0854828b764474e0637294259bf58a605accfead8c302769d99e0f",
+  "exps/khang/nl_drift_00/test_drift.py": "03f0ca42103845dca3662851a5e8a765010e812365594986d660604b511a00cb"
  },
  "task": "protocols/task_nl_drift_00.md",
  "task_sha256": "bde91848aa8a4bb3f5024e8e74bd26e4aba95f2182dd1272b85ee826196fdcfc",

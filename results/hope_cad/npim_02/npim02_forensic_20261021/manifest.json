@@ -5,11 +5,11 @@
   "finalized_from_existing_one_pass_artifacts": true,
   "forensic_source_sha256": {
     "protocols/task_npim_02_forensic.md": "e3c44a6c15dab9fafb85f18ab41b3097c2e295e25a794ac10cd1d7a9a31b6cac",
-    "exps/npim_cad/forensic/analysis.py": "403d13cb7fd61b8a7ac1525fa540f78c3c0dfe7aa8b09d709a5ddd5b9d1ae731",
-    "exps/npim_cad/forensic/decompose.py": "784a5b20ffaf5314502f4951774393f3a953769e88e81a3234812b850cdeffcf",
-    "exps/npim_cad/forensic/reconstruct.py": "287fa18d2cc700197f3a9afdc99a12a1f502211ed0e6e327969608241edc987e",
-    "exps/npim_cad/forensic/run.py": "baf0b2a26224d8d05e097b4d5e22b90fa7cd373c4fcf19b4d577f9d0831006b4",
-    "exps/npim_cad/forensic/spatial.py": "c63d056f8ccde184ca43c967a137647f9a55612d0dbea22a95798cdb64fa8b68"
+    "exps/khang/npim_cad/forensic/analysis.py": "403d13cb7fd61b8a7ac1525fa540f78c3c0dfe7aa8b09d709a5ddd5b9d1ae731",
+    "exps/khang/npim_cad/forensic/decompose.py": "784a5b20ffaf5314502f4951774393f3a953769e88e81a3234812b850cdeffcf",
+    "exps/khang/npim_cad/forensic/reconstruct.py": "287fa18d2cc700197f3a9afdc99a12a1f502211ed0e6e327969608241edc987e",
+    "exps/khang/npim_cad/forensic/run.py": "baf0b2a26224d8d05e097b4d5e22b90fa7cd373c4fcf19b4d577f9d0831006b4",
+    "exps/khang/npim_cad/forensic/spatial.py": "c63d056f8ccde184ca43c967a137647f9a55612d0dbea22a95798cdb64fa8b68"
   },
   "parity": {
     "all_pass": true,
@@ -6519,10 +6519,10 @@
   "schema": "npim02_reconstruction_manifest_v1",
   "sealed_prediction_sha256": "7c535937b2ff6e2ed5f6f6197a1f84650ab2a046063e5596d584f5cd4f6daa99",
   "source_sha256": {
-    "exps/npim_cad/npim01_contract.py": "45ff9b1e7da9a533915fbd8326ea86a2c003ca822727c2114026e0bac3a9b5e6",
-    "exps/npim_cad/npim01_evaluate.py": "773ec695fea41533ac19428a1f9adfbd88441d846f42a6ee1c540f10f11af119",
-    "exps/npim_cad/npim01_metrics.py": "8c15faf316756a7cfb67c29324e5d49c4f00d2a14b5dfc410889d10f2188ef9d",
-    "exps/npim_cad/protocol_npim01.md": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
+    "exps/khang/npim_cad/npim01_contract.py": "45ff9b1e7da9a533915fbd8326ea86a2c003ca822727c2114026e0bac3a9b5e6",
+    "exps/khang/npim_cad/npim01_evaluate.py": "773ec695fea41533ac19428a1f9adfbd88441d846f42a6ee1c540f10f11af119",
+    "exps/khang/npim_cad/npim01_metrics.py": "8c15faf316756a7cfb67c29324e5d49c4f00d2a14b5dfc410889d10f2188ef9d",
+    "exps/khang/npim_cad/protocol_npim01.md": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
     "models/hope_cad/npim_cad.py": "5ced6af50234e20dfc3c246e4e1e3d6519eb716cd92e3c4717f14211da9ca9e5",
     "models/hope_cad/npim_context.py": "25d83a640a51dd538430f2735ab1f7a5e362324d40dee411f42465c829584fe4",
     "models/hope_cad/npim_proximal.py": "14ca0e98ec3a050bac6c7aa2f75af3d4d0f15ef0c8428ce27551517bc68d51b6",

@@ -5,7 +5,7 @@
  "original_result_sha256": "aaa5b0c76865b1b063965c7564bd4fde57bcdbcaeaf2f2bd35748a0f51a2fd71",
  "sources": {
   "protocols/task_nanm_r0_amendment_r1.md": "c0098b001c3e63cc162cdef6ba8a40e540d974bf27c32ab60d18d6920a0e417e",
-  "exps/nanm_r0/audit_r1.py": "579c990a2cf11b94af8a345dcf3cb81cf592c56b995471152c0dc91eb5335e81",
-  "exps/nanm_r0/test_audit_r1.py": "0777fa6cd9ae1d00b1a5a27a181880e696b0b94c4bed78b12ec5e12030e4fbc2"
+  "exps/khang/nanm_r0/audit_r1.py": "579c990a2cf11b94af8a345dcf3cb81cf592c56b995471152c0dc91eb5335e81",
+  "exps/khang/nanm_r0/test_audit_r1.py": "0777fa6cd9ae1d00b1a5a27a181880e696b0b94c4bed78b12ec5e12030e4fbc2"
  }
 }

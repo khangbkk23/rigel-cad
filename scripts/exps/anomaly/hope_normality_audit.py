@@ -12,7 +12,7 @@ import torch
 import yaml
 from torch.nn import functional as F
 
-from exps.anomaly.hope_normality_audit import (
+from exps.khang.anomaly.hope_normality_audit import (
     FrozenTeacherMap,
     cosine_summary,
     direction_overlap,
@@ -23,7 +23,7 @@ from exps.anomaly.hope_normality_audit import (
     output_change,
     relational_alignment,
 )
-from exps.hope_image_synchronous_memory import (
+from exps.khang.hope_image_synchronous_memory import (
     ImageSynchronousMemory,
     aggregate_image_statistics,
     fingerprint,
@@ -73,9 +73,9 @@ def run(device):
     for path in (
         SOURCE / "p0_initial_fixture.pt",
         SOURCE / "seed0/stream_manifest.parquet",
-        ROOT / "exps/hope_image_synchronous_memory.py",
-        ROOT / "exps/hope_anomaly_signal.py",
-        ROOT / "exps/hope_anomaly_score_ablation.py",
+        ROOT / "exps/khang/hope_image_synchronous_memory.py",
+        ROOT / "exps/khang/hope_anomaly_signal.py",
+        ROOT / "exps/khang/hope_anomaly_score_ablation.py",
     ):
         protected[str(path.relative_to(ROOT))] = sha(path)
     fixture = torch.load(SOURCE / "p0_initial_fixture.pt", map_location="cpu", weights_only=False)

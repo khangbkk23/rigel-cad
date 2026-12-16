@@ -1,6 +1,6 @@
 {
  "files": {
-  "exps/ptag/run.py": {
+  "exps/khang/ptag/run.py": {
    "amended_sha256": "c0230a073aa399d31af17160c1846682dfb86b6a1aa0fbe6cd14d7b27005eedf",
    "change": "clean-host feature sanity rule: absolute 1e-3 replaced by (i) bitwise equality when an identically composed CALM-02 batch of 16 is re-extracted and (ii) host deviation <= the max abs disagreement between the two historical canonical caches (calm02 CUDA vs frozen_features_v1) over all training images of the category; the check now runs before saving; amendment records chain",
    "locked_sha256": "4378a9e4725cdbb8ec70752ca43bb58e3995444b47a8bdf2972958032d336743",

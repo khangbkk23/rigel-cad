@@ -34,7 +34,7 @@ Typical order: `smoke.sh` → `run_paper.sh` / `run_ad2.sh` / `run_bench.sh` →
 | Folder | Content |
 |---|---|
 | `benchmarks/` | CADIC and ReplayCAD baseline runners |
-| `exps/` | Runner shims of the research experiments in `exps/` |
+| `exps/` | Runner shims of the research experiments in `exps/khang/` |
 | `hope_cad/` | Frozen-feature extraction and probes used by the HOPE-CAD experiments |
 | `legacy/` | Meta-NATH / HOPE-CAD pipeline scripts from the early project phase |
 | `download_transfer_data.sh` | Download and prepare MVTec AD from the pinned mirror |

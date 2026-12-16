@@ -45,7 +45,7 @@
     "sha256": "ffcd8ca7810ade758954effcb708903eb36b182835dac58e0e577cb497e1932c"
    },
    {
-    "path": "exps/hope_image_synchronous_memory.py",
+    "path": "exps/khang/hope_image_synchronous_memory.py",
     "bytes": 23294,
     "sha256": "f5e022384da6195ae0429a6c172cfd5d0c0b5690f8e7439f7fb9dd3fcbee668b"
    },
@@ -62,7 +62,7 @@
   ],
   "P0_P0C": [
    {
-    "path": "exps/task_p/p0_normal_support.py",
+    "path": "exps/khang/task_p/p0_normal_support.py",
     "bytes": 13272,
     "sha256": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c"
    },
@@ -79,12 +79,12 @@
   ],
   "P1": [
    {
-    "path": "exps/task_p/p1_readout.py",
+    "path": "exps/khang/task_p/p1_readout.py",
     "bytes": 9262,
     "sha256": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
    },
    {
-    "path": "exps/task_p/p1_data.py",
+    "path": "exps/khang/task_p/p1_data.py",
     "bytes": 11457,
     "sha256": "aaeaf57e07e225ff69a57bf13f46650494abbefa8e25677956bfe6cb1408b12a"
    },
@@ -101,7 +101,7 @@
   ],
   "P2_FAMILY": [
    {
-    "path": "exps/task_p/p2/model.py",
+    "path": "exps/khang/task_p/p2/model.py",
     "bytes": 9729,
     "sha256": "e00d75e1f955af3d722035db2693061745da48f39058f6bc24aabd68f38ba01e"
    },
@@ -128,17 +128,17 @@
   ],
   "AD01_AD02": [
    {
-    "path": "exps/ad01/hope_cad_ad01_normal_support.py",
+    "path": "exps/khang/ad01/hope_cad_ad01_normal_support.py",
     "bytes": 25551,
     "sha256": "a3f9c521570cdb8c7891d863d54bc2b877af3c9019eeda04ce79ece707c35081"
    },
    {
-    "path": "exps/ad02/hope_cad_ad02_partition.py",
+    "path": "exps/khang/ad02/hope_cad_ad02_partition.py",
     "bytes": 12386,
     "sha256": "741ff1da6d02d36d2244bc137c73b4bf5cbbcf5dcd17218ccb54559ef72282ff"
    },
    {
-    "path": "exps/ad02/hope_cad_ad02_run.py",
+    "path": "exps/khang/ad02/hope_cad_ad02_run.py",
     "bytes": 36845,
     "sha256": "75311e01d5f0cdd3bb3fc4b94e9353ee03fe4079137aee4922016507068f02ed"
    },
@@ -192,7 +192,7 @@
   ],
   "CSG00": [
    {
-    "path": "exps/csg00/fit_modes.py",
+    "path": "exps/khang/csg00/fit_modes.py",
     "bytes": 9854,
     "sha256": "7391312a1e159de8ca02ce6724db14943391b77c9dae5f8adcba48d90b5e274c"
    },
@@ -204,17 +204,17 @@
   ],
   "CSG01": [
    {
-    "path": "exps/csg01/select.py",
+    "path": "exps/khang/csg01/select.py",
     "bytes": 7605,
     "sha256": "2037a9cc917300e4b83f845d5c41ca3b732b8b24ff3d00889ec6169a95bb7470"
    },
    {
-    "path": "exps/csg01/quantize.py",
+    "path": "exps/khang/csg01/quantize.py",
     "bytes": 5112,
     "sha256": "56f07f731ecfbe1618178d09352add5c547f0a3ba52236114de99a21a44214a4"
    },
    {
-    "path": "exps/csg01/scoring.py",
+    "path": "exps/khang/csg01/scoring.py",
     "bytes": 3892,
     "sha256": "5ea7779cf05c3b5bb9e64ac7a48fbe752e1301f9bc4b8a3571ce72d6476e8805"
    },
@@ -240,37 +240,37 @@
   ],
   "CALM": [
    {
-    "path": "exps/calm01/calm.py",
+    "path": "exps/khang/calm01/calm.py",
     "bytes": 15057,
     "sha256": "ad2cd15372bef4434436f187f62236d53180ea7ab66d78bc608b09d45271e626"
    },
    {
-    "path": "exps/calm01/arms.py",
+    "path": "exps/khang/calm01/arms.py",
     "bytes": 4841,
     "sha256": "9dd91c4765cea00a2d327e01b15889ac4e89792e50a8b6aecc7dfe9be3a849bd"
    },
    {
-    "path": "exps/calm01/storage.py",
+    "path": "exps/khang/calm01/storage.py",
     "bytes": 10318,
     "sha256": "cb74d199085eb78dfb185c0d7be8d2e374673737918cf0fffe83ae37017b440c"
    },
    {
-    "path": "exps/calm01/closest_pair.py",
+    "path": "exps/khang/calm01/closest_pair.py",
     "bytes": 5082,
     "sha256": "8102daed3c8ec56ad4c425386691495d20df2ec5d993e3cba42c6d0f2f081030"
    },
    {
-    "path": "exps/calm02/score.py",
+    "path": "exps/khang/calm02/score.py",
     "bytes": 2279,
     "sha256": "c8db6b9f5bef5dad84fdea0e542ce5a0aae6d24212c2c4cc9ef372ea66d291e1"
    },
    {
-    "path": "exps/calm02/extract.py",
+    "path": "exps/khang/calm02/extract.py",
     "bytes": 3619,
     "sha256": "2a5760de0cdc5dea31c321131495adc9c4018d4578c4ff92ca44112c3681bf22"
    },
    {
-    "path": "exps/calm02/data.py",
+    "path": "exps/khang/calm02/data.py",
     "bytes": 3128,
     "sha256": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934"
    },
@@ -312,7 +312,7 @@
   ],
   "NCSL": [
    {
-    "path": "exps/ncsl/core.py",
+    "path": "exps/khang/ncsl/core.py",
     "bytes": 5032,
     "sha256": "7e211f9a3fe33d149a276eadc47cb0538ecd7a37cb2f072e9ef3a3216c2cbd21"
    },
@@ -329,7 +329,7 @@
   ],
   "NTM": [
    {
-    "path": "exps/ntm/stage0.py",
+    "path": "exps/khang/ntm/stage0.py",
     "bytes": 13697,
     "sha256": "332ad71f20b8648f8657720d1392def3c3a713d01cfea9675198e5cd69e2ab6a"
    },
@@ -385,22 +385,22 @@
   ],
   "R15_CADFINAL": [
    {
-    "path": "exps/dinomaly/readout.py",
+    "path": "exps/khang/dinomaly/readout.py",
     "bytes": 1418,
     "sha256": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f"
    },
    {
-    "path": "exps/dinomaly/official.py",
+    "path": "exps/khang/dinomaly/official.py",
     "bytes": 15590,
     "sha256": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2"
    },
    {
-    "path": "exps/cadfinal/metrics.py",
+    "path": "exps/khang/cadfinal/metrics.py",
     "bytes": 4320,
     "sha256": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e"
    },
    {
-    "path": "exps/cadfinal/memory.py",
+    "path": "exps/khang/cadfinal/memory.py",
     "bytes": 5560,
     "sha256": "cb6c7827f739dae9dd036697f1a4b3bcbb04ec4584c57a5f1fd6d4d3c9c4063b"
    },

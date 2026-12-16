@@ -29,12 +29,12 @@ def greedy_kcenter(x: torch.Tensor, n: int, seed: int, dim: int = PROJ_DIM) -> t
     """Greedy k-centre (farthest-point) selection on a seeded Gaussian projection.
 
     x: [N, D] tokens on any device (fp16 or fp32). Returns n row indices (CPU long) in selection order, so every
-    prefix is itself a valid smaller selection. Mirrors exps/nanm_r0/audit.py::greedy_coreset.
+    prefix is itself a valid smaller selection. Mirrors exps/khang/nanm_r0/audit.py::greedy_coreset.
 
     On CUDA the loop runs as a captured CUDA graph over row blocks (no host synchronisation per step, block
     temporaries stay in L2). Every distance is the same elementwise computation and the same row reduction as in
     greedy_kcenter_reference, so the selected indices are identical (rigel_cad/tests/test_unit.py,
-    exps/rigel_eng_01/check.py).
+    exps/khang/rigel_eng_01/check.py).
     """
     if x.device.type != 'cuda' or n < 1:
         return greedy_kcenter_reference(x, n, seed, dim)
@@ -95,7 +95,7 @@ def greedy_kcenter_reference(x: torch.Tensor, n: int, seed: int, dim: int = PROJ
 
 
 def sqdist(q: torch.Tensor, m: torch.Tensor) -> torch.Tensor:
-    """fp32 squared Euclidean distances [len(q), len(m)], clamped at 0 (exps/nanm_r2/run.py::sqdist)."""
+    """fp32 squared Euclidean distances [len(q), len(m)], clamped at 0 (exps/khang/nanm_r2/run.py::sqdist)."""
     return (q.pow(2).sum(1, keepdim=True) + m.pow(2).sum(1)[None] - 2 * q @ m.T).clamp_min(0)
 
 
@@ -104,7 +104,7 @@ def residual_moment(fit32: torch.Tensor, member_idx: torch.Tensor, chunk: int = 
     """Uncentred second moment of the residuals r = x - nearest key, over the task tokens that are not keys.
 
     fit32: [N, D] fp32 task tokens; member_idx: indices of the task's keys in fit32 (same device).
-    Returns (S [D, D] fp64 on CPU, count). Mirrors exps/nanm_r2b/run.py::residual_stats (mem_idx branch).
+    Returns (S [D, D] fp64 on CPU, count). Mirrors exps/khang/nanm_r2b/run.py::residual_stats (mem_idx branch).
     """
     n = len(fit32)
     S = torch.zeros(TOKEN_DIM, TOKEN_DIM, dtype=torch.float64, device=fit32.device)
@@ -123,12 +123,12 @@ def residual_moment(fit32: torch.Tensor, member_idx: torch.Tensor, chunk: int = 
 
 
 def shrink(C: torch.Tensor, alpha: float = SHRINK) -> torch.Tensor:
-    """Linear shrinkage towards the scaled identity (exps/nanm_r2/run.py::shrink)."""
+    """Linear shrinkage towards the scaled identity (exps/khang/nanm_r2/run.py::shrink)."""
     return (1 - alpha) * C + alpha * (torch.trace(C) / C.shape[0]) * torch.eye(C.shape[0], dtype=C.dtype)
 
 
 def inv_sqrt_psd(S: torch.Tensor, floor: float = EIG_FLOOR):
-    """S^(-1/2) via fp64 eigendecomposition. Returns (W fp64, condition number) (exps/nanm_r2/run.py)."""
+    """S^(-1/2) via fp64 eigendecomposition. Returns (W fp64, condition number) (exps/khang/nanm_r2/run.py)."""
     w, V = torch.linalg.eigh(S.double())
     if not float(w.min()) > floor:
         raise RuntimeError('metric not positive definite')
@@ -136,7 +136,7 @@ def inv_sqrt_psd(S: torch.Tensor, floor: float = EIG_FLOOR):
 
 
 def whitener(S_sum: torch.Tensor, n: int):
-    """Slow-level read-out transform W = shrink(S / n)^(-1/2) (exps/nanm_r2b/run.py::whiten). Returns (W fp64, cond)."""
+    """Slow-level read-out transform W = shrink(S / n)^(-1/2) (exps/khang/nanm_r2b/run.py::whiten). Returns (W fp64, cond)."""
     return inv_sqrt_psd(shrink(S_sum / n, SHRINK))
 
 
@@ -148,7 +148,7 @@ def energy_whitened(
 
     q16: [Nq, D] fp16 unit tokens (any device); keys: [M, D] fp32; W: [D, D] fp32 on the keys' device.
     mw: optional precomputed keys @ W (same device), e.g. cached by RigelCAD.prepare; identical values.
-    Mirrors exps/nanm/g3.py::score and exps/bench_g3/run.py::whitened.
+    Mirrors exps/khang/nanm/g3.py::score and exps/khang/bench_g3/run.py::whitened.
     """
     mw = keys @ W if mw is None else mw
     out = torch.empty(len(q16))
@@ -159,7 +159,7 @@ def energy_whitened(
 
 @torch.no_grad()
 def energy_euclidean(q16: torch.Tensor, keys: torch.Tensor, chunk: int = QUERY_CHUNK) -> torch.Tensor:
-    """0.5 * min_m ||q - m||^2 (fp32) for the fast-keys-only ablation (exps/bench_g3/run.py::euclid)."""
+    """0.5 * min_m ||q - m||^2 (fp32) for the fast-keys-only ablation (exps/khang/bench_g3/run.py::euclid)."""
     out = torch.empty(len(q16))
     for i in range(0, len(q16), chunk):
         out[i : i + chunk] = (0.5 * sqdist(q16[i : i + chunk].to(keys.device).float(), keys).min(1).values).cpu()

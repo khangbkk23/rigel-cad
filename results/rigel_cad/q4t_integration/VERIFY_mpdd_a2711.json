@@ -16,9 +16,9 @@
   "ops.py": "020875417fc19cb71c796cda45bfcf2e13f34759b99faad1843fb187b740ffa8"
  },
  "research_sha256": {
-  "exps/rigel_q8/d1.py": "b044b4357f97d4eec23d7f5382ce8f0cc3cf8f5bbd46ff7da664a410a4d41102",
-  "exps/rigel_q8/q8.py": "3d862fa284ba50675f6eb6c2f78ae4fc91981b7c1e4abcfe535e6d7fce68e5c6",
-  "exps/rigel_cc01/cc.py": "314d5faefaf9e20c0c1c4705ebd8f318cdccb0b254e3cb8d7e7fe5adb44b4c3f"
+  "exps/khang/rigel_q8/d1.py": "b044b4357f97d4eec23d7f5382ce8f0cc3cf8f5bbd46ff7da664a410a4d41102",
+  "exps/khang/rigel_q8/q8.py": "3d862fa284ba50675f6eb6c2f78ae4fc91981b7c1e4abcfe535e6d7fce68e5c6",
+  "exps/khang/rigel_cc01/cc.py": "314d5faefaf9e20c0c1c4705ebd8f318cdccb0b254e3cb8d7e7fe5adb44b4c3f"
  },
  "per_task": [
   {

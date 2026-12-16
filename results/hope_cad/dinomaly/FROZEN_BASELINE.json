@@ -449,51 +449,51 @@
    "bytes": 346393545,
    "sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
   },
-  "exps/dinomaly/__init__.py": {
+  "exps/khang/dinomaly/__init__.py": {
    "bytes": 0,
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
-  "exps/dinomaly/analysis.py": {
+  "exps/khang/dinomaly/analysis.py": {
    "bytes": 15509,
    "sha256": "ba470d198954285d08db36310571a3f53a24e10e4c74abae6403d567f15291b1"
   },
-  "exps/dinomaly/common.py": {
+  "exps/khang/dinomaly/common.py": {
    "bytes": 3091,
    "sha256": "6eea1dcfcb5fde835b3e1a99786da5a66886a414a3189922218b0d499b1e5bb7"
   },
-  "exps/dinomaly/encoder.py": {
+  "exps/khang/dinomaly/encoder.py": {
    "bytes": 5299,
    "sha256": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357"
   },
-  "exps/dinomaly/figures.py": {
+  "exps/khang/dinomaly/figures.py": {
    "bytes": 3015,
    "sha256": "902dcd4c50051ce34c14171737daa08e1dbc4bddf88d00daaabf98da4d6a34e3"
   },
-  "exps/dinomaly/official.py": {
+  "exps/khang/dinomaly/official.py": {
    "bytes": 15590,
    "sha256": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2"
   },
-  "exps/dinomaly/preflight.py": {
+  "exps/khang/dinomaly/preflight.py": {
    "bytes": 7220,
    "sha256": "86f847cfec555715ef9e676e63057df7b7cb5186bc4535b4bcc127982b575351"
   },
-  "exps/dinomaly/readout.py": {
+  "exps/khang/dinomaly/readout.py": {
    "bytes": 1418,
    "sha256": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f"
   },
-  "exps/dinomaly/run.py": {
+  "exps/khang/dinomaly/run.py": {
    "bytes": 16612,
    "sha256": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c"
   },
-  "exps/dinomaly/test_dinomaly.py": {
+  "exps/khang/dinomaly/test_dinomaly.py": {
    "bytes": 5200,
    "sha256": "78eae81ba0dca5ac82cda88259d393c8f981535a06a0721172a616c199964ea4"
   },
-  "exps/task_p/p1_readout.py": {
+  "exps/khang/task_p/p1_readout.py": {
    "bytes": 9262,
    "sha256": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
   },
-  "exps/task_p/p2/metrics.py": {
+  "exps/khang/task_p/p2/metrics.py": {
    "bytes": 3710,
    "sha256": "08df93fa18fb58fb8f975d15898e7f2add248e0574a81ba31b21840777c6362b"
   }

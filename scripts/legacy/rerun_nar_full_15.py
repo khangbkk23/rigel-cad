@@ -33,11 +33,11 @@ def main():
     if args.phase in ("smoke", "train", "score", "cost") and not args.owner_authorized:
         parser.error("this GPU phase requires --owner-authorized")
     sys.path.insert(0, str(root))
-    from exps.nar_pilot_00 import full
+    from exps.khang.nar_pilot_00 import full
 
     full.OUT = output
     if args.phase == "cost":
-        from exps.nar_pilot_00 import cost
+        from exps.khang.nar_pilot_00 import cost
 
         cost.main()
     else:

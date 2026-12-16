@@ -66,12 +66,12 @@
  "seed": 2711,
  "sources": {
   "protocols/task_nanm_r0_feasibility.md": "713f682c3b3576f89f3da9d9383c97975a5fb97dc2daf428dc378f358096525b",
-  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
-  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
-  "exps/nanm_r0/test_audit.py": "3549ea85e73a239c3c3453a064c07ea769af8ac5eb25c0a28cf1a74ea83ebce7",
-  "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
-  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
-  "exps/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545"
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r0/test_audit.py": "3549ea85e73a239c3c3453a064c07ea769af8ac5eb25c0a28cf1a74ea83ebce7",
+  "exps/khang/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+  "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/khang/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545"
  },
  "torch": "2.10.0+cu126"
 }

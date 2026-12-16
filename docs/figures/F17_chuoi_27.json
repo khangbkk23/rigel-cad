@@ -1,7 +1,7 @@
 {
   "seed": 2711,
   "sources_sha256": {
-    "exps/rigel_rep01/SPEC.md": "ef4fbc7f3db8a97da52dd9cb2e260145cc2243ddec130fa6250ab74509bd2fc1",
+    "exps/khang/rigel_rep01/SPEC.md": "ef4fbc7f3db8a97da52dd9cb2e260145cc2243ddec130fa6250ab74509bd2fc1",
     "results/rigel_cad/rep01/long/LONG_long27_a2711.json": "465abb102d875f314f85606ab46cd30b2d869b0c1cdc65dac2274c8a8ab0d693",
     "results/rigel_cad/rep01/long/LONG_METRICS_long27_a2711.json": "f2699bc8f64a437ec74874d73a0c3aebea67b5cf0cea1cc64cd43645727904ac",
     "results/rigel_cad/rep01/long/LONG_long27_b2711.json": "9dc5f44eb329c056c34a011dab02c83dc5729a228b0fa103b92e575073f154f0",

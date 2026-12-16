@@ -19,7 +19,7 @@ rigel-cad = "rigel_cad.cli:main"
 dependencies = { file = ["requirements.txt"] }
 
 [tool.setuptools.packages.find]
-# Only the RIGEL-CAD package is installable. The research code (exps/, exps/nanm/, models/, ...) runs from the repository root.
+# Only the RIGEL-CAD package is installable. The research code (exps/, models/, ...) runs from the repository root.
 include = ["rigel_cad*"]
 
 [tool.pytest.ini_options]
@@ -42,7 +42,7 @@ ignore = [
 [tool.ruff.lint.per-file-ignores]
 # Research scripts set up sys.path or keep verbatim copied blocks before their imports.
 # F401/F811/F841: modules are imported for re-export (module.attr access) or kept as research records.
-"exps/**" = ["E402", "E701", "E702", "E703", "E741", "F401", "F403", "F405", "F811", "F821", "F841", "UP031", "UP035", "B"]
+"exps/khang/**" = ["E402", "E701", "E702", "E703", "E741", "F401", "F403", "F405", "F811", "F821", "F841", "UP031", "UP035", "B"]
 "scripts/**" = ["E402", "E701", "E702", "E703", "F401", "F403", "F405", "F811", "F821", "F841", "UP031", "UP035", "B"]
 "dataset/load_dataset.py" = ["E402"]
 "training/run_experiment.py" = ["E402"]

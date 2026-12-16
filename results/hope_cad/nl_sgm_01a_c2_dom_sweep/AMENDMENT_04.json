@@ -5,8 +5,8 @@
  "protocol_change": false,
  "reason": "Engineering only. DOM_PQ_B2 (t=1) and DOM_PQ_B4 (t=3) again ran the canonical CPU fallback (6 MKL threads busy, GPU idle, ~50 min without a boundary): decoded PQ pools contain groups of > 8 identical rows (repeated background codes), so the amendment-02 tie set filled the top-8 window and raised the fallback.",
  "sources": {
-  "exps/nl_sgm_01a_c2dom/fps.py": "6ac5c97d5f526a84444df441dd06f178f86389c856d743ce8098354892ec0688",
-  "exps/nl_sgm_01a_c2dom/test_c2dom.py": "a4fd51458bae78ebb280e2a134f814f0aae2e621a574fea07892a60fdd14c255"
+  "exps/khang/nl_sgm_01a_c2dom/fps.py": "6ac5c97d5f526a84444df441dd06f178f86389c856d743ce8098354892ec0688",
+  "exps/khang/nl_sgm_01a_c2dom/test_c2dom.py": "a4fd51458bae78ebb280e2a134f814f0aae2e621a574fea07892a60fdd14c255"
  },
  "test_data_opened_before": false,
  "utc": "2026-11-11T19:25:36Z",

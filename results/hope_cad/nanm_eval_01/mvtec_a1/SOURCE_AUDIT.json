@@ -11,12 +11,12 @@
   "branch": "dikhang_space",
   "head": "6c85597e2b9114396d55420d7eb259dc8e922eb9",
   "status_short": [
-   "?? exps/nanm_eval_01/",
-   "?? exps/nanm_geom_01/",
-   "?? exps/nanm_nl_01_d/",
-   "?? exps/nanm_nl_02/",
-   "?? exps/nanm_nl_02_forensics/",
-   "?? exps/nanm_nl_02_v2/"
+   "?? exps/khang/nanm_eval_01/",
+   "?? exps/khang/nanm_geom_01/",
+   "?? exps/khang/nanm_nl_01_d/",
+   "?? exps/khang/nanm_nl_02/",
+   "?? exps/khang/nanm_nl_02_forensics/",
+   "?? exps/khang/nanm_nl_02_v2/"
   ]
  },
  "protocol_md": {
@@ -36,24 +36,24 @@
  },
  "canonical_sources": {
   "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
-  "exps/bench_g3/run.py": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
-  "exps/bench_g3/metrics_split.py": "5be4771a27b380d2a3adbc822e373d43292a075d2ba0dccd0f4aea2015a0383a",
-  "exps/bench_g3/test_run.py": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
-  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
-  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
-  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
-  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
-  "exps/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
-  "exps/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
-  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
-  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
-  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
-  "exps/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
-  "exps/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
-  "exps/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
-  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
-  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
-  "exps/nanm_repro_01/run.py": "87268cd07a40d80b218be7bcd52a45d74441e126548d6e5720dcebad0cd2e09b",
+  "exps/khang/bench_g3/run.py": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
+  "exps/khang/bench_g3/metrics_split.py": "5be4771a27b380d2a3adbc822e373d43292a075d2ba0dccd0f4aea2015a0383a",
+  "exps/khang/bench_g3/test_run.py": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+  "exps/khang/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+  "exps/khang/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+  "exps/khang/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+  "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/khang/nanm_repro_01/run.py": "87268cd07a40d80b218be7bcd52a45d74441e126548d6e5720dcebad0cd2e09b",
   "protocols/task_bench_g3.md": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
   "protocols/task_bench_g3_amendment_a1.md": "a318ae80df9695457d9c25c881d7c6807df2d143403985a9ea5e6aaaceae89a3",
   "protocols/task_bench_g3_amendment_a2.md": "f1e397b2b1872c421bcdc576d081a5d2eac0ce549f0e8234634c44f2d2887f29",
@@ -65,82 +65,82 @@
    "locked": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
    "equal": true
   },
-  "exps/bench_aud_00/run.py": {
+  "exps/khang/bench_aud_00/run.py": {
    "now": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
    "locked": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
    "equal": true
   },
-  "exps/bench_g3/run.py": {
+  "exps/khang/bench_g3/run.py": {
    "now": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
    "locked": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
    "equal": true
   },
-  "exps/bench_g3/test_run.py": {
+  "exps/khang/bench_g3/test_run.py": {
    "now": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
    "locked": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
    "equal": true
   },
-  "exps/cadfinal/metrics.py": {
+  "exps/khang/cadfinal/metrics.py": {
    "now": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
    "locked": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
    "equal": true
   },
-  "exps/calm02/data.py": {
+  "exps/khang/calm02/data.py": {
    "now": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
    "locked": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
    "equal": true
   },
-  "exps/calm02/native.py": {
+  "exps/khang/calm02/native.py": {
    "now": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
    "locked": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
    "equal": true
   },
-  "exps/dinomaly/encoder.py": {
+  "exps/khang/dinomaly/encoder.py": {
    "now": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
    "locked": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
    "equal": true
   },
-  "exps/nanm_r0/audit.py": {
+  "exps/khang/nanm_r0/audit.py": {
    "now": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
    "locked": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
    "equal": true
   },
-  "exps/nanm_r1/run.py": {
+  "exps/khang/nanm_r1/run.py": {
    "now": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
    "locked": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
    "equal": true
   },
-  "exps/nanm_r2/run.py": {
+  "exps/khang/nanm_r2/run.py": {
    "now": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
    "locked": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
    "equal": true
   },
-  "exps/nanm_r2b/run.py": {
+  "exps/khang/nanm_r2b/run.py": {
    "now": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
    "locked": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
    "equal": true
   },
-  "exps/nar_b14_01/run.py": {
+  "exps/khang/nar_b14_01/run.py": {
    "now": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
    "locked": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
    "equal": true
   },
-  "exps/nar_lite_01/run.py": {
+  "exps/khang/nar_lite_01/run.py": {
    "now": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
    "locked": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
    "equal": true
   },
-  "exps/nar_pilot_00/core.py": {
+  "exps/khang/nar_pilot_00/core.py": {
    "now": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
    "locked": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
    "equal": true
   },
-  "exps/tcs_00/run.py": {
+  "exps/khang/tcs_00/run.py": {
    "now": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
    "locked": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
    "equal": true
   },
-  "exps/vbench_00/run.py": {
+  "exps/khang/vbench_00/run.py": {
    "now": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
    "locked": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
    "equal": true
@@ -152,82 +152,82 @@
    "locked": "985d62778ad17163f5d2f12eac891fb4fb73f5fdc68ed4c4bfc2e03dded50206",
    "equal": true
   },
-  "exps/bench_aud_00/run.py": {
+  "exps/khang/bench_aud_00/run.py": {
    "now": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
    "locked": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
    "equal": true
   },
-  "exps/bench_g3/run.py": {
+  "exps/khang/bench_g3/run.py": {
    "now": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
    "locked": "2792d40be921968b080eb481cf3dde37d3ad0b12ce60652596cba8eea157fa94",
    "equal": true
   },
-  "exps/bench_g3/test_run.py": {
+  "exps/khang/bench_g3/test_run.py": {
    "now": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
    "locked": "a20511d9c9e08404d0cf3f2820a53bb6475e6dc6e3cbb9062234f48a561dc291",
    "equal": true
   },
-  "exps/cadfinal/metrics.py": {
+  "exps/khang/cadfinal/metrics.py": {
    "now": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
    "locked": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
    "equal": true
   },
-  "exps/calm02/data.py": {
+  "exps/khang/calm02/data.py": {
    "now": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
    "locked": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
    "equal": true
   },
-  "exps/calm02/native.py": {
+  "exps/khang/calm02/native.py": {
    "now": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
    "locked": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
    "equal": true
   },
-  "exps/dinomaly/encoder.py": {
+  "exps/khang/dinomaly/encoder.py": {
    "now": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
    "locked": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
    "equal": true
   },
-  "exps/nanm_r0/audit.py": {
+  "exps/khang/nanm_r0/audit.py": {
    "now": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
    "locked": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
    "equal": true
   },
-  "exps/nanm_r1/run.py": {
+  "exps/khang/nanm_r1/run.py": {
    "now": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
    "locked": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
    "equal": true
   },
-  "exps/nanm_r2/run.py": {
+  "exps/khang/nanm_r2/run.py": {
    "now": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
    "locked": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
    "equal": true
   },
-  "exps/nanm_r2b/run.py": {
+  "exps/khang/nanm_r2b/run.py": {
    "now": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
    "locked": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
    "equal": true
   },
-  "exps/nar_b14_01/run.py": {
+  "exps/khang/nar_b14_01/run.py": {
    "now": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
    "locked": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
    "equal": true
   },
-  "exps/nar_lite_01/run.py": {
+  "exps/khang/nar_lite_01/run.py": {
    "now": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
    "locked": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
    "equal": true
   },
-  "exps/nar_pilot_00/core.py": {
+  "exps/khang/nar_pilot_00/core.py": {
    "now": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
    "locked": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
    "equal": true
   },
-  "exps/tcs_00/run.py": {
+  "exps/khang/tcs_00/run.py": {
    "now": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
    "locked": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
    "equal": true
   },
-  "exps/vbench_00/run.py": {
+  "exps/khang/vbench_00/run.py": {
    "now": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
    "locked": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
    "equal": true
@@ -1354,8 +1354,8 @@
   }
  },
  "metric_provenance": {
-  "pixel_ap_native_exact": "exps.nanm_r0.audit.exact_ap -> exps.calm02.native.native_ap with NL.map_native (bilinear 392 -> native, align_corners False); all pixels of all test images of a category; macro over categories",
-  "pixel_ap_native_binned": "exps.nanm_r0.audit.image_hists + binned_ap (8192 bins, [0, max grid + 1e-12]); BENCH-G3 stage matrices; validated vs exact within 1e-3",
+  "pixel_ap_native_exact": "exps.khang.nanm_r0.audit.exact_ap -> exps.khang.calm02.native.native_ap with NL.map_native (bilinear 392 -> native, align_corners False); all pixels of all test images of a category; macro over categories",
+  "pixel_ap_native_binned": "exps.khang.nanm_r0.audit.image_hists + binned_ap (8192 bins, [0, max grid + 1e-12]); BENCH-G3 stage matrices; validated vs exact within 1e-3",
   "pixel_ap_224": "bench_g3.maps224 + bench_aud_00.mask224 + cadfinal.metrics.exact_ap (paper-comparable readout)",
   "image_auroc": "sklearn roc_auc_score on A.image_scores = mean of top 1 % of the A1 392 map (R2.maps_of: bilinear + Gaussian sigma 4)",
   "image_auroc_mapmax": "max of the A1 392 map (descriptive)",

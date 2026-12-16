@@ -21,7 +21,7 @@
 **Purpose of this report.** Independent code review of the official RIGEL-CAD package before paper release.
 
 **Background.** RIGEL-CAD is the proposed method, called **G3-E** in the research code. The owner asked (2026-11-26) for two things:
-- keep `exps/` unchanged;
+- keep `exps/khang/` unchanged;
 - rename the official components, API and artifacts to RIGEL-CAD, and make the code complete.
 
 **Pushed:**
@@ -36,7 +36,7 @@
 
 **What the package is.**
 - `rigel_cad/` is a self-contained package: 13 modules plus 2 test files, about 1,860 lines including the README.
-- It does **not import anything from `exps/`**. Only `tests/test_equivalence.py` imports `exps/`, to compare against it.
+- It does **not import anything from `exps/khang/`**. Only `tests/test_equivalence.py` imports `exps/khang/`, to compare against it.
 - It covers:
   - the method: fast level, slow level, scoring;
   - the frozen encoders;

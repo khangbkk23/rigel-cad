@@ -4,9 +4,9 @@
   "branch": "dikhang_space",
   "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
   "git_status": [
-    "?? exps/cadfinal/",
-    "?? exps/nl_align_01/",
-    "?? exps/nl_align_02/"
+    "?? exps/khang/cadfinal/",
+    "?? exps/khang/nl_align_01/",
+    "?? exps/khang/nl_align_02/"
   ],
   "python": "python",
   "python_version": "3.11.17 (main, Oct  1 2026, 20:17:42) [GCC 14.3.0]",
@@ -89,23 +89,23 @@
       "exists": true,
       "sha256": "3fc6c965bed72e901a441fa7a7f0dca4ddc40713130da74d6859b959db9bff40"
     },
-    "exps/rh01b/analysis.py": {
+    "exps/khang/rh01b/analysis.py": {
       "exists": true,
       "sha256": "b19b2ef13ce4cfe95944af1ba4ac5ad485422df131ee712141c81db3f32678e1"
     },
-    "exps/rh01b/common.py": {
+    "exps/khang/rh01b/common.py": {
       "exists": true,
       "sha256": "cb78a7589498fd47b49cebf6025c7912e8e3e5a39ebbc07a90fc18265726b9de"
     },
-    "exps/nl_align_01/g1_forensics.py": {
+    "exps/khang/nl_align_01/g1_forensics.py": {
       "exists": true,
       "sha256": "ebd96f47c1a3d968cd15780e4e339ff987138fde9adfee940e4559277d97012e"
     },
-    "exps/nl_align_02/m4.py": {
+    "exps/khang/nl_align_02/m4.py": {
       "exists": true,
       "sha256": "ab7facb55403cb5bbb089b33323ec8fa628539e0304ed2ba6778fa550ccac6cf"
     },
-    "exps/cadfinal/metrics.py": {
+    "exps/khang/cadfinal/metrics.py": {
       "exists": true,
       "sha256": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e"
     }

@@ -524,10 +524,10 @@
     "head": "4cd6bcb30f8fc65db31346df368f5c2c5e19187a",
     "head_subject": "update npim",
     "status_short": [
-      "?? exps/csg00/",
-      "?? exps/csg01/",
-      "?? exps/npim_cad/forensic/",
-      "?? exps/npim_cad/uncertainty/",
+      "?? exps/khang/csg00/",
+      "?? exps/khang/csg01/",
+      "?? exps/khang/npim_cad/forensic/",
+      "?? exps/khang/npim_cad/uncertainty/",
       "?? scripts/exps/npim_cad/npim01_evaluate.py"
     ]
   },

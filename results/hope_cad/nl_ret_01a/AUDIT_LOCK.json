@@ -6,9 +6,9 @@
  "parity_sha256": "6bf8d2906d4387455b2b836aeb328a6a365ef3535a6eef1d64f3996d3ea5850c",
  "signal_dictionary_sha256": "5238910b6ee1113c5464b6fa006d5d2e809afe76b082c902c9b717e4228b6fc8",
  "sources": {
-  "exps/nl_ret_01a/common.py": "c07434d5bd807a5597796cef4a7ac5da3f7dff261ef3bb8e9a86048979f8bd48",
-  "exps/nl_ret_01a/extract.py": "bba50c46493e4f7579c3c8da8b19b1fbf8c4968146d40873d06b8d576499894b",
-  "exps/nl_ret_01a/prereg.py": "76e971eb63a3bae09b0caecf03bd183f204db104eb7d7bb0d5ca6b21b5cc2982"
+  "exps/khang/nl_ret_01a/common.py": "c07434d5bd807a5597796cef4a7ac5da3f7dff261ef3bb8e9a86048979f8bd48",
+  "exps/khang/nl_ret_01a/extract.py": "bba50c46493e4f7579c3c8da8b19b1fbf8c4968146d40873d06b8d576499894b",
+  "exps/khang/nl_ret_01a/prereg.py": "76e971eb63a3bae09b0caecf03bd183f204db104eb7d7bb0d5ca6b21b5cc2982"
  },
  "task": "NL-RET-01A",
  "utc": "2026-11-05T18:08:03Z"

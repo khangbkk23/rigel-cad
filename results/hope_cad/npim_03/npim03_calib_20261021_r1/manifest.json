@@ -100,11 +100,11 @@
   "run_id": "npim03_calib_20261021_r1",
   "schema": "npim03_manifest_v1",
   "source_sha256": {
-    "exps/npim_cad/uncertainty/calibrate.py": "ac7eda7396c3a51354d0efafcb5538da0efb7349504b9ab12c8e5251f218633e",
-    "exps/npim_cad/uncertainty/cohort.py": "8e04ae7fbee2fb06cc84f98f5a86431bd70cfca33b96c1a0b290d90aea692db9",
-    "exps/npim_cad/uncertainty/math_contract.py": "bb181d23813cf5dea344a6a0f9cc6f6a66ef934c310525524237b659b103b9f9",
-    "exps/npim_cad/uncertainty/moments.py": "4ffd0389f3166cb9b31711c8b8f5b791d11acebd9f953bcc71c4d95fd166d262",
-    "exps/npim_cad/uncertainty/readout.py": "be590da49b84d5845f466901dd0c5d9a739a74f47d59644e2268187a4e3d942b"
+    "exps/khang/npim_cad/uncertainty/calibrate.py": "ac7eda7396c3a51354d0efafcb5538da0efb7349504b9ab12c8e5251f218633e",
+    "exps/khang/npim_cad/uncertainty/cohort.py": "8e04ae7fbee2fb06cc84f98f5a86431bd70cfca33b96c1a0b290d90aea692db9",
+    "exps/khang/npim_cad/uncertainty/math_contract.py": "bb181d23813cf5dea344a6a0f9cc6f6a66ef934c310525524237b659b103b9f9",
+    "exps/khang/npim_cad/uncertainty/moments.py": "4ffd0389f3166cb9b31711c8b8f5b791d11acebd9f953bcc71c4d95fd166d262",
+    "exps/khang/npim_cad/uncertainty/readout.py": "be590da49b84d5845f466901dd0c5d9a739a74f47d59644e2268187a4e3d942b"
   },
   "state_hashes_after": {
     "C1@100": "c6917e021ad46e5167fa928cb3e7dad0b05d5987af8d447e15f5b50e1054aebe",

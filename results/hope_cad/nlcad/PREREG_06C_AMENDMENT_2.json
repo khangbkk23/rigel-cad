@@ -23,7 +23,7 @@
  },
  "results_seen_before_amendment": "preflight only (integrity and timing); no 06C training or evaluation exists",
  "sources": {
-  "exps/nlcad/anchor_06c.py": {
+  "exps/khang/nlcad/anchor_06c.py": {
    "amended_sha256": "7cab6fb3fdaf682c42efb013804d7dca1c2bee4f840498621bd92363c3e8e9a8",
    "locked_sha256": "b464f7e2d94e40391e46819110e9d4573e2c339bf4fbb255a8f8b3c99cc57a07"
   }

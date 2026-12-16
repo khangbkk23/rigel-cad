@@ -1443,19 +1443,19 @@
  },
  "fsb_start": {
   "2711": {
-   "g1_start": "exps.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
+   "g1_start": "exps.khang.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
    "m1_acq05_ckpt": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4",
    "match": true,
    "r15_stage6_ckpt": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4"
   },
   "2712": {
-   "g1_start": "exps.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
+   "g1_start": "exps.khang.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
    "m1_acq05_ckpt": "dd1df712d12137c457202c37ca1faa7954da3cdcb40763a06dc6b1c6724e0f4a",
    "match": true,
    "r15_stage6_ckpt": "dd1df712d12137c457202c37ca1faa7954da3cdcb40763a06dc6b1c6724e0f4a"
   },
   "2713": {
-   "g1_start": "exps.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
+   "g1_start": "exps.khang.nlcad.run.start_state(seed, 6) loads R15 STAGE6 with SHA check",
    "m1_acq05_ckpt": "280d9b6549751690e15a357cba173034003745ed5bcf13fd74c04d47a61aaef5",
    "match": true,
    "r15_stage6_ckpt": "280d9b6549751690e15a357cba173034003745ed5bcf13fd74c04d47a61aaef5"

@@ -61,7 +61,7 @@ Optional packages:
 - `timm`, for the ViT-B/8 backbone;
 - `tifffile`, for the MVTec AD 2 submission files.
 
-Run every command from the repository root; the package is `rigel_cad/`. The package does not import `exps/`.
+Run every command from the repository root; the package is `rigel_cad/`. The package does not import `exps/khang/`.
 
 **Encoder checkpoints.** They are verified by sha256 and loaded strictly.
 
@@ -286,7 +286,7 @@ same `ad2` command, but none of these numbers apply to it.
 
 ### Budget curve, both storage formats (order a, seed 2711)
 
-Final model, task-agnostic pixel AP. The script is `exps/rigel_budget_00/sweep.py`; it writes
+Final model, task-agnostic pixel AP. The script is `exps/khang/rigel_budget_00/sweep.py`; it writes
 `results/rigel_cad/budget_sweep/` with image AUROC, forgetting and per-stage metrics.
 - Descriptive only: the test sets were used in earlier development, and nothing is selected from this curve.
 - Where a budget never binds, its state is identical at every stage to a smaller budget's, and the same numbers are shown.
@@ -312,7 +312,7 @@ Notes:
 
 Measured with CUDA synchronisation, order a, seed 2711, on cached tokens.
 
-**1.1.1** (`exps/rigel_eng_01/check.py`, `results/rigel_cad/eng_01/`):
+**1.1.1** (`exps/khang/rigel_eng_01/check.py`, `results/rigel_cad/eng_01/`):
 
 | | fp16 | int4_triangular |
 |---|---|---|
@@ -394,11 +394,11 @@ int4_triangular --budget-mib 8`):
 The encoder differs from the old token caches by at most one fp16 ulp on a tiny fraction of entries.
 
 **Integration check of `int4_triangular` on all three datasets** (order a, seed 2711):
-- The script is `exps/rigel_q4t_int/verify.py`; it writes `results/rigel_cad/q4t_integration/`.
+- The script is `exps/khang/rigel_q4t_int/verify.py`; it writes `results/rigel_cad/q4t_integration/`.
 - At every stage, the key state and grids are bitwise equal to the research implementation, the metrics are equal to
   the locked values, and the final checkpoint tensors are equal.
 
-**1.1.1 engineering check on all three datasets** (`exps/rigel_eng_01/check.py`, order a, seed 2711):
+**1.1.1 engineering check on all three datasets** (`exps/khang/rigel_eng_01/check.py`, order a, seed 2711):
 - Every task's `compute_fit` equals the cached fit behind the locked results, and the k-centre equals the plain loop.
 - Both formats at 8 MiB, written with `write_task`:
   - the int4 key count per stage equals the integration run;
@@ -491,21 +491,21 @@ locked grids equal the locked METRICS json and bootstrap replicates; (4) task or
 
 ## Provenance
 
-RIGEL-CAD is a clean re-implementation of the frozen research code under `exps/`. In that code the method was called G3-E:
-fast-key arm E with pooled residual whitening. `exps/` is kept unchanged as the evidence trail.
+RIGEL-CAD is a clean re-implementation of the frozen research code under `exps/khang/`. In that code the method was called G3-E:
+fast-key arm E with pooled residual whitening. `exps/khang/` is kept unchanged as the evidence trail.
 
 | RIGEL-CAD | Research code |
 |---|---|
-| `ops.greedy_kcenter` | `exps/nanm_r0/audit.py::greedy_coreset` |
-| `ops.residual_moment` | `exps/nanm_r2b/run.py::residual_stats` |
-| `ops.whitener`, `ops.shrink`, `ops.inv_sqrt_psd` | `exps/nanm_r2b/run.py::whiten`, `exps/nanm_r2/run.py` |
-| `ops.energy_whitened` / `energy_euclidean` | `exps/nanm/g3.py::score`, `exps/bench_g3/run.py::euclid` |
-| `FastKeyMemory` (k-centre / FIFO) | `exps/nl03_pressure_00/core.py::kc_select` / `fifo_select` |
-| `FastKeyMemory` + `SlowResidualWhitener` with `storage='int4_triangular'`; `storage.py` | `exps/rigel_q8/d1.py::ArmQ4`, `quantize4`, `pack4`, `unpack4`; `exps/rigel_q8/q8.py::dequantize`, `tri_pack`, `tri_unpack` |
-| `RigelCAD.fit_task` | `exps/g3e_paper_01/learner.py::Learner.task` (arms E@B, U, F, FIFO) |
-| `encoders.RigelDinoEncoder` | `exps/dinomaly/encoder.py` + `exps/nar_b14_01/run.py::tokens` |
-| `readout`, `metrics` | `exps/nanm_r2/run.py::maps_of`, `exps/nanm_r0/audit.py`, `exps/nl03_pressure_00/evaluate.py` |
-| `ad2`, `metrics.ProAccumulator` | `exps/nl03_multirate_01/ad2_dthr.py`, `ad2_pack16.py`, `ad2_aupro.py` |
+| `ops.greedy_kcenter` | `exps/khang/nanm_r0/audit.py::greedy_coreset` |
+| `ops.residual_moment` | `exps/khang/nanm_r2b/run.py::residual_stats` |
+| `ops.whitener`, `ops.shrink`, `ops.inv_sqrt_psd` | `exps/khang/nanm_r2b/run.py::whiten`, `exps/khang/nanm_r2/run.py` |
+| `ops.energy_whitened` / `energy_euclidean` | `exps/khang/nanm/g3.py::score`, `exps/khang/bench_g3/run.py::euclid` |
+| `FastKeyMemory` (k-centre / FIFO) | `exps/khang/nl03_pressure_00/core.py::kc_select` / `fifo_select` |
+| `FastKeyMemory` + `SlowResidualWhitener` with `storage='int4_triangular'`; `storage.py` | `exps/khang/rigel_q8/d1.py::ArmQ4`, `quantize4`, `pack4`, `unpack4`; `exps/khang/rigel_q8/q8.py::dequantize`, `tri_pack`, `tri_unpack` |
+| `RigelCAD.fit_task` | `exps/khang/g3e_paper_01/learner.py::Learner.task` (arms E@B, U, F, FIFO) |
+| `encoders.RigelDinoEncoder` | `exps/khang/dinomaly/encoder.py` + `exps/khang/nar_b14_01/run.py::tokens` |
+| `readout`, `metrics` | `exps/khang/nanm_r2/run.py::maps_of`, `exps/khang/nanm_r0/audit.py`, `exps/khang/nl03_pressure_00/evaluate.py` |
+| `ad2`, `metrics.ProAccumulator` | `exps/khang/nl03_multirate_01/ad2_dthr.py`, `ad2_pack16.py`, `ad2_aupro.py` |
 
 **Paper arm names.**
 - E@B → `RigelConfig(budget_mib=B)`;

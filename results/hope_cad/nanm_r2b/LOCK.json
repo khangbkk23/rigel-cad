@@ -80,11 +80,11 @@
   "protocols/task_nanm_r2b_amendment_a1.md": "e9e8cc31cdbfb3a0cbc8a78e53ba1c0beff4bb90350e163ab4f125757a152518",
   "protocols/task_nanm_r2b_robustness.md": "d93fabd3496cb4b5804391fd0d0e1040414f1166e3a84ff10c39fd2a6e7cfe1d",
   "protocols/task_nanm_r3_nested_geometry.md": "10a1502bf578c77327b492234bf0199d12f16bee83931478020a0b25e891149a",
-  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
-  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
-  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
-  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
-  "exps/nanm_r2b/test_run.py": "db5beb90cd1bc95a730c1a99b93e7a24e84de398939bbcfaf7aae575febb9828"
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nanm_r2b/test_run.py": "db5beb90cd1bc95a730c1a99b93e7a24e84de398939bbcfaf7aae575febb9828"
  },
  "torch": "2.10.0+cu126",
  "visa_order": [

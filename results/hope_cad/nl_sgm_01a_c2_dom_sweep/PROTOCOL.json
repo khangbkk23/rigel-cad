@@ -95,7 +95,7 @@
  "exposure": "MVTec test split historically exposed; any budget recommendation is exploratory",
  "failure_policy": "a crash/OOM/kill is mechanical: streams resume from the last boundary whose checkpoint hash matches its create-exclusive boundary record (state is fully determined by it); eval resumes per cell (cells are deterministic functions of checkpoints). Only non-scientific engineering fixes are allowed, recorded in AMENDMENTS.md with reason; budgets, rules, seeds and scorer never change; no rerun because of results.",
  "features": "frozen CADIC ViT-B/8 layer 9, CALM-02 MVTec caches ([784,768] per image)",
- "fps_equivalence": "exps/nl_sgm_01a_c2dom/fps.py: canonical CPU function, or GPU FP64 with a per-step certificate (gap > 32 (gamma_768 + u) R^2) and canonical CPU fallback on any uncertified step; returned indices are the canonical ones. Pre-lock tests compare against select_fps.",
+ "fps_equivalence": "exps/khang/nl_sgm_01a_c2dom/fps.py: canonical CPU function, or GPU FP64 with a per-step certificate (gap > 32 (gamma_768 + u) R^2) and canonical CPU fallback on any uncertified step; returned indices are the canonical ones. Pre-lock tests compare against select_fps.",
  "ledger": {
   "arms": {
    "DOM_PQ_B1": {
@@ -605,8 +605,8 @@
   "B4"
  ],
  "schema": "c2dom_sweep_protocol_v1",
- "scorer": "AM03/F2: exact FP64 1-NN (exact.nn) to the category support at the boundary, AM03 native_maps, image = max, exps.cadfinal.metrics.exact_ap, sklearn roc_auc_score; 1,725 MVTec test images; masks only for metrics; scorer must reproduce 3 preserved AM03 cells (AP 1e-6, AUROC 1e-9) before any new-arm cell",
- "selection": "FPSRule semantics (AM02 C1/C2): per_group_quota(capacity_t, t+1) over seen categories, remainder to earlier tasks; a category above quota is reduced by canonical exps.csg01.select.select_fps on its own kept (decoded) rows; PQ selects in decoded space (as C2)",
+ "scorer": "AM03/F2: exact FP64 1-NN (exact.nn) to the category support at the boundary, AM03 native_maps, image = max, exps.khang.cadfinal.metrics.exact_ap, sklearn roc_auc_score; 1,725 MVTec test images; masks only for metrics; scorer must reproduce 3 preserved AM03 cells (AP 1e-6, AUROC 1e-9) before any new-arm cell",
+ "selection": "FPSRule semantics (AM02 C1/C2): per_group_quota(capacity_t, t+1) over seen categories, remainder to earlier tasks; a category above quota is reduced by canonical exps.khang.csg01.select.select_fps on its own kept (decoded) rows; PQ selects in decoded space (as C2)",
  "stream": "15 tasks, alphabetical MVTec order bottle,cable,capsule,carpet,grid,hazelnut,leather,metal_nut,pill,screw,tile,toothbrush,transistor,wood,zipper; normal-only R15 writer cohorts",
  "task": "protocols/task_nl_sgm_01a_c2_dom_sweep.md"
 }

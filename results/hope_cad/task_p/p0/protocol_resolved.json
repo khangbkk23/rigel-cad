@@ -17,10 +17,10 @@
     "independent_verification.json": "c1b90f03eb9f7119a5148d13d01c09a6069513189baa55aeadd9956930ff19ca"
   },
   "source_code_sha256": {
-    "exps/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
-    "exps/task_p/p0_protocol.py": "10bf751615b6d8262eb9c27150525363a9b450ddc85ceaac86ebef059fe10230",
-    "exps/task_p/test_p0_normal_support.py": "2e1d2091e61d29a5fcf993878a99e74b0310cfae1f2154c80229c468dd0b2aff",
-    "exps/task_p/analyze_p0.py": "480a2b4139837708c9eeea40dfecdaee778b47d6d7cf00147c4d9c425d47814b"
+    "exps/khang/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+    "exps/khang/task_p/p0_protocol.py": "10bf751615b6d8262eb9c27150525363a9b450ddc85ceaac86ebef059fe10230",
+    "exps/khang/task_p/test_p0_normal_support.py": "2e1d2091e61d29a5fcf993878a99e74b0310cfae1f2154c80229c468dd0b2aff",
+    "exps/khang/task_p/analyze_p0.py": "480a2b4139837708c9eeea40dfecdaee778b47d6d7cf00147c4d9c425d47814b"
   },
   "environment": {
     "python": "3.11.15",
@@ -3504,14 +3504,14 @@
     "protocols/reports/hope_cad_r1_inputs_feature_rebuild.md": "efdbb0730b0f31d8fc3154402d5a89c0194f7fb5a924bef6f61d34f4274097b3",
     "scripts/hope_cad/rebuild_frozen_features_v1.py": "e3d0926659ead2bfda4b440b7a649058400ff6fbbfd73f9bc91865794f285bfc",
     "scripts/hope_cad/provision_vit_b8_checkpoint.py": "d6d2e68756f455f40bf0bab969d714a48247466b550b6bd8f0e53a85377c76ca",
-    "exps/r1/run_r1_conditional_pairing.py": "67484c7ce5789e8f8aec37fe819a67fb8868519a705a6274998837f5cace36a7",
-    "exps/r1/test_r1_conditional_pairing.py": "f88cca763e0ee9ae479ba54df9a6ed4faf030072d93cf55c708b15f97d9c9e4c",
-    "exps/r1/analyze_r1_conditional_pairing.py": "8534c658d85f20a2efdbd8657d0eb9362f2f88d116927a97a19256296b8dfed3",
+    "exps/khang/r1/run_r1_conditional_pairing.py": "67484c7ce5789e8f8aec37fe819a67fb8868519a705a6274998837f5cace36a7",
+    "exps/khang/r1/test_r1_conditional_pairing.py": "f88cca763e0ee9ae479ba54df9a6ed4faf030072d93cf55c708b15f97d9c9e4c",
+    "exps/khang/r1/analyze_r1_conditional_pairing.py": "8534c658d85f20a2efdbd8657d0eb9362f2f88d116927a97a19256296b8dfed3",
     "models/cadic_patch_coreset_v1.py": "01381d791e822ad4663c8ce8be616addbe6e158d012abbac84916d89c69a8f67",
     "models/hope_cad/self_modifying_titans.py": "ffcd8ca7810ade758954effcb708903eb36b182835dac58e0e577cb497e1932c",
     "models/hope_cad/continuum_memory.py": "920135550843a33d2cc064030bd5155af349dbab0d99cddae213ddc589055581",
     "models/hope_cad/hope_block.py": "16e9b00cf9bba7e66ceaebe94d2c7f6cf23f95c907bbe59d47d879b16b179437",
-    "exps/ad01/hope_cad_ad01_fast_coreset.py": "6c6e387f0a19485e461853b96122e33528f3a3fb04a1b97814641b8f06111d1a",
+    "exps/khang/ad01/hope_cad_ad01_fast_coreset.py": "6c6e387f0a19485e461853b96122e33528f3a3fb04a1b97814641b8f06111d1a",
     "scripts/exps/hope_image_synchronous_memory.py": "e5c17153f232a7687a6c8205406c0ec4b88167ba496bdc6d5ed89eb9d434bcf7"
   }
 }

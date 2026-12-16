@@ -4,7 +4,7 @@
    "cause": "the consistency check `d_H <= paired_max + 1e-9` used paired_max = (x_hat - x).double().norm(): the subtraction ran in FP32 (paired max 12.96272217895752) while d_H came from exact FP64 direct differences (12.962722192959932); difference 1.4e-8 > 1e-9 tolerance",
    "diagnosis": "brute-force FP64 recomputation: d_H(O0->C0_C) = d_H(C0_C->O0) = 12.962722192959932; max |score error| on EVAL = 7.5827 <= d_H; the theorem holds; the stored distances equal brute-force values",
    "effect_on_gate": "none (S-e is secondary; the gate uses only the EVAL distance files)",
-   "remedy": "new unlocked reporting-only module exps/nsgp_f0/geometry_posthoc.py with FP64 differences; locked sources unchanged; GEOMETRY_FINAL.json was not written",
+   "remedy": "new unlocked reporting-only module exps/khang/nsgp_f0/geometry_posthoc.py with FP64 differences; locked sources unchanged; GEOMETRY_FINAL.json was not written",
    "test_data_opened_before": "EVAL probes yes; MVTec test never",
    "utc": "2026-11-13T22:19:12Z",
    "what": "locked `run.py geometry` aborted: RuntimeError 'score/Hausdorff bound violated C0_C bottle'"

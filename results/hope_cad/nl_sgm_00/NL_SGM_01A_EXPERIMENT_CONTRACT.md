@@ -20,7 +20,7 @@ No learning, no anomaly label, no mask, no MVTec test image, no VisA image.
 | encoder | ViT-B/8 augreg in21k, sha `755e9f5f…`, layer 9 (blocks[8]) pre-norm, CLS dropped, 784×768 FP32, no normalisation |
 | features | `results/hope_cad/calm02/features/mvtec/{task}_train.pt`; MANIFEST verified 30/30 (`results/hope_cad/nl_sgm_00/CACHE_HASH_CHECK.json`) |
 | scorer | **SC-SN-01** (`SCORER_CONTRACTS.json`): global exact FP64 1-NN Euclidean; 28²→native bilinear; image = max patch (Eq. 9 secondary) |
-| stream | `exps/calm02/data.MVTEC_ORDER`; writers = R15 identities (sha `2fa385fe…`, n=3,099) minus probes → 2,919; sorted paths; one image per update |
+| stream | `exps/khang/calm02/data.MVTEC_ORDER`; writers = R15 identities (sha `2fa385fe…`, n=3,099) minus probes → 2,919; sorted paths; one image per update |
 | probes | 12 per category = 180 R15 identities with smallest sha256(`NL-SGM-01A/probe/v1|`+relative_path); never written anywhere |
 | budgets | B1 = 7,680,000 B (primary); B2 = 30,720,000 B (A8 only); byte convention = CALM/CADIC (derived graphs, serial ids uncharged; stated per arm) |
 | seeds | deterministic arms; R4 uses 3 geometry-only partition draws; PQ k-means seed 20261106, k-means++ init, 25 iterations, fixed sample of 200,000 patches per fit |
@@ -79,8 +79,8 @@ Smallest useful subset if budget is tight: Stage A on A0/A1/A2/A7/A9 + Stage B o
 
 ## 8. New code required (conventional, no learned memory)
 Feature-stream adapter for existing arms; streaming exact oracle; boundary-FPS consolidation runner (reuses
-`exps/csg01/select.select_fps`); PQ codec with fixed / refit-with-transport / append-only codebooks; diagnostics;
-tests. Estimated ≤ 1,000 lines under `exps/nl_sgm_01a/`. No change to `exps/calm01`, `exps/csg01`, `exps/task_p`.
+`exps/khang/csg01/select.select_fps`); PQ codec with fixed / refit-with-transport / append-only codebooks; diagnostics;
+tests. Estimated ≤ 1,000 lines under `exps/khang/nl_sgm_01a/`. No change to `exps/khang/calm01`, `exps/khang/csg01`, `exps/khang/task_p`.
 
 ## 9. What 01A cannot show
 Native Pixel AP, Image AUROC, forgetting of defect localisation, the anomaly-side effect of H4, or any NL benefit. A

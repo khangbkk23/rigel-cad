@@ -8,13 +8,13 @@ D,R15 + Replay-24,TOTAL (feature replay),mixed,245701632 + 116342784,362044416,y
 D,R15 + Replay-24,TOTAL (PNG replay),mixed,245701632 + 22708197,268409829,yes,,,
 D,shared,DINOv2-B reg4 encoder (frozen; shared; not detector-specific),checkpoint,file size,346393545,shared,checkpoints/dinov2/dinov2_vitb14_reg4_pretrain.pth,file size,reported separately; never charged to a detector
 S/D,shared,ViT-B/8 augreg encoder (frozen; shared),checkpoint,file size,343282995,shared,checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth,sha 755e9f5f verified by CSG-01/CALM locks,reported separately
-S,CADIC-compatible B1 (A_CADIC_FP32),bank rows,FP32,2500 x 768 x 4,7680000,yes,exps/calm01/arms.py row_bytes,ledger function,no owner byte (CADIC mode); serial ids + NN/closest-pair graph uncharged (derived/provenance)
-S,CADIC-compatible B2,bank rows,FP32,10000 x 768 x 4,30720000,yes,exps/calm01/arms.py,ledger function,
-S,CALM-L1 B1 (L1_FIXED_U8),rows,UINT8+FP32 xmin/step+owner int8+mu/kappa FP64,9684 x (768+8+1+16),7679412,yes,exps/calm01/arms.py; train_log ledger,matches charged 7679892,
-S,CALM-L1 B1,per-category table,FP64,15 x 32,480,yes,exps/calm01/arms.py,,scale/price/mass/J_acq
+S,CADIC-compatible B1 (A_CADIC_FP32),bank rows,FP32,2500 x 768 x 4,7680000,yes,exps/khang/calm01/arms.py row_bytes,ledger function,no owner byte (CADIC mode); serial ids + NN/closest-pair graph uncharged (derived/provenance)
+S,CADIC-compatible B2,bank rows,FP32,10000 x 768 x 4,30720000,yes,exps/khang/calm01/arms.py,ledger function,
+S,CALM-L1 B1 (L1_FIXED_U8),rows,UINT8+FP32 xmin/step+owner int8+mu/kappa FP64,9684 x (768+8+1+16),7679412,yes,exps/khang/calm01/arms.py; train_log ledger,matches charged 7679892,
+S,CALM-L1 B1,per-category table,FP64,15 x 32,480,yes,exps/khang/calm01/arms.py,,scale/price/mass/J_acq
 S,CALM-L1 B1,TOTAL,mixed,,7679892,yes,results/hope_cad/calm02/runs/mvtec/CALM_L1_B1/train_log.json,read,NN graph (derived) and serial ids uncharged
 S,CALM-L2 B1,TOTAL,mixed,identical schema to L1,7679892,yes,CALM-02A report,,slow prices live in the 32 B/category table
-S,P1 FULL784_GREEDY,bank + ids + NN graph + RNG + reserve,FP32/INT64/FP64,2702 x (3072+8+8+8) + 5056 + 16384,8386832 (<= 8 MiB budget 8388608),yes,exps/task_p/p0_normal_support.py,GREEDY_CAPACITY recomputed,CONVENTION DIFFERENCE: P1 charges the derived NN graph and ids (24 B/row); CALM/CADIC do not. Matched-byte tables must state the convention.
+S,P1 FULL784_GREEDY,bank + ids + NN graph + RNG + reserve,FP32/INT64/FP64,2702 x (3072+8+8+8) + 5056 + 16384,8386832 (<= 8 MiB budget 8388608),yes,exps/khang/task_p/p0_normal_support.py,GREEDY_CAPACITY recomputed,CONVENTION DIFFERENCE: P1 charges the derived NN graph and ids (24 B/row); CALM/CADIC do not. Matched-byte tables must state the convention.
 S,P1 FULL784_RESERVOIR,bank + ids + RNG + reserve,FP32/INT64,2716 x 3080 + 5056 + 16384,8386720,yes,same,recomputed,
 S,AD-02 S4/S7/R4/G,bank rows,FP32,2500 x 768 x 4,7680000,yes,recovered AD-02 report §4,UNVERIFIABLE artifacts,partition table derivable from a fixed rule (0 B) or 784 B int8 if stored; per-group counts 16-49 x 4 B
 S,CSG-01 B,FPS FP32 + counts/offsets,FP32,2500 x 3072 + header,7681519,yes,CSG-01 report §4.3,sealed,

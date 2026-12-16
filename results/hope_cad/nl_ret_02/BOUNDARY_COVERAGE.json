@@ -927,23 +927,23 @@
  },
  "fsb_replay_note": "FS_B stage records do not store replay identities; FS_B calls the identical buffer_index(seed, n, STREAM[:s]) (NL-RET-01A audit, g1.py train) -> same members",
  "git_status_short": [
-  "?? exps/cadfinal/",
-  "?? exps/nl_align_01/",
-  "?? exps/nl_align_02/",
-  "?? exps/nl_ret_00/",
-  "?? exps/nl_ret_00b/",
-  "?? exps/nl_ret_01a/",
-  "?? exps/nl_ret_02/"
+  "?? exps/khang/cadfinal/",
+  "?? exps/khang/nl_align_01/",
+  "?? exps/khang/nl_align_02/",
+  "?? exps/khang/nl_ret_00/",
+  "?? exps/khang/nl_ret_00b/",
+  "?? exps/khang/nl_ret_01a/",
+  "?? exps/khang/nl_ret_02/"
  ],
  "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
  "nl_ret_01a_custody": {
   "analysis_lock_sources_unchanged": {
-   "exps/nl_ret_01a/common.py": true,
-   "exps/nl_ret_01a/extract.py": true,
-   "exps/nl_ret_01a/features.py": true,
-   "exps/nl_ret_01a/prereg.py": true,
-   "exps/nl_ret_01a/test_nl_ret_01a.py": true,
-   "exps/nl_ret_01a/validate.py": true
+   "exps/khang/nl_ret_01a/common.py": true,
+   "exps/khang/nl_ret_01a/extract.py": true,
+   "exps/khang/nl_ret_01a/features.py": true,
+   "exps/khang/nl_ret_01a/prereg.py": true,
+   "exps/khang/nl_ret_01a/test_nl_ret_01a.py": true,
+   "exps/khang/nl_ret_01a/validate.py": true
   },
   "eval_only_nonmembers_disjoint": true,
   "feature_table_sha256": "0546bded74efe965406180076973cf5777f1aaa6c52791048ea18ac08283294e",
@@ -975,16 +975,16 @@
  },
  "rows_ID_per_seed": 105,
  "scorer_and_training_sources": {
-  "exps/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
-  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
-  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
-  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
-  "exps/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
-  "exps/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
-  "exps/nl_align_02/m3.py": "26b9994af9a3f4ff731a2d9b4e8593223447ae27fb1761ea6137251013d98575",
-  "exps/rh01/common.py": "a361854531e9350723f9d651155842d0b4d931890b64fab6b535b48a6de4069e",
-  "exps/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
-  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+  "exps/khang/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
+  "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/khang/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/khang/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
+  "exps/khang/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/khang/nl_align_02/m3.py": "26b9994af9a3f4ff731a2d9b4e8593223447ae27fb1761ea6137251013d98575",
+  "exps/khang/rh01/common.py": "a361854531e9350723f9d651155842d0b4d931890b64fab6b535b48a6de4069e",
+  "exps/khang/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
+  "exps/khang/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
  },
  "shared_history_note": "FS_B stages <= 6 ARE the R15 states. FS_B boundary 6->7 observes the shared R15 theta_6 (features identical to the ID row) but a distinct outcome; FS_B rows with s <= 5 are the ID rows and are not used. Primary FS_B replication uses s >= 7 (independently trained theta_s); s = 6 is reported separately.",
  "task_order_ok": true,

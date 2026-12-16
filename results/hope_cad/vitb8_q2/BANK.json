@@ -77,7 +77,7 @@
    "sha256": "3ee6ff28c7eec7d71fdaeb3f5fafb87471d03287f26dcbc26f2fd7e47a5f7cbc"
   }
  },
- "generator": "Q2 exps.ptag.synth.q2 (NativePerlin DRAEM Perlin + DTD)",
+ "generator": "Q2 exps.khang.ptag.synth.q2 (NativePerlin DRAEM Perlin + DTD)",
  "hosts": {
   "bottle": {
    "buffer": [

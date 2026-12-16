@@ -15,7 +15,7 @@ import torch
 import yaml
 from torch.nn import functional as F
 
-from exps.hope_image_synchronous_memory import (
+from exps.khang.hope_image_synchronous_memory import (
     EPS,
     FP32_TOL,
     METHODS,
@@ -30,7 +30,7 @@ from exps.hope_image_synchronous_memory import (
     synchronized_time,
     visual_structure,
 )
-from exps.hope_update_stabilization import UpdateMapping, run_update_smt
+from exps.khang.hope_update_stabilization import UpdateMapping, run_update_smt
 from models.hope_cad.self_modifying_titans import SelfModifyingTitans
 from scripts.hope_cad.probe_real_features import (
     CHECKPOINT_RELATIVE,
@@ -649,7 +649,7 @@ def run_seed(seed, features, state, device, cache_manifest, oracle, methods=METH
         {
             "passed": validation["passed"],
             "focused_test_evidence": validation,
-            "source": "exps/test_hope_image_synchronous_memory.py",
+            "source": "exps/khang/test_hope_image_synchronous_memory.py",
             "fp64_tolerance": 1e-10,
             "tests": [
                 "frozen_loop",

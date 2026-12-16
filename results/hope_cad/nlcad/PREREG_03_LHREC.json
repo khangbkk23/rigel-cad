@@ -22,15 +22,15 @@
  "pre_every": 32,
  "query_generator_seed": "seed*1000 + 800 + stage",
  "sources": {
-  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
-  "exps/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
-  "exps/nlcad/chain_03.sh": "3cab23ae1c3c962e747ee68fb632577d63a559836128ecfe6c055db8f2056c9b",
-  "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
-  "exps/nlcad/lhrec.py": "ec19a1203d55478c23223a00c1599dd1508f526d6c49719eb7e91c9f40432e36",
-  "exps/nlcad/lhrec_analyze.py": "790c3274b0b1b709f7e6b2cdf986e6a06872ac920383c2336bef703462837b31",
-  "exps/nlcad/test_lhrec.py": "1363a83341cd770a6dcbc66be84e3ecf696945b56584a424279886d936cffe52",
-  "exps/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
-  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/khang/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
+  "exps/khang/nlcad/chain_03.sh": "3cab23ae1c3c962e747ee68fb632577d63a559836128ecfe6c055db8f2056c9b",
+  "exps/khang/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/khang/nlcad/lhrec.py": "ec19a1203d55478c23223a00c1599dd1508f526d6c49719eb7e91c9f40432e36",
+  "exps/khang/nlcad/lhrec_analyze.py": "790c3274b0b1b709f7e6b2cdf986e6a06872ac920383c2336bef703462837b31",
+  "exps/khang/nlcad/test_lhrec.py": "1363a83341cd770a6dcbc66be84e3ecf696945b56584a424279886d936cffe52",
+  "exps/khang/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
+  "exps/khang/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
  },
  "task": {
   "protocols/task_nlcad_03_long_horizon_slow_signal.md": "b9860002fe03c6ff48a08f8a8a6d34c7592fe8d6161581e4561a9cf666d51d7f"

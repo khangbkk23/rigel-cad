@@ -1,15 +1,15 @@
 {
  "schema": "norm_00_lock_v1",
  "sources": {
-  "exps/norm_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "exps/norm_00/run.py": "4c681d5bc2e4520a60cfa1cededd1d903e2c1b1efea9e27e539837cb49ad0035",
-  "exps/norm_00/test_norm_00.py": "bdda64052ed09185f45606a9a25de7d5704baba76884ed942053b1d8871d000b",
+  "exps/khang/norm_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/khang/norm_00/run.py": "4c681d5bc2e4520a60cfa1cededd1d903e2c1b1efea9e27e539837cb49ad0035",
+  "exps/khang/norm_00/test_norm_00.py": "bdda64052ed09185f45606a9a25de7d5704baba76884ed942053b1d8871d000b",
   "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
   "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a",
-  "exps/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
-  "exps/nl_cad_pilot_00/nnx.py": "63a1c1067022002cb455718a22b118a13e2e3f4ab7bfdfbdbafcbccc6f3dc068",
-  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
-  "exps/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+  "exps/khang/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+  "exps/khang/nl_cad_pilot_00/nnx.py": "63a1c1067022002cb455718a22b118a13e2e3f4ab7bfdfbdbafcbccc6f3dc068",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
   "protocols/plans/norm_00_prereg.md": "2f94f77df71ea8954d2e5553fff37ae7dcbea6fcd7112ce523d9fd352519469e"
  },
  "rule": {

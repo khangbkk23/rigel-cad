@@ -72,7 +72,7 @@
     "torch_threads": 8
   },
   "experiment": "EXP-NPIM-00",
-  "git_status_short": "?? exps/npim_cad/\n?? models/hope_cad/npim_cad.py\n?? models/hope_cad/npim_context.py\n?? models/hope_cad/npim_proximal.py\n?? models/hope_cad/npim_state.py\n?? scripts/exps/npim_cad/",
+  "git_status_short": "?? exps/khang/npim_cad/\n?? models/hope_cad/npim_cad.py\n?? models/hope_cad/npim_context.py\n?? models/hope_cad/npim_proximal.py\n?? models/hope_cad/npim_state.py\n?? scripts/exps/npim_cad/",
   "head": "293dc2e46c36f088e6681f7be00c047cae7bc394",
   "p0c_protocol_sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
   "probes": {
@@ -82,7 +82,7 @@
     "images": 5,
     "source": "P0c content-disjoint normal probe rows (train/good only)"
   },
-  "protocol_path": "exps/npim_cad/protocol.md",
+  "protocol_path": "exps/khang/npim_cad/protocol.md",
   "protocol_sha256": "f33a99a1d26fc8affb8cc41515890ed043304c756def9884e0e14cfac60e4c9e",
   "run_id": "npim00_smoke_20261021_cpu_v2",
   "scoring": {

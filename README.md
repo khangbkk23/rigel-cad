@@ -34,7 +34,7 @@ Robustness over 3 orders × 3 seeds, MVTec AD 2, the budget curve and runtime ar
 |---|---|
 | `rigel_cad/` | The RIGEL-CAD package (installable, tested) |
 | `scripts/` | Run scripts of the thesis, results summary, baseline runners |
-| `exps/` | Research experiments, one folder per task code ([`exps/INDEX.md`](exps/INDEX.md)) |
+| `exps/` | Research experiments, one folder per author: `exps/khang/` ([index](exps/khang/INDEX.md)) |
 | `models/`, `training/`, `dataset/`, `conf/`, `utils/` | Baselines (CADIC, ReplayCAD, Meta-NATH, HOPE-CAD), data loaders, configs, shared utilities |
 | `results/` | Curated results with an index ([`results/README.md`](results/README.md)) |
 | `docs/` | Reports, thesis figures, literature benchmark tables ([`docs/README.md`](docs/README.md)) |

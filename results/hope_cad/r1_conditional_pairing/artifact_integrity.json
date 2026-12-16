@@ -79,15 +79,15 @@
       "bytes": 99,
       "sha256": "c3d2a85fcf1f5ffcdf556835f0391d77a1e4756347d1ce944f5d8bb3f75f02de"
     },
-    "exps/r1/analyze_r1_conditional_pairing.py": {
+    "exps/khang/r1/analyze_r1_conditional_pairing.py": {
       "bytes": 7741,
       "sha256": "8534c658d85f20a2efdbd8657d0eb9362f2f88d116927a97a19256296b8dfed3"
     },
-    "exps/r1/run_r1_conditional_pairing.py": {
+    "exps/khang/r1/run_r1_conditional_pairing.py": {
       "bytes": 30752,
       "sha256": "67484c7ce5789e8f8aec37fe819a67fb8868519a705a6274998837f5cace36a7"
     },
-    "exps/r1/test_r1_conditional_pairing.py": {
+    "exps/khang/r1/test_r1_conditional_pairing.py": {
       "bytes": 5919,
       "sha256": "f88cca763e0ee9ae479ba54df9a6ed4faf030072d93cf55c708b15f97d9c9e4c"
     },

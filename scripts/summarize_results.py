@@ -27,17 +27,17 @@ SKIP = {INDEX.name, SUMMARY.name, 'README.md'}
 RIGEL_CODE = {
     '': ('rigel_cad/pipeline.py', 'RIGEL-CAD continual stream (`rigel-cad stream`)'),
     'ad2': ('rigel_cad/ad2.py', 'RIGEL-CAD on MVTec AD 2 (`rigel-cad ad2`)'),
-    'ad2_q4t': ('exps/rigel_ad2_q4t/', 'MVTec AD 2 with int4_triangular storage'),
+    'ad2_q4t': ('exps/khang/rigel_ad2_q4t/', 'MVTec AD 2 with int4_triangular storage'),
     'bench': ('rigel_cad/bench.py', 'speed and memory benchmark (`rigel-cad bench`)'),
     'bench_v111': ('rigel_cad/bench.py', 'speed and memory benchmark of release 1.1.1'),
-    'budget_sweep': ('exps/rigel_budget_00/', 'budget curve 2-24 MiB, both storage formats'),
-    'eng_01': ('exps/rigel_eng_01/', 'release 1.1.1 engineering check (bitwise-identical results)'),
-    'headroom': ('exps/rigel_headroom_00/', 'headroom review of the memory family'),
-    'nl01': ('exps/rigel_nl01/', 'RIGEL-NL-01 slow-geometry study'),
+    'budget_sweep': ('exps/khang/rigel_budget_00/', 'budget curve 2-24 MiB, both storage formats'),
+    'eng_01': ('exps/khang/rigel_eng_01/', 'release 1.1.1 engineering check (bitwise-identical results)'),
+    'headroom': ('exps/khang/rigel_headroom_00/', 'headroom review of the memory family'),
+    'nl01': ('exps/khang/rigel_nl01/', 'RIGEL-NL-01 slow-geometry study'),
     'paper': ('rigel_cad/paper_tables.py', 'paper tables (copied from the locked research results)'),
     'paper_v111': ('rigel_cad/paper_tables.py', 'paper tables of release 1.1.1'),
-    'q4t_integration': ('exps/rigel_q4t_int/', 'int4_triangular storage integration and verification'),
-    'rep01': ('exps/rigel_rep01/', 'RIGEL-REP-01 representation study'),
+    'q4t_integration': ('exps/khang/rigel_q4t_int/', 'int4_triangular storage integration and verification'),
+    'rep01': ('exps/khang/rigel_rep01/', 'RIGEL-REP-01 representation study'),
 }
 KINDS = [
     (r'^RESULTS?[_.]', 'results'),
@@ -80,13 +80,13 @@ def experiment_of(rel: Path) -> tuple[str, str]:
 def code_and_purpose(group: str, exp: str) -> tuple[str | None, str]:
     if group == 'rigel_cad':
         return RIGEL_CODE.get(exp, (None, f'RIGEL-CAD {exp}'))
-    d = ROOT / 'exps' / exp
+    d = ROOT / 'exps' / 'khang' / exp
     if not d.is_dir():
         return None, exp
     pys = [p for p in sorted(d.rglob('*.py')) if not p.name.startswith(('test_', '__init__'))]
     main = next((p for p in pys if p.name == 'run.py'), None) or (pys[0] if pys else None)
     doc = ast.get_docstring(ast.parse(main.read_text(encoding='utf-8'))) if main else None
-    return f'exps/{exp}/', (doc.strip().split('\n')[0] if doc else exp)
+    return f'exps/khang/{exp}/', (doc.strip().split('\n')[0] if doc else exp)
 
 
 def kind_of(name: str) -> str:
@@ -184,7 +184,7 @@ def write_summary(rows: list[dict]) -> None:
         exps = sorted(k for k in by_exp if k[0] == group)
         if not exps:
             continue
-        title = 'RIGEL-CAD (final method)' if group == 'rigel_cad' else 'Research experiments (exps/)'
+        title = 'RIGEL-CAD (final method)' if group == 'rigel_cad' else 'Research experiments (exps/khang/)'
         lines += [
             f'## {title}',
             '',

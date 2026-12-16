@@ -44,7 +44,7 @@
   ],
   "normal_screen_admitted": false,
   "saturated_safety_multiplier": 1.25,
-  "source_profile": "exps/ecad/r1/preflight_release/result.json",
+  "source_profile": "exps/khang/ecad/r1/preflight_release/result.json",
   "status": "BLOCKED_MISSING_SATURATED_COSTS",
   "updates": 25200
 }

@@ -1,0 +1,22 @@
+{
+  "exact_vs_sklearn_no_ties": 0.0,
+  "exact_vs_sklearn_ties": 1.3877787807814457e-17,
+  "native_maps_shape": [
+    3,
+    100,
+    120
+  ],
+  "native_maps_dtype": "float32",
+  "category_metrics_keys": [
+    "argmax_in_mask",
+    "hist_binning_error",
+    "image_auroc",
+    "n_anomalous",
+    "n_images",
+    "pixel_ap",
+    "pixel_ap_hist",
+    "positive_pixels"
+  ],
+  "hist_binning_error": 2.9178230461224253e-06,
+  "pass": true
+}

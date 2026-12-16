@@ -44,19 +44,19 @@ RIGEL-CAD v1 was **not** overwritten. Promotion needs the owner's review.
 
 | Item | Value |
 |---|---|
-| Evaluation spec | `exps/rigel_cc01/SPEC.md`, sha256 `f1a26f661e4020e8acf76abe9010442f24b8f15925247734624eabd93245698c`. Registered 2026-11-26T17:53:28+07:00, before any MVTec / VisA / MPDD result of T16 / Q8 / Q8T / Q4T / F8 / F4 |
+| Evaluation spec | `exps/khang/rigel_cc01/SPEC.md`, sha256 `f1a26f661e4020e8acf76abe9010442f24b8f15925247734624eabd93245698c`. Registered 2026-11-26T17:53:28+07:00, before any MVTec / VisA / MPDD result of T16 / Q8 / Q8T / Q4T / F8 / F4 |
 | Ledger | `results/hope_cad/rigel_cc01/SPEC_LEDGER.txt`. All stages assert the spec hash |
-| Candidate code (frozen, unchanged) | `exps/rigel_q8/q8.py` `3d862fa2…`, `exps/rigel_q8/d1.py`, `exps/rigel_gg01/gg.py`. Full hashes are in the ledger* |
-| CC-01 code | `exps/rigel_cc01/cc.py` (F4 control, persistence and restore), `run.py` (audit / stream / metrics / gate), `robust.py`. Hashes are in the ledger |
+| Candidate code (frozen, unchanged) | `exps/khang/rigel_q8/q8.py` `3d862fa2…`, `exps/khang/rigel_q8/d1.py`, `exps/khang/rigel_gg01/gg.py`. Full hashes are in the ledger* |
+| CC-01 code | `exps/khang/rigel_cc01/cc.py` (F4 control, persistence and restore), `run.py` (audit / stream / metrics / gate), `robust.py`. Hashes are in the ledger |
 | v1 package | `rigel_cad/` at HEAD bc34f76, unmodified (`git status` clean for `rigel_cad/`) |
-| Tokens | Canonical cache DINOv2 caches through `exps.nl03_pressure_00.core.bind()`, read-only. **No feature regenerated** |
+| Tokens | Canonical cache DINOv2 caches through `exps.khang.nl03_pressure_00.core.bind()`, read-only. **No feature regenerated** |
 | Per-task fits | MVTec / VisA s2711: the GG-01 cache. MPDD s2711 and all s2712 / s2713 fits: computed by `gg.fit_task` (the v1 computation) into `$RIGEL_CACHE/rigel_cc01/fit/` |
 | Locked references | `$RIGEL_CACHE/nl03_multirate_01/bench/*_a2711/E` grids; `results/hope_cad/nl03_multirate_01/bench/METRICS_*`; `results/hope_cad/g3e_paper_01/cells/METRICS_{A1,A2,A3}_*` |
 
-\* **Disclosure.** At registration the source-hash listing was cut short after the first line, because `head` closed the pipe. The remaining hashes were appended at 19:5x the same day, with a note. None of those files was edited after registration: `rigel_cad/` is clean against HEAD, and the mtimes are `q8.py` 16:29, `d1.py` 16:55 and `gg.py` 10:58, all before the 17:53 registration. `exps/rigel_cc01/run.py` was edited once after the primary cell, at 18:54. That edit only added an optional arm subset to the `stream` CLI for the robustness cells, which use V1 and Q4T only. The primary-cell computation is unchanged. The ledger holds the final code hashes.
+\* **Disclosure.** At registration the source-hash listing was cut short after the first line, because `head` closed the pipe. The remaining hashes were appended at 19:5x the same day, with a note. None of those files was edited after registration: `rigel_cad/` is clean against HEAD, and the mtimes are `q8.py` 16:29, `d1.py` 16:55 and `gg.py` 10:58, all before the 17:53 registration. `exps/khang/rigel_cc01/run.py` was edited once after the primary cell, at 18:54. That edit only added an optional arm subset to the `stream` CLI for the robustness cells, which use V1 and Q4T only. The primary-cell computation is unchanged. The ledger holds the final code hashes.
 
 **Exposure and selection disclosure:**
-- **Q8T** passed its registered DEV gate (`exps/rigel_q8/PREREG.md`, `Q8T_DEV_PASS`).
+- **Q8T** passed its registered DEV gate (`exps/khang/rigel_q8/PREREG.md`, `Q8T_DEV_PASS`).
 - **T16, Q8 and Q4T** are exploratory. They were chosen after earlier DEV results had been seen (S3 / D1 on MVTec AD 2 test_public).
 - **F4** is a control introduced here (int4 fast-only, cap ⌊8 MiB / 386⌋ = 21,732), the int4 counterpart of F8. It is not eligible.
 - **The test sets were exposed before.** The official MVTec AD, VisA and MPDD test sets were evaluated in earlier work (G3E-PAPER-01 and before). No candidate hyperparameter was tuned on them in this task; caps and quantisers are fixed by byte arithmetic. They are still not fresh.
@@ -75,7 +75,7 @@ RIGEL-CAD v1 was **not** overwritten. Promotion needs the owner's review.
 | 4 | Save / load / continue (MPDD a2711; tasks 0–2 → persist → reload → tasks 3–5) | V1, T16, Q8T, Q4T, F8, F4: keys, W and energies **bitwise** (mathematical equivalence). Q8: keys bitwise; W relative difference 2.1·10⁻⁸; max relative energy difference **6.3·10⁻⁶** ≤ 1e-4 (numerical approximation, because S is persisted as fp32) |
 | 5 | Equivalence classes | See below |
 | 6 | Accounting | §4 |
-| — | Unit tests | `pytest rigel_cad/tests/test_unit.py exps/rigel_q8/test_q8.py`: **18 passed** |
+| — | Unit tests | `pytest rigel_cad/tests/test_unit.py exps/khang/rigel_q8/test_q8.py`: **18 passed** |
 | — | V1 parity | Grids bitwise equal to the locked E grids at every stage on all 33 categories (a2711) and on the b2711 / c2711 cells with locked grids. Metrics equal to the locked METRICS at every stage (a2711, 3 datasets). Final pixel AP equal to the locked value in all 27 robustness cells |
 
 **The three kinds of "equivalence":**
@@ -409,19 +409,19 @@ The rule is met, so the outcome is **`COMPRESSION_BENCHMARK_SUPPORTED`**.
 
 ```bash
 PY=<python env>
-$PY -B -m pytest -q -p no:cacheprovider rigel_cad/tests/test_unit.py exps/rigel_q8/test_q8.py   # 18 passed
-$PY -B -m exps.rigel_cc01.run audit                       # AUDIT.json (CPU + MPDD restore on GPU)
+$PY -B -m pytest -q -p no:cacheprovider rigel_cad/tests/test_unit.py exps/khang/rigel_q8/test_q8.py   # 18 passed
+$PY -B -m exps.khang.rigel_cc01.run audit                       # AUDIT.json (CPU + MPDD restore on GPU)
 for ds in mpdd mvtec visa; do
-  $PY -B -m exps.rigel_cc01.run stream  $ds               # 7 arms, order a, seed 2711 (GPU)
-  $PY -B -m exps.rigel_cc01.run metrics $ds               # CPU, registered bootstrap
+  $PY -B -m exps.khang.rigel_cc01.run stream  $ds               # 7 arms, order a, seed 2711 (GPU)
+  $PY -B -m exps.khang.rigel_cc01.run metrics $ds               # CPU, registered bootstrap
 done
-$PY -B -m exps.rigel_cc01.run gate                        # GATE.json
+$PY -B -m exps.khang.rigel_cc01.run gate                        # GATE.json
 for ds in mpdd mvtec visa; do for o in a b c; do for s in 2711 2712 2713; do
   [ "$o$s" = a2711 ] && continue
-  $PY -B -m exps.rigel_cc01.run stream  $ds $o $s V1,Q4T
-  $PY -B -m exps.rigel_cc01.run metrics $ds $o $s
+  $PY -B -m exps.khang.rigel_cc01.run stream  $ds $o $s V1,Q4T
+  $PY -B -m exps.khang.rigel_cc01.run metrics $ds $o $s
 done; done; done
-$PY -B -m exps.rigel_cc01.robust                          # ROBUST.json
+$PY -B -m exps.khang.rigel_cc01.robust                          # ROBUST.json
 ```
 
 **Compute.**
@@ -432,11 +432,11 @@ $PY -B -m exps.rigel_cc01.robust                          # ROBUST.json
 
 | File | sha256 |
 |---|---|
-| `exps/rigel_cc01/SPEC.md` | f1a26f661e4020e8 (full hash in §1) |
-| `exps/rigel_cc01/cc.py` | 314d5faefaf9e20c |
-| `exps/rigel_cc01/run.py` | 4cc0ed563d8dc227 |
-| `exps/rigel_cc01/robust.py` | a24f8700a579652a |
-| `exps/rigel_q8/q8.py` | 3d862fa284ba5067 |
+| `exps/khang/rigel_cc01/SPEC.md` | f1a26f661e4020e8 (full hash in §1) |
+| `exps/khang/rigel_cc01/cc.py` | 314d5faefaf9e20c |
+| `exps/khang/rigel_cc01/run.py` | 4cc0ed563d8dc227 |
+| `exps/khang/rigel_cc01/robust.py` | a24f8700a579652a |
+| `exps/khang/rigel_q8/q8.py` | 3d862fa284ba5067 |
 | `results/hope_cad/rigel_cc01/AUDIT.json` | 88ccbb9c9d75ee1b |
 | `results/hope_cad/rigel_cc01/GATE.json` | 41cf4d4ea9a9d6af |
 | `results/hope_cad/rigel_cc01/ROBUST.json` | 1648366ba07247c4 |

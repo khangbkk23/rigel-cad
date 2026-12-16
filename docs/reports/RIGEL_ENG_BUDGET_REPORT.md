@@ -52,7 +52,7 @@ Not done, on purpose:
 ### 3.1 Tests
 
 ```
-PYTHONPATH=. <python env> -m pytest -q rigel_cad/tests exps/rigel_q8/test_q8.py
+PYTHONPATH=. <python env> -m pytest -q rigel_cad/tests exps/khang/rigel_q8/test_q8.py
 → 43 passed in 272.92s   (results/rigel_cad/eng_01/pytest_111.out)
 ```
 
@@ -63,10 +63,10 @@ New tests, in `rigel_cad/tests/test_unit.py` under "1.1.1 engineering":
 - `test_compute_fit_then_write_task_equals_fit_task` (2 parametrisations)
 - `test_parallel_decode_is_identical`
 
-### 3.2 RIGEL-ENG-01, real streams (`exps/rigel_eng_01/check.py`, sha256 `7a9cf1d7e305482a…`)
+### 3.2 RIGEL-ENG-01, real streams (`exps/khang/rigel_eng_01/check.py`, sha256 `7a9cf1d7e305482a…`)
 
 ```
-PYTHONPATH=. python -B -m exps.rigel_eng_01.check {mvtec|visa|mpdd};  python -B -m exps.rigel_eng_01.check summary
+PYTHONPATH=. python -B -m exps.khang.rigel_eng_01.check {mvtec|visa|mpdd};  python -B -m exps.khang.rigel_eng_01.check summary
 → results/rigel_cad/eng_01/CHECK_{ds}_a2711.json, CHECK_SUMMARY.json (sha256 f4c0704f8c5da08a…)
 ```
 
@@ -102,7 +102,7 @@ Batch-1 end-to-end latency is dominated by single-image decoding (87 → 108 ms 
 regression in the code path. The bench head number is end to end, including the transfer to the CPU, and is noisier
 than the ENG-01 measurement.
 
-## 4. RIGEL-BUDGET-00: budget curve (`exps/rigel_budget_00/sweep.py`, sha256 `78bfee7e5c6c1701…`)
+## 4. RIGEL-BUDGET-00: budget curve (`exps/khang/rigel_budget_00/sweep.py`, sha256 `78bfee7e5c6c1701…`)
 
 **Design.** The grid was registered in the script before any sweep result was seen:
 - fp16: {4, 6, 8, 12, 16, 24} MiB. fp16 needs ≥ 2.25 MiB for S alone.
@@ -199,13 +199,13 @@ Modified (tracked):
 - `rigel_cad/ops.py`, `model.py`, `encoders.py`, `bench.py`, `cli.py`, `paper_tables.py`, `__init__.py`,
   `tests/test_unit.py`, `README.md`.
 - `results/rigel_cad/q4t_integration/verify.log`: **append-only side effect.** ENG-01 and BUDGET-00 reuse the logger
-  `exps/rigel_q4t_int/verify.py::log`, which appends to this file. `git diff` shows 108 added lines and no removed
+  `exps/khang/rigel_q4t_int/verify.py::log`, which appends to this file. `git diff` shows 108 added lines and no removed
   lines; no earlier line was changed. Per the log policy it was not truncated. The owner can decide whether to keep
   those lines when committing. The same lines are also in the per-run logs `results/rigel_cad/eng_01/check_*.log` and
   `results/rigel_cad/budget_sweep/sweep_*.log`.
 
 New:
-- `exps/rigel_eng_01/{__init__,check}.py` and `exps/rigel_budget_00/{__init__,sweep}.py`.
+- `exps/khang/rigel_eng_01/{__init__,check}.py` and `exps/khang/rigel_budget_00/{__init__,sweep}.py`.
 - `results/rigel_cad/eng_01/`: CHECK_*.json, CHECK_SUMMARY.json, check_*.log, pytest_111.out, run_check.sh,
   check_summary.out.
 - `results/rigel_cad/budget_sweep/`: SWEEP_*.json, SWEEP_SUMMARY.json, SWEEP_TABLES.md, sweep_*.log, summary.out,
@@ -218,12 +218,12 @@ New:
 Untouched:
 - the locked G3E, NL03, CC-01 and Q4T-INT artifacts;
 - the token caches (read-only);
-- existing `exps/` content;
+- existing `exps/khang/` content;
 - `.gitignore`.
 
 Pre-existing untracked report copies (not from this phase): `docs/reports/RIGEL_CAD_GAP_ANALYSIS.md`,
 `RIGEL_CAD_GG01_REPORT.md`, `RIGEL_CAD_HEAD_PLAN.md`, `RIGEL_COMPRESSION_CONFIRMATION.md`, `RIGEL_Q8_D1_REPORT.md`,
-`RIGEL_HEADROOM_PLAN.md`, and `exps/rigel_headroom_00/`.
+`RIGEL_HEADROOM_PLAN.md`, and `exps/khang/rigel_headroom_00/`.
 
 ## 6. Unresolved issues
 

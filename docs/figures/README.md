@@ -1,7 +1,7 @@
 # Hình minh họa cho Chương 5 và 6 (RIGEL-FIG-01)
 
 **Nguồn.**
-- Sinh lại bằng `bash scripts/make_figures.sh` (ghi vào `results/rigel_cad/figures/`); code ở `exps/rigel_fig_01/figures.py`, từ grid năng lượng đã khoá (cache, chỉ đọc). Riêng MVTec AD 2 dùng state cuối
+- Sinh lại bằng `bash scripts/make_figures.sh` (ghi vào `results/rigel_cad/figures/`); code ở `exps/khang/rigel_fig_01/figures.py`, từ grid năng lượng đã khoá (cache, chỉ đọc). Riêng MVTec AD 2 dùng state cuối
   `results/rigel_cad/ad2/states/ad2.rigel (không nằm trong repo)` trên token test_public đã cache.
 - Không chạy lại luồng học nào.
 

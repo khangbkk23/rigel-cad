@@ -230,8 +230,8 @@ Chưa làm: giảm tiếp chi phí chấm điểm int4 (cần TF32 hoặc fp16 G
 python -m pytest -q rigel_cad/tests                                    # 43 test (equivalence cần CUDA + cache)
 python -m rigel_cad stream --dataset mvtec --data-root data/mvtec --budget-mib 8 [--storage int4_triangular]
 python -m rigel_cad bench  --dataset mvtec --data-root data/mvtec [--storage int4_triangular]
-python -B -m exps.rigel_eng_01.check {mvtec|visa|mpdd}                 # kiểm bitwise 1.1.1
-python -B -m exps.rigel_budget_00.sweep {mvtec|visa|mpdd}              # đường cong ngân sách
+python -B -m exps.khang.rigel_eng_01.check {mvtec|visa|mpdd}                 # kiểm bitwise 1.1.1
+python -B -m exps.khang.rigel_budget_00.sweep {mvtec|visa|mpdd}              # đường cong ngân sách
 ```
 
 **Nguồn số liệu:**

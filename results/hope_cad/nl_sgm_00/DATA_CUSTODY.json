@@ -12,9 +12,9 @@
  },
  "cohorts": {
   "lawful_normal_training": {
-   "definition": "MVTec train/good, R15 training identities (exps/cadfinal/common.benchmark_identities('mvtec'); manifest sha 2fa385fe..., n=3099), minus the NL-SGM-01A probe set",
+   "definition": "MVTec train/good, R15 training identities (exps/khang/cadfinal/common.benchmark_identities('mvtec'); manifest sha 2fa385fe..., n=3099), minus the NL-SGM-01A probe set",
    "n_planned": 2919,
-   "arrival_rule": "category order = exps/calm02/data.MVTEC_ORDER; within a category sorted relative_path; one image per update; no image of task k+1 is read before task k ends"
+   "arrival_rule": "category order = exps/khang/calm02/data.MVTEC_ORDER; within a category sorted relative_path; one image per update; no image of task k+1 is read before task k ends"
   },
   "frozen_development_normal_probes": {
    "definition": "per category, the 12 R15 training identities with the smallest sha256('NL-SGM-01A/probe/v1|' + relative_path); removed from the writer stream for every arm",

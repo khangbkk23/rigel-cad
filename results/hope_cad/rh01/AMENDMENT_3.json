@@ -1,9 +1,9 @@
 {
- "change": "Evaluation only. The existing, SHA-verified R15 seed-2712 checkpoints are scored with the locked scorer (exps.rh01.run.score with its checkpoint list restricted to R15) and analysed with the locked metric code (exps.rh01.analysis.metrics); per-seed replay forgetting F_c is reported for seeds 2711 and 2712. J15 seed 2712 does not exist (aborted), so G15 for seed 2712 is not computable. No training, no configuration or decision-rule change; the preregistered decision remains not applied (AMENDMENT_2).",
+ "change": "Evaluation only. The existing, SHA-verified R15 seed-2712 checkpoints are scored with the locked scorer (exps.khang.rh01.run.score with its checkpoint list restricted to R15) and analysed with the locked metric code (exps.khang.rh01.analysis.metrics); per-seed replay forgetting F_c is reported for seeds 2711 and 2712. J15 seed 2712 does not exist (aborted), so G15 for seed 2712 is not computable. No training, no configuration or decision-rule change; the preregistered decision remains not applied (AMENDMENT_2).",
  "decided_by": "User, 2026-10-25, in session: 'L\u00e0m h\u1ebft a v\u00e0 b lu\u00f4n nh\u00e9' (option a: evaluation-only scoring of R15 seed 2712)",
  "files": {},
  "new_files": {
-  "exps/rh01/eval_r15.py": "a48a1eab5c41878cea54cd8f4c2e2b90760ea498b159a78db9e177e06927ec62"
+  "exps/khang/rh01/eval_r15.py": "a48a1eab5c41878cea54cd8f4c2e2b90760ea498b159a78db9e177e06927ec62"
  },
  "utc": "2026-10-25T00:40:32.139280+00:00"
 }

@@ -137,12 +137,12 @@
   "peak_cuda_reserved_bytes": 167772160,
   "precision_decision": "FP32 all arms: preserve one-step higher-order gradient fidelity and common numerical objective; AMP profile disclosed, no memory pressure",
   "source_sha256": {
-    "exps/task_p/p2/__init__.py": "b7c38221b8986de391a2dba2ec25de056bf4646a58470ce4003afa6ab6f92523",
-    "exps/task_p/p2/data.py": "23877fe7957637aa3adee08865673c27f5d6f75c76b5a8727a971148afc59347",
-    "exps/task_p/p2/experiment.py": "23460878041d6d8e83a5804df3b57e96311cf4a8393b064d3ce824ff3ba862d7",
-    "exps/task_p/p2/model.py": "9e72bdd59c670c19a622ffccbc0017399ed2cdfafeea48fb5d0b376138cb271a",
-    "exps/task_p/p2/preflight.py": "a12e3f47a605eb80d9c932cf4aba5c2e077220fe05a2fe04e8b7bf7fd995aeed",
-    "exps/task_p/p2/test_mechanics.py": "1134e1636c77f539fa5fad7420e66b23709c4bcdbf5ae65bb6aba85ad5b5442f"
+    "exps/khang/task_p/p2/__init__.py": "b7c38221b8986de391a2dba2ec25de056bf4646a58470ce4003afa6ab6f92523",
+    "exps/khang/task_p/p2/data.py": "23877fe7957637aa3adee08865673c27f5d6f75c76b5a8727a971148afc59347",
+    "exps/khang/task_p/p2/experiment.py": "23460878041d6d8e83a5804df3b57e96311cf4a8393b064d3ce824ff3ba862d7",
+    "exps/khang/task_p/p2/model.py": "9e72bdd59c670c19a622ffccbc0017399ed2cdfafeea48fb5d0b376138cb271a",
+    "exps/khang/task_p/p2/preflight.py": "a12e3f47a605eb80d9c932cf4aba5c2e077220fe05a2fe04e8b7bf7fd995aeed",
+    "exps/khang/task_p/p2/test_mechanics.py": "1134e1636c77f539fa5fad7420e66b23709c4bcdbf5ae65bb6aba85ad5b5442f"
   },
   "torch": "2.10.0+cu126"
 }

@@ -10,7 +10,7 @@
 >   - `F` = the ablation without the slow level.
 > - **Code:**
 >   - official package: `rigel_cad/` (see `rigel_cad/README.md`);
->   - frozen research code: `exps/g3e_paper_01/`, `exps/nl03_multirate_01/`.
+>   - frozen research code: `exps/khang/g3e_paper_01/`, `exps/khang/nl03_multirate_01/`.
 > - **Machine-readable results:**
 >   - `results/hope_cad/g3e_paper_01/RESULTS.json`;
 >   - the same tables under the RIGEL-CAD names: `results/rigel_cad/paper/RIGEL_CAD_TABLES.md`.
@@ -74,7 +74,7 @@ The protocol is NL03-MULTIRATE-01 §17, exactly. The method is frozen.
 
 | Test | Result |
 |---|---|
-| `pytest exps/g3e_paper_01/test_g3e.py` (3 tests: caps/bytes, overflow fixture, small-stream learner) | 3 passed, rc 0 |
+| `pytest exps/khang/g3e_paper_01/test_g3e.py` (3 tests: caps/bytes, overflow fixture, small-stream learner) | 3 passed, rc 0 |
 | Overflow fixture: `assert_budget(arm, cap+1)` raises BudgetViolation for every bounded arm; U and E@∞ never raise | pass |
 | Byte assertion: `bytes_of(arm, cap) ≤ budget` for every bounded arm (keys × 1536 + slow bytes) | pass |
 | T1, MPDD a\|2711: E@∞ ≡ U (keys, W, grids) | **bitwise**, max \|Δ\| = 0 (6/6 categories) |
@@ -184,7 +184,7 @@ There are no CIs here, because the bootstrap is registered for order a only. U's
 
 ## 6. B: matched backbone, ViT-B/8 IN-21k at 224 (MATCHED_BACKBONE_ABLATION; order a, seed 2711)
 
-**Contract.** Documented in `exps/g3e_paper_01/vitb8.py` before running.
+**Contract.** Documented in `exps/khang/g3e_paper_01/vitb8.py` before running.
 - Model: timm `vit_base_patch8_224` augreg in21k, local checkpoint `checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth` (sha256 755e9f5f…a415). It was already on disk, so nothing was downloaded.
 - Features: output of block 9, before the final norm, with CLS dropped: 784 = 28×28 tokens × 768.
 - Input: PIL RGB, bilinear direct resize to 224 (the same full-field geometry, so the A1 readout is unchanged).
@@ -331,7 +331,7 @@ Columns: U final AP, E@8 final AP, U AUROC, E@8 AUROC, E@8 acq AP, E@8 FM. The l
 
 | ID | Item | Effect |
 |---|---|---|
-| D-TAB | `exps/g3e_paper_01/tables.py` crashed while aggregating A2. The reused MULTIRATE-01 order b/c METRICS files carry a `boot_file` key that points to an empty npz, because the bootstrap is order-a only. Fixed before the final `tables` step by using the bootstrap only when the arm's keys are present. | Aggregation only. No number changed |
+| D-TAB | `exps/khang/g3e_paper_01/tables.py` crashed while aggregating A2. The reused MULTIRATE-01 order b/c METRICS files carry a `boot_file` key that points to an empty npz, because the bootstrap is order-a only. Fixed before the final `tables` step by using the bootstrap only when the arm's keys are present. | Aggregation only. No number changed |
 | Part 1 | `ad2_aupro` needed `tifffile` from the existing local `pytorch_env` (no download). Recorded in nl03_multirate_01 §10.7 | None |
 | Incident | `pkill -f pipeline_part2.sh` killed the invoking shell (exit 144). The old pipeline had already exited, and it was relaunched as `logs/pipeline_cont.sh` | None; cells are resumable |
 | Ambiguity | ViT-B/8 normalisation: ImageNet mean/std (repository contract) instead of timm's augreg 0.5/0.5. Documented before running, not tuned | May lower the B numbers |
@@ -358,11 +358,11 @@ Columns: U final AP, E@8 final AP, U AUROC, E@8 AUROC, E@8 acq AP, E@8 FM. The l
 Commands, run from the repo root with `<python env>`:
 
 ```
-python -B -m pytest -q exps/g3e_paper_01/test_g3e.py
-python -B -m exps.g3e_paper_01.run reuse      # REUSE.json (hash-verified MULTIRATE-01 cells)
-python -B -m exps.g3e_paper_01.run tests      # TESTS.json (pytest + T1 bitwise checks)
-python -B -m exps.g3e_paper_01.run plan       # all cells, priority A1 > A4 > A3 > B > A2, resumable, auto-stop at 10 GPU-h
-python -B -m exps.g3e_paper_01.tables         # RESULTS.json
+python -B -m pytest -q exps/khang/g3e_paper_01/test_g3e.py
+python -B -m exps.khang.g3e_paper_01.run reuse      # REUSE.json (hash-verified MULTIRATE-01 cells)
+python -B -m exps.khang.g3e_paper_01.run tests      # TESTS.json (pytest + T1 bitwise checks)
+python -B -m exps.khang.g3e_paper_01.run plan       # all cells, priority A1 > A4 > A3 > B > A2, resumable, auto-stop at 10 GPU-h
+python -B -m exps.khang.g3e_paper_01.tables         # RESULTS.json
 ```
 
 - Pipeline: `results/hope_cad/g3e_paper_01/logs/pipeline_cont.sh`.
@@ -371,11 +371,11 @@ python -B -m exps.g3e_paper_01.tables         # RESULTS.json
 
 | File | sha256 (16) |
 |---|---|
-| exps/g3e_paper_01/learner.py | 94e44284e2df2d6b |
-| exps/g3e_paper_01/run.py | ff70a3c8025affeb |
-| exps/g3e_paper_01/tables.py (after D-TAB) | f7327ebc201f8fbc |
-| exps/g3e_paper_01/test_g3e.py | 83f2bac259473494 |
-| exps/g3e_paper_01/vitb8.py | 7b06e2e280debff6 |
+| exps/khang/g3e_paper_01/learner.py | 94e44284e2df2d6b |
+| exps/khang/g3e_paper_01/run.py | ff70a3c8025affeb |
+| exps/khang/g3e_paper_01/tables.py (after D-TAB) | f7327ebc201f8fbc |
+| exps/khang/g3e_paper_01/test_g3e.py | 83f2bac259473494 |
+| exps/khang/g3e_paper_01/vitb8.py | 7b06e2e280debff6 |
 | RESULTS.json | f450d20b9cd59e5e |
 | TESTS.json | 262c2f23235aa5ca |
 | REUSE.json | 3ec3cce03d78cb38 |

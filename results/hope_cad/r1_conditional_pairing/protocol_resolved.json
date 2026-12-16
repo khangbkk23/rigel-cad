@@ -193,7 +193,7 @@
         ],
         "masked": true,
         "masked_pixel_area": 9216,
-        "oracle": "exps.ol04.hope_outer_learning_pilot_v1.mask_rgb",
+        "oracle": "exps.khang.ol04.hope_outer_learning_pilot_v1.mask_rgb",
         "region_pixels": [
           24,
           24
@@ -9040,8 +9040,8 @@
     "models/hope_cad/self_modifying_titans.py": "ffcd8ca7810ade758954effcb708903eb36b182835dac58e0e577cb497e1932c",
     "models/hope_cad/continuum_memory.py": "920135550843a33d2cc064030bd5155af349dbab0d99cddae213ddc589055581",
     "models/hope_cad/hope_block.py": "16e9b00cf9bba7e66ceaebe94d2c7f6cf23f95c907bbe59d47d879b16b179437",
-    "exps/ol04/hope_outer_learning_pilot_v1.py": "747fb99c8b01f8f0d77cec3f954563c1b1c4f2e0e9ac5750bfb161cb115bceb2",
-    "exps/ol04e/hope_outer_learning_h50_v1.py": "e37e15a90b7424be54f9dbe565217693f9fb444ab5c389a9118ffc3900fb9dc5",
+    "exps/khang/ol04/hope_outer_learning_pilot_v1.py": "747fb99c8b01f8f0d77cec3f954563c1b1c4f2e0e9ac5750bfb161cb115bceb2",
+    "exps/khang/ol04e/hope_outer_learning_h50_v1.py": "e37e15a90b7424be54f9dbe565217693f9fb444ab5c389a9118ffc3900fb9dc5",
     "scripts/exps/hope_image_synchronous_memory.py": "e5c17153f232a7687a6c8205406c0ec4b88167ba496bdc6d5ed89eb9d434bcf7"
   },
   "budget_seconds": 3600,

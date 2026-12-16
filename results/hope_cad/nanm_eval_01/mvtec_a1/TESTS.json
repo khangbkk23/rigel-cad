@@ -1,5 +1,5 @@
 {
- "command": "python -B -m pytest -q --capture=sys exps/nanm_eval_01/test_mvtec.py",
+ "command": "python -B -m pytest -q --capture=sys exps/khang/nanm_eval_01/test_mvtec.py",
  "exit_code": 0,
  "pass": true,
  "tail": [
@@ -7,7 +7,7 @@
   "6 passed in 8.28s"
  ],
  "base_tests": {
-  "command": "pytest -q -s -p no:cacheprovider exps/nanm_eval_01/test_eval.py",
+  "command": "pytest -q -s -p no:cacheprovider exps/khang/nanm_eval_01/test_eval.py",
   "summary": "12 passed in 41.83s",
   "pass": true,
   "tests": [

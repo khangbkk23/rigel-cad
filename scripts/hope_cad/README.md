@@ -39,7 +39,7 @@ Scope of this tool (one-time, reusable feature preparation):
   :mod:`models.feature_extractors.cadic_vit_v1` (block 8 capture, CLS removed,
   FP32, no post-hoc normalization);
 * two views per source image: ``clean`` and ``masked_rgb16`` where the shared
-  16-region RGB mask of ``exps.ol04.hope_outer_learning_pilot_v1.mask_rgb`` is
+  16-region RGB mask of ``exps.khang.ol04.hope_outer_learning_pilot_v1.mask_rgb`` is
   applied to the *normalized input image* before ViT attention;
 * outputs: ``results/hope_cad/frozen_features_v1/{clean,masked_rgb16}/<category>_train.pt``
   with per-image integrity records, atomic writes and completion markers.

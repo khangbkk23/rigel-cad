@@ -1,5 +1,5 @@
 # rigel_cad/readout.py
-"""A1 read-out: patch-energy grid -> anomaly map -> image score (frozen; exps/nar_lite_01 + exps/nanm_r2)."""
+"""A1 read-out: patch-energy grid -> anomaly map -> image score (frozen; exps/khang/nar_lite_01 + exps/khang/nanm_r2)."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ def _gauss():
 def anomaly_maps(grid: torch.Tensor) -> torch.Tensor:
     """[n, 28, 28] energies -> [n, 392, 392] maps: bilinear upsampling to the input size, separable Gaussian
     (sigma 4, 33 taps, zero padding), then a batch-level shift so the minimum is >= 0
-    (exps/nanm_r2/run.py::maps_of)."""
+    (exps/khang/nanm_r2/run.py::maps_of)."""
     g = _gauss()
     up = F.interpolate(grid[:, None].float(), size=(INPUT_SIZE, INPUT_SIZE), mode='bilinear', align_corners=False)
     up = F.conv2d(up, g.view(1, 1, SMOOTH_KSIZE, 1), padding=(SMOOTH_KSIZE // 2, 0))
@@ -28,7 +28,7 @@ def anomaly_maps(grid: torch.Tensor) -> torch.Tensor:
 
 
 def image_scores(maps: torch.Tensor) -> np.ndarray:
-    """Mean of the top 1 % values of each map (exps/nanm_r0/audit.py::image_scores)."""
+    """Mean of the top 1 % values of each map (exps/khang/nanm_r0/audit.py::image_scores)."""
     k = max(1, int(IMAGE_TOP * maps.shape[-1] * maps.shape[-2]))
     return maps.flatten(1).topk(k, dim=1).values.mean(1).numpy()
 

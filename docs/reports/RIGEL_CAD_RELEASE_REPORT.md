@@ -227,7 +227,7 @@ RIGEL-CAD is one continual model at 8 MiB. Its AU-PRO 0.05 is above all four 256
 **What was wrong.**
 - In MVTec AD 2, every good test_public image has the same file name as a bad one, for example `good/000_regular.png` and `bad/000_regular.png`.
 - The old `ad2_mask_of` matched on file stem only. All 379 good images therefore received the defect mask of their namesake.
-- The research script `exps/nl03_multirate_01/ad2_aupro.py` (frozen, not edited) had the same lookup.
+- The research script `exps/khang/nl03_multirate_01/ad2_aupro.py` (frozen, not edited) had the same lookup.
 
 **What it affected.**
 - Every local test_public AU-PRO and SegF1 published before this report: NL03-MULTIRATE-01 §10, RIGEL-CAD-01 §9, and the AD 2 table in `rigel_cad/README.md` (commit 12514e2).
@@ -351,7 +351,7 @@ The pre-fix file is kept as `results/rigel_cad/ad2/RESULTS_ad2_STEM_MASK_DEFECT.
 
 ## 8. Matched backbone: ViT-B/8 IN-21k at 224 (B; order a, seed 2711)
 
-**Contract.** Documented in `exps/g3e_paper_01/vitb8.py` before running.
+**Contract.** Documented in `exps/khang/g3e_paper_01/vitb8.py` before running.
 - Model: timm `vit_base_patch8_224` augreg in21k, local checkpoint `checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth` (sha256 755e9f5f…a415). It was already on disk, so nothing was downloaded.
 - Features: output of block 9, before the final norm, with CLS dropped: 784 = 28×28 tokens × 768.
 - Input: PIL RGB, bilinear direct resize to 224 (the same full-field geometry, so the A1 readout is unchanged).

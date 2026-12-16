@@ -477,18 +477,18 @@
   "selection": "R15 is required for the decisive test; P2 is an implementation smoke only"
  },
  "sources": {
-  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
-  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
-  "exps/nlcad/bank.py": "b10ce1e2722a9b1431ffc483e21f8f0b3849d558b3a220e0cf4f3c9a1590a35c",
-  "exps/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
-  "exps/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
-  "exps/nlcad/objectives_s.py": "6f4fa5bd944f290bae062d2faf71ac198070bf3575e934761d82796310deeb52",
-  "exps/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
-  "exps/ptag/analysis.py": "57637c16b8e1b9efaf8349a62fbfb1ed1d3d12a6a2f01bcf6b0b633db9c7dcc7",
-  "exps/ptag/common.py": "30265c6fb030fbc29c8869c1168509107bc31e454f0d2863434b3ffcacd636b2",
-  "exps/ptag/metrics.py": "be5cacd997d6f1aa9590ae2247cb01be9d3fc3444dd3846ddfc5cbb1f86c83a0",
-  "exps/ptag/synth.py": "69469e961cd29aa3110b8c15e63dad338007732a83670d85eac4aaccc849e7bf",
-  "exps/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+  "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/khang/nlcad/bank.py": "b10ce1e2722a9b1431ffc483e21f8f0b3849d558b3a220e0cf4f3c9a1590a35c",
+  "exps/khang/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/khang/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
+  "exps/khang/nlcad/objectives_s.py": "6f4fa5bd944f290bae062d2faf71ac198070bf3575e934761d82796310deeb52",
+  "exps/khang/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
+  "exps/khang/ptag/analysis.py": "57637c16b8e1b9efaf8349a62fbfb1ed1d3d12a6a2f01bcf6b0b633db9c7dcc7",
+  "exps/khang/ptag/common.py": "30265c6fb030fbc29c8869c1168509107bc31e454f0d2863434b3ffcacd636b2",
+  "exps/khang/ptag/metrics.py": "be5cacd997d6f1aa9590ae2247cb01be9d3fc3444dd3846ddfc5cbb1f86c83a0",
+  "exps/khang/ptag/synth.py": "69469e961cd29aa3110b8c15e63dad338007732a83670d85eac4aaccc849e7bf",
+  "exps/khang/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
  },
  "task": "NL-ALIGN-01 G0"
 }

@@ -13,22 +13,22 @@
    "path": "./results/hope_cad/nl_drift_00/AMENDMENT_01.json"
   },
   {
-   "path": "./exps/nl_drift_00/__init__.py"
+   "path": "./exps/khang/nl_drift_00/__init__.py"
   },
   {
-   "path": "./exps/nl_drift_00/analyze.py"
+   "path": "./exps/khang/nl_drift_00/analyze.py"
   },
   {
-   "path": "./exps/nl_drift_00/common.py"
+   "path": "./exps/khang/nl_drift_00/common.py"
   },
   {
-   "path": "./exps/nl_drift_00/estimators.py"
+   "path": "./exps/khang/nl_drift_00/estimators.py"
   },
   {
-   "path": "./exps/nl_drift_00/stats.py"
+   "path": "./exps/khang/nl_drift_00/stats.py"
   },
   {
-   "path": "./exps/nl_drift_00/test_drift.py"
+   "path": "./exps/khang/nl_drift_00/test_drift.py"
   },
   {
    "path": "./results/hope_cad/nl_drift_00/STATS_LOCK.json"

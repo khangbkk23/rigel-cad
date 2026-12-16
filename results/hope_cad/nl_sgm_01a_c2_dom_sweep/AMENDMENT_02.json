@@ -6,9 +6,9 @@
  "protocol_change": false,
  "reason": "Engineering only. After amendment 01, large GPU FPS calls still fell back to the canonical CPU function whenever ONE step was uncertified. Diagnostic (cable, n=83,104, k=74,092, uncontended GPU 366 s): 4 uncertified steps, 3 exact-duplicate ties and 1 near-tie between distinct vectors (gap 1.6e-8 vs worst-case band 2.1e-8, i.e. ~3e-10 relative to the top distance). A whole-call CPU fallback for that is ~10x slower and stalled B2/B4.",
  "sources": {
-  "exps/nl_sgm_01a_c2dom/fps.py": "cb9ef1deb6dd92ec136d23b19fd529be9a77688ae14db2cffbe65281baa719c1",
-  "exps/nl_sgm_01a_c2dom/stream.py": "f3f5943769ce345c4b2f468d501dbfc5bf4c360429bca2ff016acadadea4bbdb",
-  "exps/nl_sgm_01a_c2dom/test_c2dom.py": "a1137f0552a29baf2254437c149604f323835885e65164ad00e6e697044fdabb"
+  "exps/khang/nl_sgm_01a_c2dom/fps.py": "cb9ef1deb6dd92ec136d23b19fd529be9a77688ae14db2cffbe65281baa719c1",
+  "exps/khang/nl_sgm_01a_c2dom/stream.py": "f3f5943769ce345c4b2f468d501dbfc5bf4c360429bca2ff016acadadea4bbdb",
+  "exps/khang/nl_sgm_01a_c2dom/test_c2dom.py": "a1137f0552a29baf2254437c149604f323835885e65164ad00e6e697044fdabb"
  },
  "test_data_opened_before": false,
  "utc": "2026-11-11T18:46:50Z",

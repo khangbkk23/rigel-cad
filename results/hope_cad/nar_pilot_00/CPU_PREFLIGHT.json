@@ -2,15 +2,15 @@
   "norm": {
     "lock_sha256": "1362d808d44e1da53e2d5536f802101999d765c296dabf36e9ed2d304a039e16",
     "source_matches": {
-      "exps/norm_00/__init__.py": true,
-      "exps/norm_00/run.py": true,
-      "exps/norm_00/test_norm_00.py": true,
+      "exps/khang/norm_00/__init__.py": true,
+      "exps/khang/norm_00/run.py": true,
+      "exps/khang/norm_00/test_norm_00.py": true,
       "dataset/benchmark_protocol_v1.py": true,
       "models/feature_extractors/cadic_vit_v1.py": true,
-      "exps/calm02/data.py": true,
-      "exps/nl_cad_pilot_00/nnx.py": true,
-      "exps/cadfinal/metrics.py": true,
-      "exps/bench_aud_00/run.py": true,
+      "exps/khang/calm02/data.py": true,
+      "exps/khang/nl_cad_pilot_00/nnx.py": true,
+      "exps/khang/cadfinal/metrics.py": true,
+      "exps/khang/bench_aud_00/run.py": true,
       "protocols/plans/norm_00_prereg.md": true
     },
     "result_exists": true,

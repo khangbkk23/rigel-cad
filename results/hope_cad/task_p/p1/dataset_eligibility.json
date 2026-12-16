@@ -21,7 +21,7 @@
   "exposure_evidence": [
     "protocols/reports/r0_recovered_evidence/E_NSG_NS00/ns00_p0_unblock.md",
     "protocols/reports/r0_recovered_evidence/A_P1_SMT/p1_anomaly_mechanism_decision.md",
-    "exps/anomaly/hope_anomaly_signal.py"
+    "exps/khang/anomaly/hope_anomaly_signal.py"
   ],
   "historical_manifests_present": false,
   "independence_limit": "Recovered membership cannot be byte-compared to missing historical parquet manifests; all official test identities treated as historically exposed",

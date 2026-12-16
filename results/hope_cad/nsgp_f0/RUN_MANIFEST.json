@@ -469,8 +469,8 @@
  "lock_sha256": "63f76412d7a28efff1033faddbbe52f8cd78b9e409438d5550c0a2fd7ed3421f",
  "schema": "nsgp_f0_run_manifest_v1",
  "unlocked_posthoc_sources": {
-  "exps/nsgp_f0/geometry_posthoc.py": "a503dda0ef2be073ea8a07416a8405e4f1b73c758f30027c9e32436b36a28b31",
-  "exps/nsgp_f0/nnrow_posthoc.py": "47644ba61711d43a5b83d5852f049e8977eb29d4f1df117618f48b31a970b0dd"
+  "exps/khang/nsgp_f0/geometry_posthoc.py": "a503dda0ef2be073ea8a07416a8405e4f1b73c758f30027c9e32436b36a28b31",
+  "exps/khang/nsgp_f0/nnrow_posthoc.py": "47644ba61711d43a5b83d5852f049e8977eb29d4f1df117618f48b31a970b0dd"
  },
  "utc": "2026-11-13T22:29:15Z"
 }

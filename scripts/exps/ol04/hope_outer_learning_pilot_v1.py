@@ -20,7 +20,7 @@ import pandas as pd
 import torch
 from torch.nn import functional as F
 
-from exps.ol04.hope_outer_learning_pilot_v1 import (
+from exps.khang.ol04.hope_outer_learning_pilot_v1 import (
     CENTER_IDS,
     CENTERS,
     EXPECTED_CACHE_SHA,
@@ -126,7 +126,7 @@ def verify_integrity():
 
 
 def oracle_parity(fixture, parameters, image):
-    from exps.hope_image_synchronous_memory import (
+    from exps.khang.hope_image_synchronous_memory import (
         ImageSynchronousMemory,
         aggregate_image_statistics,
     )
@@ -527,7 +527,7 @@ def fit_arm(out, arm, initial, clean, masked, targets, schedule, manifest_hash, 
 
 def sequential_oracle_check(fixture, p, clean, identities):
     """Verify recurrence against equal-order writes, without reassociating GEMMs."""
-    from exps.hope_image_synchronous_memory import ImageSynchronousMemory
+    from exps.khang.hope_image_synchronous_memory import ImageSynchronousMemory
 
     oracle_source = deepcopy(fixture["smt"])
     oracle_source["base_q.weight"] = p.wq.detach().cpu().clone()

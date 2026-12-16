@@ -1069,13 +1069,13 @@
   "selectors": "unmodified P0 Support STREAM_GREEDY / Algorithm R; reservoir seed 7202",
   "source_sha256": {
     "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
-    "exps/anomaly/hope_anomaly_signal.py": "910e7a648ec671efbd14367599a5e8ecdc821778eb1cf860e5423ef758a12ee8",
-    "exps/task_p/analyze_p1.py": "8e36fa639a326aad2d27b690503f302d741b79a20c1923de86f462f59418d48e",
-    "exps/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
-    "exps/task_p/p1_data.py": "aaeaf57e07e225ff69a57bf13f46650494abbefa8e25677956bfe6cb1408b12a",
-    "exps/task_p/p1_protocol.py": "b542e366fd5c6ffaef3a20a312ef91bf5dacaf6b365d6f676235d3b2e199c5f0",
-    "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
-    "exps/task_p/test_p1.py": "5c3ee15cb825c4df16f8c3c5fabb18ead2dcd9c72cd1ed86e5aa4f77c5c3ccca",
+    "exps/khang/anomaly/hope_anomaly_signal.py": "910e7a648ec671efbd14367599a5e8ecdc821778eb1cf860e5423ef758a12ee8",
+    "exps/khang/task_p/analyze_p1.py": "8e36fa639a326aad2d27b690503f302d741b79a20c1923de86f462f59418d48e",
+    "exps/khang/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+    "exps/khang/task_p/p1_data.py": "aaeaf57e07e225ff69a57bf13f46650494abbefa8e25677956bfe6cb1408b12a",
+    "exps/khang/task_p/p1_protocol.py": "b542e366fd5c6ffaef3a20a312ef91bf5dacaf6b365d6f676235d3b2e199c5f0",
+    "exps/khang/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "exps/khang/task_p/test_p1.py": "5c3ee15cb825c4df16f8c3c5fabb18ead2dcd9c72cd1ed86e5aa4f77c5c3ccca",
     "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a"
   },
   "statistics": {

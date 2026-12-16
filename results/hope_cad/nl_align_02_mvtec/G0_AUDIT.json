@@ -88,7 +88,7 @@
  "g1_real_sha": "83a9ef8f0b60015a2f2f292f658fc565d8b39fd4bddbb808866050547246ddbf",
  "g1_seal_ok": true,
  "g1_seal_sha": "c4d7067377bdfc030511f1a54c2020975c384c1458ef4706d9cd6281ad30e9e7",
- "git_status": "?? exps/cadfinal/\n?? exps/nl_align_01/\n?? exps/nl_align_02/",
+ "git_status": "?? exps/khang/cadfinal/\n?? exps/khang/nl_align_01/\n?? exps/khang/nl_align_02/",
  "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
  "m1_lock_ok": true,
  "m1_parity": {
@@ -101,7 +101,7 @@
  },
  "pass": true,
  "rh01b_protocol_sha": "390f2c26bbc28f370772a5baa28f42728688c3410c257cc0c4de109f1c4b2b73",
- "scorer": "exps.dinomaly.readout.dinomaly (official chain 392->256, Gaussian 5x5 sigma 4, image = top-1% mean) -> exps.cadfinal.metrics.to_native (bilinear, align_corners=False) -> exact_ap",
+ "scorer": "exps.khang.dinomaly.readout.dinomaly (official chain 392->256, Gaussian 5x5 sigma 4, image = top-1% mean) -> exps.khang.cadfinal.metrics.to_native (bilinear, align_corners=False) -> exact_ap",
  "state_restoration": {
   "decoder_state": "in checkpoint",
   "evidence": "results/hope_cad/nl_align_01/g1/PARITY.json (bitwise, max |diff| 0)",

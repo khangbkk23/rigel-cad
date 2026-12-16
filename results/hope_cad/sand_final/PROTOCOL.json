@@ -24,7 +24,7 @@
  "exposure": "MVTec test split historically exposed; every MVTec result is exploratory",
  "fast": {
   "bytes": 245701632,
-  "class": "exps.vitb8_q2.common.SingleStreamDecoder",
+  "class": "exps.khang.vitb8_q2.common.SingleStreamDecoder",
   "objective": "official global_cosine_hm_percent",
   "optimizer": "StableAdamW per-block groups, WarmCosine, clip 0.1, fresh per stage, 667 iterations",
   "q2": "off"

@@ -2,7 +2,7 @@
   "branch": "dikhang_space",
   "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
   "cohort_digest": "63d1dbb48e9b6dd4665e50a0fa2702616834adddf95fd9889323804c21875447",
-  "command": "./exps/npim_cad/npim01_evaluate.py predict --run-id npim01_dev_20261021_cuda --allow-consumed-dev --device cuda",
+  "command": "./exps/khang/npim_cad/npim01_evaluate.py predict --run-id npim01_dev_20261021_cuda --allow-consumed-dev --device cuda",
   "contract_digest": "2bdbaa408919b45e2622173cdb4ba2ee88378b9e80acc37b53438794433ca6e4",
   "created_utc": "2026-10-21T00:48:21Z",
   "environment": {
@@ -16,7 +16,7 @@
     "torch": "2.10.0+cu126",
     "torch_threads": 6
   },
-  "git_status_short": "?? exps/npim_cad/\n?? models/hope_cad/npim_cad.py\n?? models/hope_cad/npim_context.py\n?? models/hope_cad/npim_proximal.py\n?? models/hope_cad/npim_state.py\n?? scripts/exps/npim_cad/",
+  "git_status_short": "?? exps/khang/npim_cad/\n?? models/hope_cad/npim_cad.py\n?? models/hope_cad/npim_context.py\n?? models/hope_cad/npim_proximal.py\n?? models/hope_cad/npim_state.py\n?? scripts/exps/npim_cad/",
   "head": "293dc2e46c36f088e6681f7be00c047cae7bc394",
   "mask_read": false,
   "per_image": [
@@ -1010,7 +1010,7 @@
     "bytes": 1724326,
     "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
     "cohort_digest": "63d1dbb48e9b6dd4665e50a0fa2702616834adddf95fd9889323804c21875447",
-    "command": "./exps/npim_cad/npim01_evaluate.py predict --run-id npim01_dev_20261021_cuda --allow-consumed-dev --device cuda",
+    "command": "./exps/khang/npim_cad/npim01_evaluate.py predict --run-id npim01_dev_20261021_cuda --allow-consumed-dev --device cuda",
     "created_utc": "2026-10-21T00:48:21Z",
     "device": "cuda",
     "entries": 540,
@@ -1078,10 +1078,10 @@
     "writer_digest": "9549f24aae822ea8cccdbe63dd9731790633cf5eba80b37506c11c2944df3c24"
   },
   "source_sha256": {
-    "exps/npim_cad/npim01_contract.py": "45ff9b1e7da9a533915fbd8326ea86a2c003ca822727c2114026e0bac3a9b5e6",
-    "exps/npim_cad/npim01_evaluate.py": "773ec695fea41533ac19428a1f9adfbd88441d846f42a6ee1c540f10f11af119",
-    "exps/npim_cad/npim01_metrics.py": "c7a1a80f8ad82cd4c43af4d4230d03ee70430dec876f6b840d5ff0290aad7969",
-    "exps/npim_cad/protocol_npim01.md": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
+    "exps/khang/npim_cad/npim01_contract.py": "45ff9b1e7da9a533915fbd8326ea86a2c003ca822727c2114026e0bac3a9b5e6",
+    "exps/khang/npim_cad/npim01_evaluate.py": "773ec695fea41533ac19428a1f9adfbd88441d846f42a6ee1c540f10f11af119",
+    "exps/khang/npim_cad/npim01_metrics.py": "c7a1a80f8ad82cd4c43af4d4230d03ee70430dec876f6b840d5ff0290aad7969",
+    "exps/khang/npim_cad/protocol_npim01.md": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
     "models/hope_cad/npim_cad.py": "5ced6af50234e20dfc3c246e4e1e3d6519eb716cd92e3c4717f14211da9ca9e5",
     "models/hope_cad/npim_context.py": "25d83a640a51dd538430f2735ab1f7a5e362324d40dee411f42465c829584fe4",
     "models/hope_cad/npim_proximal.py": "14ca0e98ec3a050bac6c7aa2f75af3d4d0f15ef0c8428ce27551517bc68d51b6",

@@ -49,10 +49,10 @@
  "seed": 2711,
  "sources": {
   "protocols/task_nanm_r1_memory_frontier.md": "1e6a4c80597ae74ce69bf8075f5a880a285b0c2ce85f1e931929898c9e5706b6",
-  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
-  "exps/nanm_r0/audit_r1.py": "579c990a2cf11b94af8a345dcf3cb81cf592c56b995471152c0dc91eb5335e81",
-  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
-  "exps/nanm_r1/test_run.py": "fb392c92dd28d280a616f721fb8c8eb88e0cfbdd09930014f94dbfb299c7cc23"
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r0/audit_r1.py": "579c990a2cf11b94af8a345dcf3cb81cf592c56b995471152c0dc91eb5335e81",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/khang/nanm_r1/test_run.py": "fb392c92dd28d280a616f721fb8c8eb88e0cfbdd09930014f94dbfb299c7cc23"
  },
  "torch": "2.10.0+cu126",
  "visa_devr": {

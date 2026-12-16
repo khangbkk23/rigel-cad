@@ -21,7 +21,7 @@
  "timeline": [
   "1. restore theta_s: SHA-verified end-of-stage-s checkpoint (R15 or FS_B own state; FS_B s=6 is the R15 state)",
   "2. restore M_s: buffer_index(seed, n, STREAM[:s]) = the replay identities recorded in R15 STAGE{s+1}.json",
-  "3. incoming task s+1 arrives: its normal training set is loaded in full before stage s+1's first update (exps/rh01b/run.py: `current = C.load_features(c)` precedes train_stage_guarded; same in FS_B); probe = the incoming halves of the first K = 4 sampler batches, regenerated with the identical DR.Batches/generator path",
+  "3. incoming task s+1 arrives: its normal training set is loaded in full before stage s+1's first update (exps/khang/rh01b/run.py: `current = C.load_features(c)` precedes train_stage_guarded; same in FS_B); probe = the incoming halves of the first K = 4 sampler batches, regenerated with the identical DR.Batches/generator path",
   "4. compute diagnostics in eval mode, no optimizer object, parameters hashed before/after",
   "5. freeze the record (per-state JSON, SHA in the feature-table lock)",
   "6. no optimizer step; no stage-(s+1) checkpoint, log or score is read by probe.py",

@@ -6,13 +6,13 @@
   "witness_anchor_per_category": 32
  },
  "canonical_imports": {
-  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
-  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
-  "exps/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
-  "exps/sand/common.py": "86e01e834effe7ecb790633e5a9ea5894d9cb4e631c550538b2ee77f18a4b3a7",
-  "exps/sand/score.py": "1e42eec8930eed531ed02510ddf6c8c3cb054989cedf9d20650fc7901599c05d",
-  "exps/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
-  "exps/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+  "exps/khang/sand/common.py": "86e01e834effe7ecb790633e5a9ea5894d9cb4e631c550538b2ee77f18a4b3a7",
+  "exps/khang/sand/score.py": "1e42eec8930eed531ed02510ddf6c8c3cb054989cedf9d20650fc7901599c05d",
+  "exps/khang/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+  "exps/khang/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
  },
  "caps": {
   "rss_gb": 8.5,
@@ -348,10 +348,10 @@
  },
  "schema": "sand_e2a_00_lock_v1",
  "sources": {
-  "exps/sand_e2a_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "exps/sand_e2a_00/common.py": "208b54267c82ae956ef6bb68886a497876a80944024727645d8df92850a197c7",
-  "exps/sand_e2a_00/run.py": "771780d3d7e30e131ddfede338c0c88e170b2fb14847a2f3b9719eb41d8b6034",
-  "exps/sand_e2a_00/test_sand_e2a.py": "cc8385749b3489002090f91f5dadc56b534f4e05e106f8ad135c2a69a51727fb"
+  "exps/khang/sand_e2a_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/khang/sand_e2a_00/common.py": "208b54267c82ae956ef6bb68886a497876a80944024727645d8df92850a197c7",
+  "exps/khang/sand_e2a_00/run.py": "771780d3d7e30e131ddfede338c0c88e170b2fb14847a2f3b9719eb41d8b6034",
+  "exps/khang/sand_e2a_00/test_sand_e2a.py": "cc8385749b3489002090f91f5dadc56b534f4e05e106f8ad135c2a69a51727fb"
  },
  "task": {
   "protocols/task_sand_e2a_00.md": "6478a844ec7f02ce8774a426f2e9d0dfd54415802404967439f787fe137d1117"

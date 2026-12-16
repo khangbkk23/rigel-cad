@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[3]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from exps.ad01.hope_cad_ad01_phase0 import main
+from exps.khang.ad01.hope_cad_ad01_phase0 import main
 
 if __name__ == "__main__":
     main()

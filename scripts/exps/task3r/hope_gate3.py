@@ -15,15 +15,15 @@ from typing import Any
 import torch
 import yaml
 
-from exps.hope_retention_stabilization import (
+from exps.khang.hope_retention_stabilization import (
     canonical_initial_states,
     clone_cms_from_state,
     clone_smt_from_state,
     read_table,
     write_table,
 )
-from exps.hope_update_stabilization import UpdateMapping, pm0_oracle_check
-from exps.task3r.hope_gate3 import (
+from exps.khang.hope_update_stabilization import UpdateMapping, pm0_oracle_check
+from exps.khang.task3r.hope_gate3 import (
     ANCHOR_POSITIONS,
     CHECKPOINTS,
     CLASS_ORDER,

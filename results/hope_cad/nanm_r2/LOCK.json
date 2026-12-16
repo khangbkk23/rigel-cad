@@ -111,10 +111,10 @@
  },
  "sources": {
   "protocols/task_nanm_r2_geometry.md": "044127983db0dca5ea454e7a5c2e806a2a0c79e5fc455598fc99e67150e4146e",
-  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
-  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
-  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
-  "exps/nanm_r2/test_run.py": "af718877a73fb22fbde8a55bd35b9c78270ca7f70a2c683aef161f92aa63fd26"
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2/test_run.py": "af718877a73fb22fbde8a55bd35b9c78270ca7f70a2c683aef161f92aa63fd26"
  },
  "test_inputs": {
   "bottle": "9bf4db590a6d264955e9a43def15c3653c4abbd92d9d58e379564e182caed8d5",

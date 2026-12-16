@@ -17,7 +17,7 @@ from PIL import Image
 from torch.utils.data import DataLoader
 
 from dataset.benchmark_protocol_v1 import _ImageDataset
-from exps.anomaly.hope_anomaly_signal import (
+from exps.khang.anomaly.hope_anomaly_signal import (
     CATEGORIES,
     CHECKPOINTS,
     METHOD_NAMES,
@@ -31,7 +31,7 @@ from exps.anomaly.hope_anomaly_signal import (
     score_distribution,
     sha256,
 )
-from exps.hope_image_synchronous_memory import ImageSynchronousMemory, fingerprint, synchronized_time
+from exps.khang.hope_image_synchronous_memory import ImageSynchronousMemory, fingerprint, synchronized_time
 from models.cadic_patch_coreset_v1 import CADICPatchCoresetConfig, CADICPatchCoresetV1
 from scripts.hope_cad.probe_real_features import EXPECTED_CHECKPOINT_SHA, feature_metadata, make_extractor
 

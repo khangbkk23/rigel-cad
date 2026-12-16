@@ -89,14 +89,14 @@
   "peak_cuda_reserved_bytes": 153092096,
   "precision_decision": "FP32 both arms: two-step higher-order gradient fidelity, bitwise first-cycle C2/D2 identity and common numerical objective",
   "source_sha256": {
-    "exps/task_p/p2d/__init__.py": "23fbb148da1e4d9e18d0ea36f86dae9fc403ae5445e5f2c57f71887dee91509a",
-    "exps/task_p/p2d/analyze.py": "8a4757d46d798f8323b939d02e549459270cac20aeee3817d197bf54fb2c1b97",
-    "exps/task_p/p2d/data.py": "ad6220fbd0982735854c11c5cc4a7d683e7ba3c655c336f76fa95176863ae96e",
-    "exps/task_p/p2d/experiment.py": "606d5fc3847d858cd88dd0495d3a26f73de6cbc07175a0c2fd7aa6c014b877df",
-    "exps/task_p/p2d/model.py": "8e96833c02cbd25a8f02c2213c7f4a36dc92701b2681705f44e944d7023ac81a",
-    "exps/task_p/p2d/preflight.py": "01c10edb8c43ec1ffd8d71638dfb69ee2589298f8a78f24e6ab7dd05a0930772",
-    "exps/task_p/p2d/test_mechanics.py": "d948ff35edb5db579ac033011d4b2a1e3b78826acbba42602e33570515b013b0",
-    "exps/task_p/p2d/verify.py": "67c7aa016deb8450675fcb726c4b8841403edbc467ed5b2e166da19429324310"
+    "exps/khang/task_p/p2d/__init__.py": "23fbb148da1e4d9e18d0ea36f86dae9fc403ae5445e5f2c57f71887dee91509a",
+    "exps/khang/task_p/p2d/analyze.py": "8a4757d46d798f8323b939d02e549459270cac20aeee3817d197bf54fb2c1b97",
+    "exps/khang/task_p/p2d/data.py": "ad6220fbd0982735854c11c5cc4a7d683e7ba3c655c336f76fa95176863ae96e",
+    "exps/khang/task_p/p2d/experiment.py": "606d5fc3847d858cd88dd0495d3a26f73de6cbc07175a0c2fd7aa6c014b877df",
+    "exps/khang/task_p/p2d/model.py": "8e96833c02cbd25a8f02c2213c7f4a36dc92701b2681705f44e944d7023ac81a",
+    "exps/khang/task_p/p2d/preflight.py": "01c10edb8c43ec1ffd8d71638dfb69ee2589298f8a78f24e6ab7dd05a0930772",
+    "exps/khang/task_p/p2d/test_mechanics.py": "d948ff35edb5db579ac033011d4b2a1e3b78826acbba42602e33570515b013b0",
+    "exps/khang/task_p/p2d/verify.py": "67c7aa016deb8450675fcb726c4b8841403edbc467ed5b2e166da19429324310"
   },
   "torch": "2.10.0+cu126"
 }

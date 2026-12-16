@@ -3,35 +3,35 @@
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/analyze_p1.py": {
+  "exps/khang/task_p/analyze_p1.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/p1_bootstrap_bounds.py": {
+  "exps/khang/task_p/p1_bootstrap_bounds.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/p1_data.py": {
+  "exps/khang/task_p/p1_data.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/p1_protocol.py": {
+  "exps/khang/task_p/p1_protocol.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/p1_readout.py": {
+  "exps/khang/task_p/p1_readout.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/test_p1.py": {
+  "exps/khang/task_p/test_p1.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/test_p1_bootstrap_bounds.py": {
+  "exps/khang/task_p/test_p1_bootstrap_bounds.py": {
     "diagnostics": "",
     "returncode": 1
   },
-  "exps/task_p/verify_p1.py": {
+  "exps/khang/task_p/verify_p1.py": {
     "diagnostics": "",
     "returncode": 1
   }

@@ -16,9 +16,9 @@
 
 | File | sha256 (16) | Ghi lúc |
 |---|---|---|
-| `exps/rigel_q8/PREREG.md` (S1, S2, S3) | 018ebd6d52dcf5c5 | 16:28:35, trước mọi kết quả |
-| `exps/rigel_q8/PREREG_AMENDMENT_1.md` (S2: σ đến 24) | cc20a1bbacf3cbf5 | 16:45:55, **sau** khi thấy S2 DEV (σ = 8 nằm ở biên lưới). Owner yêu cầu; FULL chưa chạy |
-| `exps/rigel_q8/PREREG_D1.md` (D1) | f57997fc1d9dfd85 | 16:54:27, trước mọi kết quả D1 |
+| `exps/khang/rigel_q8/PREREG.md` (S1, S2, S3) | 018ebd6d52dcf5c5 | 16:28:35, trước mọi kết quả |
+| `exps/khang/rigel_q8/PREREG_AMENDMENT_1.md` (S2: σ đến 24) | cc20a1bbacf3cbf5 | 16:45:55, **sau** khi thấy S2 DEV (σ = 8 nằm ở biên lưới). Owner yêu cầu; FULL chưa chạy |
+| `exps/khang/rigel_q8/PREREG_D1.md` (D1) | f57997fc1d9dfd85 | 16:54:27, trước mọi kết quả D1 |
 
 **DEV set.** MVTec AD 2 test_public, giống GG-01: 8 scenario, 1.084 ảnh, mask đã sửa, seed 2711. Số liệu V1/U/F trên tập này đã biết từ GG-01.
 
@@ -26,9 +26,9 @@
 - V1 trùng từng bit với grid AD 2 arm E đã khoá ở mọi stage, trong cả S3 và D1.
 - Grid Q8T của D1 trùng từng bit với grid Q8T của S3.
 - Lưu rồi nạp lại state cho ra đúng key và W; các quantiser đều idempotent.
-- Test: `pytest exps/rigel_q8/test_q8.py` → 7 passed.
+- Test: `pytest exps/khang/rigel_q8/test_q8.py` → 7 passed.
 
-**Không động vào:** `rigel_cad/`, các thư mục cũ trong `exps/`, cache canonical. Fit theo task lấy từ cache GG-01 (chỉ đọc).
+**Không động vào:** `rigel_cad/`, các thư mục cũ trong `exps/khang/`, cache canonical. Fit theo task lấy từ cache GG-01 (chỉ đọc).
 
 ---
 

@@ -13,11 +13,11 @@
  "prereg_sha256": "b99195e904f65486aec4b091aa5b5e053c9de60091328b370ba597cb7ed87d47",
  "results_seen_before_amendment": "preflight timing and integrity only; no arm trained, no efficacy outcome",
  "sources": {
-  "exps/nlcad/chain_06b.sh": {
+  "exps/khang/nlcad/chain_06b.sh": {
    "amended_sha256": "b3cb0c0f28619f5a45d11d7fd17a43771c53f68f3e0df5eecda8ae4f51dc1d17",
    "locked_sha256": "346e3b5723a74a77e5db27a05206027e71b700aa9addf786e32ceb0f92413cc2"
   },
-  "exps/nlcad/closed_loop_06b.py": {
+  "exps/khang/nlcad/closed_loop_06b.py": {
    "amended_sha256": "3b16f482412c8e6be5adaac8aa5764a9a5bb5bb2dde9f05e89e9a23d2fe4be35",
    "locked_sha256": "9f5303455168b0bed97a93e567e482ba0ba45616b15d5ea88d76ca4e7bffb276"
   }

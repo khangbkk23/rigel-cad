@@ -7,21 +7,21 @@
   "protocols/task_nanm_nl_02_stage0.md": "3cf77676ba91dc3e5cfa0d79d5d95c99045e5c1ef96e5540f3bd9e46497b251b"
  },
  "source_v2": {
-  "exps/nanm_nl_02_v2/run.py": "2bb6844e677bb57bc2fd95afeaebc31b020787441173bb83c2b56a8aa20cb3a3",
-  "exps/nanm_nl_02_v2/core_v2.py": "ad46f10286d57a125cd7f4db6b4035bdc94895b35771b092c3046ec0b79cf6a8",
-  "exps/nanm_nl_02_v2/test_v2.py": "9841f38b6d7bd9becfbebd5ae25920862d046f2a68cadc41409e5672ef5c3178"
+  "exps/khang/nanm_nl_02_v2/run.py": "2bb6844e677bb57bc2fd95afeaebc31b020787441173bb83c2b56a8aa20cb3a3",
+  "exps/khang/nanm_nl_02_v2/core_v2.py": "ad46f10286d57a125cd7f4db6b4035bdc94895b35771b092c3046ec0b79cf6a8",
+  "exps/khang/nanm_nl_02_v2/test_v2.py": "9841f38b6d7bd9becfbebd5ae25920862d046f2a68cadc41409e5672ef5c3178"
  },
  "source_v1_imported": {
-  "exps/nanm_nl_02/run.py": "b5b026999a3b568e3ccadecf5ced589e6ecd59485b9fc573bbb9d733a8fa5953",
-  "exps/nanm_nl_02/core.py": "031559f5cf5418ea72bda8657cf2055a740b8024d165cd95a3acb0e69c357386",
-  "exps/nanm_nl_02/test_core.py": "45d1e98b88510e949030554254a87d7f3d96a42b2f96c4611468494a6e049b23"
+  "exps/khang/nanm_nl_02/run.py": "b5b026999a3b568e3ccadecf5ced589e6ecd59485b9fc573bbb9d733a8fa5953",
+  "exps/khang/nanm_nl_02/core.py": "031559f5cf5418ea72bda8657cf2055a740b8024d165cd95a3acb0e69c357386",
+  "exps/khang/nanm_nl_02/test_core.py": "45d1e98b88510e949030554254a87d7f3d96a42b2f96c4611468494a6e049b23"
  },
  "canonical_g3": {
   "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
-  "exps/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
-  "exps/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
-  "exps/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
-  "exps/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf"
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf"
  },
  "v1_prereg_lock": "fb949f348be6e724dc3b7c1d6533da922c29d358d6a829c52665af73e365a7a9",
  "v1_audit": "121dbbbcee3aecab20dff3704ced4af95d37bd909558e9d3811f8cc67985460c",

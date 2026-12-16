@@ -58,9 +58,9 @@
   "source_canonical_digest": "060579457d344992eef159b1d4f1a86c34dd9283b97b70d3c3a386006b0f4dcc",
   "source_hashes": {
     "PROTOCOL.md": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
-    "exps/ncsl/core.py": "7e211f9a3fe33d149a276eadc47cb0538ecd7a37cb2f072e9ef3a3216c2cbd21",
-    "exps/ncsl/protocol.py": "16e64063f5c17647ad2a00abc94c6598759ccee6a5f61b4f5fc6ecb35e81a56d",
-    "exps/ncsl/run_stage0.py": "c251c954066810d5839012c987a6523ab1ab54edda973499511d2d8038d5b3b7"
+    "exps/khang/ncsl/core.py": "7e211f9a3fe33d149a276eadc47cb0538ecd7a37cb2f072e9ef3a3216c2cbd21",
+    "exps/khang/ncsl/protocol.py": "16e64063f5c17647ad2a00abc94c6598759ccee6a5f61b4f5fc6ecb35e81a56d",
+    "exps/khang/ncsl/run_stage0.py": "c251c954066810d5839012c987a6523ab1ab54edda973499511d2d8038d5b3b7"
   },
   "spectral_bound": 0.25,
   "tau": 0.001

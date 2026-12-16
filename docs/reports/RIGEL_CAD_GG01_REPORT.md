@@ -80,7 +80,7 @@ fast + slow    (K_t, W_t) ──► e(q) = ½ min ‖qW_t − mW_t‖²         
 
 ## B. Frozen experiment specification
 
-The full text is `exps/rigel_gg01/PREREG.md` (sha256 `12bbf2f3…302b0`). It was committed in `daef1dc` **before** the DEV stream ran. The stream stage recorded this sha256, and the metric and gate stages refuse to run if it changes.
+The full text is `exps/khang/rigel_gg01/PREREG.md` (sha256 `12bbf2f3…302b0`). It was committed in `daef1dc` **before** the DEV stream ran. The stream stage recorded this sha256, and the metric and gate stages refuse to run if it changes.
 
 **Candidate.** One only: `K_t = KCenter_{W_{t−1}}(K_{t−1} ∪ C_t, m)`.
 - Exact 768-d whitened greedy k-centre.
@@ -121,16 +121,16 @@ The full text is `exps/rigel_gg01/PREREG.md` (sha256 `12bbf2f3…302b0`). It was
 
 ## C. Implementation audit
 
-### C.1 Files (all new; `rigel_cad/` and every other `exps/` directory untouched)
+### C.1 Files (all new; `rigel_cad/` and every other `exps/khang/` directory untouched)
 
 | File | Role | sha256 (prefix) |
 |---|---|---|
-| `exps/rigel_gg01/gg.py` | method: `kcenter_w`, `cc_expand`, `fit_task`, `ArmMemory`, `Stream`, `physical_bytes` | `4d91a437` |
-| `exps/rigel_gg01/test_gg.py` | 7 tests (6 CPU, 1 CUDA parity) | `2514f190` |
-| `exps/rigel_gg01/dev.py` | DEV driver: stream / metrics / gate | `dbadee23` |
-| `exps/rigel_gg01/full.py` | FULL driver (written before DEV; not executed) | `26f0e2c2` |
-| `exps/rigel_gg01/explore.py` | owner-requested exploratory diagnostic (§D.5), not gating | `0c2295a4` |
-| `exps/rigel_gg01/PREREG.md` | pre-registration | `12bbf2f3` |
+| `exps/khang/rigel_gg01/gg.py` | method: `kcenter_w`, `cc_expand`, `fit_task`, `ArmMemory`, `Stream`, `physical_bytes` | `4d91a437` |
+| `exps/khang/rigel_gg01/test_gg.py` | 7 tests (6 CPU, 1 CUDA parity) | `2514f190` |
+| `exps/khang/rigel_gg01/dev.py` | DEV driver: stream / metrics / gate | `dbadee23` |
+| `exps/khang/rigel_gg01/full.py` | FULL driver (written before DEV; not executed) | `26f0e2c2` |
+| `exps/khang/rigel_gg01/explore.py` | owner-requested exploratory diagnostic (§D.5), not gating | `0c2295a4` |
+| `exps/khang/rigel_gg01/PREREG.md` | pre-registration | `12bbf2f3` |
 
 The v1 primitives (`ops.greedy_kcenter`, `residual_moment`, `whitener`, `energy_whitened`, `energy_euclidean`, `metrics.*`) are imported from `rigel_cad/`, not copied.
 
@@ -139,7 +139,7 @@ The v1 primitives (`ops.greedy_kcenter`, `residual_moment`, `whitener`, `energy_
 **Command:**
 
 ```
-python -m pytest -q -p no:cacheprovider exps/rigel_gg01/test_gg.py
+python -m pytest -q -p no:cacheprovider exps/khang/rigel_gg01/test_gg.py
 ```
 
 **Results:**
@@ -182,7 +182,7 @@ python -m pytest -q -p no:cacheprovider exps/rigel_gg01/test_gg.py
 ### C.4 Pre-existing defect found (not GG-01; not fixed in this task)
 
 **The defect.**
-- `rigel_cad/data.py::ad2_mask_of` and `exps/nl03_multirate_01/final.py::ad2_mask_of` look up a mask by file stem only.
+- `rigel_cad/data.py::ad2_mask_of` and `exps/khang/nl03_multirate_01/final.py::ad2_mask_of` look up a mask by file stem only.
 - In MVTec AD 2 `test_public`, **every one of the 379 good images** shares its stem with a bad image, e.g. `good/000_regular.png` and `bad/000_regular.png`.
 - So every good image was given the defect mask of the same-named bad image.
 
@@ -308,7 +308,7 @@ The small MVTec gain (+0.019, on 3 classes and 60 images) has no CI. It contradi
 
 ## E. FULL benchmark results
 
-**Not run.** The DEV gate failed (`GG01_REJECTED_DEV`), and PREREG §6–7 allow FULL only after `GG01_DEV_PASS`. `exps/rigel_gg01/full.py` refuses to start without that verdict.
+**Not run.** The DEV gate failed (`GG01_REJECTED_DEV`), and PREREG §6–7 allow FULL only after `GG01_DEV_PASS`. `exps/khang/rigel_gg01/full.py` refuses to start without that verdict.
 
 The optional 27-task long-stream test was also not run, since it requires a sealed FULL verdict.
 
@@ -327,6 +327,6 @@ The optional 27-task long-stream test was also not run, since it requires a seal
 - **Robustness:** not applicable (negative effect).
 - **Physical memory:** matched exactly, at 10,747,400 B for both arms. This is above 8 MiB for v1 too, as documented.
 - **Paper contribution:** no revision. The v1 claim (slow level, E − F) is independently re-confirmed on this DEV stream: V1 − F = +0.035 [0.028, 0.047].
-- **Official method:** **RIGEL-CAD v1 remains official.** GG-01 stays an archived negative experiment under `exps/rigel_gg01/`.
+- **Official method:** **RIGEL-CAD v1 remains official.** GG-01 stays an archived negative experiment under `exps/khang/rigel_gg01/`.
 
 ---

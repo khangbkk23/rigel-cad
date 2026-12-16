@@ -1,5 +1,5 @@
 # rigel_cad/tests/test_equivalence.py
-"""Bitwise equivalence with the research code (needs CUDA, exps/ and $RIGEL_RESEARCH_CACHE; skipped otherwise)."""
+"""Bitwise equivalence with the research code (needs CUDA, exps/khang/ and $RIGEL_RESEARCH_CACHE; skipped otherwise)."""
 
 import json
 import os
@@ -22,9 +22,9 @@ need = pytest.mark.skipif(
 
 
 def _ctx():
-    from exps.nl03_multirate_01 import final as FN
-    from exps.nl03_multirate_01 import run as RN
-    from exps.nl03_pressure_00 import core as PC
+    from exps.khang.nl03_multirate_01 import final as FN
+    from exps.khang.nl03_multirate_01 import run as RN
+    from exps.khang.nl03_pressure_00 import core as PC
 
     G = PC.bind()
     PC.use(G, 'mpdd')
@@ -33,7 +33,7 @@ def _ctx():
 
 @need
 def test_orders_match_registered():
-    from exps.nl03_multirate_01 import final as FN
+    from exps.khang.nl03_multirate_01 import final as FN
     from rigel_cad import data
 
     for ds in ('mvtec', 'visa', 'mpdd'):
@@ -43,7 +43,7 @@ def test_orders_match_registered():
 
 @pytest.fixture
 def restore_torch_globals():
-    """The research encoder loader (exps.nar_pilot_00.full.configure) switches the whole process to deterministic
+    """The research encoder loader (exps.khang.nar_pilot_00.full.configure) switches the whole process to deterministic
     algorithms, 2 CPU threads and a 5 GiB memory cap. The locked grids were computed without those settings, so they
     must not leak into later tests (test_stream_grids_bitwise fails after this test otherwise)."""
     det, warn = torch.are_deterministic_algorithms_enabled(), torch.is_deterministic_algorithms_warn_only_enabled()
@@ -63,10 +63,10 @@ def test_encoder_tokens_bitwise(restore_torch_globals):
     written in an earlier software/hardware environment; against them the difference is at most one fp16 ulp on a
     tiny fraction of entries (measured 2026-11-26: max 6.1e-5 on 0.0045 % of entries)."""
     FN, RN, PC, G = _ctx()
-    from exps.bench_g3 import run as G0
-    from exps.dinomaly import encoder as E
-    from exps.nanm_r0 import audit as A
-    from exps.nar_b14_01 import run as b14
+    from exps.khang.bench_g3 import run as G0
+    from exps.khang.dinomaly import encoder as E
+    from exps.khang.nanm_r0 import audit as A
+    from exps.khang.nar_b14_01 import run as b14
     from rigel_cad.encoders import RigelDinoEncoder
 
     ex = PC.extract_rec(G, 'mpdd')
@@ -135,12 +135,12 @@ need_q4 = pytest.mark.skipif(
 
 @need_q4
 def test_int4_triangular_bitwise_research():
-    """storage='int4_triangular' == the research Q4T implementation (exps/rigel_q8/d1.py::ArmQ4 via
-    exps/rigel_cc01/cc.Stream, fed the cached v1 fits): int4 codes, scales, fp32 triangle, count and whitener after
+    """storage='int4_triangular' == the research Q4T implementation (exps/khang/rigel_q8/d1.py::ArmQ4 via
+    exps/khang/rigel_cc01/cc.Stream, fed the cached v1 fits): int4 codes, scales, fp32 triangle, count and whitener after
     every task, every stage's grid (cached RIGEL-CC-01 grids) and the persisted state, MPDD order a seed 2711."""
     FN, RN, PC, G = _ctx()
-    from exps.rigel_cc01 import cc
-    from exps.rigel_gg01 import gg
+    from exps.khang.rigel_cc01 import cc
+    from exps.khang.rigel_gg01 import gg
     from rigel_cad import RigelCAD, RigelConfig
 
     order = FN.bench_order('mpdd', 'a')

@@ -15,17 +15,17 @@
    "cache": "results/hope_cad/calm02/features/mvtec/{task}_{train,test}.pt (CUDA, TF32 off); MANIFEST sha256 in CACHE_HASH_CHECK.json; 30/30 files verified"
   },
   "memory_read": {
-   "bank": "decoded rows exactly as stored (FP32 as-is; UINT8 via xmin + step*q in FP64 then FP32, exps/calm02/score.decode; PQ via codebook lookup, to be specified in 01A)",
+   "bank": "decoded rows exactly as stored (FP32 as-is; UINT8 via xmin + step*q in FP64 then FP32, exps/khang/calm02/score.decode; PQ via codebook lookup, to be specified in 01A)",
    "distance": "unsquared Euclidean",
-   "precision": "exact FP64 minimum (exps/task_p/p0_normal_support.distances semantics). The calm02 Scorer (FP32 argmin, FP64 recompute) is permitted only as an accelerator after a preregistered parity check on the probe set (report max |delta| and NN-identity disagreements).",
+   "precision": "exact FP64 minimum (exps/khang/task_p/p0_normal_support.distances semantics). The calm02 Scorer (FP32 argmin, FP64 recompute) is permitted only as an accelerator after a preregistered parity check on the probe set (report max |delta| and NN-identity disagreements).",
    "scope": "GLOBAL over all occupied rows; no category id; no position restriction; no per-category calibration",
    "ties": "lowest row index"
   },
   "patch_score": "s(p) = min_{m in decoded bank} ||z_p - m||_2",
   "spatial_postprocess": "none (no Gaussian smoothing)",
-  "native_map": "28x28 -> native HxW bilinear, align_corners=False, antialias=False (exps/task_p/p1_readout.native_map); masks never resized",
+  "native_map": "28x28 -> native HxW bilinear, align_corners=False, antialias=False (exps/khang/task_p/p1_readout.native_map); masks never resized",
   "image_score_primary": "max over 784 patch scores",
-  "image_score_secondary_report_only": "CADIC Eq.(9), b=9 (exps/calm02/score.Scorer.image_cadic)",
+  "image_score_secondary_report_only": "CADIC Eq.(9), b=9 (exps/khang/calm02/score.Scorer.image_cadic)",
   "why": [
    "Only scorer family shared by P1, CALM-01/02, CADIC-compatible and AD-02 (global arms) on one verified encoder lineage; CALM-02A reproduced P1's published APs exactly from P1's predictions with this metric path.",
    "Global max-patch NN is 1-Lipschitz in the Hausdorff distance between banks, so selection/quantisation/drift distortions are directly measurable and boundable; CADIC Eq.(9) depends on the bank's local neighbourhood and is not covered by that bound.",

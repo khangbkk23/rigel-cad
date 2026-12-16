@@ -34,9 +34,9 @@
   ],
   "phase_S_runnable_as_amended": true,
   "files_sha256": {
-    "exps/scrc_p1_lite_00/protocol.py": "1c35d01eb20d6b99995dba00bf86273f9613bc0cf7253f2c537b7dc7f675930d",
-    "exps/scrc_p1_lite_00/score.py": "cfd7e0a69c9a2c69ead70e1704e7b9fb9185f46e079e66c9e8e32571d888ceaf",
-    "exps/scrc_p1_lite_00/test_p1_lite.py": "5dd4225e153f6b9a1a818905b96bd6a5159c460a767b2a61113d6b143a1a813b",
+    "exps/khang/scrc_p1_lite_00/protocol.py": "1c35d01eb20d6b99995dba00bf86273f9613bc0cf7253f2c537b7dc7f675930d",
+    "exps/khang/scrc_p1_lite_00/score.py": "cfd7e0a69c9a2c69ead70e1704e7b9fb9185f46e079e66c9e8e32571d888ceaf",
+    "exps/khang/scrc_p1_lite_00/test_p1_lite.py": "5dd4225e153f6b9a1a818905b96bd6a5159c460a767b2a61113d6b143a1a813b",
     "protocols/plans/scrc_p1_lite_00_prereg_amendment_01.json": "c24266eb74fd0b56823d10246ed7c493e4f293c1644688f0f89be3355b023a11"
   },
   "tests": {

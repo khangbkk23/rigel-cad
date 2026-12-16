@@ -18,8 +18,8 @@ from pathlib import Path
 import torch
 from torch.nn import functional as F
 
-from exps.hope_image_synchronous_memory import ImageSynchronousMemory, aggregate_image_statistics
-from exps.ol03.hope_outer_learning_p1_v1 import (
+from exps.khang.hope_image_synchronous_memory import ImageSynchronousMemory, aggregate_image_statistics
+from exps.khang.ol03.hope_outer_learning_p1_v1 import (
     CENTERS,
     MEMORIES,
     checkpoint_payload,
@@ -46,9 +46,9 @@ LOCKED_SOURCES = (
     "models/hope_cad/self_modifying_titans.py",
     "models/hope_cad/continuum_memory.py",
     "models/hope_cad/hope_block.py",
-    "exps/hope_image_synchronous_memory.py",
-    "exps/hope_update_stabilization.py",
-    "exps/test_hope_image_synchronous_memory.py",
+    "exps/khang/hope_image_synchronous_memory.py",
+    "exps/khang/hope_update_stabilization.py",
+    "exps/khang/test_hope_image_synchronous_memory.py",
 )
 
 

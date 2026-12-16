@@ -47,13 +47,13 @@
     }
   ],
   "files_sha256": {
-    "exps/scrc_p1_lite_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "exps/scrc_p1_lite_00/protocol.py": "c90d36d31d5bb8aaabf2bfcd4ba1acfac9d170f875b813193a37c94cb5f14589",
-    "exps/scrc_p1_lite_00/custody.py": "e9e08970344f926f4e405f8f6cab85feebbbcb1e3b1c8e9a44c753b79d8e598f",
-    "exps/scrc_p1_lite_00/support.py": "70a9f65081f9ca6aa22085df001d5d243051c382a375ccd89007ca4f7ec79ca8",
-    "exps/scrc_p1_lite_00/hybrid.py": "9b7a782b54fe0f090332d242d08b4ce5154961be099369ff2ae73f4fea8e4545",
-    "exps/scrc_p1_lite_00/score.py": "68d3d14df020e356092a589a48b844debaf9789414780dbff0b2f87937e9169d",
-    "exps/scrc_p1_lite_00/evaluate.py": "a88284dca6ba1ddee778bc257ae56c78b40d2660ab6ccac7c8caf8877bef597f",
-    "exps/scrc_p1_lite_00/test_p1_lite.py": "43c4ead558635e6e79332992a7596cd7eeda7c558e2692c93d91cd1379523268"
+    "exps/khang/scrc_p1_lite_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exps/khang/scrc_p1_lite_00/protocol.py": "c90d36d31d5bb8aaabf2bfcd4ba1acfac9d170f875b813193a37c94cb5f14589",
+    "exps/khang/scrc_p1_lite_00/custody.py": "e9e08970344f926f4e405f8f6cab85feebbbcb1e3b1c8e9a44c753b79d8e598f",
+    "exps/khang/scrc_p1_lite_00/support.py": "70a9f65081f9ca6aa22085df001d5d243051c382a375ccd89007ca4f7ec79ca8",
+    "exps/khang/scrc_p1_lite_00/hybrid.py": "9b7a782b54fe0f090332d242d08b4ce5154961be099369ff2ae73f4fea8e4545",
+    "exps/khang/scrc_p1_lite_00/score.py": "68d3d14df020e356092a589a48b844debaf9789414780dbff0b2f87937e9169d",
+    "exps/khang/scrc_p1_lite_00/evaluate.py": "a88284dca6ba1ddee778bc257ae56c78b40d2660ab6ccac7c8caf8877bef597f",
+    "exps/khang/scrc_p1_lite_00/test_p1_lite.py": "43c4ead558635e6e79332992a7596cd7eeda7c558e2692c93d91cd1379523268"
   }
 }

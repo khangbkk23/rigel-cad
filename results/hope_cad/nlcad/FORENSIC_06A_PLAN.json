@@ -48,7 +48,7 @@
   "oracle_per_old_task": 8,
   "random_draws": 3
  },
- "source": "exps/nlcad/forensic_06a.py",
+ "source": "exps/khang/nlcad/forensic_06a.py",
  "source_sha256": "039249b8fa51eea7291088d74f44360eaab141fe1e2e7f59d16594d241bae239",
  "states": [
   7,

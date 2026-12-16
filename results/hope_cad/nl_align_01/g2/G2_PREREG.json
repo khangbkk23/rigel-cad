@@ -35,8 +35,8 @@
   "supported": "NL-FS_A, NL-SC and NL-CLO each >= 0.005 on Q2 with CI lower > 0, AND NL-RESET CI lower > 0 on Q2, AND old-normal held-out loss NL-ID <= 0.003"
  },
  "sources": {
-  "exps/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
-  "exps/nl_align_01/g2.py": "afdbec7084f537353be1a7a90da75b43c9227ba2576d6e9f663ba8255842339c"
+  "exps/khang/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/khang/nl_align_01/g2.py": "afdbec7084f537353be1a7a90da75b43c9227ba2576d6e9f663ba8255842339c"
  },
  "train_gen": "Q3",
  "utc": "2026-11-04T16:30:51.299724+00:00"

@@ -1,5 +1,5 @@
 {
- "capacity_semantics": "24 images in TOTAL over all completed tasks: 24 // k per completed task plus the remainder to the first completed tasks in a seed-fixed priority order (exps.rh01.common.allocation); members are prefixes of a seed-fixed per-class permutation, so later buffers are subsets of earlier ones; FS_B uses the identical buffer_index call (exps/nl_align_01/g1.py train(), lines ~411-413)",
+ "capacity_semantics": "24 images in TOTAL over all completed tasks: 24 // k per completed task plus the remainder to the first completed tasks in a seed-fixed priority order (exps.khang.rh01.common.allocation); members are prefixes of a seed-fixed per-class permutation, so later buffers are subsets of earlier ones; FS_B uses the identical buffer_index call (exps/khang/nl_align_01/g1.py train(), lines ~411-413)",
  "eval_only_note": "nonmembers were trained on at their acquisition stage (seen-but-not-replayed normals)",
  "exposed_defect_eval": "only results/hope_cad/nl_ret_00b/STAGE_TRAJECTORY.json (sealed real AP per stage)",
  "per_seed": {

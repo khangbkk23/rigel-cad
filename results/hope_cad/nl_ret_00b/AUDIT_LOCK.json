@@ -34,12 +34,12 @@
   }
  },
  "sources": {
-  "exps/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
-  "exps/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
-  "exps/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
-  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
-  "exps/nl_ret_00b/core.py": "df54076eb14b4693df64dd038ba15d84ef1f81757515308cc9fff2cc1f3fdd45",
-  "exps/nl_ret_00b/decomp.py": "03cdd3d4b0b122a16dc799a870aa15468b942336c748b64668212f97c107e53a"
+  "exps/khang/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/khang/nl_ret_00b/core.py": "df54076eb14b4693df64dd038ba15d84ef1f81757515308cc9fff2cc1f3fdd45",
+  "exps/khang/nl_ret_00b/decomp.py": "03cdd3d4b0b122a16dc799a870aa15468b942336c748b64668212f97c107e53a"
  },
  "task": "NL-RET-00B",
  "utc": "2026-11-05T16:35:54Z",

@@ -1,10 +1,10 @@
 {
   "status": "EXECUTION_COMPLETE_PROTOCOL_QUALIFIED",
   "sources_and_report": {
-    "exps/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
-    "exps/nar_warm_01/test_run.py": "a2f4ba2e03732cd817cd60ca80cc29fceca869e8c717a0853ef989cced86052a",
-    "exps/nar_pilot_00/cost.py": "3ef1f4fef964dfe32b482b88fe5dc3d60cacadecaabcdc605b501f40f1d3bbfa",
-    "exps/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+    "exps/khang/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/khang/nar_warm_01/test_run.py": "a2f4ba2e03732cd817cd60ca80cc29fceca869e8c717a0853ef989cced86052a",
+    "exps/khang/nar_pilot_00/cost.py": "3ef1f4fef964dfe32b482b88fe5dc3d60cacadecaabcdc605b501f40f1d3bbfa",
+    "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
     "protocols/task_nar_warm_01.md": "44f6949a64a4840eb21b542d1e91ec318e7c757628cbf5a64a79defe267b68dd",
     "protocols/reports/nar_improvement_audit_01.md": "cff5349aaf78a36d11d3016e7f60c05165766ef8f61c918d9c555e88ad257230",
     "protocols/reports/nar_warm_01.md": "98bdcd4fb9a9c6d562098e764ae67501126d386346432978b0ffc73a22a59efc"

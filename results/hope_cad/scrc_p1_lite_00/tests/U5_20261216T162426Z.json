@@ -1,0 +1,35 @@
+{
+  "decisions": {
+    "PRE": {
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/mvtec/bottle_test.pt": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/mvtec/bottle_train.pt": true,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_am03/DATASET_MANIFEST.json": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/mvtec/bottle/ground_truth/broken_large/000_mask.png": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/visa/candle_train.pt": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_c2_dom_sweep/eval/DOM_PQ_B2/x.json": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_c2_dom_sweep/streams/DOM_PQ_B2/ckpt_t14.pt": true
+    },
+    "S": {
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/mvtec/bottle_test.pt": true,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/mvtec/bottle_train.pt": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_am03/DATASET_MANIFEST.json": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/mvtec/bottle/ground_truth/broken_large/000_mask.png": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/mvtec/bottle/test/broken_large/000.png": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/visa/candle/Data/Masks/x.png": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_am03/cells/C1/x.json": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/other/METRICS.json": false
+    },
+    "L": {
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/mvtec/bottle_test.pt": true,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_am03/DATASET_MANIFEST.json": true,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/mvtec/bottle/ground_truth/broken_large/000_mask.png": true,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/mvtec/bottle/test/broken_large/000.png": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/other/DATASET_MANIFEST.json": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/data/visa/candle/Data/Masks/x.png": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/nl_sgm_01a_c2_dom_sweep/eval/x.json": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/calm02/features/mvtec/bottle_train.pt": false,
+      "/mnt/e/Development/Python/ContinualLearning/NestedLearningForCAD/NestedLearningForCAD/public/results/hope_cad/FINAL/x.json": false
+    }
+  },
+  "pass": true
+}

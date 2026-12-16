@@ -4,8 +4,8 @@
     "protocols/plans/nl_sgm_01a_am02_plan_v2.md": "a94ccd029880392249dc435f85bcea8c3ca96072b4a83aa2c4bca0dfbfb0f5a2",
     "protocols/reports/task_nl_sgm_01a_am02_results.md": "9c11913be3903ef1b884b4e9a2f0c43faf76f741ccafaf61bd1f17f3357c7f17",
     "protocols/reports/task_nsd_cad_predecision_audit.md": "9c7e848cabca620460f93d935f0057d589924ce69f28388ce149cb8607dfccad",
-    "exps/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
-    "exps/nl_sgm_01a/test_am03.py": "fa99cccb9bc5eeeace80cbba859809808247a263c9be8295bd17d0ea3429288e"
+    "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+    "exps/khang/nl_sgm_01a/test_am03.py": "fa99cccb9bc5eeeace80cbba859809808247a263c9be8295bd17d0ea3429288e"
   },
   "incident_log_sha256": "0c9a5f42150eda1b8a027f0deafd6baad90ae8feef295d9d4d350e79951e1069",
   "lock_sha256": "21f9809242e2169fa6615a1d2c3e7ee282377e742358ccb72f46f93b8350f481",

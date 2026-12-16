@@ -4,13 +4,13 @@
  "policy": "Only source-code corrections made before any anomaly metric was computed may be recorded here. Inputs, expected mask hashes, constants, decision bands and run order are immutable.",
  "source_amendments": [
   {
-   "path": "exps/calm/certify.py",
+   "path": "exps/khang/calm/certify.py",
    "old_sha256": "82db5a2b4836c541f7cfbdda91e6c66ac3aa237b00d2a4226cb66662be55110d",
    "new_sha256": "d12dc5ef6eb4793dee9fcf4dac164a9f624e3ade41c2bc161094c2d8f19cbf94",
    "reason": "boolean-indexing bug in violation_summary: image labels [N] were broadcast to [N,1] and indexed a [N,784] array. First A2 invocation raised IndexError after mask load, before any metric was computed or written. Fix is a pure indexing correction; no constant, band or statistic changed."
   },
   {
-   "path": "exps/calm/run.py",
+   "path": "exps/khang/calm/run.py",
    "old_sha256": "ba6f06ca599e7f39bc0f5985834083f6fd53b6ff1bfaa33fb04541e7b124193e",
    "new_sha256": "620b6c9af813bb08e9172070f059bd8eba8ef0bc21ab3e520fb72ef59044f07b",
    "reason": "verify_lock extended to honour this AMENDMENTS.json so post-lock source corrections are auditable rather than silently forcing a LOCK rebuild. No constant, band, group, cell or statistic changed."

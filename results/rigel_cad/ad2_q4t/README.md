@@ -1,7 +1,7 @@
 # MVTec AD 2: RIGEL-CAD Q4T submission (prepared 2026-12-12; the owner uploads)
 
 **Inputs and provenance**
-- Pre-registration: `exps/rigel_ad2_q4t/PREREG.md`, sha256 34df106b…, written before any map was generated.
+- Pre-registration: `exps/khang/rigel_ad2_q4t/PREREG.md`, sha256 34df106b…, written before any map was generated.
 - Run: `run_ad2_q4t.sh`, with `rigel_cad` 1.1.1 at 686ccd2, `storage=int4_triangular`, 8 MiB, seed 2711. Log:
   `run_ad2_q4t.log`.
 - Results JSON: `RESULTS_ad2_int4tri.json`.

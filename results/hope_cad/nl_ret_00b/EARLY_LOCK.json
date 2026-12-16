@@ -88,12 +88,12 @@
  ],
  "parity_rule": "stage == acquisition cells vs sealed M1 acq maps, max |diff| <= 1e-3",
  "sources": {
-  "exps/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
-  "exps/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
-  "exps/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
-  "exps/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
-  "exps/nl_align_02/m.py": "b5f9ae0f71e54de9cd38e0d07e6f392084463133c332e28de9bb04a948cec086",
-  "exps/nl_ret_00b/early.py": "10dccbdd8cb24cf75d81314115acd2ff1cc015110c45f90870affcc46e41efba"
+  "exps/khang/cadfinal/dino.py": "73e6e0e0fe99afa810393aaabf89c8aa65ecc67f0034ea3f4900a39c116a2504",
+  "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/khang/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/khang/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/khang/nl_align_02/m.py": "b5f9ae0f71e54de9cd38e0d07e6f392084463133c332e28de9bb04a948cec086",
+  "exps/khang/nl_ret_00b/early.py": "10dccbdd8cb24cf75d81314115acd2ff1cc015110c45f90870affcc46e41efba"
  },
  "trajectory_rule": "same exact streaming AP and Shapley factorial as decomp.py (frozen AUDIT_LOCK); transitions are descriptive, no new decision rule",
  "utc": "2026-11-05T16:40:43Z"

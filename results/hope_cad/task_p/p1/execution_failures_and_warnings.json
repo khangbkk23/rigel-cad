@@ -3,7 +3,7 @@
   "acquisition_attempts": 1,
   "non_experiment_failures": [
     {
-      "command": "python -m exps.task_p.p1_protocol verify",
+      "command": "python -m exps.khang.task_p.p1_protocol verify",
       "output": "RuntimeError: inherited artifact/source mismatch",
       "evidence": "inherited_verification_stdout.txt",
       "resolution": "precisely disclosed pre-existing P0c analysis_code.txt byte-ledger mismatch; numerical/source hashes intact; no original file changed"

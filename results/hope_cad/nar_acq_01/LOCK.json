@@ -1,14 +1,14 @@
 {
  "schema": "nar_acq_01_v1",
  "sources": {
-  "exps/nar_acq_01/run.py": "e62429f97d1810a7452d49c4a1205b5a4b6e1f6bdfb10b5c7234e2d29376bafe",
-  "exps/nar_acq_01/test_run.py": "b6a53d1dc004d1a60ee67dd4bfc679aa981a44dbbf18ea70c9a151451db72ba9",
-  "exps/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
-  "exps/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
-  "exps/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
-  "exps/nar_pilot_00/run.py": "28a0bd71f725d11c6263ed2e8968b21db0814afd6a88e728d78745e9e013921f",
-  "exps/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
-  "exps/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2"
+  "exps/khang/nar_acq_01/run.py": "e62429f97d1810a7452d49c4a1205b5a4b6e1f6bdfb10b5c7234e2d29376bafe",
+  "exps/khang/nar_acq_01/test_run.py": "b6a53d1dc004d1a60ee67dd4bfc679aa981a44dbbf18ea70c9a151451db72ba9",
+  "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+  "exps/khang/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+  "exps/khang/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+  "exps/khang/nar_pilot_00/run.py": "28a0bd71f725d11c6263ed2e8968b21db0814afd6a88e728d78745e9e013921f",
+  "exps/khang/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2"
  },
  "inputs": {
   "results/hope_cad/nar_full_15/nested/stage15.pt": "1c22c545fa33dc8d42fb03f0c108e1294f56edbc843bfcac5a29cf14a94e0d0f",

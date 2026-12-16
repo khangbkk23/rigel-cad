@@ -14,7 +14,7 @@ from pathlib import Path
 import torch
 import yaml
 
-from exps.hope_retention_stabilization import (
+from exps.khang.hope_retention_stabilization import (
     GATE2_CANDIDATE_NAMES,
     GATE2B_CANDIDATE_NAMES,
     HORIZON_TOKENS,
@@ -100,7 +100,7 @@ def run_one_image(seed: int, device_name: str) -> dict:
             "read_only_smt_geometry": read_only_geometry,
             "runtime_seconds": result["runtime_seconds"],
         }
-        from exps.hope_retention_stabilization import flatten_candidate_row
+        from exps.khang.hope_retention_stabilization import flatten_candidate_row
 
         row.update(flatten_candidate_row(result, x))
         candidate_rows.append(row)

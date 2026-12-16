@@ -6,7 +6,7 @@ Curated results of the thesis: summaries, metrics, tables, run ledgers and pre-r
 | Path | Content |
 |---|---|
 | `rigel_cad/` | RIGEL-CAD, the final method: streams, MVTec AD 2, speed benchmark, budget sweep, paper tables |
-| `hope_cad/<experiment>/` | Research experiments; `<experiment>` is the folder of the code in `exps/` |
+| `hope_cad/<experiment>/` | Research experiments; `<experiment>` is the folder of the code in `exps/khang/` |
 | `INDEX.jsonl` | One line per file: what it is and which code produced it |
 | `SUMMARY.md` | Per-experiment overview with headline numbers, generated from `INDEX.jsonl` |
 
@@ -18,7 +18,7 @@ Each line is a JSON object:
 |---|---|
 | `path` | File path from the repository root |
 | `group` | `rigel_cad` or `hope_cad` |
-| `experiment` | Experiment folder (`exps/<experiment>/` for `hope_cad`) |
+| `experiment` | Experiment folder (`exps/khang/<experiment>/` for `hope_cad`) |
 | `kind` | `results`, `metrics`, `summary`, `table`, `ledger`, `protocol`, `verification`, `notes` or `data` |
 | `description` | What the file contains (dataset, order, seed when the name says so) |
 | `code` | Code that produced the file |

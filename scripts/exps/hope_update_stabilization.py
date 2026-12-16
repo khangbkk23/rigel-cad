@@ -15,14 +15,14 @@ from typing import Any
 import torch
 import yaml
 
-from exps.hope_retention_stabilization import (
+from exps.khang.hope_retention_stabilization import (
     HORIZON_TOKENS,
     build_read_only_rms_reference,
     canonical_initial_states,
     load_cached_stream,
     write_table,
 )
-from exps.hope_update_stabilization import (
+from exps.khang.hope_update_stabilization import (
     UpdateMapping,
     flatten_term_summary,
     phase_a_mappings,
@@ -275,7 +275,7 @@ def run_gate2c(seed: int, device: str) -> dict[str, Any]:
     references = build_read_only_rms_reference(records, smt_state, cms_state, device)
     phase_a = phase_a_mappings()
     term_module = __import__(
-        "exps.hope_retention_stabilization", fromlist=["clone_smt_from_state"]
+        "exps.khang.hope_retention_stabilization", fromlist=["clone_smt_from_state"]
     ).clone_smt_from_state(smt_state, 768, device)
     _, _, term_rows = run_update_smt(
         term_module, records[0]["patches"].to(device), phase_a[0], event_id=1, capture_trace=True, capture_terms=True

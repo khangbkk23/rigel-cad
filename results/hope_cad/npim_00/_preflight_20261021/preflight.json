@@ -309,7 +309,7 @@
     "branch": "dikhang_space",
     "diff_stat": "",
     "head": "293dc2e46c36f088e6681f7be00c047cae7bc394",
-    "status_short": "?? exps/npim_cad/\n?? models/hope_cad/npim_cad.py\n?? models/hope_cad/npim_context.py\n?? models/hope_cad/npim_proximal.py\n?? models/hope_cad/npim_state.py\n?? scripts/exps/npim_cad/"
+    "status_short": "?? exps/khang/npim_cad/\n?? models/hope_cad/npim_cad.py\n?? models/hope_cad/npim_context.py\n?? models/hope_cad/npim_proximal.py\n?? models/hope_cad/npim_state.py\n?? scripts/exps/npim_cad/"
   },
   "leakage": {
     "corner": {
@@ -487,7 +487,7 @@
       "target_patch": 406
     }
   },
-  "protocol_path": "exps/npim_cad/protocol.md",
+  "protocol_path": "exps/khang/npim_cad/protocol.md",
   "protocol_sha256": "f33a99a1d26fc8affb8cc41515890ed043304c756def9884e0e14cfac60e4c9e",
   "stage": "A/B preflight",
   "started_utc": "2026-10-20T18:01:56Z"

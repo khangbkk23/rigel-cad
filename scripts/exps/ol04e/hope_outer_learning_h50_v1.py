@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 
-from exps.ol04e.hope_outer_learning_h50_v1 import run
+from exps.khang.ol04e.hope_outer_learning_h50_v1 import run
 
 
 def main() -> None:

@@ -3,13 +3,13 @@
  "audit_lock_sha256": "1098864777e853ba771b4a1b5dc6b83f980e72334792336e1df6a2d13faf96b8",
  "note": "written before FEATURE_TABLE/OUTCOME_TABLE exist; no new feature has been paired with an outcome before this point",
  "sources": {
-  "exps/nl_ret_01a/validate.py": "eb6859bf6378589510bd528cb4a11e0ed4ceb146c84cf879f16793c1c077ef8d",
-  "exps/nl_ret_02/common.py": "523a0526e58d8796ffe503b7ee0f5b101d8a4aa16f2a8cf0ac5e31ddeea97f48",
-  "exps/nl_ret_02/prereg.py": "8f0af0bccc64ef7a79300e70ea250aeeffaefb8d36d85e86025797389080ac01",
-  "exps/nl_ret_02/probe.py": "1274900ae60dc1e295e216c4fd3c37c840a408c8cd608ca7643ee1b390cc965d",
-  "exps/nl_ret_02/tables.py": "303436855123cb96bbfebb96e1255288f2df238b0eccb81846fe6c62e90e5680",
-  "exps/nl_ret_02/test_nl_ret_02.py": "e53c2ac2cc10e852bd27370f373a38167390c450d6c93d862edc211de7091719",
-  "exps/nl_ret_02/validate.py": "0b8afe9b6f05769bc074bbd343e14de1f9cc53cf8a08df0babfde52dba5e5f71"
+  "exps/khang/nl_ret_01a/validate.py": "eb6859bf6378589510bd528cb4a11e0ed4ceb146c84cf879f16793c1c077ef8d",
+  "exps/khang/nl_ret_02/common.py": "523a0526e58d8796ffe503b7ee0f5b101d8a4aa16f2a8cf0ac5e31ddeea97f48",
+  "exps/khang/nl_ret_02/prereg.py": "8f0af0bccc64ef7a79300e70ea250aeeffaefb8d36d85e86025797389080ac01",
+  "exps/khang/nl_ret_02/probe.py": "1274900ae60dc1e295e216c4fd3c37c840a408c8cd608ca7643ee1b390cc965d",
+  "exps/khang/nl_ret_02/tables.py": "303436855123cb96bbfebb96e1255288f2df238b0eccb81846fe6c62e90e5680",
+  "exps/khang/nl_ret_02/test_nl_ret_02.py": "e53c2ac2cc10e852bd27370f373a38167390c450d6c93d862edc211de7091719",
+  "exps/khang/nl_ret_02/validate.py": "0b8afe9b6f05769bc074bbd343e14de1f9cc53cf8a08df0babfde52dba5e5f71"
  },
  "utc": "2026-11-05T23:47:20Z"
 }

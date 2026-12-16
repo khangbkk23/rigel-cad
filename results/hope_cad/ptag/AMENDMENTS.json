@@ -4,7 +4,7 @@
   "analyze() on RANDOM fake proxies in the session scratchpad to catch crashes before the one-shot run; it exposes only the real-AP noise ceiling (a property of stored real AP replicates, not of any proxy)"
  ],
  "files": {
-  "exps/ptag/run.py": {
+  "exps/khang/ptag/run.py": {
    "amended_sha256": "4378a9e4725cdbb8ec70752ca43bb58e3995444b47a8bdf2972958032d336743",
    "change": "mkdir of results/hope_cad/ptag/synthetic and /scores before create-exclusive saves; verify_lock honours this record",
    "locked_sha256": "ab64b6fbb722ba1bcfe854fe50b3a97bbf868866ebe94de869fa7fdb6576d562",

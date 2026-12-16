@@ -113,7 +113,7 @@
   "max_hosts_per_category": 8,
   "n_neg": 64,
   "numerics": "D4prime_fp32core",
-  "objective_impl": "exps/nlcad/objectives_ret.py:RetentionRanking",
+  "objective_impl": "exps/khang/nlcad/objectives_ret.py:RetentionRanking",
   "outer": "retention_ret05b",
   "profile": null,
   "seed": 2711,

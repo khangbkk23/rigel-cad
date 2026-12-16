@@ -12,8 +12,8 @@
 
 - **New option.** `RigelCAD(RigelConfig(budget_mib=8, storage="int4_triangular"))` and
   `python -m rigel_cad stream … --storage int4_triangular` now run the Q4T algorithm inside the official package. The
-  code is a verbatim port of `exps/rigel_q8/d1.py::ArmQ4`, `quantize4`, `pack4` and `unpack4`, and of
-  `exps/rigel_q8/q8.py::dequantize`, `tri_pack` and `tri_unpack`. The package does not import `exps/`.
+  code is a verbatim port of `exps/khang/rigel_q8/d1.py::ArmQ4`, `quantize4`, `pack4` and `unpack4`, and of
+  `exps/khang/rigel_q8/q8.py::dequantize`, `tri_pack` and `tri_unpack`. The package does not import `exps/khang/`.
 - **Default unchanged.** fp16 stays the default. Its computation, outputs, file names and checkpoint layout
   (`rigel-cad-state/1`) are unchanged.
   - fp16 grids are bitwise equal to the locked v1 grids at every stage on MVTec AD, VisA and MPDD (order a, seed 2711).
@@ -51,7 +51,7 @@
 
 **Starting state.**
 - HEAD `bc34f76`.
-- Working tree before the task: untracked `exps/rigel_q8/`, `exps/rigel_cc01/` and 5 `docs/reports/*.md`. No tracked
+- Working tree before the task: untracked `exps/khang/rigel_q8/`, `exps/khang/rigel_cc01/` and 5 `docs/reports/*.md`. No tracked
   modification.
 - All of these were preserved; none was edited.
 
@@ -59,10 +59,10 @@
 
 | Source | sha256 | Matches the RIGEL-CC-01 ledger |
 |---|---|---|
-| `exps/rigel_q8/q8.py` | `3d862fa284ba50675f6eb6c2f78ae4fc91981b7c1e4abcfe535e6d7fce68e5c6` | yes |
-| `exps/rigel_q8/d1.py` | `b044b4357f97d4eec23d7f5382ce8f0cc3cf8f5bbd46ff7da664a410a4d41102` | yes |
-| `exps/rigel_cc01/cc.py` | `314d5faefaf9e20c0c1c4705ebd8f318cdccb0b254e3cb8d7e7fe5adb44b4c3f` | yes |
-| `exps/rigel_gg01/gg.py` | `4d91a437d16c71a8d6cd2d33a05d2a8481ebbdb633dc8d7e3405a01f2714504d` | yes |
+| `exps/khang/rigel_q8/q8.py` | `3d862fa284ba50675f6eb6c2f78ae4fc91981b7c1e4abcfe535e6d7fce68e5c6` | yes |
+| `exps/khang/rigel_q8/d1.py` | `b044b4357f97d4eec23d7f5382ce8f0cc3cf8f5bbd46ff7da664a410a4d41102` | yes |
+| `exps/khang/rigel_cc01/cc.py` | `314d5faefaf9e20c0c1c4705ebd8f318cdccb0b254e3cb8d7e7fe5adb44b4c3f` | yes |
+| `exps/khang/rigel_gg01/gg.py` | `4d91a437d16c71a8d6cd2d33a05d2a8481ebbdb633dc8d7e3405a01f2714504d` | yes |
 
 **Semantics verified in the research code, and how they were ported.**
 
@@ -104,22 +104,22 @@ All of these were read only.
 | `rigel_cad/README.md` | rewritten as a standalone release README (§8) | `b7b50b7b0bd1909b` |
 | `rigel_cad/tests/test_unit.py` | +9 tests (§6) | `a9c3ffde393d0f6e` |
 | `rigel_cad/tests/test_equivalence.py` | + `test_int4_triangular_bitwise_research` | `ebf25a42117e0905` |
-| `exps/rigel_q4t_int/verify.py` (new directory) | integration verification driver (§3) | `ed5b236df8042f21` |
+| `exps/khang/rigel_q4t_int/verify.py` (new directory) | integration verification driver (§3) | `ed5b236df8042f21` |
 
 **Unchanged against HEAD (`git diff --quiet`):**
 - `rigel_cad/ops.py` (`020875417fc19cb7`), `encoders.py`, `metrics.py`, `readout.py`, `data.py`, `ad2.py`;
 - `bench.py` and `paper_tables.py`;
-- every file under `exps/` that existed before.
+- every file under `exps/khang/` that existed before.
 
 ---
 
 ## 3. Numerical equivalence evidence
 
 **Driver:** `results/rigel_cad/q4t_integration/run_verify.sh`, which runs
-`python -B -m exps.rigel_q4t_int.verify stream {mpdd,mvtec,visa}` and then `… summary`. It ran 06:54–07:49 on
+`python -B -m exps.khang.rigel_q4t_int.verify stream {mpdd,mvtec,visa}` and then `… summary`. It ran 06:54–07:49 on
 2026-11-27, on one GPU (RTX 4050 Laptop), torch as in `VERIFY_*.json`.
 
-**Inputs:** the canonical DINOv2 token caches, through `exps.nl03_pressure_00.core.bind()`. Train tokens come from
+**Inputs:** the canonical DINOv2 token caches, through `exps.khang.nl03_pressure_00.core.bind()`. Train tokens come from
 `fit_tokens(…, train_rows_sorted)`; test tokens from `G.load_test`.
 
 **Per task, for both backends,** the package ran its own `fit_task`. The research `cc.Stream(['Q4T'])` was fed the
@@ -252,7 +252,7 @@ only quantised from a final fp16 state.
 **Final run, after all changes** (`results/rigel_cad/q4t_integration/pytest_final.out`):
 
 ```
-python -m pytest -p no:cacheprovider rigel_cad/tests/test_unit.py rigel_cad/tests/test_equivalence.py exps/rigel_q8/test_q8.py -v
+python -m pytest -p no:cacheprovider rigel_cad/tests/test_unit.py rigel_cad/tests/test_equivalence.py exps/khang/rigel_q8/test_q8.py -v
 34 passed in 352.50s   (0 skipped, 0 failed)
 ```
 
@@ -345,7 +345,7 @@ All figures come from `results/rigel_cad/q4t_integration/VERIFY_{ds}_a2711.json`
 - No exploratory decision history appears in the API sections.
 
 **Preserved:** the existing experiment reports, result manifests, RIGEL-CC-01 selection provenance
-(`exps/rigel_cc01/SPEC.md`, the ledger, `GATE.json`, `ROBUST.json`) and `docs/reports/*` were not altered.
+(`exps/khang/rigel_cc01/SPEC.md`, the ledger, `GATE.json`, `ROBUST.json`) and `docs/reports/*` were not altered.
 
 **MVTec AD 2.** Nothing was rerun or resubmitted, as decided by the owner. The v1 results are preserved and attributed
 to fp16 / v1 only:
@@ -392,8 +392,8 @@ The commit holds one minimal local integration change set on `dikhang_space`. **
 
 **Included:**
 - the package: `rigel_cad/` (7 modified files + `storage.py`);
-- the verification driver: `exps/rigel_q4t_int/`;
-- the Q4T research sources that the equivalence test and the driver import: `exps/rigel_q8/`, `exps/rigel_cc01/`.
+- the verification driver: `exps/khang/rigel_q4t_int/`;
+- the Q4T research sources that the equivalence test and the driver import: `exps/khang/rigel_q8/`, `exps/khang/rigel_cc01/`.
   They were untracked before; they are committed unchanged and their hashes match the ledger;
 - the locked RIGEL-CC-01 reference results: `results/hope_cad/rigel_cc01/` JSONs, ledger and log;
 - the verification outputs: `results/rigel_cad/q4t_integration/` JSONs, logs, scripts and test outputs;

@@ -52,7 +52,7 @@ VIEW_CONTRACT = {
         "region_pixels": [24, 24],
         "masked_pixel_area": 9216,
         "fill_value": "normalized zero (ImageNet mean RGB)",
-        "oracle": "exps.ol04.hope_outer_learning_pilot_v1.mask_rgb",
+        "oracle": "exps.khang.ol04.hope_outer_learning_pilot_v1.mask_rgb",
         "view_contract": "ONE_SHARED_16_REGION_VIEW",
         "applied_before": "ViT feature extraction",
     },
@@ -94,8 +94,8 @@ def code_hashes() -> dict:
     files = {
         "this_script": Path(__file__),
         "cad ic_vit_v1": REPO_ROOT / "models/feature_extractors/cadic_vit_v1.py",
-        "mask_oracle": REPO_ROOT / "exps/ol04/hope_outer_learning_pilot_v1.py",
-        "centers_oracle": REPO_ROOT / "exps/ol03/hope_outer_learning_p1_v1.py",
+        "mask_oracle": REPO_ROOT / "exps/khang/ol04/hope_outer_learning_pilot_v1.py",
+        "centers_oracle": REPO_ROOT / "exps/khang/ol03/hope_outer_learning_p1_v1.py",
         "image_dataset": REPO_ROOT / "dataset/benchmark_protocol_v1.py",
         "manifest_builder": REPO_ROOT / "dataset/benchmark_manifest_v1.py",
         "preprocessing_reference": REPO_ROOT / "scripts/hope_cad/probe_real_features.py",
@@ -422,8 +422,8 @@ def extract_category(
         log(f"existing {view} cache for {category} failed validation; re-extracting")
         marker_path.unlink(missing_ok=True)
 
-    from exps.ol03.hope_outer_learning_p1_v1 import CENTERS
-    from exps.ol04.hope_outer_learning_pilot_v1 import mask_rgb
+    from exps.khang.ol03.hope_outer_learning_p1_v1 import CENTERS
+    from exps.khang.ol04.hope_outer_learning_pilot_v1 import mask_rgb
 
     if view == "masked_rgb16":
         if len(CENTERS) != 16 or tuple(CENTERS) != tuple((r, c) for r in (3, 10, 17, 24) for c in (3, 10, 17, 24)):
@@ -572,7 +572,7 @@ def check_direct_equivalence(extractor, dataset, view, rows, patches, feature_eq
     """Direct single-image extraction versus the assembled cache rows (bounded sample)."""
     import torch
 
-    from exps.ol04.hope_outer_learning_pilot_v1 import mask_rgb
+    from exps.khang.ol04.hope_outer_learning_pilot_v1 import mask_rgb
 
     indices = sorted({0, len(rows) // 2, len(rows) - 1})
     checked = []
@@ -781,7 +781,7 @@ def r1_split_eligibility(manifest: dict, payloads: dict) -> dict:
 def run_verify(direct_samples: int) -> dict:
     import torch
 
-    from exps.ol04.hope_outer_learning_pilot_v1 import mask_rgb
+    from exps.khang.ol04.hope_outer_learning_pilot_v1 import mask_rgb
     from scripts.exps.hope_image_synchronous_memory import feature_equivalence
     from scripts.hope_cad.probe_real_features import feature_metadata
 
