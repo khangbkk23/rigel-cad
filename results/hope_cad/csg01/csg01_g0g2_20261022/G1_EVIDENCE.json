@@ -1,0 +1,49 @@
+{
+  "command": "python -m pytest exps/khang/csg01 -q --junitxml=.../g1/pytest.xml",
+  "counts": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 30
+  },
+  "coverage": [
+    "deterministic FPS, quotas, uniqueness, medoid init, covering non-increase",
+    "random-support determinism and seed sensitivity",
+    "C exactly reuses B identities/counts; UINT8 encode/decode, constant vector, ties-to-even, L2 bound",
+    "Propositions 1-4 independent numerical oracle; ranking-margin condition; image-max bound; orientation",
+    "spatial indexing and cross-bin decoy exclusion; CPU float64 NN brute-force parity",
+    "state serialization, reload parity, tamper detection, create-exclusive writes, C/D and C/E byte ratios",
+    "causal prefix future-category poisoning; normal-only default-deny guard",
+    "rank/top-k/bootstrap structure; gate GO/negative/inconclusive and decision enums",
+    "G3 default-deny, prediction-seal-before-mask, synthetic native Pixel AP"
+  ],
+  "lock_sha256": "4aca8f0bddbecb7e6f6fc7b51334b07bc066b33087e93e7153998bbac91c3570",
+  "locked_utc": "2026-10-21T18:14:25Z",
+  "no_anomaly_attestation": "G1 read only normal train/good identities, the P0c normal stream protocol, the frozen normal feature cache and synthetic temporary fixtures.",
+  "passed": true,
+  "pytest_txt": {
+    "path": "g1/pytest.txt",
+    "sha256": "b454de51dbe823d8ac2362da34a2f5748ce9a5ca5df3bdf6b392e8b1902ee619"
+  },
+  "pytest_xml": {
+    "path": "g1/pytest.xml",
+    "sha256": "430cc464dd99ed9f6ea1d32ff6c6c651f592f08ea53e8864b51339b9cce71489"
+  },
+  "runtime_seconds": 12.763,
+  "schema": "csg01_g1_evidence_v1",
+  "source_hashes": {
+    "exps/khang/csg01/contract.py": "fc7dcacdc694f0d2fd60e1d1d60d9bef8b459005f53560f108ea80d452e4c622",
+    "exps/khang/csg01/diagnostics.py": "16d09919443a714bb50a57658e5d35f442080d67322d772a8da5db9040de4b3d",
+    "exps/khang/csg01/g0.py": "e5142613017bbe281ee4878f68638fb905d50129b991d601b2b3ca4ca4abbb7d",
+    "exps/khang/csg01/g3_design.py": "3fe2e954e416e47540f240ecf54ada0da262304df140fc0bd09ed407e6ab4d4c",
+    "exps/khang/csg01/quantize.py": "56f07f731ecfbe1618178d09352add5c547f0a3ba52236114de99a21a44214a4",
+    "exps/khang/csg01/run.py": "3d7b1b56a669dadb1b7e68f844cc52662b8fee8f013abb2f19a4dfb6aa4fd129",
+    "exps/khang/csg01/scoring.py": "5ea7779cf05c3b5bb9e64ac7a48fbe752e1301f9bc4b8a3571ce72d6476e8805",
+    "exps/khang/csg01/select.py": "2037a9cc917300e4b83f845d5c41ca3b732b8b24ff3d00889ec6169a95bb7470",
+    "exps/khang/csg01/test_g3_design.py": "65383c9df22e252452e44d62dc49d36083636348ca4dd99856eaf011dd2cf9e5",
+    "exps/khang/csg01/test_math_bounds.py": "5a534e765728de48c06e98afa15bdd1a905497461190c30971ef2b2bb0e778cc",
+    "exps/khang/csg01/test_metrics_and_decision.py": "af691b5cebc92de7175ba4b5b555f419e759c08baaadc01816655dd39742ba44",
+    "exps/khang/csg01/test_selection_quantization.py": "0c2f0045cb4de45716352dd3e695df27c1c624894759eb5788ea1f82b071b332",
+    "exps/khang/csg01/test_state_and_integrity.py": "6ef32ffec4a0b734302a7345f82ed4eb6519ea88de65eb6540414bd564db0c26"
+  }
+}

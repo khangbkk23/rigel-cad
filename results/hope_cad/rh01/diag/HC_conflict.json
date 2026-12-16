@@ -1,0 +1,486 @@
+{
+ "2711": {
+  "2": {
+   "bottle": {
+    "cos_new_old": 0.2508647808396768,
+    "cos_update_minus_gold": 0.0009561336504890133,
+    "members": 24
+   },
+   "cos_new_buffer": 0.2508647808396768,
+   "cos_update_minus_gbuf": 0.0009561336504890133,
+   "cos_update_minus_gnew": 0.0144565055043182
+  },
+  "3": {
+   "bottle": {
+    "cos_new_old": 0.10575681490512774,
+    "cos_update_minus_gold": 0.0039250379213124085,
+    "members": 12
+   },
+   "cos_new_buffer": 0.11864097458003744,
+   "cos_update_minus_gbuf": 0.006736892303464034,
+   "cos_update_minus_gnew": 0.015033685854920037
+  },
+  "4": {
+   "bottle": {
+    "cos_new_old": 0.06042969320454608,
+    "cos_update_minus_gold": 0.00010678258948843058,
+    "members": 8
+   },
+   "cos_new_buffer": 0.08634313596126578,
+   "cos_update_minus_gbuf": 0.0005331858868109678,
+   "cos_update_minus_gnew": 0.027878747049170243
+  },
+  "5": {
+   "bottle": {
+    "cos_new_old": 0.05436195176503037,
+    "cos_update_minus_gold": 0.0002940935848179038,
+    "members": 6
+   },
+   "carpet": {
+    "cos_new_old": 0.12388589737717287,
+    "cos_update_minus_gold": 0.00215548411381288,
+    "members": 6
+   },
+   "cos_new_buffer": 0.0932834357676908,
+   "cos_update_minus_gbuf": 0.001596290231360909,
+   "cos_update_minus_gnew": 0.021267943927461445
+  },
+  "6": {
+   "bottle": {
+    "cos_new_old": 0.13605068867363088,
+    "cos_update_minus_gold": 0.00047413358881974547,
+    "members": 5
+   },
+   "carpet": {
+    "cos_new_old": 0.05413653144840015,
+    "cos_update_minus_gold": 0.000498933438443319,
+    "members": 4
+   },
+   "cos_new_buffer": 0.21365276654800694,
+   "cos_update_minus_gbuf": 0.002014173763337065,
+   "cos_update_minus_gnew": 0.022625570901426067
+  },
+  "7": {
+   "bottle": {
+    "cos_new_old": 0.05458960337215206,
+    "cos_update_minus_gold": 0.007939605151776342,
+    "members": 4
+   },
+   "carpet": {
+    "cos_new_old": 0.14058751752841556,
+    "cos_update_minus_gold": 0.0047036053246891085,
+    "members": 4
+   },
+   "cos_new_buffer": 0.1380431818737709,
+   "cos_update_minus_gbuf": 0.01017340376485964,
+   "cos_update_minus_gnew": 0.015703623491845,
+   "hazelnut": {
+    "cos_new_old": 0.004793168771745409,
+    "cos_update_minus_gold": 0.004862141693798004,
+    "members": 4
+   }
+  },
+  "8": {
+   "bottle": {
+    "cos_new_old": 0.05250420346148848,
+    "cos_update_minus_gold": 0.003509273928978679,
+    "members": 4
+   },
+   "carpet": {
+    "cos_new_old": -0.048355834927441055,
+    "cos_update_minus_gold": 0.002415941312297061,
+    "members": 3
+   },
+   "cos_new_buffer": 0.008971002213996429,
+   "cos_update_minus_gbuf": 0.006383373379890319,
+   "cos_update_minus_gnew": 0.01743639031206054,
+   "hazelnut": {
+    "cos_new_old": -0.17391499504452385,
+    "cos_update_minus_gold": 0.0027654536829118353,
+    "members": 3
+   }
+  },
+  "9": {
+   "bottle": {
+    "cos_new_old": 0.21371763350793413,
+    "cos_update_minus_gold": 0.007849327355111966,
+    "members": 3
+   },
+   "carpet": {
+    "cos_new_old": 0.15544842139282852,
+    "cos_update_minus_gold": 0.0123965965934877,
+    "members": 3
+   },
+   "cos_new_buffer": 0.34600693380368763,
+   "cos_update_minus_gbuf": 0.011740985656941575,
+   "cos_update_minus_gnew": 0.020467160312805197,
+   "hazelnut": {
+    "cos_new_old": 0.18955965278860631,
+    "cos_update_minus_gold": 0.0032938335753456426,
+    "members": 3
+   }
+  },
+  "10": {
+   "bottle": {
+    "cos_new_old": -0.16022831793503972,
+    "cos_update_minus_gold": 0.003519071727936764,
+    "members": 3
+   },
+   "carpet": {
+    "cos_new_old": -0.02232887367105015,
+    "cos_update_minus_gold": 0.005904627373136503,
+    "members": 2
+   },
+   "cos_new_buffer": -0.10335881415399126,
+   "cos_update_minus_gbuf": 0.00550698730696905,
+   "cos_update_minus_gnew": 0.012471108870143173,
+   "hazelnut": {
+    "cos_new_old": 0.0695484601607505,
+    "cos_update_minus_gold": -0.00023753305274251666,
+    "members": 2
+   }
+  },
+  "11": {
+   "bottle": {
+    "cos_new_old": 0.05849731892146363,
+    "cos_update_minus_gold": 0.0014444147388487573,
+    "members": 3
+   },
+   "carpet": {
+    "cos_new_old": 0.10158421982001964,
+    "cos_update_minus_gold": 0.0029473256183241434,
+    "members": 2
+   },
+   "cos_new_buffer": 0.11558057312027638,
+   "cos_update_minus_gbuf": 0.004139106440952563,
+   "cos_update_minus_gnew": 0.02547366835805968,
+   "hazelnut": {
+    "cos_new_old": 0.07673885898881819,
+    "cos_update_minus_gold": 0.0017762656307282296,
+    "members": 2
+   }
+  },
+  "12": {
+   "bottle": {
+    "cos_new_old": 0.25930582002524516,
+    "cos_update_minus_gold": 0.000632350025654854,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": 0.17368026669397502,
+    "cos_update_minus_gold": 0.002757855212871708,
+    "members": 2
+   },
+   "cos_new_buffer": 0.3408907700985719,
+   "cos_update_minus_gbuf": 0.002609022787169721,
+   "cos_update_minus_gnew": 0.01700174547164391,
+   "hazelnut": {
+    "cos_new_old": 0.25029285101145626,
+    "cos_update_minus_gold": 0.00023220992746238804,
+    "members": 2
+   }
+  },
+  "13": {
+   "bottle": {
+    "cos_new_old": 0.07671439473667407,
+    "cos_update_minus_gold": 0.000789603188253724,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": 0.09592934764311928,
+    "cos_update_minus_gold": 0.0018858379853139982,
+    "members": 2
+   },
+   "cos_new_buffer": 0.285652472516423,
+   "cos_update_minus_gbuf": 0.0016001395093612747,
+   "cos_update_minus_gnew": 0.031881779050500936,
+   "hazelnut": {
+    "cos_new_old": 0.2267566221762761,
+    "cos_update_minus_gold": 0.0008256405953252766,
+    "members": 2
+   }
+  },
+  "14": {
+   "bottle": {
+    "cos_new_old": 0.1813947832991221,
+    "cos_update_minus_gold": 0.0007158886928261279,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": 0.1691488307496668,
+    "cos_update_minus_gold": 0.001779634972296135,
+    "members": 1
+   },
+   "cos_new_buffer": 0.32397360176116996,
+   "cos_update_minus_gbuf": 0.0016198315543208834,
+   "cos_update_minus_gnew": 0.02441697192427234,
+   "hazelnut": {
+    "cos_new_old": 0.18843362117884535,
+    "cos_update_minus_gold": 0.0008128884311654444,
+    "members": 2
+   }
+  },
+  "15": {
+   "bottle": {
+    "cos_new_old": -0.06951913342575784,
+    "cos_update_minus_gold": 0.003114713097642298,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": -0.1037781143229852,
+    "cos_update_minus_gold": 0.00835013196592134,
+    "members": 1
+   },
+   "cos_new_buffer": 0.024793152998034442,
+   "cos_update_minus_gbuf": 0.011864968684653823,
+   "cos_update_minus_gnew": 0.024239313015355132,
+   "hazelnut": {
+    "cos_new_old": 0.07772407231011702,
+    "cos_update_minus_gold": 0.005314308047193465,
+    "members": 2
+   }
+  }
+ },
+ "2712": {
+  "2": {
+   "bottle": {
+    "cos_new_old": 0.21653924563770785,
+    "cos_update_minus_gold": 0.0010192835981804847,
+    "members": 24
+   },
+   "cos_new_buffer": 0.21653924563770785,
+   "cos_update_minus_gbuf": 0.0010192835981804847,
+   "cos_update_minus_gnew": 0.01861168662809203
+  },
+  "3": {
+   "bottle": {
+    "cos_new_old": 0.10270013697419476,
+    "cos_update_minus_gold": 0.005267751137088833,
+    "members": 12
+   },
+   "cos_new_buffer": 0.13403802355763325,
+   "cos_update_minus_gbuf": 0.00779474073817373,
+   "cos_update_minus_gnew": 0.013394760802292708
+  },
+  "4": {
+   "bottle": {
+    "cos_new_old": 0.07960282520066708,
+    "cos_update_minus_gold": 0.00047006166921741464,
+    "members": 8
+   },
+   "cos_new_buffer": 0.11504226265618128,
+   "cos_update_minus_gbuf": 0.0012123963703386128,
+   "cos_update_minus_gnew": 0.017643213400835432
+  },
+  "5": {
+   "bottle": {
+    "cos_new_old": 0.0487653250490368,
+    "cos_update_minus_gold": 0.0003364833159609614,
+    "members": 6
+   },
+   "carpet": {
+    "cos_new_old": 0.23285939653011148,
+    "cos_update_minus_gold": 0.002242861359851857,
+    "members": 6
+   },
+   "cos_new_buffer": 0.15223107804095376,
+   "cos_update_minus_gbuf": 0.0017133194936519646,
+   "cos_update_minus_gnew": 0.020670883783483696
+  },
+  "6": {
+   "bottle": {
+    "cos_new_old": 0.08765343311845297,
+    "cos_update_minus_gold": 0.0014115957673046038,
+    "members": 5
+   },
+   "carpet": {
+    "cos_new_old": 0.040244832181232155,
+    "cos_update_minus_gold": 0.009765711519587312,
+    "members": 4
+   },
+   "cos_new_buffer": 0.1433975658777319,
+   "cos_update_minus_gbuf": 0.011475170896098385,
+   "cos_update_minus_gnew": 0.016639142018645813
+  },
+  "7": {
+   "bottle": {
+    "cos_new_old": 0.06312128155382242,
+    "cos_update_minus_gold": 0.0012491351964174992,
+    "members": 4
+   },
+   "carpet": {
+    "cos_new_old": 0.11587151252582614,
+    "cos_update_minus_gold": 0.003076775261361133,
+    "members": 4
+   },
+   "cos_new_buffer": 0.12044301827124357,
+   "cos_update_minus_gbuf": 0.004595452582885582,
+   "cos_update_minus_gnew": 0.03510389177257155,
+   "hazelnut": {
+    "cos_new_old": -0.010672366123691013,
+    "cos_update_minus_gold": 0.004207244493003613,
+    "members": 4
+   }
+  },
+  "8": {
+   "bottle": {
+    "cos_new_old": 0.17838523081579627,
+    "cos_update_minus_gold": 6.967600425512024e-05,
+    "members": 3
+   },
+   "carpet": {
+    "cos_new_old": 0.0651420542769305,
+    "cos_update_minus_gold": 0.01212431709253453,
+    "members": 3
+   },
+   "cos_new_buffer": 0.2504594376707137,
+   "cos_update_minus_gbuf": 0.007183623424127102,
+   "cos_update_minus_gnew": 0.01970956912237142,
+   "hazelnut": {
+    "cos_new_old": 0.03889012184087202,
+    "cos_update_minus_gold": 0.001759693254658063,
+    "members": 4
+   }
+  },
+  "9": {
+   "bottle": {
+    "cos_new_old": 0.010594537789190709,
+    "cos_update_minus_gold": 0.004241067086486571,
+    "members": 3
+   },
+   "carpet": {
+    "cos_new_old": -0.13675053960563316,
+    "cos_update_minus_gold": 0.012944926699773308,
+    "members": 3
+   },
+   "cos_new_buffer": -0.13859578515437096,
+   "cos_update_minus_gbuf": 0.012084449300050855,
+   "cos_update_minus_gnew": 0.02300023662597778,
+   "hazelnut": {
+    "cos_new_old": 0.12067777954418268,
+    "cos_update_minus_gold": 0.004304054139194192,
+    "members": 3
+   }
+  },
+  "10": {
+   "bottle": {
+    "cos_new_old": 0.12669021895556526,
+    "cos_update_minus_gold": -0.00039343501022329815,
+    "members": 3
+   },
+   "carpet": {
+    "cos_new_old": 0.02448464286897505,
+    "cos_update_minus_gold": 0.00475023269171081,
+    "members": 2
+   },
+   "cos_new_buffer": 0.09773119080572364,
+   "cos_update_minus_gbuf": 0.005095822273826669,
+   "cos_update_minus_gnew": 0.02037374002900204,
+   "hazelnut": {
+    "cos_new_old": 0.06338081493905488,
+    "cos_update_minus_gold": 0.0016847626726532747,
+    "members": 3
+   }
+  },
+  "11": {
+   "bottle": {
+    "cos_new_old": 0.06895719579760777,
+    "cos_update_minus_gold": 0.0010556951212138612,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": -0.15855022419205328,
+    "cos_update_minus_gold": 0.0028299508523782057,
+    "members": 2
+   },
+   "cos_new_buffer": 0.032101164042434634,
+   "cos_update_minus_gbuf": 0.00299427109166225,
+   "cos_update_minus_gnew": 0.02880753145618303,
+   "hazelnut": {
+    "cos_new_old": 0.09954367384744155,
+    "cos_update_minus_gold": 0.0012075259485506665,
+    "members": 3
+   }
+  },
+  "12": {
+   "bottle": {
+    "cos_new_old": 0.19270002956368926,
+    "cos_update_minus_gold": -0.001651071419757166,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": 0.08034710752551324,
+    "cos_update_minus_gold": 0.0016560333153919288,
+    "members": 2
+   },
+   "cos_new_buffer": 0.2753717800537659,
+   "cos_update_minus_gbuf": 0.0013804902099059642,
+   "cos_update_minus_gnew": 0.016470051027616166,
+   "hazelnut": {
+    "cos_new_old": 0.2136332818377826,
+    "cos_update_minus_gold": -0.00015250518341066008,
+    "members": 2
+   }
+  },
+  "13": {
+   "bottle": {
+    "cos_new_old": 0.09107994527664948,
+    "cos_update_minus_gold": 0.0005941872095990129,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": -0.04079438583611838,
+    "cos_update_minus_gold": 0.0017172077607020696,
+    "members": 2
+   },
+   "cos_new_buffer": 0.08680807954893033,
+   "cos_update_minus_gbuf": 0.001299414066048805,
+   "cos_update_minus_gnew": 0.026094395322400706,
+   "hazelnut": {
+    "cos_new_old": 0.10980368940075155,
+    "cos_update_minus_gold": 0.0007290111636801882,
+    "members": 2
+   }
+  },
+  "14": {
+   "bottle": {
+    "cos_new_old": 0.20117389844447622,
+    "cos_update_minus_gold": 0.0006746373629607909,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": 0.08920313818589065,
+    "cos_update_minus_gold": 0.0020575133634298604,
+    "members": 1
+   },
+   "cos_new_buffer": 0.31441552988206634,
+   "cos_update_minus_gbuf": 0.0018069929495021844,
+   "cos_update_minus_gnew": 0.02251714247371791,
+   "hazelnut": {
+    "cos_new_old": 0.19468375846661723,
+    "cos_update_minus_gold": 0.0006889231816066717,
+    "members": 2
+   }
+  },
+  "15": {
+   "bottle": {
+    "cos_new_old": -0.15745050685567563,
+    "cos_update_minus_gold": 0.00080937179632297,
+    "members": 2
+   },
+   "carpet": {
+    "cos_new_old": -0.11534469137722606,
+    "cos_update_minus_gold": 0.004612447419445651,
+    "members": 1
+   },
+   "cos_new_buffer": -0.13187710650871362,
+   "cos_update_minus_gbuf": 0.004565106420487263,
+   "cos_update_minus_gnew": 0.027244734949993663,
+   "hazelnut": {
+    "cos_new_old": -0.05859107187332644,
+    "cos_update_minus_gold": 0.0023438352307708753,
+    "members": 2
+   }
+  }
+ }
+}

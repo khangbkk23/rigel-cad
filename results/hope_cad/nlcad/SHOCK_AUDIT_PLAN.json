@@ -1,0 +1,262 @@
+{
+ "disclosure": "the shock rule (50-step training-loss peak >= 1.5 x the preceding minimum) was chosen in\nthe NLCAD-06B-WASHOUT after inspecting stages 7-8 of seed 2711, and that phase already printed the peak ratios of all\n15 stages of all three seeds and the bottle/carpet/hazelnut held-out changes of stages 7-15. The audit is therefore\nexploratory and not blind to those quantities; it reuses the same trajectories and is no independent confirmation.",
+ "eval_ids": {
+  "bottle": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "cable": [
+   149,
+   191,
+   154,
+   3,
+   86
+  ],
+  "capsule": [
+   29,
+   4,
+   218,
+   125,
+   207,
+   15
+  ],
+  "carpet": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "grid": [
+   199,
+   148,
+   69,
+   108,
+   200,
+   196
+  ],
+  "hazelnut": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "leather": [
+   24,
+   224,
+   10,
+   22,
+   214,
+   49
+  ],
+  "metal_nut": [
+   116,
+   127,
+   104,
+   71,
+   169,
+   212
+  ],
+  "pill": [
+   118,
+   28,
+   237,
+   126,
+   209,
+   149
+  ],
+  "screw": [
+   305,
+   237,
+   33,
+   116,
+   204,
+   216
+  ],
+  "tile": [
+   36,
+   2,
+   148,
+   61,
+   85,
+   77
+  ],
+  "toothbrush": [
+   4,
+   11,
+   24,
+   59,
+   42,
+   17
+  ],
+  "transistor": [
+   5,
+   157,
+   133,
+   17,
+   3
+  ],
+  "wood": [
+   99,
+   228,
+   61,
+   10,
+   235,
+   192
+  ],
+  "zipper": [
+   38,
+   31,
+   68,
+   232,
+   60,
+   186
+  ]
+ },
+ "n_eval": {
+  "bottle": 20,
+  "cable": 5,
+  "capsule": 6,
+  "carpet": 20,
+  "grid": 6,
+  "hazelnut": 20,
+  "leather": 6,
+  "metal_nut": 6,
+  "pill": 6,
+  "screw": 6,
+  "tile": 6,
+  "toothbrush": 6,
+  "transistor": 5,
+  "wood": 6,
+  "zipper": 6
+ },
+ "peak_lr_frac": 0.8,
+ "permutation": {
+  "B": 10000,
+  "seed": 6063
+ },
+ "r15_checkpoints": {
+  "2711": {
+   "1": "8a87c04633a712cb48b79cfff3585e0ff7ebd90600d1accf8e9d23c899af8736",
+   "10": "31928a046b47b1ec9dd33cbdc15dabad6a5dcc99c34de4f1f1e5904a4675a2fa",
+   "11": "047fbc1d08d726f8bd19b84cd0574cec3d38deb5acfe75e22f85474093605ba2",
+   "12": "3370e3c625d58fcae7221ecc611d6cdf6e354cfd7ac160c4b4ac7895495d4693",
+   "13": "7e943a1823db42ea6472dfa43f01007b8c1645704e6034289e68359d67be2053",
+   "14": "31a4048e47d9c8704aa31b7d1195ec7162afa1d7b3ca9d659cbc5f7be888db57",
+   "15": "cbd80cd9bc5d87ca79970687a2458222e1b1ad4cdb25b0377e32b0cfc2186d25",
+   "2": "e9cd134d25a4b212284df8895d42caa09e3562722bf7f0fb3a242c525b994f50",
+   "3": "7db54296df8f04a7a56499cce2092ca9c7dd69505711e688195efe1824eaa305",
+   "4": "6a4612b471f99398cbf1bdad67ed13f20f1812fbef38a25c985c9d917b6cbf6c",
+   "5": "82c6638b8334f8338319680be7da705735daa70fa9e85abf912c847391249108",
+   "6": "d18ce701674cabadc0b5c4eb9ba51c602e7f206f3eac3bf0a9b26a2b039017f4",
+   "7": "47efd34b5fc65ade6720fdce02f8a611e15e0df60cb32cadac9dca595bdd1320",
+   "8": "cc40921c78411687a68bf30e197843f15070200b1d8b8e9cf36d67603e8d088c",
+   "9": "4f9b741f60847a909fb0ecc2b17f38f2e3074599ede0929d7a98dac33e377ab6"
+  },
+  "2712": {
+   "1": "6c58457e39369c83bda386fad56a64d9729071fd2a757dab3848034acd00e0c1",
+   "10": "800ebf2fc903f8f61efc80c8de9aa3e1371674fd6f8b4ecdc7025a17c015b3ae",
+   "11": "dda524d472b12f15c21dad5aacce81dd2eb3a5d4ef8f3a5f666226b04822b1ca",
+   "12": "050602cebaf97a9917aee488c6db6223060e789e88350750045013ede3cfbd7a",
+   "13": "eea1ea37dbef2192ef18e7e7f5ba6af86d549c76a1d6745e9b38975e9f5e190c",
+   "14": "9f3d4a2bf904098a27a2a4a430f70e30cdd3815cb8039829d9dc8fe2c19ecad3",
+   "15": "234cc7ffcd16198733b845a2f9d96119efc565e3f4862ec39c76dcb3741e839b",
+   "2": "10759c0dcc29990cf93f78c9c14a3dbd1547e9abca41f2de4a978d033a4d5815",
+   "3": "fa7e46dd225dced00d7daac9094fb6a2655499b9e910ac707cb0da0000ae247a",
+   "4": "de1518fdbe8abfa8f52dac028d8010360f54170f5e8680e018d76c2841bc17ae",
+   "5": "b2533b2550a2510ebf7aeddd0a75fbbb4cc4d56894a565d1c4c18510c2dbc14f",
+   "6": "dd1df712d12137c457202c37ca1faa7954da3cdcb40763a06dc6b1c6724e0f4a",
+   "7": "1cd52ac1a1ad7891a820fa3f43414d14fddd0921e30ac75a70c1e5f06ed747ff",
+   "8": "89dd9d49a917c16e46b13a876edf3138190a1dda591654ddb30c044cd1856533",
+   "9": "5f4f091b786ac142d0d3afe94b2ff8aadfa4c97c79303d5d0b4f22ad9adaaeb6"
+  },
+  "2713": {
+   "1": "f99b10ab4521b2d6426c87f9d874e1cb89eee7f19ae91f439fb51f248a360693",
+   "10": "c60a0f7ded651cd19dcce781f684261744bd428dd66c6b43b11d5fe53c04b2b4",
+   "11": "b557c086f46326305305558d081106d2eff53dc31af28af86fb4518c5e9bc9ee",
+   "12": "b58d02ebfeeeb1f6e8265550dcad4452c6f962b40279ac412025b6d849b294db",
+   "13": "e06a951402a4f8392cc641df5356093d0e3cb23a2fefb16f52cb556346702d50",
+   "14": "de1618c00e7946a99021dc41769d05fcf79bda5de8f8d154332725ce093696cd",
+   "15": "84b87ab460a0dabcf695d3863841eeafaaf252391cc3de576f36d444a0c5aed3",
+   "2": "1ae3635b810501b3a075176f886e61bc2356ecd6d4f78e142e6801f216f64714",
+   "3": "e9d72b88447976af92ddfa9193f5881bb839adb5f14a2aed6b039af2549a9ccb",
+   "4": "06828b52d43421c2af681aa01d3090a3ef4aca1b12a769fad90382cb7dbb9d79",
+   "5": "b2b55a5b65278b55beb2b67a5ba76b1d79a5f40867c5f5011ec7a042a1b90dcd",
+   "6": "280d9b6549751690e15a357cba173034003745ed5bcf13fd74c04d47a61aaef5",
+   "7": "c7b711666f074a9697e7c66e998106c0b6eaf4ba92fc2a139cb5f54aab116c29",
+   "8": "e58f4551f4cc9960c82405e46c5129162c73741f26250613f60a9e62ab900187",
+   "9": "4be2f567bd21d496fb80b47f893b962d95b3df913dc73cb9493baac23b94861d"
+  }
+ },
+ "rules": {
+  "association": "shock vs non-shock transitions: difference of mean category-balanced damage (and tail, worst), per seed and pooled; descriptive p-value from a within-seed permutation of shock labels across that seed's transitions (B = 1e4). Transitions within a seed share one trajectory: not independent",
+  "categories": "cumulative damage L_c(theta_15) - L_c(theta_{t_c}) per category and seed; Spearman of the category ranking between seed pairs; share of the summed damage carried by the top category",
+  "damage": "for transition s (theta_{s-1} -> theta_s) and old category c (learned at t_c < s): d_c(s) = mean_c L(theta_s) - mean_c L(theta_{s-1}) (global-cosine loss; tail: map p99). Category-balanced = mean over old categories; worst = max over old categories. Transitions s = 2..15",
+  "drift": "||theta_s - theta_{s-1}|| per component group; Spearman with category-balanced damage (per seed, pooled); cumulative drift from theta_{t_c} versus cumulative damage per category",
+  "eval_set": "per category: DRF-01 held-out normals (bottle, carpet, hazelnut; never trained) or the 6 FORENSIC_06A 'eval' training normals (trained at acquisition, never held in the Replay buffer of any of the three seeds); exclusions: images held by any seed's buffer (cable#68, transistor#134)",
+  "limits": "no per-step update/gradient statistics exist for R15 (only for the 06B/06C runs, stages 7-9); shock detection is limited to 50-step resolution; no anomaly label is used and nothing is said about AP",
+  "peak_lr": "lr at the peak window's midpoint from the exact WarmCosine schedule of a 667-step stage; 'near peak LR' iff lr >= 0.8 x lr_max",
+  "recovery": "next-transition change d(s+1) after shock vs non-shock transitions; lag-1 correlation of the category-balanced damage series per seed; per category, fraction of positive d_c(s) followed by a negative d_c(s+1)",
+  "representativeness": "rank of stages 7 and 8 among stages 2-15 in shock ratio and in damage, per seed",
+  "shock": "stage s is a shock stage iff r_s = max_{w >= 2} L_w / min_{1 <= v < w} L_v >= 1.5, L_w = the w-th 50-step mean of the R15 training loss (loss_curve_every50; windows 0 and 1 are warm-up). Sensitivity: thresholds 1.3 and 2.0. Peak location = start step of the peak window",
+  "validation": "the CPU global-cosine means of bottle/carpet/hazelnut must reproduce the R15 records' heldout_normal global_cosine (max |diff| reported)"
+ },
+ "sensitivity_x": [
+  1.3,
+  2.0
+ ],
+ "shock_x": 1.5,
+ "source_sha256": "fbfb87919874274e1f6d6dd58f59c5519f6c9b6e8a7c48581a62817f60ec7099",
+ "task": "protocols/task_nlcad_06c_execution_and_shock_audit.md",
+ "task_sha256": "7ff461d3f31593849eab42c04f2c31b19e6e76f1a970c03b79d18a44911d9182",
+ "utc": "2026-10-29T05:07:24.735940+00:00"
+}

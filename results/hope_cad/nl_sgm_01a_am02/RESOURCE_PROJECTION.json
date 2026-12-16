@@ -1,0 +1,73 @@
+{
+ "arm_bytes": {
+  "C1_FPS_FP32": 7679427,
+  "C2_FPS_PQ": 7679953,
+  "C3_HASH_PQ": 7679953,
+  "C4_SAMEID_PQ": 635619
+ },
+ "arms": {
+  "A0_oracle_shared": {
+   "nn_s": 1510.2281415897303,
+   "projected_s": 1963.2965840666495,
+   "raw_s": 1510.2281415897303
+  },
+  "C1_FPS_FP32": {
+   "eval_s": 26.386308743088815,
+   "fps_s": 216.292544113056,
+   "projected_s": 315.4825087129883,
+   "raw_s": 242.67885285614483
+  },
+  "C2_FPS_PQ": {
+   "encode_s": 469.7281121557409,
+   "eval_s": 793.1836330890656,
+   "fps_s": 8735.280582255276,
+   "pq_fit_s": 160.24225330352783,
+   "projected_s": 13205.964955044694,
+   "raw_s": 10158.43458080361
+  },
+  "C3_HASH_PQ": {
+   "encode_s": 469.7281121557409,
+   "eval_s": 793.1836330890656,
+   "pq_fit_s": 160.24225330352783,
+   "projected_s": 1928.1001981128347,
+   "raw_s": 1483.1539985483344,
+   "select_s": 60.0
+  },
+  "C4_SAMEID_PQ": {
+   "encode_s": 7.69403061406179,
+   "eval_s": 26.386308743088815,
+   "projected_s": 44.30444116429579,
+   "raw_s": 34.080339357150606
+  },
+  "stream_read": {
+   "io_s": 56.242077696,
+   "projected_s": 73.11470100480001,
+   "raw_s": 56.242077696
+  }
+ },
+ "budget_B1": 7680000,
+ "caps": {
+  "disk_gb": 5.0,
+  "per_arm_h": 4.0,
+  "rss_gb": 12.0,
+  "total_wall_h": 16.0
+ },
+ "device": "cpu (canonical select_fps; CUDA not used for the projection)",
+ "fps_iterations": {
+  "2499": 37485,
+  "75121": 1126815
+ },
+ "gate": {
+  "fits_caps": true,
+  "reasons": []
+ },
+ "notes": [
+  "fps_s = exact per-boundary (quota x candidate rows) schedule x measured per-row-iteration cost",
+  "eval_s counts global and own-category NN for all seen SEL+EVAL probes at all 15 boundaries",
+  "C3 select_s is a 60 s allowance (hash sort); C4 reuses C1 identities",
+  "outcome_compute_performed: false"
+ ],
+ "safety_factor": 1.3,
+ "total_projected_h": 4.869517607807296,
+ "version": "NL-SGM-01A-AM02/v1"
+}

@@ -1,0 +1,123 @@
+{
+ "verdict": "COMPRESSION_ONLY",
+ "gates": {
+  "G0-1": {
+   "evicted_total": 36855,
+   "stages_logged": 12,
+   "pass": true
+  },
+  "G0-2": {
+   "delta": 0.039622659710320585,
+   "ci95": [
+    0.033007651567459106,
+    0.046539854258298874
+   ],
+   "pass": true
+  },
+  "G0-3": {
+   "delta": 0.00821464170109143,
+   "ci95": [
+    0.00192442093975842,
+    0.014199472963809967
+   ],
+   "pass": false
+  }
+ },
+ "secondary": {
+  "delta": 0.007376033474098542,
+  "ci95": [
+   0.0038265190087258816,
+   0.012024314142763615
+  ],
+  "label": "SLOW_ACCUMULATION_SIGNAL_UNDER_PRESSURE"
+ },
+ "primary_cell": "VisA a|2711 8 MiB, old tasks 1..T-1, macro final native Pixel AP",
+ "s33_descriptive": {
+  "G0-1": {
+   "evicted_total": 58230,
+   "stages_logged": 33,
+   "pass": true
+  },
+  "G0-2": {
+   "delta": 0.07707693777047098,
+   "ci95": [
+    0.07098198682069778,
+    0.08348768949508667
+   ],
+   "pass": true
+  },
+  "G0-3": {
+   "delta": 0.015517030027695,
+   "ci95": [
+    0.010241570882499218,
+    0.02070193737745285
+   ],
+   "pass": true
+  },
+  "verdict": "PRESSURE_CONFIRMED",
+  "secondary": {
+   "delta": 0.010997460689395666,
+   "ci95": [
+    0.007824057713150978,
+    0.014418771490454674
+   ],
+   "label": "SLOW_ACCUMULATION_SIGNAL_UNDER_PRESSURE"
+  }
+ },
+ "mechanical": {
+  "M2_U_vs_EVAL01_N0_bitwise": true,
+  "M3_binned_vs_exact": {
+   "max_abs": 0.00015798683915246858,
+   "n": 48,
+   "pass": true
+  },
+  "M4_budget_assertions": "never fired (a violation raises BudgetViolation and aborts the cell)",
+  "eviction_invariants": true
+ },
+ "budget": {
+  "gpu_wall_s": 10619.184169769287,
+  "cpu_wall_s": 21212.217819690704,
+  "ceiling_gpu_s": 36000.0,
+  "budget_stop": false,
+  "base_ceiling_gpu_s": 21600,
+  "amendment": "A1: owner raised the GPU wall ceiling 6 -> 10 h (2026-11-24)",
+  "budget_stop_note": null
+ },
+ "exposure": "EXPOSED-DEV; diagnostic only; no promotion",
+ "mvtec_descriptive": {
+  "G0-1": {
+   "evicted_total": 13229,
+   "stages_logged": 15,
+   "pass": true
+  },
+  "G0-2": {
+   "delta": 0.02817681218896595,
+   "ci95": [
+    0.022840838879346848,
+    0.0332452692091465
+   ],
+   "pass": true
+  },
+  "G0-3": {
+   "delta": 0.008904644421168784,
+   "ci95": [
+    0.00559226144105196,
+    0.012398118153214455
+   ],
+   "pass": false
+  },
+  "verdict": "COMPRESSION_ONLY",
+  "secondary": {
+   "delta": 0.007463195494243013,
+   "ci95": [
+    0.002937883138656616,
+    0.012116564437747002
+   ],
+   "label": "SLOW_ACCUMULATION_SIGNAL_UNDER_PRESSURE"
+  }
+ },
+ "amendments": [
+  "A1: GPU ceiling 6 -> 10 h",
+  "A2: MVTec AD stream added and run first; tail rule per-cell"
+ ]
+}

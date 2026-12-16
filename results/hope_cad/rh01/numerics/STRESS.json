@@ -1,0 +1,70 @@
+{
+ "lr": 0.0011839443531556958,
+ "original": {
+  "first": [
+   {
+    "grad_norm": NaN,
+    "iteration": 62,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 72,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 73,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 134,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 136,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 137,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 138,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 140,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 141,
+    "loss": NaN
+   },
+   {
+    "grad_norm": NaN,
+    "iteration": 142,
+    "loss": NaN
+   }
+  ],
+  "loss_last100": NaN,
+  "nonfinite_steps": 867,
+  "params_finite": true,
+  "seconds": 551.1551873930002
+ },
+ "patched": {
+  "first": [],
+  "loss_last100": 0.051928404718637466,
+  "nonfinite_steps": 0,
+  "params_finite": true,
+  "seconds": 713.404098676001
+ },
+ "start": "J15 seed 2712 replayed state at iteration 4758",
+ "steps": 1000
+}

@@ -1,0 +1,97 @@
+{
+  "parity_max_abs_vs_calm02a": {
+    "bottle_00": 0.0,
+    "bottle_14": 0.0,
+    "carpet_03": 0.0,
+    "carpet_14": 0.0,
+    "hazelnut_05": 0.0,
+    "hazelnut_14": 0.0
+  },
+  "q": 0.99,
+  "radius": 4,
+  "share_patches_bank_above_tau": {
+    "bottle_00": 0.12512755102040815,
+    "bottle_14": 0.1996173469387755,
+    "carpet_03": 0.07079081632653061,
+    "carpet_14": 0.12200255102040816,
+    "hazelnut_05": 0.0375,
+    "hazelnut_14": 0.05057397959183674
+  },
+  "tau": {
+    "0": {
+      "n_patches": 163856,
+      "task": "bottle",
+      "tau": 9.357292864003588
+    },
+    "1": {
+      "n_patches": 175616,
+      "task": "cable",
+      "tau": 14.377726755572144
+    },
+    "2": {
+      "n_patches": 171696,
+      "task": "capsule",
+      "tau": 9.168074127083846
+    },
+    "3": {
+      "n_patches": 219520,
+      "task": "carpet",
+      "tau": 13.197591034597197
+    },
+    "4": {
+      "n_patches": 206976,
+      "task": "grid",
+      "tau": 15.367915039790418
+    },
+    "5": {
+      "n_patches": 306544,
+      "task": "hazelnut",
+      "tau": 15.682952626625612
+    },
+    "6": {
+      "n_patches": 192080,
+      "task": "leather",
+      "tau": 14.508298189034063
+    },
+    "7": {
+      "n_patches": 172480,
+      "task": "metal_nut",
+      "tau": 14.649482360631666
+    },
+    "8": {
+      "n_patches": 209328,
+      "task": "pill",
+      "tau": 11.508106218412749
+    },
+    "9": {
+      "n_patches": 250880,
+      "task": "screw",
+      "tau": 17.086307252740664
+    },
+    "10": {
+      "n_patches": 180320,
+      "task": "tile",
+      "tau": 16.379846863974464
+    },
+    "11": {
+      "n_patches": 47040,
+      "task": "toothbrush",
+      "tau": 13.363199957220656
+    },
+    "12": {
+      "n_patches": 166992,
+      "task": "transistor",
+      "tau": 16.92328897003122
+    },
+    "13": {
+      "n_patches": 193648,
+      "task": "wood",
+      "tau": 17.870134125981668
+    },
+    "14": {
+      "n_patches": 188160,
+      "task": "zipper",
+      "tau": 12.19737652596274
+    }
+  }
+}

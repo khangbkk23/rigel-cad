@@ -1,0 +1,7 @@
+{
+ "command": "pytest -q -s -p no:cacheprovider exps/khang/nl03_pressure_00/test_core.py",
+ "returncode": 0,
+ "summary": "6 passed in 37.92s",
+ "pass": true,
+ "seconds": 38.758126974105835
+}

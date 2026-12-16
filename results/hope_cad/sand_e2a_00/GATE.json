@@ -1,0 +1,48 @@
+{
+ "G1_gain": true,
+ "G2_lower_bound": true,
+ "G3_auroc": true,
+ "best_single_image_auroc": 0.919951919418113,
+ "best_single_pixel_ap": 0.5381271260937756,
+ "best_single_pixel_ap_arm": "TH_P",
+ "bootstrap": {
+  "B": 10000,
+  "hi": 0.06403507123047715,
+  "lo": 0.01514434398186207,
+  "point": 0.037630645458490646,
+  "seed": 20261116,
+  "unit": "category"
+ },
+ "calib_sha256": "a9e8a122cb89c5a0600abb490b0a139cd6e6bb1a0493d0e3efbfb867b7eeddde",
+ "final_image_auroc": 0.9329920868815551,
+ "final_pixel_ap_gain": 0.03763064545849082,
+ "lock_sha256": "6bee0362258adb70febb12673d515c66ad25c859d2e109d52fd44015d019cd37",
+ "parity": {
+  "a3_image_auroc": 0.0,
+  "a3_pixel_ap": 0.0,
+  "d1_calib_rel_max": 0.0,
+  "d1_image_auroc": 0.0,
+  "d1_pixel_ap": 0.0,
+  "frozen_calib_exact": 15
+ },
+ "pass": true,
+ "single_macro_pixel_ap": {
+  "A1": 0.5312241425306976,
+  "A2": 0.5322794415889963,
+  "TH_P": 0.5381271260937756
+ },
+ "thresholds": {
+  "boot_B": 10000,
+  "boot_lower_bound_gt": 0.0,
+  "boot_seed": 20261116,
+  "max_final_image_auroc_loss": 0.01,
+  "min_final_pixel_ap_gain": 0.01,
+  "single_detectors": [
+   "A1",
+   "A2",
+   "TH_P"
+  ]
+ },
+ "utc": "2026-11-16T16:46:47Z",
+ "verdict": "E2A_FUSION_SUPPORTED"
+}

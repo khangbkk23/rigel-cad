@@ -1,0 +1,43 @@
+{
+ "H": {
+  "CLO": 32,
+  "NL": 32,
+  "RESET": 32,
+  "SC": 1
+ },
+ "arms": [
+  "NL",
+  "SC",
+  "RESET",
+  "CLO"
+ ],
+ "diag_gen": "Q2",
+ "dim": {
+  "CLO": 1,
+  "NL": 3,
+  "RESET": 3,
+  "SC": 3
+ },
+ "g1_prereg": "928e2674abd30ae78689945b70308b6e358d3d26c0dc745195e18f6556e265a0",
+ "gate": {
+  "harm_max": 0.003,
+  "nl_min": 0.005
+ },
+ "launch_condition": "G1_DECISION.json verdict == OBJECTIVE_OPTIMIZATION_TRANSFER_SUPPORTED",
+ "lr_psi": 0.05,
+ "rho_max": 0.5,
+ "rules": {
+  "contrasts": "stage-9 synthetic patch AP on DIAG hosts (G1 metric and bootstrap), seed-mean, paired: NL-FS_A, NL-SC, NL-CLO, NL-RESET on Q2 (diagnostic) and Q3 (training generator, held-out hosts)",
+  "inconclusive": "otherwise",
+  "objective_only": "neither supported nor rejected, and NL-FS_A on Q2 CI contains 0",
+  "real": "descriptive only (exposed MVTec): Delta_objective = FS_A - ID, Delta_NL = NL - FS_A",
+  "rejected": "NL-FS_A on Q2 CI upper < 0",
+  "supported": "NL-FS_A, NL-SC and NL-CLO each >= 0.005 on Q2 with CI lower > 0, AND NL-RESET CI lower > 0 on Q2, AND old-normal held-out loss NL-ID <= 0.003"
+ },
+ "sources": {
+  "exps/khang/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/khang/nl_align_01/g2.py": "afdbec7084f537353be1a7a90da75b43c9227ba2576d6e9f663ba8255842339c"
+ },
+ "train_gen": "Q3",
+ "utc": "2026-11-04T16:30:51.299724+00:00"
+}

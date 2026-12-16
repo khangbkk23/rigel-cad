@@ -1,0 +1,17 @@
+{
+  "absolute_derivative_error": 1.0175182907617292e-12,
+  "controller_bias_intervention": 0.5,
+  "deployed_parameter_l2_change": 0.005903585917969455,
+  "inputs": "synthetic only; no experiment state or anomaly data",
+  "nan_gradient_rejection": {
+    "A": "The total norm of order 2",
+    "B": "The total norm of order 2",
+    "C": "The total norm of order 2",
+    "D": "The total norm of order 2",
+    "D_noinner": "The total norm of order 2"
+  },
+  "outer_derivative_autograd": 0.0001225804723464774,
+  "outer_derivative_finite_difference": 0.0001225804713289591,
+  "outer_loss_change": 7.381796372940563e-05,
+  "patch_residual_max_change": 0.002567029182414249
+}

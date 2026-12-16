@@ -1,0 +1,33 @@
+{
+ "A1": {
+  "decoder": 245701632,
+  "replay24_fp32_features": 57802752,
+  "total": 303504384
+ },
+ "A2": {
+  "budget": 15360000,
+  "codebooks": 5898240,
+  "rows": 93680,
+  "support_memory": 15359984,
+  "total": 15359984
+ },
+ "A3": {
+  "calibrators": 480,
+  "decoder": 245701632,
+  "replay24_fp32_features": 57802752,
+  "support_memory": 15359984,
+  "total": 318864848
+ },
+ "A4_A6_planned_not_built": {
+  "calibrators": 480,
+  "decoder": 245701632,
+  "support_memory_budget": 15360000
+ },
+ "D1_not_deployable": {
+  "extra_for_15_categories": 216760320,
+  "extra_probe_features_per_category": 14450688,
+  "note": "refreshed calibrators need each old category's 6 SEL probe grids at every later boundary; not charged, hence diagnostic only"
+ },
+ "encoder": "frozen ViT-B/8, shared by every arm, excluded (as in all earlier ledgers)",
+ "schema": "sand_byte_ledger_v1"
+}

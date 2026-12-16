@@ -1,0 +1,35 @@
+{
+  "baseline_artifacts": {
+    "acquisition_to_final_signed_pixel_ap": 0.02733504757767243,
+    "decoder_bytes": 245701632,
+    "final_image_auroc": 0.9225840607650732,
+    "final_native_pixel_ap": 0.5315124144522857,
+    "lock_file_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+    "lock_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+    "peak_training_allocated_mib": 1990.42626953125,
+    "positive_part_pixel_ap": 0.0447021755472217,
+    "protocol_sha256": "cedeb5e991d07175462cfe69bc24743c06adebcee8588638f6942b8ab6520039",
+    "replay_feature_bytes": 57802752,
+    "replaycad_image_fm_percentage_points": 3.19910153,
+    "replaycad_pixel_fm_percentage_points": 4.62443967,
+    "seed": 2711
+  },
+  "branch": "dikhang_space",
+  "decision": "NO_GO",
+  "decisive_blockers": [
+    "Fixed-Q2 is saturated on a mean 86.9165% of recorded events and has no matched no-Q2 ViT-B/8 causal control.",
+    "Q2/Q3 synthetic changes do not establish real Pixel AP transfer; Q3 optimization has documented Goodhart/tail inflation.",
+    "Replay-24 lawful signals do not beat a fixed age schedule out of fold in NL-RET-01A/02.",
+    "P2/NLCAD/CMS slow or multi-clock mechanisms failed, harmed, or matched simpler controls.",
+    "NSD-CAD fast/slow state, rank, reset, optimizer persistence, teacher and complete byte ledger are unspecified.",
+    "A full nested hypergradient path and finite-difference validation are absent."
+  ],
+  "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
+  "next_action": "Do not implement NSD-CAD; only consider a preregistered three-task matched falsification pilot after resolving memory and exact-gradient specifications.",
+  "report": "protocols/reports/task_nsd_cad_predecision_audit.md",
+  "schema": "nsd_cad_predecision_v1",
+  "scope": "read-only audit; no GPU training, no new continual experiment, no new anomaly masks or official-test access",
+  "source_not_available": [
+    "NSD-CAD source/task contract/locked architecture/checkpoint/report"
+  ]
+}

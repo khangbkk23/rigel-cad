@@ -1,0 +1,13 @@
+{
+ "category": "leather",
+ "codebook_sha256": "49c2b98950c059e3ec41247565facf8b23c073ba215c19d3d4a86c78238587e2",
+ "encode_seconds": 36.6118860244751,
+ "fit_pool_rows": 90944,
+ "fit_rows": 90944,
+ "fit_sample_gids_sha": "c856346d45b08ec3b897f8d7273f5fb8200d2eb2a4a5262484f12b662c67b57e",
+ "fit_seconds": 242.0012538433075,
+ "peak_rss_gb": 3.037212371826172,
+ "sel_nmse": 0.1500567399862797,
+ "sel_pool_rows": 91728,
+ "t": 6
+}

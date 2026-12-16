@@ -1,0 +1,13 @@
+{
+ "category": "transistor",
+ "codebook_sha256": "b3e170b97c67e8fb87d9fd927cefc979de2598247b2edde5a19bd77f3344d34c",
+ "encode_seconds": 35.47450256347656,
+ "fit_pool_rows": 78400,
+ "fit_rows": 78400,
+ "fit_sample_gids_sha": "bc4ac42930a6d81878b768ed99506144e25faa0e97330615281b1e500201f819",
+ "fit_seconds": 235.31078147888184,
+ "peak_rss_gb": 3.0567245483398438,
+ "sel_nmse": 0.141241696330844,
+ "sel_pool_rows": 79184,
+ "t": 12
+}

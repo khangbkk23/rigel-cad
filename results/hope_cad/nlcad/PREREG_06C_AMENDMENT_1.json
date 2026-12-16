@@ -1,0 +1,13 @@
+{
+ "prereg_sha256": "b500a7ba8ca06341f4c933f16f00a31088e6ff122490b8ff504841996e294d80",
+ "reason": "Preflight OOM at seed 2713's reference segment (2.40 GiB allocated vs 2.6 GiB cap): seed 2712's decoder, GPU reference state copy, operator and anchor targets stayed referenced by the loop's closures. The per-seed preflight body is now a function (freed on return), the reference state is kept on the CPU, and gc/empty_cache run between seeds. Preflight-only change; no computation, arm, rule or training code changed.",
+ "results_seen_before_amendment": "nothing: the preflight crashed before writing PREFLIGHT_06C.json; no training run exists",
+ "sources": {
+  "exps/khang/nlcad/anchor_06c.py": {
+   "amended_sha256": "b464f7e2d94e40391e46819110e9d4573e2c339bf4fbb255a8f8b3c99cc57a07",
+   "locked_sha256": "4b46f8fb2773d9f61b4b2798f0c2ad31af6b5dd118608d144e7ad52438c9adb9"
+  }
+ },
+ "unchanged": "arms, lambda, seeds, stages, steps, measurements, sets, rules, decision code, tolerances, budget",
+ "utc": "2026-10-28T14:52:03.297064+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "base_stage_seconds": 882.1238423990011,
+ "cf_events": [
+  [
+   7,
+   319
+  ],
+  [
+   8,
+   319
+  ],
+  [
+   9,
+   319
+  ]
+ ],
+ "counterfactual_branch_steps": 12,
+ "cpu_snapshot_bytes": 0,
+ "limit_gpu_hours": 1.5,
+ "model": "R15 measured stage time + bounded call overhead",
+ "outer_backward_calls": 62,
+ "persistent_bytes": 0,
+ "proceed": true,
+ "projected_gpu_hours": 0.7697755696934616,
+ "q2_event_iters": [
+  319,
+  639
+ ],
+ "slow_events_per_stage": 20,
+ "stages": 3,
+ "storage_accounting": {
+  "cpu_parameter_snapshots": "one per counterfactual event, measured during run",
+  "replay24_images": 24,
+  "slow_controller_state": 0,
+  "synthetic_feature_cache": "precomputed BANK_seed2711 bytes disclosed at prereg"
+ }
+}

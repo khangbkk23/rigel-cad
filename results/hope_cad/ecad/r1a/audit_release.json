@@ -1,0 +1,1743 @@
+{
+  "equal_byte_capacities": {
+    "cadic": 1055,
+    "contcore": 2500,
+    "p0": 2358,
+    "r4": 2122,
+    "reservoir": 2498,
+    "s4": 2122
+  },
+  "equal_byte_ceiling": 7716384,
+  "ledger_kind": "materialized synthetic storage fixture, not runtime or geometry measurement",
+  "ledgers": [
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 7716384,
+      "checkpoint_bytes": 7702305,
+      "comparison": "equal_descriptor",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 16384,
+      "name": "contcore",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 7700000,
+      "python_headers_estimate": 1988,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 7680000,
+          "device": "cpu",
+          "path": "arm.model.bank",
+          "shape": [
+            2500,
+            768
+          ]
+        },
+        {
+          "bytes": 20000,
+          "device": "cpu",
+          "path": "arm.model.serials",
+          "shape": [
+            2500
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 7721440,
+      "checkpoint_bytes": 7707421,
+      "comparison": "equal_descriptor",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 16384,
+      "name": "reservoir",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 7705056,
+      "python_headers_estimate": 1397,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 5056,
+          "device": "cpu",
+          "path": "arm.rng.rng_state"
+        },
+        {
+          "bytes": 7680000,
+          "device": "cpu",
+          "path": "arm.rows",
+          "shape": [
+            2500,
+            768
+          ]
+        },
+        {
+          "bytes": 20000,
+          "device": "cpu",
+          "path": "arm.serials",
+          "shape": [
+            2500
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 32696384,
+      "checkpoint_bytes": 32682913,
+      "comparison": "equal_descriptor",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 16384,
+      "name": "cadic",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 32680000,
+      "python_headers_estimate": 4680,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 7680000,
+          "device": "cpu",
+          "path": "arm.banks[0].features",
+          "shape": [
+            2500,
+            768
+          ]
+        },
+        {
+          "bytes": 25000000,
+          "device": "cpu",
+          "path": "arm.banks[0]._pair_matrix",
+          "shape": [
+            2500,
+            2500
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 8155680,
+      "checkpoint_bytes": 8142733,
+      "comparison": "equal_descriptor",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 16384,
+      "name": "p0",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 8139296,
+      "python_headers_estimate": 2693,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 7680000,
+          "device": "cpu",
+          "path": "arm.model.bank",
+          "shape": [
+            2500,
+            768
+          ]
+        },
+        {
+          "bytes": 20000,
+          "device": "cpu",
+          "path": "arm.model.ids",
+          "shape": [
+            2500
+          ]
+        },
+        {
+          "bytes": 5056,
+          "device": "cpu",
+          "path": "arm.model.rng.rng_state"
+        },
+        {
+          "bytes": 20000,
+          "device": "cpu",
+          "path": "arm.model.nn_distance",
+          "shape": [
+            2500
+          ]
+        },
+        {
+          "bytes": 20000,
+          "device": "cpu",
+          "path": "arm.model.nn_index",
+          "shape": [
+            2500
+          ]
+        },
+        {
+          "bytes": 393216,
+          "device": "cpu",
+          "path": "arm.model.witnesses",
+          "shape": [
+            128,
+            768
+          ]
+        },
+        {
+          "bytes": 1024,
+          "device": "cpu",
+          "path": "arm.model.witness_ids",
+          "shape": [
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 9314320,
+      "checkpoint_bytes": 9262272,
+      "comparison": "equal_descriptor",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 65536,
+      "name": "s4",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 9248784,
+      "python_headers_estimate": 23361,
+      "storages": [
+        {
+          "bytes": 6272,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            784
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[0].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[0]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[1].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[1]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[2].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[2]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[3].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[3]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[4].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[4]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[5].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[5]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[6].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[6]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[7].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[7]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[8].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[8]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[9].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[9]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[10].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[10]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[11].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[11]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[12].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[12]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[13].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[13]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[14].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[14]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[15].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[15]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 9314320,
+      "checkpoint_bytes": 9262272,
+      "comparison": "equal_descriptor",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 65536,
+      "name": "r4",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 9248784,
+      "python_headers_estimate": 21817,
+      "storages": [
+        {
+          "bytes": 6272,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            784
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[0].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[0]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[1].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[1]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[2].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[2]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 482304,
+          "device": "cpu",
+          "path": "arm.banks[3].features",
+          "shape": [
+            157,
+            768
+          ]
+        },
+        {
+          "bytes": 98596,
+          "device": "cpu",
+          "path": "arm.banks[3]._pair_matrix",
+          "shape": [
+            157,
+            157
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[4].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[4]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[5].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[5]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[6].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[6]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[7].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[7]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[8].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[8]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[9].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[9]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[10].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[10]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[11].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[11]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[12].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[12]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[13].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[13]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[14].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[14]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        },
+        {
+          "bytes": 479232,
+          "device": "cpu",
+          "path": "arm.banks[15].features",
+          "shape": [
+            156,
+            768
+          ]
+        },
+        {
+          "bytes": 97344,
+          "device": "cpu",
+          "path": "arm.banks[15]._pair_matrix",
+          "shape": [
+            156,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2500,
+      "charged_online_bytes": 7716384,
+      "checkpoint_bytes": 7702305,
+      "comparison": "equal_byte",
+      "inference_descriptor_bytes": 7680000,
+      "inference_export_bytes": 7681577,
+      "metadata_envelope": 16384,
+      "name": "contcore",
+      "occupied": 2500,
+      "persistent_tensor_and_rng_bytes": 7700000,
+      "python_headers_estimate": 1932,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 7680000,
+          "device": "cpu",
+          "path": "arm.model.bank",
+          "shape": [
+            2500,
+            768
+          ]
+        },
+        {
+          "bytes": 20000,
+          "device": "cpu",
+          "path": "arm.model.serials",
+          "shape": [
+            2500
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2498,
+      "charged_online_bytes": 7715280,
+      "checkpoint_bytes": 7701277,
+      "comparison": "equal_byte",
+      "inference_descriptor_bytes": 7673856,
+      "inference_export_bytes": 7675433,
+      "metadata_envelope": 16384,
+      "name": "reservoir",
+      "occupied": 2498,
+      "persistent_tensor_and_rng_bytes": 7698896,
+      "python_headers_estimate": 1349,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 5056,
+          "device": "cpu",
+          "path": "arm.rng.rng_state"
+        },
+        {
+          "bytes": 7673856,
+          "device": "cpu",
+          "path": "arm.rows",
+          "shape": [
+            2498,
+            768
+          ]
+        },
+        {
+          "bytes": 19984,
+          "device": "cpu",
+          "path": "arm.serials",
+          "shape": [
+            2498
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 1055,
+      "charged_online_bytes": 7709444,
+      "checkpoint_bytes": 7695969,
+      "comparison": "equal_byte",
+      "inference_descriptor_bytes": 3240960,
+      "inference_export_bytes": 3242537,
+      "metadata_envelope": 16384,
+      "name": "cadic",
+      "occupied": 1055,
+      "persistent_tensor_and_rng_bytes": 7693060,
+      "python_headers_estimate": 4152,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 3240960,
+          "device": "cpu",
+          "path": "arm.banks[0].features",
+          "shape": [
+            1055,
+            768
+          ]
+        },
+        {
+          "bytes": 4452100,
+          "device": "cpu",
+          "path": "arm.banks[0]._pair_matrix",
+          "shape": [
+            1055,
+            1055
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2358,
+      "charged_online_bytes": 7716048,
+      "checkpoint_bytes": 7703053,
+      "comparison": "equal_byte",
+      "inference_descriptor_bytes": 7243776,
+      "inference_export_bytes": 7245353,
+      "metadata_envelope": 16384,
+      "name": "p0",
+      "occupied": 2358,
+      "persistent_tensor_and_rng_bytes": 7699664,
+      "python_headers_estimate": 2637,
+      "storages": [
+        {
+          "bytes": 0,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "bytes": 7243776,
+          "device": "cpu",
+          "path": "arm.model.bank",
+          "shape": [
+            2358,
+            768
+          ]
+        },
+        {
+          "bytes": 18864,
+          "device": "cpu",
+          "path": "arm.model.ids",
+          "shape": [
+            2358
+          ]
+        },
+        {
+          "bytes": 5056,
+          "device": "cpu",
+          "path": "arm.model.rng.rng_state"
+        },
+        {
+          "bytes": 18864,
+          "device": "cpu",
+          "path": "arm.model.nn_distance",
+          "shape": [
+            2358
+          ]
+        },
+        {
+          "bytes": 18864,
+          "device": "cpu",
+          "path": "arm.model.nn_index",
+          "shape": [
+            2358
+          ]
+        },
+        {
+          "bytes": 393216,
+          "device": "cpu",
+          "path": "arm.model.witnesses",
+          "shape": [
+            128,
+            768
+          ]
+        },
+        {
+          "bytes": 1024,
+          "device": "cpu",
+          "path": "arm.model.witness_ids",
+          "shape": [
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2122,
+      "charged_online_bytes": 7716328,
+      "checkpoint_bytes": 7664064,
+      "comparison": "equal_byte",
+      "inference_descriptor_bytes": 6518784,
+      "inference_export_bytes": 6520361,
+      "metadata_envelope": 65536,
+      "name": "s4",
+      "occupied": 2122,
+      "persistent_tensor_and_rng_bytes": 7650792,
+      "python_headers_estimate": 21777,
+      "storages": [
+        {
+          "bytes": 6272,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            784
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[0].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[0]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[1].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[1]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[2].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[2]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[3].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[3]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[4].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[4]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[5].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[5]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[6].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[6]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[7].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[7]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[8].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[8]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[9].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[9]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[10].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[10]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[11].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[11]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[12].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[12]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[13].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[13]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[14].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[14]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[15].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[15]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "capacity": 2122,
+      "charged_online_bytes": 7716328,
+      "checkpoint_bytes": 7664064,
+      "comparison": "equal_byte",
+      "inference_descriptor_bytes": 6518784,
+      "inference_export_bytes": 6520361,
+      "metadata_envelope": 65536,
+      "name": "r4",
+      "occupied": 2122,
+      "persistent_tensor_and_rng_bytes": 7650792,
+      "python_headers_estimate": 21769,
+      "storages": [
+        {
+          "bytes": 6272,
+          "device": "cpu",
+          "path": "arm.assignment",
+          "shape": [
+            784
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[0].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[0]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[1].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[1]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[2].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[2]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[3].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[3]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[4].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[4]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[5].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[5]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[6].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[6]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[7].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[7]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[8].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[8]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 408576,
+          "device": "cpu",
+          "path": "arm.banks[9].features",
+          "shape": [
+            133,
+            768
+          ]
+        },
+        {
+          "bytes": 70756,
+          "device": "cpu",
+          "path": "arm.banks[9]._pair_matrix",
+          "shape": [
+            133,
+            133
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[10].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[10]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[11].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[11]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[12].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[12]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[13].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[13]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[14].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[14]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        },
+        {
+          "bytes": 405504,
+          "device": "cpu",
+          "path": "arm.banks[15].features",
+          "shape": [
+            132,
+            768
+          ]
+        },
+        {
+          "bytes": 69696,
+          "device": "cpu",
+          "path": "arm.banks[15]._pair_matrix",
+          "shape": [
+            132,
+            132
+          ]
+        }
+      ]
+    }
+  ],
+  "process_peak_rss_bytes": 706801664,
+  "provenance": {
+    "206_requirement_met_in_manifest": true,
+    "checkpoint_expected": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+    "checkpoint_present": false,
+    "clean_cache_files": {
+      "bottle": {
+        "bytes": 503408225,
+        "present": true
+      },
+      "carpet": {
+        "bytes": 674421025,
+        "present": true
+      },
+      "hazelnut": {
+        "bytes": 941779823,
+        "present": true
+      }
+    },
+    "current_cache_bytes_rehashed": false,
+    "feature_payloads_loaded": false,
+    "historical_byte_identity_established": false,
+    "historical_checked": 217,
+    "historical_checkpoint": "ae3012808a9b406a19b799381bd26b253634ad26125937c26d02dbcbbc85dd92",
+    "historical_mismatches": [],
+    "metadata_sha256": {
+      "cache_integrity.json": "5d0748af696e9683db331227314ea4a52324918fa5c35735e8451e73a39c34d1",
+      "checkpoint_provenance.json": "6c53feeb88593bb3a3eb16226ae0168cc0e2411c86eeb67379e0f3c3a5561be1",
+      "extractor_contract.json": "b0f3d8c75c66e9d2bc904fd8797b30ac0c17eb4986786601d85729cfc69d7864",
+      "independent_verification.json": "c1b90f03eb9f7119a5148d13d01c09a6069513189baa55aeadd9956930ff19ca",
+      "source_manifest.json": "bfa2a454b6d121cfd711f98c40ebba030e9308483ea9c9c4e3e872d85e3b54b7"
+    },
+    "normal_global_unique": 880,
+    "normal_unique_content_by_category": {
+      "bottle": 209,
+      "carpet": 280,
+      "hazelnut": 391
+    },
+    "raw_images_decoded": false,
+    "raw_normal_files_checked": 880,
+    "raw_normal_files_missing": 0,
+    "raw_normal_hash_mismatches": 0,
+    "upstream": {
+      "commit": "0579a727e2320ea93c8a657e02600080837ee2a0",
+      "files": {
+        "README.md": {
+          "bytes": 8784,
+          "git_blob_sha1": "a639d02a0d8f5c3aed704b7b84b2d9ad6276be54",
+          "sha256": "74984fe6403fa0c36b7e7ce510036110d549a940252a4a688694aa7805aa9aca"
+        },
+        "corelib/common.py": {
+          "bytes": 13577,
+          "git_blob_sha1": "e1b55b68c59fbe6a88ecf608fb0edb730354daad",
+          "sha256": "1b8edb2c004012ca951e89adb7d514d8cd03554a6908c60c27a99517026a493f"
+        },
+        "corelib/contcore.py": {
+          "bytes": 17481,
+          "git_blob_sha1": "2b694c142cc14ed89e2124e6b5469a76ae7670e1",
+          "sha256": "3a05e2dd2301192c86290bfda48c6f53c661b1ab576084795b413dd127cd23f2"
+        },
+        "corelib/sampler.py": {
+          "bytes": 22731,
+          "git_blob_sha1": "b675c81bdeb47c68ee26c3a5fbe449127dab48a9",
+          "sha256": "0e9fb09ad2151d50a7a8378f744dc6cc95aa6feb70929d7a813ea4efc9a1baba"
+        },
+        "main.py": {
+          "bytes": 8169,
+          "git_blob_sha1": "91b686409f8d2303e23b3b6ea24f6b5cdf0c510d",
+          "sha256": "8bccc62e21d5f48ceba510b3c3b6deb318c77b6a00b803c85a5a2f8f4b7c70ab"
+        }
+      },
+      "repository": "jungyg/ContCore",
+      "retrieved": "2026-10-18",
+      "transport": "connected GitHub fetch_file, base64",
+      "tree": "380ab8f807fe7d1b3f36886b7a8e662d26eb29d2"
+    }
+  }
+}

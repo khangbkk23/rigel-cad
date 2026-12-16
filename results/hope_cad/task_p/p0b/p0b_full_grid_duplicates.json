@@ -1,0 +1,21 @@
+{
+  "full_grid_rows": 274400,
+  "distinct_descriptors": 274400,
+  "exact_duplicate_rows": 0,
+  "per_category_rows": {
+    "bottle": {
+      "rows": 117600,
+      "dup_within": 0
+    },
+    "carpet": {
+      "rows": 78400,
+      "dup_within": 0
+    },
+    "hazelnut": {
+      "rows": 78400,
+      "dup_within": 0
+    }
+  },
+  "scope": "exact bitwise duplicate detection over the 784-position grid of the 350 admitted images",
+  "note": "duplicate descriptors are another reason a coverage selector can spend budget without adding information"
+}

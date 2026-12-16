@@ -1,0 +1,13 @@
+{
+  "hypotheses": {
+    "H1": "SUPPORTED_DESCRIPTIVE_ONLY",
+    "H2": "SUPPORTED",
+    "H3": "NOT_SUPPORTED"
+  },
+  "lock_sha256": "21f9809242e2169fa6615a1d2c3e7ee282377e742358ccb72f46f93b8350f481",
+  "next_experiment": "conventional per-category or append-only codebook control at matched bytes/identities before any learned mechanism",
+  "reason": "C1 versus C4 establishes a real-anomaly codec-fidelity bottleneck; C2 capacity lowers FM but does not recover C1 acquisition/final AP.",
+  "schema": "nl_sgm_01a_am03_final_verdict_v1",
+  "test_exposure": "historically exposed MVTec; descriptive only",
+  "verdict": "CODEC_ADAPTATION_RECOMMENDED"
+}

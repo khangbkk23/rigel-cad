@@ -1,0 +1,16 @@
+{
+  "G3_untouched": true,
+  "passed": true,
+  "rejected": [
+    "immediate_protection",
+    "extra_replay",
+    "collapsed_clock",
+    "single_memory_16",
+    "M4_only_16",
+    "M16_only_16",
+    "post_onset_only",
+    "deployed_ablation",
+    "unknown"
+  ],
+  "scope": "fail-closed engineering validation only; update equations unchanged"
+}

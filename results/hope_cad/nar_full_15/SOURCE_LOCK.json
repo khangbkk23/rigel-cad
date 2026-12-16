@@ -1,0 +1,64 @@
+{
+  "schema": "nar_full_15_v1",
+  "seed": 2711,
+  "cfg": {
+    "rank": 8,
+    "steps": 300,
+    "lr": 0.002,
+    "final_ratio": 0.1,
+    "warmup": 20,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0001,
+    "eps": 1e-10,
+    "clip": 0.1,
+    "m": 10,
+    "eta_lam": 0.2,
+    "lam_max": 2.0794415416798357,
+    "beta": 0.5
+  },
+  "arms": [
+    "nested",
+    "fixed"
+  ],
+  "order": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "sources": {
+    "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/khang/nar_pilot_00/detector.py": "c7c6e7723f3d783df087a4c25d78bf5a14f6d8a832b58e20bdaed8b90e306545",
+    "exps/khang/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "exps/khang/nar_pilot_00/run.py": "28a0bd71f725d11c6263ed2e8968b21db0814afd6a88e728d78745e9e013921f",
+    "exps/khang/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
+    "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+    "exps/khang/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+    "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+    "exps/khang/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "models/feature_extractors/cadic_vit_v1.py": "2929a09cdd9599db984f3ca4b52b9fc235b423c5993dfa72357d1e338661e96a",
+    "dataset/benchmark_protocol_v1.py": "0d13632bcc33cc26f894d5b498c5d3fdaf33561a16f8463e0ffa64f0cfaccb4c",
+    "protocols/plans/nar_full_15_protocol.md": "b9e036339ce0d1e2b698f6494b9933a04ecf44a4c13bc3eb12fb8c996b29c209"
+  },
+  "encoder_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "normalization": "INC",
+  "budget_seconds": 9000,
+  "norm_result_sha256": "1437486d28b6456150041dba97ef78ce7357e3900a9e0a458a42013c48a26dca",
+  "torch": "2.10.0+cu126",
+  "purpose": "exposed-MVTec exploratory benchmark"
+}

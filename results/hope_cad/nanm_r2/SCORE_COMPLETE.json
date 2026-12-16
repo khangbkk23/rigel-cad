@@ -1,0 +1,154 @@
+{
+ "a0_distance_parity_max_abs": 0.0005243420600891113,
+ "files": {
+  "grid_eval_bottle.pt": "c286f5c2256a1fcbf8a6c7eae0d9bd59a43ed85d3d0eb88a022b576c71984b7f",
+  "grid_eval_cable.pt": "53e734214839c62ddd300ba8cec5513381b39d4f1eaef9f5c79dc7909548075f",
+  "grid_eval_capsule.pt": "6baaaef0539b5cd763c002c3476f6a871ca24af57fc656112776d9b2d9f24b42",
+  "grid_eval_carpet.pt": "eb48352b0e3f1051ee26f1b39b7823d9f40653ed29e148328d53f70d974dc00b",
+  "grid_eval_grid.pt": "e5eb5d5373afe9bd8775b5daf53fb51d6ffb9ddb3b0dad1925e0462f2e30f40c",
+  "grid_eval_hazelnut.pt": "ffa79332124853b5db5159b9801805233f320be1480a86102e085f199b976774",
+  "grid_eval_leather.pt": "0bcef20a690b1911ce4d4a806fee086e0d600b1ad86a37e2e8a1beafa074846b",
+  "grid_eval_metal_nut.pt": "be599c300dd73cc77424ffc458d7127dab35f44757c1de16a2f564990c7341bf",
+  "grid_eval_pill.pt": "744b5f8c313be177feeecfca21a9113f874ba7f326a13142357338a29fe8a9f9",
+  "grid_eval_screw.pt": "8eaae60202c1d3b80bf7273dca3b2ac5409a27e4064bea1582d024276a5114a7",
+  "grid_eval_tile.pt": "4ad0be1a92762a9f45f7fd90ce0aac0c17c2a0c5d0e05218f508c822eb18e4dd",
+  "grid_eval_toothbrush.pt": "77498543657dcde0e24dddc5bdbe68655fc24d33aca89755ebdd64e4eae7a9c1",
+  "grid_eval_transistor.pt": "df5c6c258d595ec05725781a6388ab3c0733730876ed52004c04690e7aceb6dc",
+  "grid_eval_wood.pt": "b25596ccab98b81b88a94ee3d047c22e6e79940850d3f4543222a7815afd615d",
+  "grid_eval_zipper.pt": "842a3f78e3aa1ee93e60316b16651cdaac54675e393d8b79c21995fe6ec3e0a5",
+  "grid_test_bottle.pt": "ce171537ccd0da8010ed19d4ed069598fa4301eea27a966171c5d84cef450c46",
+  "grid_test_cable.pt": "9b7b3f581314fafc7200cc127219a08f9331e5a96d496ef3bec584c192520a1d",
+  "grid_test_capsule.pt": "e9a13a410637077a646a60b9a3a30f78164bd00157b9161eb2ed7f382ed08441",
+  "grid_test_carpet.pt": "66a340980dd2d27728271bd5ad93951d647e3eb6b3806a20cc9c44c709f44977",
+  "grid_test_grid.pt": "8217e9f31b453c0ccb26aa57eb4ca066b7c11c625b9141772024716d0d279205",
+  "grid_test_hazelnut.pt": "21cb40a90687776c9a557006d8e5aed9c6561d462d27314d1c6ce43b823cfc16",
+  "grid_test_leather.pt": "1f32b5312f9b6df1cc5ed652dfd04c53fe82b786870a1dc6839392526ccea338",
+  "grid_test_metal_nut.pt": "9393bab020740f395d31c152bd9ac350900d2234a723819ec8872c43418040e9",
+  "grid_test_pill.pt": "53b992c3f04ee5d6509b3942d77f4d046f562e471edbc31b35c3ba43802ce685",
+  "grid_test_screw.pt": "89f624d79b05fa6b4e5bb481f99a7ae51da724f92d7a8e57fdd7097800978b39",
+  "grid_test_tile.pt": "d313a224f7f67a4929aabef3a52e5a14d7a82d663a6fbef63359c9bc601baf76",
+  "grid_test_toothbrush.pt": "7ffd00eca9a9e3e8867e19cf636ddf81603433790d286d50dfaf9df1743854c9",
+  "grid_test_transistor.pt": "6d076aa6708c64e766682b8d2979eab854e7c4cdd6c9d9f5edfbb574a92ffb54",
+  "grid_test_wood.pt": "9d95b2f77bdde02ecea1eb56be52cf6e2c91a5e81d952bd5070d006dc774b3f4",
+  "grid_test_zipper.pt": "86e6231659bd5a67ff743feb630c5980e635e65c88ede8d56babaaf4639aee0d"
+ },
+ "latency": {
+  "A0": {
+   "p50_ms": 5.34473049629014,
+   "p95_ms": 6.0845046493341215,
+   "peak_cuda_bytes": 305268736
+  },
+  "A0p148": {
+   "p50_ms": 5.650092498399317,
+   "p95_ms": 6.394934655691031,
+   "peak_cuda_bytes": 306237952
+  },
+  "A0p236": {
+   "p50_ms": 5.646636993333232,
+   "p95_ms": 6.59635529955267,
+   "peak_cuda_bytes": 306820096
+  },
+  "G1": {
+   "p50_ms": 9.915271009958815,
+   "p95_ms": 10.011520404805196,
+   "peak_cuda_bytes": 508953600
+  },
+  "G2": {
+   "p50_ms": 10.00097399810329,
+   "p95_ms": 10.10679279352189,
+   "peak_cuda_bytes": 508953600
+  },
+  "G3": {
+   "p50_ms": 9.99576150206849,
+   "p95_ms": 10.322027804795654,
+   "peak_cuda_bytes": 508953600
+  },
+  "L1nll": {
+   "p50_ms": 6.640326500928495,
+   "p95_ms": 8.721091193001484,
+   "peak_cuda_bytes": 305268736
+  },
+  "L1ratio": {
+   "p50_ms": 5.725840499508195,
+   "p95_ms": 6.842343193420675,
+   "peak_cuda_bytes": 305268736
+  },
+  "L2nll": {
+   "p50_ms": 7.889742002589628,
+   "p95_ms": 8.424528003524756,
+   "peak_cuda_bytes": 307677184
+  },
+  "L2nolog": {
+   "p50_ms": 7.9874265065882355,
+   "p95_ms": 8.258918755018385,
+   "peak_cuda_bytes": 307677184
+  },
+  "S1": {
+   "p50_ms": 6.161359495308716,
+   "p95_ms": 9.64684735154151,
+   "peak_cuda_bytes": 307117056
+  }
+ },
+ "s1_fallback": {
+  "bottle": {
+   "0": 0,
+   "14": 0
+  },
+  "cable": {
+   "1": 0,
+   "14": 0
+  },
+  "capsule": {
+   "14": 0,
+   "2": 0
+  },
+  "carpet": {
+   "14": 0,
+   "3": 0
+  },
+  "grid": {
+   "14": 0,
+   "4": 0
+  },
+  "hazelnut": {
+   "14": 0,
+   "5": 0
+  },
+  "leather": {
+   "14": 0,
+   "6": 0
+  },
+  "metal_nut": {
+   "14": 0,
+   "7": 0
+  },
+  "pill": {
+   "14": 0,
+   "8": 0
+  },
+  "screw": {
+   "14": 0,
+   "9": 0
+  },
+  "tile": {
+   "10": 0,
+   "14": 0
+  },
+  "toothbrush": {
+   "11": 0,
+   "14": 0
+  },
+  "transistor": {
+   "12": 0,
+   "14": 0
+  },
+  "wood": {
+   "13": 0,
+   "14": 0
+  },
+  "zipper": {
+   "14": 0
+  }
+ },
+ "seconds": 194.9429786450055
+}

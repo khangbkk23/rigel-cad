@@ -1,0 +1,15 @@
+{
+ "G_DOM_PQ_B2": 0.3323235471595463,
+ "G_DOM_PQ_B4": 0.18994689402997397,
+ "capacity_limited": true,
+ "fits_resource_cap": true,
+ "projected_hours": 8.5,
+ "rule": {
+  "decided_before": "any real-anomaly evaluation of new arms (evaluate.py refuses without B8_DECISION.json; b8 refuses if eval/ exists)",
+  "diagnostic": "NORMAL_DIAG.json: for each category, median over SEL-probe patches (6 never-written images) of d(probe, final support_c) / d(probe, full SEL pool_c in the arm's codec); G_arm = mean over 15 categories of (median ratio - 1)",
+  "max_projected_hours": 10.0,
+  "run_B8_if": "G_DOM_PQ_B4 >= 0.05 AND (G_DOM_PQ_B2 - G_DOM_PQ_B4) >= 0.25 * G_DOM_PQ_B2 AND projected B8 hours <= max_projected_hours"
+ },
+ "run_B8": true,
+ "utc": "2026-11-11T22:12:23Z"
+}

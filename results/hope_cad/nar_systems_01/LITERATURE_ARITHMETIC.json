@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "UCAD": {
+      "image": {
+        "rounded_category_mean": 0.9297333333333333,
+        "published_macro": 0.93,
+        "difference": -0.0002666666666667483,
+        "combined_rounding_intervals_overlap": true
+      },
+      "pixel": {
+        "rounded_category_mean": 0.45600000000000007,
+        "published_macro": 0.456,
+        "difference": 5.551115123125783e-17,
+        "combined_rounding_intervals_overlap": true
+      }
+    },
+    "ReplayCAD": {
+      "image": {
+        "rounded_category_mean": 0.9474666666666667,
+        "published_macro": 0.948,
+        "difference": -0.0005333333333332746,
+        "combined_rounding_intervals_overlap": true
+      },
+      "pixel": {
+        "rounded_category_mean": 0.5374666666666666,
+        "published_macro": 0.537,
+        "difference": 0.00046666666666661527,
+        "combined_rounding_intervals_overlap": true
+      }
+    },
+    "CADIC": {
+      "image": {
+        "rounded_category_mean": 0.9720666666666666,
+        "published_macro": 0.972,
+        "difference": 6.666666666665932e-05,
+        "combined_rounding_intervals_overlap": true
+      },
+      "pixel": {
+        "rounded_category_mean": 0.5838,
+        "published_macro": 0.584,
+        "difference": -0.00019999999999997797,
+        "combined_rounding_intervals_overlap": true
+      }
+    }
+  },
+  "rule": "Category entries and macro are both rounded to .001; their +/- .0005 intervals must overlap, not necessarily their printed point values.",
+  "initial_check_correction": "A stricter .0005 difference assertion failed on ReplayCAD image means (.0005333); that ignored independent rounding of the macro. No table values changed."
+}

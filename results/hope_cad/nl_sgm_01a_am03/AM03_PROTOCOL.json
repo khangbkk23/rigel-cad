@@ -1,0 +1,305 @@
+{
+  "am02_lock_sha256": "66c92f5ae2e5c20f07ce99d2c47c1336a434bab77e6153d9d9a78598f7e500bb",
+  "am02_verdict_sha256": "426e737ed41df2c7275901b5a57ce52d416e1504e1bc5434862b3b2e049aad9d",
+  "arms": {
+    "C1_FPS_FP32": {
+      "checkpoint_dir": "results/hope_cad/nl_sgm_01a_am02/stages/C1_FPS_FP32",
+      "persistent_bytes": 7679427,
+      "selection": "AM02 FPS",
+      "support": "decode checkpoint x directly"
+    },
+    "C2_FPS_PQ": {
+      "checkpoint_dir": "results/hope_cad/nl_sgm_01a_am02/stages/C2_FPS_PQ",
+      "persistent_bytes": 7679953,
+      "selection": "AM02 FPS in PQ-decoded space",
+      "support": "decode codes with per-boundary frozen codebooks"
+    },
+    "C4_SAMEID_PQ": {
+      "checkpoint_dir": "results/hope_cad/nl_sgm_01a_am02/stages/c4",
+      "codebook": "results/hope_cad/nl_sgm_01a_am02/stages/c4/C0.pt",
+      "persistent_bytes": 635619,
+      "selection": "exact C1 identities; diagnostic only",
+      "support": "decode same C1 identities with frozen C0 PQ"
+    }
+  },
+  "checkpoint_sha256": {
+    "C1_FPS_FP32/ckpt_t00.pt": "e1f871cf8fa0d6b1bc8ac3431297d203eab0231b2bdcc60c7941cff73f266334",
+    "C1_FPS_FP32/ckpt_t01.pt": "719c6d4f49f4263ba882ab5d821e730487ef474748c8843a6a5213ae3480c713",
+    "C1_FPS_FP32/ckpt_t02.pt": "e325b185e69f9fe56e1264c48aaabe6cc3e954bbaf27d95bbe73040b59ddea48",
+    "C1_FPS_FP32/ckpt_t03.pt": "ae91b50176ed82d6fe6fd7b3b033518a205b42ff943477ca062032a16bc7955c",
+    "C1_FPS_FP32/ckpt_t04.pt": "d65bd251250226b8dc75b6b30fb4c86a8da48d034913505665d7fefa0003614e",
+    "C1_FPS_FP32/ckpt_t05.pt": "a0fa3f6e444822a0541f4f153b667cf095d6f3df1eb02eaa921f7d7122cf06b4",
+    "C1_FPS_FP32/ckpt_t06.pt": "9fef8a53303e3fce4f6a63ae4ca8a1aec4ba47feed424af37fa81d0d5515a8dc",
+    "C1_FPS_FP32/ckpt_t07.pt": "c9c67d7e6fa488c5fc9ececf0283da0fa53a9b402b64033978b36b7258c45f97",
+    "C1_FPS_FP32/ckpt_t08.pt": "089f5f70cac0091c1e380ab22d914e6b66638c104e070e66adb96a1d6fef7486",
+    "C1_FPS_FP32/ckpt_t09.pt": "ed3ec14e8b6c8e81e675a8f030007c96f1caaa647d5cae207f269c4562e2523d",
+    "C1_FPS_FP32/ckpt_t10.pt": "888dfea2138938f78bf7681f796d10b3c459b37157bfa8aceeb2bcc687cf8724",
+    "C1_FPS_FP32/ckpt_t11.pt": "1f91fdeaeae8c57c22bd768c5e92aad7ffe9883a741dd55f0a7e8eb05b7ab953",
+    "C1_FPS_FP32/ckpt_t12.pt": "5cfc7c2efc0c271abe16d07e2e22bf3f01bcdd81b566500254181c9acd0b1293",
+    "C1_FPS_FP32/ckpt_t13.pt": "863cdfc69877caaf8c7bcbbef87d94fa522581f6bb3b5b2ea3437197f3d640b9",
+    "C1_FPS_FP32/ckpt_t14.pt": "e53144e5920dae16cfae5cdb68035e27d78bbf0b2241b9dd97d40087c16a6518",
+    "C2_FPS_PQ/ckpt_t00.pt": "d00d728ed49277ca0c07a93b3cb7ab12ea8cc4f3270fe30170cc3a51e3461b67",
+    "C2_FPS_PQ/ckpt_t01.pt": "7ffeeebe61e8e883a36cbfeac7a269736a7f7d040ef57d6519137b24a3a7fd6d",
+    "C2_FPS_PQ/ckpt_t02.pt": "240d5e90c61af3c3aacb29311c7468d0ad6a37a8a0d8c51dd69ceff775c553cb",
+    "C2_FPS_PQ/ckpt_t03.pt": "f4ca8cca065ea5ddcff50a25f89c32d9c4e5bc43d41371fd681fa8fe8e2ff8c9",
+    "C2_FPS_PQ/ckpt_t04.pt": "b6014b5262b69914f25743e1ff721bcb716e9e8625427479a555244192a16a22",
+    "C2_FPS_PQ/ckpt_t05.pt": "bb3c4f889443a09fdf8acfb6ccea6ba21bc8ae913c975ed11c1d63c70d53bcf3",
+    "C2_FPS_PQ/ckpt_t06.pt": "0ea0fecb902780db94a6ce7bf477891230e0efca62b8f68329d3ea9c58a0520e",
+    "C2_FPS_PQ/ckpt_t07.pt": "f8c1357443493ce0344accae4471492355b1593682d803ea853be321c7360888",
+    "C2_FPS_PQ/ckpt_t08.pt": "2e229ecd20f02be54fd06aed5267ba43abd83244fa3c62fc3fc5c19a7ec1bb83",
+    "C2_FPS_PQ/ckpt_t09.pt": "6106ed27676ac1870ebc02846175885e97351a2064a3cabaa069bcde475d3e25",
+    "C2_FPS_PQ/ckpt_t10.pt": "68079566bd30045598963d376237dc4d53a2394796200df739c11bc03c42be88",
+    "C2_FPS_PQ/ckpt_t11.pt": "1870cd4c87994fe1a96f14cfc9164ea3fa75d755eb8f3839243c32011594473f",
+    "C2_FPS_PQ/ckpt_t12.pt": "7570981f09a88bb437f5395990f6020118c0ae8f3892ac95fedd2a9d5a55f939",
+    "C2_FPS_PQ/ckpt_t13.pt": "aed5f375f275aacbed364c169c8589f114d0f85d1ed1ab647dd4668eb8dfb6ae",
+    "C2_FPS_PQ/ckpt_t14.pt": "4fb7b7754a5948a7ca5c8d11140581cd3407ad40be36a249410a23f9c6f3b803",
+    "C4_SAMEID_PQ/C0.pt": "152bbfb48c33d6c6c8ae872c4e785a4ba3c7cfea1b1a8da2659bfe39e19af6a3",
+    "C4_SAMEID_PQ/ckpt_t00.pt": "d643304d5ff06b500df07fd56ea7278d480917bfb456fbc2836d18fadb14021f",
+    "C4_SAMEID_PQ/ckpt_t01.pt": "69f72c35d3b6f6f5c760e4b098c959ce4c4ccf425f7e8ace2c2eb22d06133f10",
+    "C4_SAMEID_PQ/ckpt_t02.pt": "1e851d80ea96f7acdba9fca70bd725432896d59069ee5b18b120bf8477fe46ef",
+    "C4_SAMEID_PQ/ckpt_t03.pt": "d46ec2108b2bbaebbd6b47fde836e87d8f2b95744401d32ab7ad7875cc2e358d",
+    "C4_SAMEID_PQ/ckpt_t04.pt": "0d223f89abf40693929425519c68a765c302b1161123e66e0626dc8cde84444e",
+    "C4_SAMEID_PQ/ckpt_t05.pt": "d828a60c1d59a69e79e9bbc8bbdc9a0eed6d0f3f0c0de535e6675ec5a004d856",
+    "C4_SAMEID_PQ/ckpt_t06.pt": "bcff03dc75da879877212c4a8e7b2f07936221b4b089a47ae02e2c288c0c014b",
+    "C4_SAMEID_PQ/ckpt_t07.pt": "8efe8fde4e4642a8e00bf74baca9b15a59be606831a3314abaa6e2ce6eb60e86",
+    "C4_SAMEID_PQ/ckpt_t08.pt": "0fab7fcb1b91b16934e40e60ce48089d993b1758622f44e291fbc00575225869",
+    "C4_SAMEID_PQ/ckpt_t09.pt": "c6805a8cd725c6b4cecb50abf3c53189c55cbbbaca409fe2f4f681826a23861a",
+    "C4_SAMEID_PQ/ckpt_t10.pt": "d2d78e9b426caafc6b23e3727a947898531b8633fdd4642a5ba415c4079ccd70",
+    "C4_SAMEID_PQ/ckpt_t11.pt": "ae97eb1093b8490cc430387fb8b9c5d79ba606a2f1d139b8fcf7593dc84ebf24",
+    "C4_SAMEID_PQ/ckpt_t12.pt": "447ce7e2723e9b411c856c03d3948440320b2c07cb6f6a18ae91076f8e7f6f9a",
+    "C4_SAMEID_PQ/ckpt_t13.pt": "4762f4928995bb8ab2c69eb4e52d4a33689ffc8704c6942048339ac915052223",
+    "C4_SAMEID_PQ/ckpt_t14.pt": "92938e37cc4c992292cfbc084e5ef964105f8ff1cd58351347022f66c9a963bf"
+  },
+  "comparisons": {
+    "A_C1_vs_C2": "PQ capacity versus FP32 FPS at approximately matched persistent bytes",
+    "B_C1_vs_C4": "same C1 support identities; codec distortion only",
+    "C_C4_vs_C2": "capacity plus selection-path effect inside fixed PQ; not selection-only"
+  },
+  "cuda_must_not_initialize": true,
+  "data_inventory": {
+    "bottle": {
+      "good_count": 20,
+      "mask_count": 63,
+      "mask_paths_sha256": "f22a8b6bc4311d042dd498ecc726a560c6c3906e297ef1f6210c91eb27be3c17",
+      "test_count": 83,
+      "test_paths_sha256": "cfb8ac9e35cf012bf37d9bcbc049545b7e19037d1dc86854dd2b8a36958916cc"
+    },
+    "cable": {
+      "good_count": 58,
+      "mask_count": 92,
+      "mask_paths_sha256": "f60e2bed6152a83bc6a22c5a9916f994a968b1ca97a19cdba75aa355eb39ffc9",
+      "test_count": 150,
+      "test_paths_sha256": "4e13e4f420d557950d99cab25215dc8dd247bff939cf8ad955c1c3445a75241a"
+    },
+    "capsule": {
+      "good_count": 23,
+      "mask_count": 109,
+      "mask_paths_sha256": "bec72cb7c43c2a7da5465aaaf1b2168548abb680afef347e2b4335074d6b07af",
+      "test_count": 132,
+      "test_paths_sha256": "14adde1d06e76d6721969976371a22f46afd3d79db7ea4d1625782eb63c0c851"
+    },
+    "carpet": {
+      "good_count": 28,
+      "mask_count": 89,
+      "mask_paths_sha256": "a1800af45f5c52d96368f67f7ff655cd93557507c227abbb612c1611a8e77035",
+      "test_count": 117,
+      "test_paths_sha256": "3371655c8d307a3c63bff70fa801c36b47c6b4661f783fc599c059c33466e22d"
+    },
+    "grid": {
+      "good_count": 21,
+      "mask_count": 57,
+      "mask_paths_sha256": "9c6f31a4059176b8b2eab383fdb4d93751c73cd0959fa57b9a1b2e206f2391ef",
+      "test_count": 78,
+      "test_paths_sha256": "0c4287b413b083121130206dbc185eb208fc80adc2c41da9eee77f7cb3c5bff4"
+    },
+    "hazelnut": {
+      "good_count": 40,
+      "mask_count": 70,
+      "mask_paths_sha256": "d77cb32caebb285070deb31c5772638ab5a55984e1abcc62070dd7c5e3e04aaf",
+      "test_count": 110,
+      "test_paths_sha256": "271eb9dd9d0d0a735e18776964ad8b748bec415f6eba5f6191d4fe36aa893785"
+    },
+    "leather": {
+      "good_count": 32,
+      "mask_count": 92,
+      "mask_paths_sha256": "91eb31c3d6314db7baf9a44a0e00b131a36a5d4250a1f22cdbd8a8f3fb211654",
+      "test_count": 124,
+      "test_paths_sha256": "b0cbeeaeff71bb01a5e733cc354b3ea279cf54bf4ec17af4bdd75728b9f81544"
+    },
+    "metal_nut": {
+      "good_count": 22,
+      "mask_count": 93,
+      "mask_paths_sha256": "233be7277d1758fabe582fc08698c4855739eceedf821560c3e552012735012d",
+      "test_count": 115,
+      "test_paths_sha256": "fc2de0f8c70e4897c61567437752d733c6dcde5911619be5dbe02fc360be76dc"
+    },
+    "pill": {
+      "good_count": 26,
+      "mask_count": 141,
+      "mask_paths_sha256": "0f8a0f8724d8cf71bc04d63081a3167816338dbd62a956713ef795370d2fbb28",
+      "test_count": 167,
+      "test_paths_sha256": "fdeeb96a251a27985c79b124ffef0d2fdbd3c24968c8678320c4933c182c5969"
+    },
+    "screw": {
+      "good_count": 41,
+      "mask_count": 119,
+      "mask_paths_sha256": "9341f8a87a86bd386c7a4275982ee13f35a3a1f57504713d97f47b7ce36e88f8",
+      "test_count": 160,
+      "test_paths_sha256": "2f676896cc6f5bd3ba71c78a9078a25746450d2165ccf319d4be8d549dc58e94"
+    },
+    "tile": {
+      "good_count": 33,
+      "mask_count": 84,
+      "mask_paths_sha256": "ac40510616840014505119881c7872828b111bff2cb5e422705dc2d2a955aabb",
+      "test_count": 117,
+      "test_paths_sha256": "057242d59888862d9d51e17f558a007dd85989b434dc5da636e67d04b1a4c2da"
+    },
+    "toothbrush": {
+      "good_count": 12,
+      "mask_count": 30,
+      "mask_paths_sha256": "5244839dab2d80dae24f3eabd1c7d8a5829f81b3d66fed08f8fad6a56476a71f",
+      "test_count": 42,
+      "test_paths_sha256": "f474c70013028f7ea158604e9404124b031722a2f7b83940d33284e56fa3da42"
+    },
+    "transistor": {
+      "good_count": 60,
+      "mask_count": 40,
+      "mask_paths_sha256": "9a6d0cffbfe5cff21950e1435c48daf28d6f76fe0a2233a8f1ed8151d27c049d",
+      "test_count": 100,
+      "test_paths_sha256": "68285aeb0cca1fa4d5cef1045c794709ff7fd096c2af69d5857bcf11f3e2404e"
+    },
+    "wood": {
+      "good_count": 19,
+      "mask_count": 60,
+      "mask_paths_sha256": "c31d6ab012774e340f00110ab64141e033d76bf52f55335cfa3ec04930e4f8bb",
+      "test_count": 79,
+      "test_paths_sha256": "1c467112b9d0f0ab158cabe61a2adb985a05069bc52cf7476f798a9fea9f72fb"
+    },
+    "zipper": {
+      "good_count": 32,
+      "mask_count": 119,
+      "mask_paths_sha256": "86ea48d82e3e0726e8c87858ebe1b8325f5d025e221a5cc70bcfd6d03b8ce7f3",
+      "test_count": 151,
+      "test_paths_sha256": "0606cdc7bb9a3bdb8da0aabe415221b8f4fc84540c2b85be5d6330e9459d2976"
+    }
+  },
+  "device": "cpu",
+  "evaluation": {
+    "acquisition": "category c at boundary t=c",
+    "boundaries": "t=1..15; evaluate categories 1..t",
+    "dataset": "data/mvtec official test split",
+    "final": "boundary t=15",
+    "full_stage_matrix": true,
+    "mask_use": "ground_truth masks only for evaluation; never training/selection/tuning"
+  },
+  "exposure": "MVTec anomaly test data are historically exposed in this project; results are descriptive, not independent confirmation",
+  "feature_cache_sha256": {
+    "bottle_test.pt": "dc88b6736d1bc9d39d5f9275df3932ee9f941f7cb1adc51ed3195262a41587f8",
+    "cable_test.pt": "b94b07156d6ef3e74d5ad5e85492b69d08e663fe8c851cca423a31a2e5b6f2d1",
+    "capsule_test.pt": "29dab87e2664f2dc96d83f460e645a2522ab7720a40885f4c03b22aac093f8a4",
+    "carpet_test.pt": "69c2635691cc570a6d1cdaa286c52ea3a607692fa6ebd31129719ed2884c05f4",
+    "grid_test.pt": "326158c12a455689bcf5d37d5ef3425a5f220571f581ea034c44a189b58f4eeb",
+    "hazelnut_test.pt": "8bce61673c7deb5d28ca54d209716ffafb1d58e50febbde7a7efcb9170c7c838",
+    "leather_test.pt": "ce272a3a54ab570343f29bab4434b1bdaffc55131ddc5d7a44187340a03d22e5",
+    "metal_nut_test.pt": "48f2fd1ce3d8d24f987d182f1ec966cf6deacec9f75c2d387e8ccad0ebe8da68",
+    "pill_test.pt": "10772cce832c7c7dc7ad07fd1a62e2e2f908800f04123e98a1d6e32fe8652fa1",
+    "screw_test.pt": "5578c0fa7cb37182cfcfce552cc2ea6a37043aa482cdb156f89d73b6a86b633b",
+    "tile_test.pt": "3801b32b88c5588e6bcdf72a25fde3cf797d77d1e460f50ed60998a89ce10301",
+    "toothbrush_test.pt": "dda9ea268bfe391bef6c706466d5f9e2a3c95c502e31cbf2b9830f7d83b7161f",
+    "transistor_test.pt": "0c7dfb7ec15e85a7d826165e0d92c1f8c1e51cd6fd88811865c9296a1cb48dcc",
+    "wood_test.pt": "040e46f1594eb0f91ec1d4d515e52cee42ac65bf038279f56d4256e7f3241442",
+    "zipper_test.pt": "bdc4d1c77a9632a57c22d98fe81e020f1006db044dfb6a029c3b20bc731276dc"
+  },
+  "feature_source": {
+    "manifest": "results/hope_cad/calm02/features/mvtec/MANIFEST.json",
+    "no_new_extraction": true,
+    "test_files": "*_test.pt only",
+    "view": "frozen ViT-B/8 layer 9, CLS removed, [784,768] FP32"
+  },
+  "metrics": {
+    "diagnostic": [
+      "acquisition_native_pixel_ap",
+      "acquisition_image_auroc",
+      "acquisition_to_final_signed_and_positive_degradation",
+      "per_category_stage_metrics",
+      "normal_score_inflation",
+      "anomaly_score_suppression",
+      "normal_proxy_R_A_alignment"
+    ],
+    "fm": "for each category c=1..14, historical_best=max(score at stages c..14), final=score at stage 15, FM=mean(best-final); category 15 excluded as last task",
+    "macro": "equal-category macro; no pooled-pixel replacement",
+    "primary": [
+      "final_macro_native_pixel_ap",
+      "final_macro_image_auroc",
+      "ReplayCAD_Eq8_pixel_FM_x100",
+      "ReplayCAD_Eq8_image_FM_x100"
+    ]
+  },
+  "predecessor_lock": "results/hope_cad/nl_sgm_01a_am02/LOCK_r2.json",
+  "purpose": "real-anomaly proxy-alignment evaluation of preserved AM02 C1/C2/C4 checkpoints",
+  "schema": "nl_sgm_01a_am03_protocol_v1",
+  "scoring": {
+    "distance": "exact FP64 Euclidean NN, certified AM02 exps.khang.nl_sgm_01a.exact.nn; lowest gid tie-break",
+    "image_metric": "Image AUROC, exact tied-score ranking",
+    "image_score": "max native anomaly-map pixel (equivalent to max patch score only when map monotonic; record native max)",
+    "native_map": "p1_readout.native_map: FP64 distances rounded once to FP32, bilinear to source image HxW, align_corners=False, antialias=False",
+    "no_approximate_nn": "any acceleration must pass numerical equivalence against canonical exact reference",
+    "no_calibration": "no threshold, smoothing, score transform or test-performance selection",
+    "patch_map": "784 patch distances reshaped [28,28]",
+    "pixel_metric": "native non-interpolated average precision with exact score ties grouped",
+    "support_scope": "category-specific AM02 SC-SN-01 support rows owned by the evaluated category; no cross-category support mixing"
+  },
+  "source_sha256": {
+    "PROTOCOL.md": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+    "protocols/plans/nl_sgm_01a_am02_plan_v2.md": "a94ccd029880392249dc435f85bcea8c3ca96072b4a83aa2c4bca0dfbfb0f5a2",
+    "protocols/reports/task_nl_sgm_01a_am02_results.md": "9c11913be3903ef1b884b4e9a2f0c43faf76f741ccafaf61bd1f17f3357c7f17",
+    "protocols/reports/task_nsd_cad_predecision_audit.md": "9c7e848cabca620460f93d935f0057d589924ce69f28388ce149cb8607dfccad",
+    "exps/khang/nl_sgm_01a/am02_eval.py": "a2b13772db159aae6378f814599cb687304c262a03a1a1898307e012c04bdd5a",
+    "exps/khang/nl_sgm_01a/exact.py": "ca0ac2a5b33edb56d7fdfae4e895f505d844b8038306c68c0f01e21144e81ff3",
+    "exps/khang/nl_sgm_01a/metrics.py": "6a2abc1d56091834c2073b966f22c8cb76f189e761c1ee4b623611d8fa33ce9e",
+    "exps/khang/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+    "results/hope_cad/calm02/features/mvtec/MANIFEST.json": "fcfaf66c25999aaf1605e277157928093a31e058c50221f87494b2211767ce86",
+    "results/hope_cad/nl_sgm_01a_am02/FINAL_VERDICT.json": "426e737ed41df2c7275901b5a57ce52d416e1504e1bc5434862b3b2e049aad9d",
+    "results/hope_cad/nl_sgm_01a_am02/LOCK_r2.json": "66c92f5ae2e5c20f07ce99d2c47c1336a434bab77e6153d9d9a78598f7e500bb"
+  },
+  "status": "LOCKED_BEFORE_MASK_CONTENT_ACCESS",
+  "stopping": {
+    "no_outcome_stopping": true,
+    "stop_on": [
+      "hash/custody mismatch",
+      "missing checkpoint/cache/test item",
+      "CUDA initialization",
+      "nonfinite scores",
+      "exact-NN equivalence failure",
+      "disk >5GB",
+      "RSS >12GB"
+    ]
+  },
+  "stream_order": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "task": "NL-SGM-01A-AM03",
+  "tf32": false,
+  "uncertainty": {
+    "nested_B": 2000,
+    "nested_seed": 20261109,
+    "primary_B": 2000,
+    "primary_seed": 20261108,
+    "report": "95% percentile intervals for category-macro and paired deltas; pixels are never resampled independently",
+    "unit": "category-clustered paired bootstrap: resample categories, then images within each category with replacement; same draws across arms/stages"
+  }
+}

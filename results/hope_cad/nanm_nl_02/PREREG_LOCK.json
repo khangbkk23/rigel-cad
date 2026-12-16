@@ -1,0 +1,56 @@
+{
+ "registration": {
+  "protocols/task_nanm_nl_02_stage0.md": "3cf77676ba91dc3e5cfa0d79d5d95c99045e5c1ef96e5540f3bd9e46497b251b"
+ },
+ "source": {
+  "exps/khang/nanm_nl_02/run.py": "b5b026999a3b568e3ccadecf5ced589e6ecd59485b9fc573bbb9d733a8fa5953",
+  "exps/khang/nanm_nl_02/core.py": "031559f5cf5418ea72bda8657cf2055a740b8024d165cd95a3acb0e69c357386",
+  "exps/khang/nanm_nl_02/test_core.py": "45d1e98b88510e949030554254a87d7f3d96a42b2f96c4611468494a6e049b23"
+ },
+ "canonical_g3": {
+  "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf"
+ },
+ "audit": "121dbbbcee3aecab20dff3704ced4af95d37bd909558e9d3811f8cc67985460c",
+ "design_selection": "baafefe65bc2bd13b7539b47e1d0c015ef14473252ee5e5b578ad11c72b8386a",
+ "data": {
+  "visa/pcb3": {
+   "pt": "c2aeee4efc51039f765a16196c2c3903ec6b18d7913f6198a9e61204799e7607",
+   "json": "fc9d0215f354885c47a70aa59451808995230ddec155269968de8f78fe3e36c8"
+  },
+  "visa/macaroni2": {
+   "pt": "bbbc68cb885d7f765ee94c8aceda652d4158379c08bd801401ccd8c6a5ef6cdf",
+   "json": "88b69f275b45d045ba53d97dd8590edf1f673104d766d33dff36e2fa2debad74"
+  },
+  "visa/pcb4": {
+   "pt": "39b8d8a0c8c8680dd9d1500a168ccb374e6f1d26d22cc642f36775e3434c2d94",
+   "json": "519f35cd968e0fccfeb35a77da4ce969bc366b7561a1ef01c01e345cbcfe7865"
+  },
+  "mpdd/bracket_brown": {
+   "pt": "0cb9f6fef950c12c847d2fef3fc5dd7aa89f1a89f581aab640271ebc199adb69",
+   "json": "1a5569841b4e62ea01852701e2bc2b01a85b785d6f5780f804c80b0a20483340"
+  },
+  "visa/chewinggum": {
+   "pt": "11a843229700a5a2c5622318a1a2cff93bce2bf1c58f27300bfa4509ceb68916",
+   "json": "e377b7804d73ffdd05991ab6729f3a43c6437a28a184c4f73dc9c11a751cf9bc"
+  },
+  "visa/fryum": {
+   "pt": "8bafdf67ffa0de8c3a34555d58e2507f95511e2b3a63c70639d372a765c1e014",
+   "json": "3576cc6e1a07c9dd0c7b8925d8cd34422bafbeebf88fe5d79fc1b59344c92855"
+  },
+  "visa/candle": {
+   "pt": "2a0361ae31eaac72e72b4d0882ad78a67912b8e67eb43e5b8a66bfff09b807cd",
+   "json": "53d9960f4eea614809a14c8c8399ca4261167bfeea24fe2604c716b6fed1c069"
+  },
+  "visa/cashew": {
+   "pt": "aea9a1d925ccfc70f3736bbd86858543a57c8894552309b4f57759f138f59035",
+   "json": "dde7f263bd9b6bf5542061d64ac8e8c466e601b3b3384858e3ff1b136c57fe6a"
+  }
+ },
+ "encoder_checkpoint": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+ "time": "2026-11-22T10:40:41",
+ "note": "frozen after DESIGN-only Phase 0a and before any SELECTED tensor is decoded"
+}

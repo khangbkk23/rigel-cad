@@ -1,0 +1,2174 @@
+{
+ "arms": {
+  "F1": {
+   "7": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.5798813243271298,
+     "patch_auroc": 0.9806446737177266,
+     "positive_patches": 1962,
+     "ranking_loss": 0.04464011266827583
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9075657997774429,
+     "patch_auroc": 0.9845423871834913,
+     "positive_patches": 1371,
+     "ranking_loss": 0.042496632784605026
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.8592722801710069,
+     "patch_auroc": 0.9936092722191431,
+     "positive_patches": 791,
+     "ranking_loss": 0.017447032034397125
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7783110104896327,
+     "patch_auroc": 0.9746384343534049,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11583919078111649
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.39840581796687424,
+     "patch_auroc": 0.7899771875159842,
+     "positive_patches": 2476,
+     "ranking_loss": 0.45968204736709595
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6717648028588574,
+     "patch_auroc": 0.9474983220615987,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17672929167747498
+    }
+   },
+   "8": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.6844969180715008,
+     "patch_auroc": 0.988001509891113,
+     "positive_patches": 1962,
+     "ranking_loss": 0.06772816926240921
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.8842355970015011,
+     "patch_auroc": 0.9819927919076628,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04281841591000557
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.932283380577592,
+     "patch_auroc": 0.9959252716417836,
+     "positive_patches": 791,
+     "ranking_loss": 0.02127814292907715
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7219570383375832,
+     "patch_auroc": 0.9727633328994906,
+     "positive_patches": 5286,
+     "ranking_loss": 0.1956333965063095
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.37910314531673245,
+     "patch_auroc": 0.7763036035068704,
+     "positive_patches": 2476,
+     "ranking_loss": 0.45428022742271423
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.7008191744005192,
+     "patch_auroc": 0.9430276876494446,
+     "positive_patches": 2843,
+     "ranking_loss": 0.16937199234962463
+    }
+   },
+   "9": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.7600404379012184,
+     "patch_auroc": 0.9911194251104007,
+     "positive_patches": 1962,
+     "ranking_loss": 0.048917222768068314
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.893023092242827,
+     "patch_auroc": 0.9804350056835864,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04189223423600197
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9486060416691644,
+     "patch_auroc": 0.99663222365788,
+     "positive_patches": 791,
+     "ranking_loss": 0.024988554418087006
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7256603679670275,
+     "patch_auroc": 0.9714913032307624,
+     "positive_patches": 5286,
+     "ranking_loss": 0.18534262478351593
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3713441361893689,
+     "patch_auroc": 0.7701829982501458,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4477332532405853
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6816115373463913,
+     "patch_auroc": 0.9359602492152458,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1677888184785843
+    }
+   },
+   "10": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8250357896450814,
+     "patch_auroc": 0.993014566827469,
+     "positive_patches": 1962,
+     "ranking_loss": 0.034234918653964996
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9158471460477593,
+     "patch_auroc": 0.9836321059752839,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04566195607185364
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9577475580516452,
+     "patch_auroc": 0.9968460627080837,
+     "positive_patches": 791,
+     "ranking_loss": 0.020473074167966843
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7555657028218405,
+     "patch_auroc": 0.9723764048864725,
+     "positive_patches": 5286,
+     "ranking_loss": 0.12789712846279144
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3655847483993216,
+     "patch_auroc": 0.7654366746576318,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4608990550041199
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6652634077497553,
+     "patch_auroc": 0.9300771859236516,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1739136278629303
+    }
+   },
+   "11": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.7600658182996674,
+     "patch_auroc": 0.9913266367908321,
+     "positive_patches": 1962,
+     "ranking_loss": 0.03963729366660118
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.8916287343099832,
+     "patch_auroc": 0.9854532863694367,
+     "positive_patches": 1371,
+     "ranking_loss": 0.044882893562316895
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9548726841492867,
+     "patch_auroc": 0.9963843027389631,
+     "positive_patches": 791,
+     "ranking_loss": 0.02027709223330021
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7272973385231979,
+     "patch_auroc": 0.9705877392314888,
+     "positive_patches": 5286,
+     "ranking_loss": 0.1594177782535553
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35140044212568633,
+     "patch_auroc": 0.7561808568212982,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46404093503952026
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6594208055257629,
+     "patch_auroc": 0.9261610561400633,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17696109414100647
+    }
+   },
+   "12": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9254004821030049,
+     "patch_auroc": 0.994291761469261,
+     "positive_patches": 1962,
+     "ranking_loss": 0.025610480457544327
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9196150406053096,
+     "patch_auroc": 0.9849661993307994,
+     "positive_patches": 1371,
+     "ranking_loss": 0.044785041362047195
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9614479508928009,
+     "patch_auroc": 0.9964149590024731,
+     "positive_patches": 791,
+     "ranking_loss": 0.020781738683581352
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7977331944026931,
+     "patch_auroc": 0.971728653340111,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10684709995985031
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3459173678479684,
+     "patch_auroc": 0.7441864760049516,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47274741530418396
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6404491585759985,
+     "patch_auroc": 0.9225972984686944,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1816224604845047
+    }
+   },
+   "13": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9368512106584463,
+     "patch_auroc": 0.9948306300424217,
+     "positive_patches": 1962,
+     "ranking_loss": 0.025443170219659805
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9192509656390392,
+     "patch_auroc": 0.98507243121124,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04406721517443657
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9588443371973444,
+     "patch_auroc": 0.9960937069077735,
+     "positive_patches": 791,
+     "ranking_loss": 0.022822305560112
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7962186986432832,
+     "patch_auroc": 0.9713145345213439,
+     "positive_patches": 5286,
+     "ranking_loss": 0.1042865589261055
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3480884564775594,
+     "patch_auroc": 0.7452088352158698,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46776318550109863
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6374652007463883,
+     "patch_auroc": 0.9223234913799196,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18111678957939148
+    }
+   },
+   "14": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9212969900096628,
+     "patch_auroc": 0.9946007113660914,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02017832361161709
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9203575271561899,
+     "patch_auroc": 0.9851227737879527,
+     "positive_patches": 1371,
+     "ranking_loss": 0.046150099486112595
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9587583927859795,
+     "patch_auroc": 0.9961856756983039,
+     "positive_patches": 791,
+     "ranking_loss": 0.021424071863293648
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7960781040039911,
+     "patch_auroc": 0.971216660077167,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10212373733520508
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.33733521260236865,
+     "patch_auroc": 0.7340811702691394,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47948822379112244
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6317533912260647,
+     "patch_auroc": 0.9195155253219279,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18084390461444855
+    }
+   },
+   "15": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9428863126045876,
+     "patch_auroc": 0.9947444061061465,
+     "positive_patches": 1962,
+     "ranking_loss": 0.01828368566930294
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9152454844428045,
+     "patch_auroc": 0.9843539793365126,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05636502429842949
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9459639394271061,
+     "patch_auroc": 0.9954862716258748,
+     "positive_patches": 791,
+     "ranking_loss": 0.025712568312883377
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7808233166303399,
+     "patch_auroc": 0.9690529872997227,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11551684886217117
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.31364846160026844,
+     "patch_auroc": 0.7229692435756422,
+     "positive_patches": 2476,
+     "ranking_loss": 0.5034171938896179
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6279459366445531,
+     "patch_auroc": 0.9184338822608191,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18795447051525116
+    }
+   }
+  },
+  "ID": {
+   "6": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8899633047169292,
+     "patch_auroc": 0.9923535343799639,
+     "positive_patches": 1962,
+     "ranking_loss": 0.020203422755002975
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9087144149234673,
+     "patch_auroc": 0.9841822418158344,
+     "positive_patches": 1371,
+     "ranking_loss": 0.03563522547483444
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9138235662682651,
+     "patch_auroc": 0.9959432125232694,
+     "positive_patches": 791,
+     "ranking_loss": 0.020865876227617264
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.8001319392051143,
+     "patch_auroc": 0.9767873354764955,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10473672300577164
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.42119925745968434,
+     "patch_auroc": 0.8070722449688768,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4306967854499817
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.7898387049905842,
+     "patch_auroc": 0.976482316477759,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1688394844532013
+    }
+   },
+   "7": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9137155578112143,
+     "patch_auroc": 0.9930043658189003,
+     "positive_patches": 1962,
+     "ranking_loss": 0.019592510536313057
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.8914837753668999,
+     "patch_auroc": 0.9810991056626174,
+     "positive_patches": 1371,
+     "ranking_loss": 0.0414762981235981
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9353236423072089,
+     "patch_auroc": 0.9954038829176914,
+     "positive_patches": 791,
+     "ranking_loss": 0.019821809604763985
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7964076810623935,
+     "patch_auroc": 0.9741458554681263,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10687046498060226
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3962636145278176,
+     "patch_auroc": 0.7900045583911719,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4564395844936371
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.7103006575651185,
+     "patch_auroc": 0.9471667790508482,
+     "positive_patches": 2843,
+     "ranking_loss": 0.16217169165611267
+    }
+   },
+   "8": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8873835565647413,
+     "patch_auroc": 0.9915639668604102,
+     "positive_patches": 1962,
+     "ranking_loss": 0.025619439780712128
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9073220434529354,
+     "patch_auroc": 0.9828361205033678,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04866507276892662
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9407668060031933,
+     "patch_auroc": 0.9957287928620142,
+     "positive_patches": 791,
+     "ranking_loss": 0.027058042585849762
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7999943665947665,
+     "patch_auroc": 0.9752174045500396,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11250285059213638
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3852222072018261,
+     "patch_auroc": 0.7789911098256936,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46394723653793335
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6926997782616239,
+     "patch_auroc": 0.9406499330843818,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17774656414985657
+    }
+   },
+   "9": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9235330622635352,
+     "patch_auroc": 0.9937377273178918,
+     "positive_patches": 1962,
+     "ranking_loss": 0.028882576152682304
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9080020474948558,
+     "patch_auroc": 0.982135529692534,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04583669453859329
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9522891400050904,
+     "patch_auroc": 0.9964612337032639,
+     "positive_patches": 791,
+     "ranking_loss": 0.02597399428486824
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7999169510910225,
+     "patch_auroc": 0.9740039774739122,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11074738949537277
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3753186379637181,
+     "patch_auroc": 0.7711854993208888,
+     "positive_patches": 2476,
+     "ranking_loss": 0.45118871331214905
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6819851876055807,
+     "patch_auroc": 0.9375647715015388,
+     "positive_patches": 2843,
+     "ranking_loss": 0.16945603489875793
+    }
+   },
+   "10": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9457642760312149,
+     "patch_auroc": 0.9949657313488389,
+     "positive_patches": 1962,
+     "ranking_loss": 0.021384311839938164
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9189705061023301,
+     "patch_auroc": 0.9845839273455932,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04354676604270935
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9618326717631485,
+     "patch_auroc": 0.996669847254006,
+     "positive_patches": 791,
+     "ranking_loss": 0.02187018282711506
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.796066874370727,
+     "patch_auroc": 0.973562244327683,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10802032053470612
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3707560639123746,
+     "patch_auroc": 0.7675073740274002,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4605884552001953
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6575820009572073,
+     "patch_auroc": 0.9317749501464512,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17452561855316162
+    }
+   },
+   "11": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9274701157896625,
+     "patch_auroc": 0.9944188721826392,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02163841389119625
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9232822743559648,
+     "patch_auroc": 0.9859850336041222,
+     "positive_patches": 1371,
+     "ranking_loss": 0.041686609387397766
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9558120770220198,
+     "patch_auroc": 0.9965589505432024,
+     "positive_patches": 791,
+     "ranking_loss": 0.019817987456917763
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7973366290368196,
+     "patch_auroc": 0.9734353248356371,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10270750522613525
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.36252210369255533,
+     "patch_auroc": 0.761061197912583,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46336477994918823
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6582606618938711,
+     "patch_auroc": 0.9293859071044033,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17142975330352783
+    }
+   },
+   "12": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9224286527154284,
+     "patch_auroc": 0.9940101817176697,
+     "positive_patches": 1962,
+     "ranking_loss": 0.024042347446084023
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9140873438435189,
+     "patch_auroc": 0.9852511021406869,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04874216765165329
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9550110857297016,
+     "patch_auroc": 0.996187475592563,
+     "positive_patches": 791,
+     "ranking_loss": 0.026224995031952858
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7982867321621461,
+     "patch_auroc": 0.9716321686877728,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10668350756168365
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3530818511959446,
+     "patch_auroc": 0.750960183131683,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4713021218776703
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6416002472476967,
+     "patch_auroc": 0.9232367727065852,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18171286582946777
+    }
+   },
+   "13": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9294929432118791,
+     "patch_auroc": 0.9945447417536075,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02741178125143051
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9165081455990043,
+     "patch_auroc": 0.985308287690402,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04826119914650917
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9533854011940279,
+     "patch_auroc": 0.9956451848706231,
+     "positive_patches": 791,
+     "ranking_loss": 0.027799377217888832
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7950984051431691,
+     "patch_auroc": 0.9713231651108649,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10672677308320999
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3510117582524434,
+     "patch_auroc": 0.7486299451402127,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4695325791835785
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6394872892380223,
+     "patch_auroc": 0.9228484402643833,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18013235926628113
+    }
+   },
+   "14": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9187789274010283,
+     "patch_auroc": 0.9944327434266201,
+     "positive_patches": 1962,
+     "ranking_loss": 0.021908150985836983
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9184548431544599,
+     "patch_auroc": 0.9854700169862485,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04806876182556152
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9587771975913845,
+     "patch_auroc": 0.9959483219005212,
+     "positive_patches": 791,
+     "ranking_loss": 0.02336224354803562
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7947716385092112,
+     "patch_auroc": 0.9715312477344702,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10372291505336761
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.34838411021365145,
+     "patch_auroc": 0.744188379136117,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47986167669296265
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6409989381514357,
+     "patch_auroc": 0.92282718208721,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17884913086891174
+    }
+   },
+   "15": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9411911056577533,
+     "patch_auroc": 0.9948766527850208,
+     "positive_patches": 1962,
+     "ranking_loss": 0.019340552389621735
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9253976095332509,
+     "patch_auroc": 0.9854757747300522,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04972147196531296
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9544893247262476,
+     "patch_auroc": 0.9953655625883038,
+     "positive_patches": 791,
+     "ranking_loss": 0.025265846401453018
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.795493977282557,
+     "patch_auroc": 0.9704537729075865,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10645629465579987
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.341250871712436,
+     "patch_auroc": 0.7379447118585286,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4910913109779358
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6237354288742363,
+     "patch_auroc": 0.9186482686744852,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1866346299648285
+    }
+   }
+  },
+  "N": {
+   "7": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8223261681729368,
+     "patch_auroc": 0.991283220447294,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02098938263952732
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.906683822810454,
+     "patch_auroc": 0.9826172508756896,
+     "positive_patches": 1371,
+     "ranking_loss": 0.0351853147149086
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9361322980023996,
+     "patch_auroc": 0.9965391517063522,
+     "positive_patches": 791,
+     "ranking_loss": 0.015583587810397148
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7992514353489735,
+     "patch_auroc": 0.9763531705565001,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10047927498817444
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.395239787434867,
+     "patch_auroc": 0.7915202491160206,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4308767318725586
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.7684543372101458,
+     "patch_auroc": 0.963299236790425,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1465158313512802
+    }
+   },
+   "8": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8752890896877004,
+     "patch_auroc": 0.9911651109714885,
+     "positive_patches": 1962,
+     "ranking_loss": 0.029628263786435127
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9076347584957047,
+     "patch_auroc": 0.9824246528381939,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04251154139637947
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9341519849495517,
+     "patch_auroc": 0.9959007117943124,
+     "positive_patches": 791,
+     "ranking_loss": 0.024824002757668495
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7990604541571911,
+     "patch_auroc": 0.9752722043447419,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11961270868778229
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3929266573374016,
+     "patch_auroc": 0.7789532752930124,
+     "positive_patches": 2476,
+     "ranking_loss": 0.45880070328712463
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6969876190029483,
+     "patch_auroc": 0.9406910233930055,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18132083117961884
+    }
+   },
+   "9": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9257959901326672,
+     "patch_auroc": 0.9940244075737679,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02753005176782608
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.901545657759992,
+     "patch_auroc": 0.9802795164556317,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05008497089147568
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9567067030335161,
+     "patch_auroc": 0.9967802214148633,
+     "positive_patches": 791,
+     "ranking_loss": 0.025082217529416084
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7914438400184504,
+     "patch_auroc": 0.9734867667081896,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11351165920495987
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.37177436002715275,
+     "patch_auroc": 0.7687369607003842,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4566212296485901
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6820521773946114,
+     "patch_auroc": 0.93675883482019,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17275744676589966
+    }
+   },
+   "10": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.938857590899473,
+     "patch_auroc": 0.994794039982138,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02102278359234333
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9189510875860111,
+     "patch_auroc": 0.9842668896933251,
+     "positive_patches": 1371,
+     "ranking_loss": 0.046397656202316284
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9627302904993382,
+     "patch_auroc": 0.9967050903448216,
+     "positive_patches": 791,
+     "ranking_loss": 0.020686646923422813
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7929309285338058,
+     "patch_auroc": 0.9727289244295971,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11108315736055374
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3724295823385088,
+     "patch_auroc": 0.7680164437945636,
+     "positive_patches": 2476,
+     "ranking_loss": 0.453676700592041
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6570419276315265,
+     "patch_auroc": 0.9292595569293607,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1790306717157364
+    }
+   },
+   "11": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9161827778091667,
+     "patch_auroc": 0.9941978128990347,
+     "positive_patches": 1962,
+     "ranking_loss": 0.021082725375890732
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9191563078468519,
+     "patch_auroc": 0.984608767036139,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04890044033527374
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9542263467214342,
+     "patch_auroc": 0.9963969019987768,
+     "positive_patches": 791,
+     "ranking_loss": 0.020051870495080948
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7904499420772236,
+     "patch_auroc": 0.9728068702197433,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10629420727491379
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35703710410915107,
+     "patch_auroc": 0.7598924686698992,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4617606997489929
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6542987641604678,
+     "patch_auroc": 0.9264816514104173,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17574918270111084
+    }
+   },
+   "12": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8743912746054001,
+     "patch_auroc": 0.9927627449427052,
+     "positive_patches": 1962,
+     "ranking_loss": 0.027743633836507797
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9163544015908158,
+     "patch_auroc": 0.983712307427586,
+     "positive_patches": 1371,
+     "ranking_loss": 0.052248649299144745
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9460725707107427,
+     "patch_auroc": 0.9954111405558329,
+     "positive_patches": 791,
+     "ranking_loss": 0.028250984847545624
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7913817995683785,
+     "patch_auroc": 0.9711268716945953,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11181861162185669
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35118667499356426,
+     "patch_auroc": 0.748817556808394,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47000351548194885
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6252918381273679,
+     "patch_auroc": 0.9187095318511477,
+     "positive_patches": 2843,
+     "ranking_loss": 0.19173523783683777
+    }
+   },
+   "13": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9107469368421762,
+     "patch_auroc": 0.9941140298761655,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02923492155969143
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9214788753442771,
+     "patch_auroc": 0.9852798757870774,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05418551713228226
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9505120683574517,
+     "patch_auroc": 0.9952233709418337,
+     "positive_patches": 791,
+     "ranking_loss": 0.0317554697394371
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.793225678415424,
+     "patch_auroc": 0.9713419975910512,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10852412134408951
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35088051728382896,
+     "patch_auroc": 0.7496232441797402,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4671939015388489
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6300190527511116,
+     "patch_auroc": 0.9197850605834702,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1875106543302536
+    }
+   },
+   "14": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9012263689689145,
+     "patch_auroc": 0.9939650336849596,
+     "positive_patches": 1962,
+     "ranking_loss": 0.025247199460864067
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9241315250776972,
+     "patch_auroc": 0.9859213668244711,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05331078916788101
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9532055180144008,
+     "patch_auroc": 0.9954675178889167,
+     "positive_patches": 791,
+     "ranking_loss": 0.027713129296898842
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7890477182054848,
+     "patch_auroc": 0.9711723824836687,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10619422048330307
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.34216690736068445,
+     "patch_auroc": 0.7456242595251644,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47643882036209106
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6293905435523004,
+     "patch_auroc": 0.9193231542778544,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18762291967868805
+    }
+   },
+   "15": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9273916000339095,
+     "patch_auroc": 0.9945578092101232,
+     "positive_patches": 1962,
+     "ranking_loss": 0.021012544631958008
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9253788643483133,
+     "patch_auroc": 0.9848325654130943,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04974250867962837
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9584794948127887,
+     "patch_auroc": 0.9957357601946303,
+     "positive_patches": 791,
+     "ranking_loss": 0.024747099727392197
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.8015468129860072,
+     "patch_auroc": 0.9707205097293792,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10418718308210373
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.32669030925028647,
+     "patch_auroc": 0.7369422963217706,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4905764162540436
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6209693964222935,
+     "patch_auroc": 0.9173641839101255,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18859033286571503
+    }
+   }
+  },
+  "N1": {
+   "7": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8326878069341648,
+     "patch_auroc": 0.991532453663603,
+     "positive_patches": 1962,
+     "ranking_loss": 0.020762834697961807
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9067216356248535,
+     "patch_auroc": 0.9824526879258244,
+     "positive_patches": 1371,
+     "ranking_loss": 0.03631239011883736
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9389161510092423,
+     "patch_auroc": 0.9965987804613234,
+     "positive_patches": 791,
+     "ranking_loss": 0.015630407258868217
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.8000749158521978,
+     "patch_auroc": 0.9764114937671307,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10058386623859406
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3928727466300008,
+     "patch_auroc": 0.7906071880822192,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4328668713569641
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.7688363497786203,
+     "patch_auroc": 0.9633892732790228,
+     "positive_patches": 2843,
+     "ranking_loss": 0.14705249667167664
+    }
+   },
+   "8": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.645690640779705,
+     "patch_auroc": 0.9785220660581382,
+     "positive_patches": 1962,
+     "ranking_loss": 0.08937849849462509
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9156895083982997,
+     "patch_auroc": 0.9834832185582875,
+     "positive_patches": 1371,
+     "ranking_loss": 0.046275991946458817
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6458977836765989,
+     "patch_auroc": 0.9805112675122454,
+     "positive_patches": 791,
+     "ranking_loss": 0.06729055196046829
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7500974022023927,
+     "patch_auroc": 0.9730062688687375,
+     "positive_patches": 5286,
+     "ranking_loss": 0.1594509780406952
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.39226368612794865,
+     "patch_auroc": 0.7788171479559458,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46499139070510864
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6228860536747276,
+     "patch_auroc": 0.9165362381691208,
+     "positive_patches": 2843,
+     "ranking_loss": 0.19860412180423737
+    }
+   },
+   "9": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.5867909896527912,
+     "patch_auroc": 0.9820545169321256,
+     "positive_patches": 1962,
+     "ranking_loss": 0.11124549806118011
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.7988643593387127,
+     "patch_auroc": 0.9744639088339948,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05212043970823288
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6589053859960017,
+     "patch_auroc": 0.9865991485687299,
+     "positive_patches": 791,
+     "ranking_loss": 0.07899392396211624
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7080564793825923,
+     "patch_auroc": 0.9665757785512447,
+     "positive_patches": 5286,
+     "ranking_loss": 0.24383489787578583
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3759348774560285,
+     "patch_auroc": 0.766291387258025,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4572010934352875
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6561263462773248,
+     "patch_auroc": 0.9256326052406599,
+     "positive_patches": 2843,
+     "ranking_loss": 0.197726771235466
+    }
+   },
+   "10": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9440477039812942,
+     "patch_auroc": 0.9948330177640103,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02507302537560463
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9256479049645996,
+     "patch_auroc": 0.9855277903684463,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04937569051980972
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.958321344925229,
+     "patch_auroc": 0.9963686552711297,
+     "positive_patches": 791,
+     "ranking_loss": 0.02637983113527298
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7941811356083074,
+     "patch_auroc": 0.9722593011329419,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11537718772888184
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3700024551566752,
+     "patch_auroc": 0.7636862644223842,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4661053717136383
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6537208515051693,
+     "patch_auroc": 0.9284309991244837,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18448957800865173
+    }
+   },
+   "11": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.6992298484890005,
+     "patch_auroc": 0.989334272251656,
+     "positive_patches": 1962,
+     "ranking_loss": 0.05172126367688179
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9317552724387044,
+     "patch_auroc": 0.9866199680484408,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05023157224059105
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.8444826228596024,
+     "patch_auroc": 0.994247363764552,
+     "positive_patches": 791,
+     "ranking_loss": 0.03700774535536766
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.736639107221431,
+     "patch_auroc": 0.9709885865169264,
+     "positive_patches": 5286,
+     "ranking_loss": 0.1590287834405899
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35559176974470585,
+     "patch_auroc": 0.7530864510803483,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46985960006713867
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6512636373439992,
+     "patch_auroc": 0.923845233604967,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18072599172592163
+    }
+   },
+   "12": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9294290261671743,
+     "patch_auroc": 0.9944455449240479,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02247808314859867
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9210480544831274,
+     "patch_auroc": 0.9849533273066938,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05206771194934845
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9590702725608669,
+     "patch_auroc": 0.9962096839652763,
+     "positive_patches": 791,
+     "ranking_loss": 0.02645481750369072
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7575450264504054,
+     "patch_auroc": 0.9699862387474463,
+     "positive_patches": 5286,
+     "ranking_loss": 0.12210864573717117
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35278849089953834,
+     "patch_auroc": 0.7469330221568946,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4714595377445221
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6403964104757494,
+     "patch_auroc": 0.9220848243293396,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18293510377407074
+    }
+   },
+   "13": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9074762301492668,
+     "patch_auroc": 0.9941837407081875,
+     "positive_patches": 1962,
+     "ranking_loss": 0.029030000790953636
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9222331256253292,
+     "patch_auroc": 0.9858220231349161,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05358905717730522
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9491254492964021,
+     "patch_auroc": 0.9954340166312554,
+     "positive_patches": 791,
+     "ranking_loss": 0.031156187877058983
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7424054585535922,
+     "patch_auroc": 0.9668277757497376,
+     "positive_patches": 5286,
+     "ranking_loss": 0.14021238684654236
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35139306350487953,
+     "patch_auroc": 0.7434292507639184,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47141748666763306
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6338104658827013,
+     "patch_auroc": 0.9210603871555127,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18374061584472656
+    }
+   },
+   "14": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8712483717946697,
+     "patch_auroc": 0.9938334016670882,
+     "positive_patches": 1962,
+     "ranking_loss": 0.025660179555416107
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9227010035731072,
+     "patch_auroc": 0.9859976041756726,
+     "positive_patches": 1371,
+     "ranking_loss": 0.05535924434661865
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.951248488462764,
+     "patch_auroc": 0.9957424952828255,
+     "positive_patches": 791,
+     "ranking_loss": 0.02776339277625084
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7276224758633474,
+     "patch_auroc": 0.9664169792630601,
+     "positive_patches": 5286,
+     "ranking_loss": 0.16451150178909302
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.33992791986102294,
+     "patch_auroc": 0.7381013673519858,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4810430109500885
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6313917752716192,
+     "patch_auroc": 0.9209230766202,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1822434365749359
+    }
+   },
+   "15": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.7861862900791818,
+     "patch_auroc": 0.9904293499305042,
+     "positive_patches": 1962,
+     "ranking_loss": 0.03459161892533302
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.921805847224633,
+     "patch_auroc": 0.9849638329282414,
+     "positive_patches": 1371,
+     "ranking_loss": 0.0491502583026886
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9512597553762523,
+     "patch_auroc": 0.995673634812138,
+     "positive_patches": 791,
+     "ranking_loss": 0.021971570327878
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7277798685044008,
+     "patch_auroc": 0.9637034471784609,
+     "positive_patches": 5286,
+     "ranking_loss": 0.16994231939315796
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.33026882625099957,
+     "patch_auroc": 0.7328310625675968,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4863504469394684
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6345683549962344,
+     "patch_auroc": 0.9201246235239291,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17943690717220306
+    }
+   }
+  },
+  "RND": {
+   "7": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.8943976183233341,
+     "patch_auroc": 0.9919062443860469,
+     "positive_patches": 1962,
+     "ranking_loss": 0.01623600535094738
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.8943451567214832,
+     "patch_auroc": 0.9822385963211454,
+     "positive_patches": 1371,
+     "ranking_loss": 0.03908609226346016
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.8654820484617072,
+     "patch_auroc": 0.9934997109137575,
+     "positive_patches": 791,
+     "ranking_loss": 0.017586862668395042
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7767511464512418,
+     "patch_auroc": 0.9740833379689386,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11473670601844788
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.39580977821363955,
+     "patch_auroc": 0.7876979063960545,
+     "positive_patches": 2476,
+     "ranking_loss": 0.45291614532470703
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6953371065295133,
+     "patch_auroc": 0.946103781853066,
+     "positive_patches": 2843,
+     "ranking_loss": 0.16715411841869354
+    }
+   },
+   "8": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9013822565149956,
+     "patch_auroc": 0.9925632401656189,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02247754856944084
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9106091499466159,
+     "patch_auroc": 0.9828020714372618,
+     "positive_patches": 1371,
+     "ranking_loss": 0.03741158917546272
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.932140963933547,
+     "patch_auroc": 0.9963031333139875,
+     "positive_patches": 791,
+     "ranking_loss": 0.020360317081212997
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7995887393619054,
+     "patch_auroc": 0.975867592236,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10964412242174149
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3857057927680898,
+     "patch_auroc": 0.7809098153041854,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4444797933101654
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.7008405509414828,
+     "patch_auroc": 0.9430339723465252,
+     "positive_patches": 2843,
+     "ranking_loss": 0.16641086339950562
+    }
+   },
+   "9": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9104173712267792,
+     "patch_auroc": 0.9931649341855278,
+     "positive_patches": 1962,
+     "ranking_loss": 0.029587797820568085
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.8967653014814624,
+     "patch_auroc": 0.9807248523153788,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04941343516111374
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.942485210212772,
+     "patch_auroc": 0.9960336136639611,
+     "positive_patches": 791,
+     "ranking_loss": 0.024461327120661736
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7961122787401088,
+     "patch_auroc": 0.9726457771521994,
+     "positive_patches": 5286,
+     "ranking_loss": 0.11395430564880371
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.37597254962893745,
+     "patch_auroc": 0.7714216087585433,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46250858902931213
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6690781265876942,
+     "patch_auroc": 0.932839064203052,
+     "positive_patches": 2843,
+     "ranking_loss": 0.1719798892736435
+    }
+   },
+   "10": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9397417075926588,
+     "patch_auroc": 0.9946118343661647,
+     "positive_patches": 1962,
+     "ranking_loss": 0.02222483977675438
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9192505033844937,
+     "patch_auroc": 0.9844913512659018,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04058413207530975
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9495511142313598,
+     "patch_auroc": 0.9962995625560218,
+     "positive_patches": 791,
+     "ranking_loss": 0.021543417125940323
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.798161455885033,
+     "patch_auroc": 0.9729143361850581,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10704506188631058
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3739889902087845,
+     "patch_auroc": 0.7679103032470582,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4553705155849457
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6540741829915314,
+     "patch_auroc": 0.9285194455090009,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17662547528743744
+    }
+   },
+   "11": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9370989421551452,
+     "patch_auroc": 0.9947397665976142,
+     "positive_patches": 1962,
+     "ranking_loss": 0.019951101392507553
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9187696415275324,
+     "patch_auroc": 0.9845353030484449,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04066160321235657
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.950003664304733,
+     "patch_auroc": 0.9961027063790692,
+     "positive_patches": 791,
+     "ranking_loss": 0.020428109914064407
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7963663516829831,
+     "patch_auroc": 0.9727363823266454,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10262589156627655
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3607168533900622,
+     "patch_auroc": 0.7613733755741967,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4608283042907715
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6516443836782272,
+     "patch_auroc": 0.9256690829854622,
+     "positive_patches": 2843,
+     "ranking_loss": 0.17457357048988342
+    }
+   },
+   "12": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9291254423648841,
+     "patch_auroc": 0.9942803547794941,
+     "positive_patches": 1962,
+     "ranking_loss": 0.024114437401294708
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9135975734351516,
+     "patch_auroc": 0.9834699847911156,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04984341934323311
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9392066533087997,
+     "patch_auroc": 0.9955973425199937,
+     "positive_patches": 791,
+     "ranking_loss": 0.025432420894503593
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7942087904841282,
+     "patch_auroc": 0.9712248849400056,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10575912147760391
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3497725056701137,
+     "patch_auroc": 0.7488211492357624,
+     "positive_patches": 2476,
+     "ranking_loss": 0.4692299962043762
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6308389510203284,
+     "patch_auroc": 0.9201769139704222,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18694524466991425
+    }
+   },
+   "13": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9407960072272673,
+     "patch_auroc": 0.9950231903322146,
+     "positive_patches": 1962,
+     "ranking_loss": 0.026056701317429543
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9179656007514598,
+     "patch_auroc": 0.985006639191075,
+     "positive_patches": 1371,
+     "ranking_loss": 0.045547157526016235
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9521471898721137,
+     "patch_auroc": 0.9956148189126387,
+     "positive_patches": 791,
+     "ranking_loss": 0.027212858200073242
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7968541670303977,
+     "patch_auroc": 0.9710840675295762,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10453882068395615
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.35617090569887105,
+     "patch_auroc": 0.75159515892471,
+     "positive_patches": 2476,
+     "ranking_loss": 0.46319714188575745
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.628784980494846,
+     "patch_auroc": 0.9204733295628515,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18556495010852814
+    }
+   },
+   "14": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.940380757331758,
+     "patch_auroc": 0.9950550522309368,
+     "positive_patches": 1962,
+     "ranking_loss": 0.019448140636086464
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9221480341693762,
+     "patch_auroc": 0.9857298841614295,
+     "positive_patches": 1371,
+     "ranking_loss": 0.04325075075030327
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9481788085495859,
+     "patch_auroc": 0.9957749514405948,
+     "positive_patches": 791,
+     "ranking_loss": 0.0221956018358469
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7978125306463686,
+     "patch_auroc": 0.9707650453508117,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10223077982664108
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.34225003043944024,
+     "patch_auroc": 0.7419742891683924,
+     "positive_patches": 2476,
+     "ranking_loss": 0.47398263216018677
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6277665884783165,
+     "patch_auroc": 0.9199937996036754,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18575778603553772
+    }
+   },
+   "15": {
+    "Q2/bottle": {
+     "items": 76,
+     "patch_ap": 0.9367094110579297,
+     "patch_auroc": 0.9946810664718286,
+     "positive_patches": 1962,
+     "ranking_loss": 0.018642958253622055
+    },
+    "Q2/carpet": {
+     "items": 40,
+     "patch_ap": 0.9291428615223287,
+     "patch_auroc": 0.9852073915201878,
+     "positive_patches": 1371,
+     "ranking_loss": 0.046602122485637665
+    },
+    "Q2/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.9535705094879019,
+     "patch_auroc": 0.9956670739072581,
+     "positive_patches": 791,
+     "ranking_loss": 0.02142210863530636
+    },
+    "Q3/bottle": {
+     "items": 76,
+     "patch_ap": 0.7983643138195662,
+     "patch_auroc": 0.9702777017633415,
+     "positive_patches": 5286,
+     "ranking_loss": 0.10180288553237915
+    },
+    "Q3/carpet": {
+     "items": 40,
+     "patch_ap": 0.3275593164794027,
+     "patch_auroc": 0.7329998710147506,
+     "positive_patches": 2476,
+     "ranking_loss": 0.48767367005348206
+    },
+    "Q3/hazelnut": {
+     "items": 40,
+     "patch_ap": 0.6206371695669919,
+     "patch_auroc": 0.917407772953733,
+     "positive_patches": 2843,
+     "ranking_loss": 0.18765166401863098
+    }
+   }
+  }
+ },
+ "coverage_stage15": {
+  "F1": {
+   "N": {
+    "bottle": {
+     "heldout": 0.040603458881378174,
+     "members": 0.01966419816017151,
+     "members_n": 2,
+     "nonmembers": 0.03988167442180015
+    },
+    "carpet": {
+     "heldout": 0.09447535872459412,
+     "members": 0.027171403169631958,
+     "members_n": 1,
+     "nonmembers": 0.09345092948036965
+    },
+    "hazelnut": {
+     "heldout": 0.09156068414449692,
+     "members": 0.02546072006225586,
+     "members_n": 2,
+     "nonmembers": 0.08823983097562985
+    }
+   },
+   "identity": {
+    "bottle": {
+     "heldout": 0.04090854525566101,
+     "members": 0.01792314648628235,
+     "members_n": 2,
+     "nonmembers": 0.040037508147793846
+    },
+    "carpet": {
+     "heldout": 0.09435364603996277,
+     "members": 0.02449089288711548,
+     "members_n": 1,
+     "nonmembers": 0.0938228585503318
+    },
+    "hazelnut": {
+     "heldout": 0.09255212545394897,
+     "members": 0.023974180221557617,
+     "members_n": 2,
+     "nonmembers": 0.08867074822892948
+    }
+   }
+  },
+  "N1": {
+   "N": {
+    "bottle": {
+     "heldout": 0.041354987770318985,
+     "members": 0.01602812111377716,
+     "members_n": 2,
+     "nonmembers": 0.04081307512682837
+    },
+    "carpet": {
+     "heldout": 0.10152586549520493,
+     "members": 0.020945847034454346,
+     "members_n": 1,
+     "nonmembers": 0.10065858924027646
+    },
+    "hazelnut": {
+     "heldout": 0.0969238430261612,
+     "members": 0.021264106035232544,
+     "members_n": 2,
+     "nonmembers": 0.09307658459459033
+    }
+   },
+   "identity": {
+    "bottle": {
+     "heldout": 0.04090854525566101,
+     "members": 0.01792314648628235,
+     "members_n": 2,
+     "nonmembers": 0.040037508147793846
+    },
+    "carpet": {
+     "heldout": 0.09435364603996277,
+     "members": 0.02449089288711548,
+     "members_n": 1,
+     "nonmembers": 0.0938228585503318
+    },
+    "hazelnut": {
+     "heldout": 0.09255212545394897,
+     "members": 0.023974180221557617,
+     "members_n": 2,
+     "nonmembers": 0.08867074822892948
+    }
+   }
+  },
+  "RND": {
+   "N": {
+    "bottle": {
+     "heldout": 0.04189394786953926,
+     "members": 0.017048746347427368,
+     "members_n": 2,
+     "nonmembers": 0.041065206398835055
+    },
+    "carpet": {
+     "heldout": 0.09839387238025665,
+     "members": 0.02395990490913391,
+     "members_n": 1,
+     "nonmembers": 0.09755446814527416
+    },
+    "hazelnut": {
+     "heldout": 0.0954563096165657,
+     "members": 0.023045673966407776,
+     "members_n": 2,
+     "nonmembers": 0.09167075309218192
+    }
+   },
+   "identity": {
+    "bottle": {
+     "heldout": 0.04090854525566101,
+     "members": 0.01792314648628235,
+     "members_n": 2,
+     "nonmembers": 0.040037508147793846
+    },
+    "carpet": {
+     "heldout": 0.09435364603996277,
+     "members": 0.02449089288711548,
+     "members_n": 1,
+     "nonmembers": 0.0938228585503318
+    },
+    "hazelnut": {
+     "heldout": 0.09255212545394897,
+     "members": 0.023974180221557617,
+     "members_n": 2,
+     "nonmembers": 0.08867074822892948
+    }
+   }
+  }
+ },
+ "set": {
+  "Q2/bottle": 76,
+  "Q2/carpet": 40,
+  "Q2/hazelnut": 40,
+  "Q3/bottle": 76,
+  "Q3/carpet": 40,
+  "Q3/hazelnut": 40
+ }
+}

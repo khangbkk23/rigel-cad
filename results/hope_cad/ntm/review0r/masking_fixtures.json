@@ -1,0 +1,37 @@
+{
+  "large_connected_defect": {
+    "bank_ap": 1.0,
+    "defect_patches_capped_at_tau": 100,
+    "n_defect": 100,
+    "normal_patches_floored_at_tau": 684,
+    "ntm_floor_ap": 0.12755102040816327
+  },
+  "regular_texture_adequate_bank": {
+    "bank_ap": 1.0,
+    "defect_patches_capped_at_tau": 0,
+    "n_defect": 4,
+    "normal_patches_floored_at_tau": 0,
+    "ntm_floor_ap": 1.0
+  },
+  "repeated_distant_defects": {
+    "bank_ap": 1.0,
+    "defect_patches_capped_at_tau": 8,
+    "n_defect": 8,
+    "normal_patches_floored_at_tau": 776,
+    "ntm_floor_ap": 0.01020408163265306
+  },
+  "small_unique_defect_with_evicted_normal_mode": {
+    "bank_ap": 0.1319573443412453,
+    "defect_patches_capped_at_tau": 0,
+    "n_defect": 4,
+    "normal_patches_floored_at_tau": 780,
+    "ntm_floor_ap": 1.0
+  },
+  "unique_normal_part": {
+    "bank_ap": 0.3654761904761905,
+    "defect_patches_capped_at_tau": 0,
+    "n_defect": 4,
+    "normal_patches_floored_at_tau": 776,
+    "ntm_floor_ap": 0.36547619047619045
+  }
+}

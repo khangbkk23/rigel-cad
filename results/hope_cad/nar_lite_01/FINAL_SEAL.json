@@ -1,0 +1,28 @@
+{
+  "lock_sha256": "96d5bccd6d1c4bb7a85191469abd0602b7d8440df3d06a3535c5de7eba71f6d4",
+  "files": {
+    "cells_raw.json": "d8e8f8fd7cdba5191fa48654c73573b768b16bc34a7dc45735b8732f26cbdeda",
+    "cells_smooth.json": "35f737dbd2d7437a587c30d272f10a36d44a532f52695a147d604b05eb968507",
+    "COST.json": "50798b2592e632f695faf52032da17b261dafb2a2faf657938127e8af6688cf6",
+    "FIDELITY.json": "d36b32414cf70845971d61d506a441f755bb7a072e642a9b70ea15028c14c6d2",
+    "LOCK.json": "96d5bccd6d1c4bb7a85191469abd0602b7d8440df3d06a3535c5de7eba71f6d4",
+    "RESULT.json": "bd66bb7568dd376d363fbcbea87cb5ccc14ac49acec6fc6af9d304c750a668d7",
+    "scores_bottle.pt": "1ba3b036861d97a4fd6d46dd9ac78adcec0a1ed2fcf9efc94ff7b3ed8337a9b2",
+    "scores_cable.pt": "782b36d5d97ced44fbbb422b2af30feb60c49f4457a77a64d9cd131dad67f08a",
+    "scores_capsule.pt": "36d350be19d1c1d2b60f7a1ff52dabe41df7a64bd3fa1904e578501864482e0f",
+    "scores_carpet.pt": "f50a58dd25ad1315bcc56369cd02a23d30af2ee2753a210fb7dfce8237c8c81f",
+    "SCORES_COMPLETE.json": "730096d23aa620c0292342db201d74ff4decc7830b094712a00e138d6dd383e4",
+    "scores_grid.pt": "ebefe1cbd17b0308f978dd3d6dfc077120b454f0fdcb793ac1b3e66b908b9333",
+    "scores_hazelnut.pt": "f3224c4b44589208e76d08b0856af1ee040b1708840d20f2a972c2f44a34886f",
+    "scores_leather.pt": "b4158c0a322c3441ef22bd45f84fa0be15e3db9cf1f483fb0b8683f01db9b38b",
+    "scores_metal_nut.pt": "8cdebbc0fdb00fff17ceb0a8edf9f6689a516e5f1fd7cd0b2da1e0906debca4e",
+    "scores_pill.pt": "226269bbafd533048a2f3036f2e381b4880b7519cb0c58a3a6c0d00529825469",
+    "scores_screw.pt": "3c4d361334f517fec1c93a015a6e5e36320a9388d3de621e67ae999db3ad7184",
+    "scores_tile.pt": "2f01d71aefb1299fac74a5a18864e49f91d45eadc98c885e0c42507d898932be",
+    "scores_toothbrush.pt": "e898f9ee29653797ae346a75083ddd817ef1175952a7d728cb9002d5ae536c73",
+    "scores_transistor.pt": "582239d8eb7f582f1dc1409abdfce58aca7b5838e754b874db85f9ddcc62bb3c",
+    "scores_wood.pt": "1805e61142fc37c93b6629faf205b395f4734a2f1d3a68b116c9c6acd7dc2251",
+    "scores_zipper.pt": "d7ebcc25ac13144583aa34ecd3412e57d83365e61357db9513540ea2abe876f1",
+    "STARTED.json": "e6a00bbe956a7bc17dcdef14ab2bd3f686982d55489aa1ad84695fd6d4d7a032"
+  }
+}

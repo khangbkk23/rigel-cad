@@ -1,0 +1,6 @@
+{
+  "decision": "NOT_TESTABLE_YET",
+  "gate_sha256": "92bc28e1da02da17816972ceff8af2c20e95b8fd62f02c3200f2be3965ead8a9",
+  "note": "No implementation, no feature extraction, no fit, no prediction, no anomaly/mask/DEV image or sealed payload access.",
+  "schema": "cs_lrnsm_01_gate_seal_v1"
+}

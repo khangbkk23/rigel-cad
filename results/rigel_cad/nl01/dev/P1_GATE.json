@@ -1,0 +1,52 @@
+{
+ "verdict": "NL_CANDIDATE_REJECTED",
+ "mechanical": {
+  "mvtec": true,
+  "visa": true,
+  "mpdd": true
+ },
+ "audit": {
+  "deterministic": true,
+  "resume_bitwise": true,
+  "resume_energy_equal": true,
+  "file_bytes_after3": 2951666,
+  "payload_bytes_after3": 2949072,
+  "final_state_sig": [
+   "d918198537aa989945cbca62",
+   "81c98a8717d5d83f41217b20",
+   696192
+  ]
+ },
+ "d_final_nll_profile_SC4_minus_Q4T": {
+  "mvtec": 2.163682592922214,
+  "visa": 3.6788575635205234,
+  "mpdd": -8.43565397427983
+ },
+ "d_final_sphericity_SC4_minus_Q4T": {
+  "mvtec": -0.00472609993494727,
+  "visa": -0.0069258692176025205,
+  "mpdd": 0.006602333869600963
+ },
+ "H1_nll_2of3": false,
+ "H2_sphericity_2of3": false,
+ "descriptive_fp16": {
+  "mvtec": {
+   "acq_nll_profile": -17.390274314401267,
+   "acq_sphericity": 0.011725833051715817,
+   "final_nll_profile": -10.208163768821123,
+   "final_sphericity": 0.0061625204729270355
+  },
+  "visa": {
+   "acq_nll_profile": -26.386481549283417,
+   "acq_sphericity": 0.02476969671629925,
+   "final_nll_profile": -18.908736039596988,
+   "final_sphericity": 0.017444688438456757
+  },
+  "mpdd": {
+   "acq_nll_profile": 0.037796803620949504,
+   "acq_sphericity": 0.0043597493466682735,
+   "final_nll_profile": -0.999057403603274,
+   "final_sphericity": 0.004501383510654433
+  }
+ }
+}

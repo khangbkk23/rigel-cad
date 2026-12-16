@@ -1,0 +1,164 @@
+{
+ "am02_lock_sha256": "66c92f5ae2e5c20f07ce99d2c47c1336a434bab77e6153d9d9a78598f7e500bb",
+ "am03_lock_sha256": "21f9809242e2169fa6615a1d2c3e7ee282377e742358ccb72f46f93b8350f481",
+ "categories": {
+  "bottle": {
+   "excluded_gids_sha256": "7953a86fcefd99ffe6af56d93f2bf8e03aabb5d26273d72384a4b5876ec83634",
+   "excluded_support_rows": 2499,
+   "fit_gids_sha256": "9f8a1e1b46f91459508ae5081bfcfe71ffed6527a1bbad3d69682d32711e8e87",
+   "fit_rows": 100000,
+   "writer_rows": 108192
+  },
+  "cable": {
+   "excluded_gids_sha256": "33666c57477922dc959a87616c094c9d141a6ea2eb1856dff916e0cf71b084c6",
+   "excluded_support_rows": 1249,
+   "fit_gids_sha256": "a446307080b3b7e076e2aa5b342f4d6bcdf560185c08cd8bf594f66850d3efc1",
+   "fit_rows": 100000,
+   "writer_rows": 166208
+  },
+  "capsule": {
+   "excluded_gids_sha256": "da4bc37c9f6dca35dd909d9b69d1aeb00fa35fe4f8747e8779fb74aad009914a",
+   "excluded_support_rows": 833,
+   "fit_gids_sha256": "13ed7945aa891d43bc1818faa6c9be3a0f2061b5d39b083d61b7a98ad552b68b",
+   "fit_rows": 100000,
+   "writer_rows": 162288
+  },
+  "carpet": {
+   "excluded_gids_sha256": "7e9d7c50038b99600c37b398a279ef1970382d7815c25062b9d54f1aaa64a0f1",
+   "excluded_support_rows": 624,
+   "fit_gids_sha256": "bef5f869236245b124c39b0f89182d8c16e0f767163cca17dc925c043919fe5e",
+   "fit_rows": 68368,
+   "writer_rows": 68992
+  },
+  "grid": {
+   "excluded_gids_sha256": "3f83bf62c15371f7d4bc6e5f3000cbfe44f7c7146ea925dce728d12c0dbae1cc",
+   "excluded_support_rows": 499,
+   "fit_gids_sha256": "d945f957b53ad93b8d96d1e181913a6ff7955378ef45f987ce25d733f458c8c4",
+   "fit_rows": 100000,
+   "writer_rows": 197568
+  },
+  "hazelnut": {
+   "excluded_gids_sha256": "703036786046c0ab6261397c1774dbbe7514d1cd52c76c06d65234b36d719dac",
+   "excluded_support_rows": 416,
+   "fit_gids_sha256": "97ad76c3a9cbbd1f3a06d2617e7db4bdb5315121221200b98dfc05982977d636",
+   "fit_rows": 68576,
+   "writer_rows": 68992
+  },
+  "leather": {
+   "excluded_gids_sha256": "43278c5546aa04b404c60cfb138df7b7713da7aebb8ce87fa44bb3ba37278f90",
+   "excluded_support_rows": 357,
+   "fit_gids_sha256": "a1f9b4d3e2b0d3ecc90004de8f2a4198c25927ee51b873e2bd872121d0664be5",
+   "fit_rows": 100000,
+   "writer_rows": 182672
+  },
+  "metal_nut": {
+   "excluded_gids_sha256": "d6b58a42664ae2c3c06e6dd1285c1544eace9fb53cd998bc3d75c4090cb19ecf",
+   "excluded_support_rows": 312,
+   "fit_gids_sha256": "33f3ef879f4a07089bc53eed11c9a32e2058729dba6d667f126bdaf1af9294d0",
+   "fit_rows": 100000,
+   "writer_rows": 163072
+  },
+  "pill": {
+   "excluded_gids_sha256": "2abc2af266a05e26d04100bf3c698fe54c6daa9f6eb3d6a6405ec18b6204d66c",
+   "excluded_support_rows": 277,
+   "fit_gids_sha256": "7a33c4ebe89853489bcafbb2d15891c4f59ab8090d4504b5f87b8dcea7ae3bc3",
+   "fit_rows": 100000,
+   "writer_rows": 199920
+  },
+  "screw": {
+   "excluded_gids_sha256": "1d99289c3301298ef577d4104792502b1213a14e6dd0c32ea17912ad0fc11b9a",
+   "excluded_support_rows": 249,
+   "fit_gids_sha256": "92c32ee432f002d2717ae8788a2cf832118bdca71b7c1a996d8634e1d5effe47",
+   "fit_rows": 100000,
+   "writer_rows": 241472
+  },
+  "tile": {
+   "excluded_gids_sha256": "9978c07e3ebcca3ad5f7ec8229e922055f50f4890f317edf23290a146f539c9e",
+   "excluded_support_rows": 227,
+   "fit_gids_sha256": "3aca837ba3b7a59af318e3ea6cd5d6ea8ec849260f2cc355669930d7221f3910",
+   "fit_rows": 100000,
+   "writer_rows": 170912
+  },
+  "toothbrush": {
+   "excluded_gids_sha256": "a5fabec5e10ea39698ae1a98ad121737d4c66f49eee2ffdde343b1b40b0ab050",
+   "excluded_support_rows": 208,
+   "fit_gids_sha256": "27b67a794d27a89734929b1a9a65d395ae406209a08af7b5f4dc24894eac78db",
+   "fit_rows": 37424,
+   "writer_rows": 37632
+  },
+  "transistor": {
+   "excluded_gids_sha256": "bb13dfffc7fb1050ac2b5622bf8c2957f70664e295c6e9bb41c89b5e4eb7ae55",
+   "excluded_support_rows": 192,
+   "fit_gids_sha256": "b96d4ca1dd1cc48561a5b45745ad42b864987ae7a7cfaf81e86636b5be2541cf",
+   "fit_rows": 100000,
+   "writer_rows": 157584
+  },
+  "wood": {
+   "excluded_gids_sha256": "9a184a37402b178ddbb597b7c0af7becb36f7f06a4c239136663ef2baaaebb17",
+   "excluded_support_rows": 178,
+   "fit_gids_sha256": "4b471f7c06c97c54189b62a8d4e9bb04083a85b46af276ca2a92ffae8dd5396f",
+   "fit_rows": 100000,
+   "writer_rows": 184240
+  },
+  "zipper": {
+   "excluded_gids_sha256": "c5ca526d0fd1a86bd9b301dc2ba96ba4077b8c6758552d58f821db18b9415bcb",
+   "excluded_support_rows": 166,
+   "fit_gids_sha256": "d4c48378fc7491a71835dd0e95bdef0cdb0ae4ffb029b7806cbc4a5de6ae84d1",
+   "fit_rows": 100000,
+   "writer_rows": 178752
+  }
+ },
+ "recipe": {
+  "K": 256,
+  "M": 96,
+  "codebook_dtype": "float16",
+  "fit_rows_cap": 100000,
+  "iters": 25,
+  "sample": "hash-first (random_priorities, gid) after excluding the category's C1 acquisition support gids",
+  "seed": 20261106
+ },
+ "rule": {
+  "flags": {
+   "DISTORTION_RANKING_DISSOCIATION": "median non-bottle NMSE reduction (C4 -> F2) >= 0.25 absolute while R_AP < 0.25 (lower reconstruction error without ranking recovery)",
+   "MEMORIZATION": "bottle AP_F2 < AP_C4(bottle) - 0.05 (bottle's C4 immunity partly in-sample fit)"
+  },
+  "lessons_by_outcome": {
+   "DISTORTION_RANKING_DISSOCIATION": "Reconstruction MSE is not a valid proxy for anomaly-ranking damage; future codec selection must be judged on rank metrics.",
+   "DOMAIN_MISMATCH_PRIMARY": "96 B/row PQ preserves anomaly ranking when the codebook matches the category distribution; the AM02/AM03 loss is a codebook-scope artifact, not a PQ rate limit. Next: a byte-accounted continual codebook design question (per-category/append-only codebooks cost 393,216 B each = ~4,000 PQ rows), not consolidation or NL.",
+   "DOMAIN_NOT_PRIMARY": "Even an in-domain codebook at 96 B/row destroys anomaly ranking for out-of-sample rows; the bottle result was not evidence of PQ viability. Next: close PQ at this rate for NN-distance scoring; retention studies must use high-fidelity storage (FP16/U8).",
+   "DOMAIN_PARTIAL": "Domain explains part of the loss; residual is rate (96 B/row) and/or max-patch sensitivity. Next: one rate control (higher M) before any memory design; PQ alone is not yet a viable support store.",
+   "MEMORIZATION": "C0's bottle immunity came from fitting the very rows stored; in-sample codec results must not be used as evidence of codec quality."
+  },
+  "not_claimed": "no memory-budget, retention or deployment claim; 15 codebooks add 5,898,240 B and are not byte-matched",
+  "primary": "R_AP = mean over the 14 non-bottle categories of (AP_F2 - AP_C4) / (AP_C1 - AP_C4), acquisition native Pixel AP; R_AUROC likewise for Image AUROC (AP_C1/AP_C4/AUROC from AM03 cells, verified against the recomputed C1)",
+  "secondary_descriptive": [
+   "per-category recovery",
+   "NMSE / row error / err-over-normal-NN for F2",
+   "normal-patch d/d1 ratio",
+   "argmax-in-mask",
+   "TPR@1%FPR",
+   "pixel pair inversions vs C1",
+   "Spearman(recovery, NMSE reduction) over 14"
+  ],
+  "verdicts": {
+   "DOMAIN_MISMATCH_PRIMARY": "R_AP >= 0.75 and R_AUROC >= 0.75",
+   "DOMAIN_NOT_PRIMARY": "R_AP < 0.25",
+   "DOMAIN_PARTIAL": "0.25 <= R_AP < 0.75 (or R_AP >= 0.75 with R_AUROC < 0.75)"
+  }
+ },
+ "schema": "nl_sgm_01a_f2_lock_v1",
+ "sources": {
+  "protocols/task_nl_sgm_01a_f2_dom.md": "9f7d639d62eee791122c1bb04d405ea01a18d6abddaf80a7e8e33dae5203e0dd",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/csg01/select.py": "2037a9cc917300e4b83f845d5c41ca3b732b8b24ff3d00889ec6169a95bb7470",
+  "exps/khang/nl_sgm_01a/am02_run.py": "5aed99309810281853b65ca28e5b61dda43031beff8c9bd9d34aabae39caf8e6",
+  "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+  "exps/khang/nl_sgm_01a/codecs.py": "9d630efe465268b60a308815f1023a59c7b314b6028089ee150336553fe4aa9d",
+  "exps/khang/nl_sgm_01a/common.py": "af35baec3b4739e91e1a1a569f89a1503269a3728b9cdd3c22ec11bf470f8ca6",
+  "exps/khang/nl_sgm_01a/exact.py": "ca0ac2a5b33edb56d7fdfae4e895f505d844b8038306c68c0f01e21144e81ff3",
+  "exps/khang/nl_sgm_01a_f1/f2.py": "58573df30fa3bd5a5966e18b208155b39489ab0c3aacd92c8734a5e81529a480",
+  "exps/khang/nl_sgm_01a_f1/forensic.py": "9cd1252ec05bad6698c8012a48540cfa7eb52c55149ed1b5cf6e9c3090ea757a",
+  "results/hope_cad/nl_sgm_01a_f1/F1_FORENSIC.json": "1866bc083f0b68705896faf9b6204fe0678354f3f8e91b9f6633ea21c29e7ae0"
+ },
+ "utc": "2026-11-11T14:08:39Z"
+}

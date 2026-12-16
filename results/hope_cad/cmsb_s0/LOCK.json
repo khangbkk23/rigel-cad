@@ -1,0 +1,47 @@
+{
+  "sources": {
+    "exps/khang/cmsb/s0.py": "b067bec6a88dea18566f0dc86719248e8c2fc0333b3e73e572b5a3782f6625bb",
+    "exps/khang/cmsb/dev.py": "b3b07a9638d8a0ea32996536b3c3dcc9538c61356e8f772d639b4180fb1d52e3",
+    "exps/khang/cmsb/test_s0.py": "b15c95c5af999df1b6d50036da34045c338ea6849b36452e91b2b62998ef602b",
+    "exps/khang/ptag/synth.py": "69469e961cd29aa3110b8c15e63dad338007732a83670d85eac4aaccc849e7bf",
+    "exps/khang/ptag/common.py": "30265c6fb030fbc29c8869c1168509107bc31e454f0d2863434b3ffcacd636b2",
+    "dataset/anomaly_generators/perlin.py": "820c305f9277761dce96188fab8e62b8d20198fd44232452587d2dfa21b934ec",
+    "exps/khang/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+    "exps/khang/vbench_00/run.py": "c4c29d50d09f7bc931cf5cd520649c73d458890fc249b36dfff36139d7ece375",
+    "exps/khang/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+    "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/khang/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "protocols/task_cms_bounded_00.md": "d7becf3c817d2d9dacf9b9c2e63bf6736c3db589f622bd80d5e1959e2f38ad99"
+  },
+  "devs_host_manifest_sha256": "fde81b9481d7c6a0d0477bc21eb2f8917ea386c0c9209395a686115145f6c760",
+  "dev_sha256": "5e54063005d6ed038439e7799dcda07e82ef4317f67d8baa6ac417fb72d80d4c",
+  "gate": {
+    "headroom_small": 0.01,
+    "proxy_spearman_min": 0.3
+  },
+  "bootstrap": {
+    "seed": 20261117,
+    "B": 2000
+  },
+  "caps": {
+    "wall_seconds": 5400,
+    "gpu_seconds": 3600,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 200000000
+  },
+  "dtype": "torch.bfloat16",
+  "detectors": {
+    "vbench_final": "f05b8a3b592801f16fe461c100738088645677074f18481ccfade24ea3babed2",
+    "tcs_chains": {
+      "g1_s2711": "e227c05b180425fc7fb87ecf69aa74a5db197dea82f94373ca0fbb592dc97c76",
+      "g1_s2712": "051b0995e6f0fa2a121b17f8d312a1038ca0485214f17c9e2bc1a69f2b1c28bf",
+      "g2_s2711": "7c9ed29c81226d1913bcd82068c6d33f29d41c7e8e83fdaf72f2c92a10cf4bfe",
+      "g2_s2712": "e6166cf3fe1fe02e05afa8455b57eb4567dc24d61596af3a6597d2891dfad9c5",
+      "g3_s2711": "ea49d3e110f12890ef1f33833a2ecf47e4e603547da6d56bbc3b4ba1092e2873",
+      "g3_s2712": "34ddc450934f3543f1273cdc0d4c6ce37d6936598f50389e6e5d55514a8c57de"
+    }
+  },
+  "decision": "proxy valid iff class-demeaned pooled Spearman(Dev-S AP, Dev-R AP) over 8 detectors x 12 classes >= 0.3; H = macro AP(F-archive) - AP(F-last) on the primary set; H < 0.010 -> BOUNDED_NEARLY_FREE else BOUNDED_HEADROOM",
+  "torch": "2.10.0+cu126"
+}

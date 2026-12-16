@@ -1,0 +1,13 @@
+{
+ "category": "carpet",
+ "codebook_sha256": "2a0aeaa4b6f4a133273551d3099f7ed736962ac4db91d1eeb33e9e90838390d6",
+ "encode_seconds": 13.306944131851196,
+ "fit_pool_rows": 34496,
+ "fit_rows": 34496,
+ "fit_sample_gids_sha": "5efb6756c7cb81c94abcf69ac826e57e184451b4a3c5cbb852943d905225ca33",
+ "fit_seconds": 117.40600609779358,
+ "peak_rss_gb": 2.8673095703125,
+ "sel_nmse": 0.1536531007793087,
+ "sel_pool_rows": 34496,
+ "t": 3
+}

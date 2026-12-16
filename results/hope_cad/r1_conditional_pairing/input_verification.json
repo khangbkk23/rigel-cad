@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "hashes": {
+    "clean/bottle_train.pt": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+    "clean/carpet_train.pt": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+    "clean/hazelnut_train.pt": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180",
+    "masked_rgb16/bottle_train.pt": "5ed6df107889499a0d2d552bc72ab7d007c1a531e17eda6b6ff48fd6bc6712ae",
+    "masked_rgb16/carpet_train.pt": "69036fa883b6faf212b79d5eef5e58de83a01e38e12e33b7f0a034fbe302da6d",
+    "masked_rgb16/hazelnut_train.pt": "a99680d755a581f36e5b20c0ff60f857dbb39cc54313887494b350d9f03120f4"
+  },
+  "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "manifest_digest": "060579457d344992eef159b1d4f1a86c34dd9283b97b70d3c3a386006b0f4dcc",
+  "source_file_sha256": "bfa2a454b6d121cfd711f98c40ebba030e9308483ea9c9c4e3e872d85e3b54b7",
+  "role_count": [
+    350,
+    60
+  ],
+  "exact_content_disjoint": true,
+  "cache_metadata_alignment": true,
+  "verification_seconds": 13.917462082999918
+}

@@ -1,0 +1,147 @@
+{
+  "sources": {
+    "exps/khang/tcs_00/run.py": "49e89ab01b8e55aaa6bae657eb58e44d93d876c94ac9a1fa37a0bbbb5a45e216",
+    "exps/khang/tcs_00/test_run.py": "0743e0025a8770a58aff9c9b151c16fab15ed8628d76a6f03b170db5c037011d",
+    "exps/khang/hope_s_01/run.py": "56be38c56095b1444203267e4b0f1a7eec0b020b5bc41e51843cc6df97c955d7",
+    "exps/khang/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+    "exps/khang/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+    "exps/khang/nar_patch_01/run.py": "eb0ef4730cdfd7cbf608136be2284df5ec62d716e926aaa50e7e0953d4ed82bf",
+    "exps/khang/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/khang/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "exps/khang/calm02/data.py": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934",
+    "exps/khang/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+    "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+    "protocols/task_tcs_00.md": "80c9c4f8b47ff34f44dcee8dc16988bd0362033586bfdeb5c506e2a6afe05e18"
+  },
+  "inputs": {
+    "candle": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/candle_train.pt",
+      "sha256": "efc6bd9b5eaf76f2bd39c5e908c2b6667909ba447b45cd4acb3eaa3c6488a17b",
+      "metadata_sha256": "95a86c0b4b0ce404592cc9fde9e050e5f52205b7cf660b7a1c353185ae56c6ed"
+    },
+    "capsules": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/capsules_train.pt",
+      "sha256": "2ff172da8e07035322cb23e2e234aa358d7a0ba10915dca4fbcd34fdbbfc5b4a",
+      "metadata_sha256": "9eeb149ea174799c9392f8fa827ece113b2707909abde11a028bf7d83c0293dc"
+    },
+    "cashew": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/cashew_train.pt",
+      "sha256": "06205e7220ae1349e4311039f10385190499c573e8ef2cdadb030a991681c185",
+      "metadata_sha256": "2ce14d5bef2d83cbb43b050c557a1519c0c53fc7cae007abc357fd85ee84d48e"
+    },
+    "chewinggum": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/chewinggum_train.pt",
+      "sha256": "589d3307f81fdea2a303e934fe0af73f62b7c2ccd128aef4108fa167543dd83b",
+      "metadata_sha256": "f34840c47324489e10238c7c73954badf549e6d13fe25fdd38771225770b3bec"
+    },
+    "fryum": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/fryum_train.pt",
+      "sha256": "25f6e3fc6ddf5201026061cb4519d6374c7ac81654dd151f7c3b376d81da1d8c",
+      "metadata_sha256": "b4417ef008526850851c9bde40b969f0d652c0b7995d1578bb29d71ea80e2dbf"
+    },
+    "macaroni1": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/macaroni1_train.pt",
+      "sha256": "3c2434e2e4c2009a1cf71dcc3732d36f9b558950c33ea6e81900047d78763b6b",
+      "metadata_sha256": "fd77803fbea630e60ce8d6512bd06bd57aa0ea4f1bfedff3b0ca76869fc4665a"
+    },
+    "macaroni2": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/macaroni2_train.pt",
+      "sha256": "7d213d89443db400cb5db4e220963368db6e298e5b75aed1b5f495ed8d09d88e",
+      "metadata_sha256": "fcbd321aa594e6c61ef1b0cb79b9a9ebc74078fed177c05204c7f296d5e70def"
+    },
+    "pcb1": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/pcb1_train.pt",
+      "sha256": "ff461dc5452b35570e7c9b783d9809c10bd6dbcf1dbbe3091fc596cf93f03904",
+      "metadata_sha256": "007cbdeafb67aa9d22cf5d8230ad0f5a1609510a1a2567a5bc9f8ca8ba1ee953"
+    },
+    "pcb2": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/pcb2_train.pt",
+      "sha256": "525446c4b5860ba70454b494333daa9072fa80bbb13b24febd475675a78e8c8d",
+      "metadata_sha256": "5e6587129a8d17a6115c8da82fd09165e4a2539506db732d22619d2f5025e886"
+    },
+    "pcb3": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/pcb3_train.pt",
+      "sha256": "34a8a0bc35b18cb7fc3660dd5b2634a8d6ec3dbed377911ea00786b7b7b1f90c",
+      "metadata_sha256": "af95596b0b7ba7fce338ffe01250634b1aa9d28fd09ee9f384b7e9cd95e8ecc6"
+    },
+    "pcb4": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/pcb4_train.pt",
+      "sha256": "7a5658a2e4ff60a940c0415d3308de6e8769e5d196947b6d57edc7e8e85f48d1",
+      "metadata_sha256": "68b37c277c11c68d905c495ff656e02bc7941ba134ea418bab1f9d30e9923b92"
+    },
+    "pipe_fryum": {
+      "path": "$RIGEL_CACHE/hope_cad_cache/tcs_00/features/pipe_fryum_train.pt",
+      "sha256": "fcdad1334fc1533cbab6e011363ba88fa96370cfd129787414ffe64096c83585",
+      "metadata_sha256": "43db4e97bca6b6491fc7f70ad4682fc9508fadae822ad7218b4a263c21dfb498"
+    }
+  },
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "cfg": {
+    "rank": 8,
+    "steps": 300,
+    "lr": 0.002,
+    "final_ratio": 0.1,
+    "warmup": 20,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0001,
+    "eps": 1e-10,
+    "clip": 0.1,
+    "m": 10,
+    "eta_lam": 0.2,
+    "lam_max": 2.0794415416798357,
+    "beta": 0.5
+  },
+  "order": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "macaroni1",
+    "macaroni2",
+    "pcb1",
+    "pcb2",
+    "pcb3",
+    "pcb4",
+    "pipe_fryum"
+  ],
+  "gammas": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "seeds": [
+    2711,
+    2712
+  ],
+  "n_train": 240,
+  "dev_sha256": "5e54063005d6ed038439e7799dcda07e82ef4317f67d8baa6ac417fb72d80d4c",
+  "gate": {
+    "headroom": 0.01,
+    "ci_lower": 0.0,
+    "argmax_agreement": 8,
+    "spearman": 0.5,
+    "effect_over_noise": 2.0
+  },
+  "bootstrap": {
+    "seed": 20261117,
+    "B": 2000
+  },
+  "caps": {
+    "wall_seconds": 9000,
+    "gpu_seconds": 7200,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 400000000
+  },
+  "statistic": "cross-fitted per-class argmax gamma vs constant argmax, select on (seed, half), evaluate on (other seed, other half); 4 pairs; 12-class bootstrap",
+  "readout": "A1 (bilinear 392, Gaussian sigma 4, native); image = top-1% mean; task-free min over experts",
+  "deployment": "bf16 lite if normal-only fidelity passes on every chain, else fp32",
+  "torch": "2.10.0+cu126"
+}

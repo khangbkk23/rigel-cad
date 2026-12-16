@@ -1,0 +1,104 @@
+{
+ "alpha": 0.5,
+ "boot": [
+  2000,
+  20261119,
+  8192
+ ],
+ "ctrl2": {
+  "bytes": 55045632,
+  "ratio": 0.020896110121901113,
+  "sizes": [
+   2081,
+   2229,
+   2179,
+   2753,
+   2622,
+   3850,
+   2409,
+   2163,
+   2638,
+   3146,
+   2261,
+   590,
+   2114,
+   2442,
+   2360
+  ]
+ },
+ "extra_bytes": 2362376,
+ "orders": {
+  "perm2711": [
+   "metal_nut",
+   "carpet",
+   "bottle",
+   "grid",
+   "hazelnut",
+   "screw",
+   "zipper",
+   "wood",
+   "cable",
+   "transistor",
+   "leather",
+   "capsule",
+   "tile",
+   "toothbrush",
+   "pill"
+  ],
+  "reverse": [
+   "zipper",
+   "wood",
+   "transistor",
+   "toothbrush",
+   "tile",
+   "screw",
+   "pill",
+   "metal_nut",
+   "leather",
+   "hazelnut",
+   "grid",
+   "carpet",
+   "capsule",
+   "cable",
+   "bottle"
+  ]
+ },
+ "r1": {
+  "CORESETS.json": "f34e93970e73cc811af55347487c09de1ea1a22f14cef630260c5b3987ac74fd",
+  "LOCK.json": "160af385bfef811a34c55da4c436894673a7f89bc00a8ea97101042aac4cdf23",
+  "RESULT.json": "2abe685728e209a2ef5b6eb8d6f163c5da22254d3b77e7b363cc73c13aee053f",
+  "VISA_COMPLETE.json": "2c4368e2572bbca3ec643733babc72b1253473c528f083fbaa57035e45992391"
+ },
+ "r2": {
+  "FINAL_SEAL.json": "a373ca10404473dbe09a73b9ca3b840a8c8f2fb3245354bc9c9711fdef910f3d",
+  "LOCK.json": "b384ece1357e62e133118ebf1cd8a94f88d7848a4c9a5603c2aa7c2b276cda77",
+  "NORMAL.json": "6f813473ba7e821a4063083c1788163e8bbcc205cc6364a0dedb4bc6e5672aeb",
+  "RESULT.json": "8f768a445c6865e8c39c29f02c907e0a494783e49b309dda516e019fc4fa2d1b"
+ },
+ "r2_stage_metrics_sha256": "e561bc83a1c8dbe0ff1d7d10489868a59c90bb8247084189a8b00442f899f916",
+ "sources": {
+  "protocols/task_nanm_r2b_amendment_a1.md": "e9e8cc31cdbfb3a0cbc8a78e53ba1c0beff4bb90350e163ab4f125757a152518",
+  "protocols/task_nanm_r2b_robustness.md": "d93fabd3496cb4b5804391fd0d0e1040414f1166e3a84ff10c39fd2a6e7cfe1d",
+  "protocols/task_nanm_r3_nested_geometry.md": "10a1502bf578c77327b492234bf0199d12f16bee83931478020a0b25e891149a",
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nanm_r2b/test_run.py": "db5beb90cd1bc95a730c1a99b93e7a24e84de398939bbcfaf7aae575febb9828"
+ },
+ "torch": "2.10.0+cu126",
+ "visa_order": [
+  "candle",
+  "capsules",
+  "cashew",
+  "chewinggum",
+  "fryum",
+  "macaroni1",
+  "macaroni2",
+  "pcb1",
+  "pcb2",
+  "pcb3",
+  "pcb4",
+  "pipe_fryum"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "alignment_overall": {
+  "n": 315,
+  "spearman": 0.08562660898302439
+ },
+ "gate_Y1": {
+  "A_replay_tail": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "temporal_ok": false,
+   "v_categories_beating": 5
+  },
+  "C_synthetic_Q2": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "temporal_ok": false,
+   "v_categories_beating": 5
+  },
+  "D_coverage": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 2,
+   "temporal_ok": false,
+   "v_categories_beating": 6
+  },
+  "E_function_drift": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 1,
+   "temporal_ok": false,
+   "v_categories_beating": 6
+  },
+  "F_optimization": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 2,
+   "temporal_ok": false,
+   "v_categories_beating": 6
+  },
+  "G_history": {
+   "PASS": false,
+   "fsb_replication_ok": false,
+   "i_mae_le_0.95_best": false,
+   "ii_ci_vs_best_lt0": false,
+   "iii_ci_vs_controls_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "temporal_ok": false,
+   "v_categories_beating": 5
+  }
+ },
+ "label": "NO_INCREMENTAL_PREDICTIVE_SIGNAL",
+ "rule": {
+  "CLASS_CONDITIONAL_SIGNAL_ONLY": "some family meets (ii) and (iii) but fails (iv) or (v), with >= 4/15 categories improved",
+  "INTEGRITY_BLOCKED": "audit/parity failure",
+  "MULTICLASS_SLOW_SIGNAL_SUPPORTED": ">= 1 family PASSES (i)-(v) on Y1_primary, temporal MAE <= best lawful temporal baseline, and FS_B replication MAE <= best lawful baseline",
+  "NORMAL_ONLY_PREDICTIVE_BUT_REAL_AP_UNALIGNED": "the MULTICLASS conditions hold but the POSTHOC Spearman between frozen OOF Y1 predictions and Y4 is <= 0.10",
+  "NO_INCREMENTAL_PREDICTIVE_SIGNAL": "no family meets (ii) and (iii)",
+  "UNDERPOWERED_OR_INCOMPLETE": "any eligible ID row missing a primary outcome, or < 15 Y1 events",
+  "best_lawful_baseline": "lowest OOF MAE among B0-B6 under the same protocol (chosen post hoc -> conservative)",
+  "family_PASS": "(i) LOCO MAE(controls+family) <= 0.95 x MAE(best lawful baseline); (ii) clustered 95% CI of MAE(controls+family) - MAE(best lawful) < 0; (iii) clustered 95% CI of MAE(controls+family) - MAE(controls) < 0; (iv) LOSO: beats best lawful baseline in >= 2 of 3 held-out seeds; (v) per-category OOF MAE below the best lawful baseline's in >= 9 of 15 categories",
+  "secondary": "Y2 and Y3 evaluated with the identical protocol and reported; they do not change the gate"
+ },
+ "utc": "2026-11-05T19:23:30Z"
+}

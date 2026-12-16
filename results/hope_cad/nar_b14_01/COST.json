@@ -1,0 +1,35 @@
+{
+  "preprocess": {
+    "p50_ms": 43.86696999972628,
+    "p95_ms": 63.159592149804666,
+    "mean_ms": 47.12994629990135,
+    "n": 20
+  },
+  "encoder": {
+    "p50_ms": 32.71850200007975,
+    "p95_ms": 35.898699450035565,
+    "mean_ms": 33.55503705006413,
+    "n": 20
+  },
+  "detector": {
+    "p50_ms": 420.4164544999003,
+    "p95_ms": 434.86949100042693,
+    "mean_ms": 421.44503240010636,
+    "n": 20
+  },
+  "end_to_end": {
+    "p50_ms": 499.8535744994115,
+    "p95_ms": 524.2342833000293,
+    "mean_ms": 502.1300157500719,
+    "n": 20
+  },
+  "cuda_peak_bytes": 765521920,
+  "persistent_bytes": {
+    "shared_encoder": 346334208,
+    "shared_decoder": 245701632,
+    "archive": 50872320,
+    "policy": 3391760
+  },
+  "total_persistent_bytes": 646299920,
+  "note": "encoder counts blocks 0-11 parameters stored; only blocks 0-9 run"
+}

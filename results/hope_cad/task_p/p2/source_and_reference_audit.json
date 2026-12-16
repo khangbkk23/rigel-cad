@@ -1,0 +1,71 @@
+{
+  "external_code_executed": false,
+  "references": {
+    "externals/VisionHOPE/models/operator.py": "15d3642458d9211b0a9c11e21379a6b28f714fe2d88c9b5653976d7fc20f37e4",
+    "externals/VisionHOPE/models/srnl.py": "92db4c65ac29fa0a6a8bedc23e5ac1d7828b11b84a30ef4d1d7e64a9760baa70",
+    "externals/VisionHOPE/models/srnl_core/csrc/memory.cuh": "5c2feab03050a3ec619676dadc335bc97e9ca5f964a32d9c131d11d38048f422",
+    "externals/papers/nested_learning_2512.24695v1.pdf": "e87a9ce82ff24e96f55b83fb9713a5d6fc9e4a1a232c12d42da49c10022ed891",
+    "externals/papers/titans_2501.00663v1.pdf": "a65e4a7d02784df1a040b487127e6dd09fff4474e5caf94d93263af3d50cfbc2",
+    "externals/papers/visionhope_2609.33325v1.pdf": "73f157ecd534be17861bc1580ca629730201d8c708d9df28b2bc04ceebc6f97c"
+  },
+  "sources_match_lock": {
+    "PROTOCOL.md": true,
+    "protocols/current_task_p2.md": true,
+    "exps/khang/task_p/p1_bootstrap_bounds.py": true,
+    "exps/khang/task_p/p1_data.py": true,
+    "exps/khang/task_p/p1_readout.py": true,
+    "exps/khang/task_p/p2/REFERENCES.md": true,
+    "exps/khang/task_p/p2/__init__.py": true,
+    "exps/khang/task_p/p2/analyze.py": true,
+    "exps/khang/task_p/p2/data.py": true,
+    "exps/khang/task_p/p2/experiment.py": true,
+    "exps/khang/task_p/p2/metrics.py": true,
+    "exps/khang/task_p/p2/model.py": true,
+    "exps/khang/task_p/p2/preflight.py": true,
+    "exps/khang/task_p/p2/test_mechanics.py": true,
+    "exps/khang/task_p/p2/verify.py": true
+  },
+  "visionhope_commit": "98cfb5d6004472a0ba3d212d3cf884393e39c134",
+  "whitespace": {
+    "exps/khang/task_p/p2/REFERENCES.md": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/__init__.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/analyze.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/data.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/experiment.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/metrics.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/model.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/preflight.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/test_mechanics.py": {
+      "exit_code": 1,
+      "output": ""
+    },
+    "exps/khang/task_p/p2/verify.py": {
+      "exit_code": 1,
+      "output": ""
+    }
+  }
+}

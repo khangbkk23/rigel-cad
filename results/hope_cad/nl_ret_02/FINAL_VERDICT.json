@@ -1,0 +1,70 @@
+{
+ "alignment_overall": {
+  "I1": {
+   "n": 315,
+   "spearman": 0.09543889151242212
+  },
+  "actual_Y1": {
+   "n": 315,
+   "spearman": 0.09956769291607638
+  },
+  "best_fixed": {
+   "n": 315,
+   "spearman": -0.019219569147652774
+  },
+  "chosen_primary": {
+   "n": 315,
+   "spearman": 0.06225298794838422
+  },
+  "other_primary": {
+   "n": 315,
+   "spearman": 0.1052944180171464
+  }
+ },
+ "gate_Y1": {
+  "I0+GE+GN": {
+   "I1_MAE": 0.08111774559501374,
+   "LOCO_MAE": 0.082582873230733,
+   "PASS": false,
+   "best_fixed_MAE": 0.07148229254963533,
+   "categories_beating_best_fixed": 3,
+   "i_mae_le_0.95_best_fixed": false,
+   "ii_ci_vs_best_fixed_lt0": false,
+   "iii_ci_vs_I1_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "rank_only_condition": false,
+   "v_temporal_ok": false,
+   "variance_underpowered_condition": false,
+   "vi_fsb_s>=7_ok": false
+  },
+  "I4": {
+   "I1_MAE": 0.08111774559501374,
+   "LOCO_MAE": 0.07729493004243929,
+   "PASS": false,
+   "best_fixed_MAE": 0.07148229254963533,
+   "categories_beating_best_fixed": 6,
+   "i_mae_le_0.95_best_fixed": false,
+   "ii_ci_vs_best_fixed_lt0": false,
+   "iii_ci_vs_I1_lt0": false,
+   "iv_loso_seeds_beating": 3,
+   "rank_only_condition": false,
+   "v_temporal_ok": false,
+   "variance_underpowered_condition": false,
+   "vi_fsb_s>=7_ok": false
+  }
+ },
+ "label": "NO_INCREMENTAL_INCOMING_SIGNAL",
+ "rule": {
+  "INCOMING_SIGNAL_RANK_ONLY": "no P passes, but for some P the LOCO Spearman exceeds both best_fixed's and I1's with lower 98.75% clustered bootstrap bounds of both Spearman differences > 0",
+  "INCOMING_TASK_SIGNAL_SUPPORTED": "some P passes (i)-(vi) and the POSTHOC Spearman(frozen OOF P prediction, Y4) > 0.10",
+  "INTEGRITY_BLOCKED": "audit, reproduction, causal-timing or parameter-invariance failure",
+  "NORMAL_PREDICTIVE_BUT_AP_UNALIGNED": "some P passes (i)-(vi) but that Spearman <= 0.10",
+  "NO_INCREMENTAL_INCOMING_SIGNAL": "otherwise",
+  "P_PASS": "for a primary set P: (i) LOCO MAE(P) <= 0.95 x MAE(best_fixed); (ii) upper 98.75% clustered bound of MAE(P) - MAE(best_fixed) < 0; (iii) upper 98.75% bound of MAE(P) - MAE(I1) < 0; (iv) LOSO: MAE(P) < MAE(best fixed LOSO baseline) in >= 2 of 3 held-out seeds; (v) temporal MAE(P) <= 1.02 x best fixed temporal MAE; (vi) FS_B s >= 7 replication MAE(P) < best fixed replication MAE",
+  "UNDERPOWERED_OR_INCOMPLETE": "any eligible ID row lacking Y1 or any probe state missing, < 15 Y1 events, OR for some P: (i), (iv), (v), (vi) hold and both point differences in (ii), (iii) are < 0 but an interval crosses 0",
+  "best_fixed": "lowest LOCO MAE among BASELINES (chosen post hoc -> conservative)",
+  "order": "INTEGRITY -> UNDERPOWERED (data) -> SUPPORTED/UNALIGNED -> UNDERPOWERED (variance) -> RANK_ONLY -> NO",
+  "secondary": "Y2, Y3 evaluated identically and reported; they do not change the verdict"
+ },
+ "utc": "2026-11-05T23:51:57Z"
+}

@@ -1,0 +1,79 @@
+{
+ "files": {
+  "visa_candle.pt": "d19036ce39cfd41fd350b26476b1b744f0c03aea9e88bd662722cf5b841271b4",
+  "visa_capsules.pt": "865a24abca83f81f296ee22730bb25e9210ef66e6c05b53763eac1e1e450151c",
+  "visa_cashew.pt": "4822fa00c257ff7075b2510832340b9adff9f7c2ef6119594b8943f68b1a62bd",
+  "visa_chewinggum.pt": "e5d4099547fcb655e2b4adf02fd83fd2752110807f28ed0ad0a53802fed2cf23",
+  "visa_fryum.pt": "03d4140580ee824f0686415f2d0064f835b2599cb60adce02b9eb654fe092b99",
+  "visa_macaroni1.pt": "703a385de1f6371c592317ba7f07896bbea63d700084086ac52c8c5b6f69085e",
+  "visa_macaroni2.pt": "56922b025687cd9450773b37d8924782067c47c9d10cd206f2e2c0b26538904a",
+  "visa_pcb1.pt": "08a33858d90e36759df486928182b8f1ba880108b3b1dcb7cb4453ac108dabde",
+  "visa_pcb2.pt": "5dd144f806b14d41d68cb8c5bddc906d2f0a8306d491b504882901c3bbef9c08",
+  "visa_pcb3.pt": "7004ae82538f4bb492e709c101745fa9e559c803cb3a059d1b35febe2ffefd75",
+  "visa_pcb4.pt": "e20bc7748381861bcdbafe93cc57dda2077c0ce35daa51e9a264b4d1a2910c22",
+  "visa_pipe_fryum.pt": "cd0458dacb13728a61de81a34f9812df4b9e03d816b81f6c5f22140311227093"
+ },
+ "per_task": {
+  "candle": {
+   "n_coreset": 4234,
+   "n_eval_images": 40,
+   "n_fit_patches": 423360
+  },
+  "capsules": {
+   "n_coreset": 2556,
+   "n_eval_images": 40,
+   "n_fit_patches": 255584
+  },
+  "cashew": {
+   "n_coreset": 2117,
+   "n_eval_images": 40,
+   "n_fit_patches": 211680
+  },
+  "chewinggum": {
+   "n_coreset": 2141,
+   "n_eval_images": 40,
+   "n_fit_patches": 214032
+  },
+  "fryum": {
+   "n_coreset": 2117,
+   "n_eval_images": 40,
+   "n_fit_patches": 211680
+  },
+  "macaroni1": {
+   "n_coreset": 4234,
+   "n_eval_images": 40,
+   "n_fit_patches": 423360
+  },
+  "macaroni2": {
+   "n_coreset": 4234,
+   "n_eval_images": 40,
+   "n_fit_patches": 423360
+  },
+  "pcb1": {
+   "n_coreset": 4265,
+   "n_eval_images": 40,
+   "n_fit_patches": 426496
+  },
+  "pcb2": {
+   "n_coreset": 4242,
+   "n_eval_images": 40,
+   "n_fit_patches": 424144
+  },
+  "pcb3": {
+   "n_coreset": 4258,
+   "n_eval_images": 40,
+   "n_fit_patches": 425712
+  },
+  "pcb4": {
+   "n_coreset": 4265,
+   "n_eval_images": 40,
+   "n_fit_patches": 426496
+  },
+  "pipe_fryum": {
+   "n_coreset": 2117,
+   "n_eval_images": 40,
+   "n_fit_patches": 211680
+  }
+ },
+ "seconds": 508.4433906549966
+}

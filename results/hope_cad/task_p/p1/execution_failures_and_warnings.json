@@ -1,0 +1,25 @@
+{
+  "experiment_exit_status": 0,
+  "acquisition_attempts": 1,
+  "non_experiment_failures": [
+    {
+      "command": "python -m exps.khang.task_p.p1_protocol verify",
+      "output": "RuntimeError: inherited artifact/source mismatch",
+      "evidence": "inherited_verification_stdout.txt",
+      "resolution": "precisely disclosed pre-existing P0c analysis_code.txt byte-ledger mismatch; numerical/source hashes intact; no original file changed"
+    },
+    {
+      "command": "python /tmp/verify_task_p1_states.py",
+      "output": "ModuleNotFoundError: No module named 'exps'",
+      "evidence": "state_verification_stdout.txt",
+      "resolution": "PYTHONPATH=. python results/hope_cad/task_p/p1/state_verification_code.py; all 12 states passed"
+    },
+    {
+      "command": "inline Python post-run preservation hash audit, first invocation",
+      "output": "FileNotFoundError: [Errno 2] No such file or directory: './logs_hope_gate3.pid'",
+      "resolution": "external commit had deleted the unrelated PID file; second read-only audit records this exception and confirms all 174 remaining files unchanged"
+    }
+  ],
+  "synthetic_implementation_counterexample": "AP bootstrap upper bound originally failed to enclose tied AP=1/6; separately corrected and regression-tested before real outcomes; frozen original preserved",
+  "plot_warning": "Fontconfig: no writable font-cache directories; plotting completed, representative outputs visually checked"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "file": "heatmaps/bottle_test_broken_large_001.png",
+    "raw_vmax": 43.3395881652832,
+    "source": "bottle/test/broken_large/001.png"
+  },
+  {
+    "file": "heatmaps/bottle_test_contamination_002.png",
+    "raw_vmax": 53.64519119262695,
+    "source": "bottle/test/contamination/002.png"
+  },
+  {
+    "file": "heatmaps/bottle_test_good_006.png",
+    "raw_vmax": 48.789146423339844,
+    "source": "bottle/test/good/006.png"
+  },
+  {
+    "file": "heatmaps/bottle_test_good_007.png",
+    "raw_vmax": 53.454036712646484,
+    "source": "bottle/test/good/007.png"
+  },
+  {
+    "file": "heatmaps/carpet_test_good_001.png",
+    "raw_vmax": 52.06481170654297,
+    "source": "carpet/test/good/001.png"
+  },
+  {
+    "file": "heatmaps/carpet_test_good_006.png",
+    "raw_vmax": 57.2608528137207,
+    "source": "carpet/test/good/006.png"
+  },
+  {
+    "file": "heatmaps/carpet_test_hole_001.png",
+    "raw_vmax": 46.97555160522461,
+    "source": "carpet/test/hole/001.png"
+  },
+  {
+    "file": "heatmaps/carpet_test_metal_contamination_001.png",
+    "raw_vmax": 43.66184997558594,
+    "source": "carpet/test/metal_contamination/001.png"
+  },
+  {
+    "file": "heatmaps/hazelnut_test_crack_001.png",
+    "raw_vmax": 45.110164642333984,
+    "source": "hazelnut/test/crack/001.png"
+  },
+  {
+    "file": "heatmaps/hazelnut_test_cut_000.png",
+    "raw_vmax": 46.20637893676758,
+    "source": "hazelnut/test/cut/000.png"
+  },
+  {
+    "file": "heatmaps/hazelnut_test_cut_002.png",
+    "raw_vmax": 38.65089416503906,
+    "source": "hazelnut/test/cut/002.png"
+  },
+  {
+    "file": "heatmaps/hazelnut_test_good_001.png",
+    "raw_vmax": 52.591251373291016,
+    "source": "hazelnut/test/good/001.png"
+  },
+  {
+    "file": "heatmaps/hazelnut_test_good_003.png",
+    "raw_vmax": 47.60799789428711,
+    "source": "hazelnut/test/good/003.png"
+  },
+  {
+    "file": "heatmaps/hazelnut_test_good_007.png",
+    "raw_vmax": 47.7245979309082,
+    "source": "hazelnut/test/good/007.png"
+  }
+]

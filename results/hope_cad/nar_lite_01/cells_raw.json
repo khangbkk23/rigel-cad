@@ -1,0 +1,722 @@
+{
+  "01_bottle": {
+    "stage": 1,
+    "category": "bottle",
+    "pixel_ap": 0.8207522170544107,
+    "image_auroc": 1.0
+  },
+  "02_bottle": {
+    "stage": 2,
+    "category": "bottle",
+    "pixel_ap": 0.8278757464579151,
+    "image_auroc": 1.0
+  },
+  "03_bottle": {
+    "stage": 3,
+    "category": "bottle",
+    "pixel_ap": 0.8274840023887495,
+    "image_auroc": 1.0
+  },
+  "04_bottle": {
+    "stage": 4,
+    "category": "bottle",
+    "pixel_ap": 0.8294228687510046,
+    "image_auroc": 1.0
+  },
+  "05_bottle": {
+    "stage": 5,
+    "category": "bottle",
+    "pixel_ap": 0.8302388304429783,
+    "image_auroc": 1.0
+  },
+  "06_bottle": {
+    "stage": 6,
+    "category": "bottle",
+    "pixel_ap": 0.8311358907898356,
+    "image_auroc": 1.0
+  },
+  "07_bottle": {
+    "stage": 7,
+    "category": "bottle",
+    "pixel_ap": 0.8310796193586778,
+    "image_auroc": 1.0
+  },
+  "08_bottle": {
+    "stage": 8,
+    "category": "bottle",
+    "pixel_ap": 0.820654718557115,
+    "image_auroc": 1.0
+  },
+  "09_bottle": {
+    "stage": 9,
+    "category": "bottle",
+    "pixel_ap": 0.819505496642053,
+    "image_auroc": 1.0
+  },
+  "10_bottle": {
+    "stage": 10,
+    "category": "bottle",
+    "pixel_ap": 0.8224958079026637,
+    "image_auroc": 1.0
+  },
+  "11_bottle": {
+    "stage": 11,
+    "category": "bottle",
+    "pixel_ap": 0.8224797487213034,
+    "image_auroc": 1.0
+  },
+  "12_bottle": {
+    "stage": 12,
+    "category": "bottle",
+    "pixel_ap": 0.8248548092628948,
+    "image_auroc": 1.0
+  },
+  "13_bottle": {
+    "stage": 13,
+    "category": "bottle",
+    "pixel_ap": 0.8276314301087667,
+    "image_auroc": 1.0
+  },
+  "14_bottle": {
+    "stage": 14,
+    "category": "bottle",
+    "pixel_ap": 0.8275664017484934,
+    "image_auroc": 1.0
+  },
+  "15_bottle": {
+    "stage": 15,
+    "category": "bottle",
+    "pixel_ap": 0.8276582675348584,
+    "image_auroc": 1.0
+  },
+  "02_cable": {
+    "stage": 2,
+    "category": "cable",
+    "pixel_ap": 0.5172919729311023,
+    "image_auroc": 0.9166041979010494
+  },
+  "03_cable": {
+    "stage": 3,
+    "category": "cable",
+    "pixel_ap": 0.5170511622043504,
+    "image_auroc": 0.9184782608695652
+  },
+  "04_cable": {
+    "stage": 4,
+    "category": "cable",
+    "pixel_ap": 0.5170147053903105,
+    "image_auroc": 0.9184782608695652
+  },
+  "05_cable": {
+    "stage": 5,
+    "category": "cable",
+    "pixel_ap": 0.5170147053903105,
+    "image_auroc": 0.9184782608695652
+  },
+  "06_cable": {
+    "stage": 6,
+    "category": "cable",
+    "pixel_ap": 0.5162403842900506,
+    "image_auroc": 0.9175412293853072
+  },
+  "07_cable": {
+    "stage": 7,
+    "category": "cable",
+    "pixel_ap": 0.5162403842900506,
+    "image_auroc": 0.9175412293853072
+  },
+  "08_cable": {
+    "stage": 8,
+    "category": "cable",
+    "pixel_ap": 0.5123849232219828,
+    "image_auroc": 0.9169790104947525
+  },
+  "09_cable": {
+    "stage": 9,
+    "category": "cable",
+    "pixel_ap": 0.5104629236002526,
+    "image_auroc": 0.9177286356821589
+  },
+  "10_cable": {
+    "stage": 10,
+    "category": "cable",
+    "pixel_ap": 0.5164277768107143,
+    "image_auroc": 0.9177286356821589
+  },
+  "11_cable": {
+    "stage": 11,
+    "category": "cable",
+    "pixel_ap": 0.5162948683268652,
+    "image_auroc": 0.9177286356821589
+  },
+  "12_cable": {
+    "stage": 12,
+    "category": "cable",
+    "pixel_ap": 0.5172246453626126,
+    "image_auroc": 0.917728635682159
+  },
+  "13_cable": {
+    "stage": 13,
+    "category": "cable",
+    "pixel_ap": 0.5197396947609326,
+    "image_auroc": 0.918103448275862
+  },
+  "14_cable": {
+    "stage": 14,
+    "category": "cable",
+    "pixel_ap": 0.5198771640067129,
+    "image_auroc": 0.918103448275862
+  },
+  "15_cable": {
+    "stage": 15,
+    "category": "cable",
+    "pixel_ap": 0.5198783638412874,
+    "image_auroc": 0.918103448275862
+  },
+  "03_capsule": {
+    "stage": 3,
+    "category": "capsule",
+    "pixel_ap": 0.523427205334956,
+    "image_auroc": 0.8384523334662943
+  },
+  "04_capsule": {
+    "stage": 4,
+    "category": "capsule",
+    "pixel_ap": 0.5234271310646648,
+    "image_auroc": 0.8384523334662943
+  },
+  "05_capsule": {
+    "stage": 5,
+    "category": "capsule",
+    "pixel_ap": 0.5234271310646648,
+    "image_auroc": 0.8384523334662943
+  },
+  "06_capsule": {
+    "stage": 6,
+    "category": "capsule",
+    "pixel_ap": 0.523241878564186,
+    "image_auroc": 0.8328679696848824
+  },
+  "07_capsule": {
+    "stage": 7,
+    "category": "capsule",
+    "pixel_ap": 0.5237971959213296,
+    "image_auroc": 0.8328679696848824
+  },
+  "08_capsule": {
+    "stage": 8,
+    "category": "capsule",
+    "pixel_ap": 0.5227538965948487,
+    "image_auroc": 0.8324690865576386
+  },
+  "09_capsule": {
+    "stage": 9,
+    "category": "capsule",
+    "pixel_ap": 0.5227293539838407,
+    "image_auroc": 0.8300757877941763
+  },
+  "10_capsule": {
+    "stage": 10,
+    "category": "capsule",
+    "pixel_ap": 0.5215628778086367,
+    "image_auroc": 0.8189070602313522
+  },
+  "11_capsule": {
+    "stage": 11,
+    "category": "capsule",
+    "pixel_ap": 0.5216742014127814,
+    "image_auroc": 0.8189070602313522
+  },
+  "12_capsule": {
+    "stage": 12,
+    "category": "capsule",
+    "pixel_ap": 0.522544780063031,
+    "image_auroc": 0.8177104108496211
+  },
+  "13_capsule": {
+    "stage": 13,
+    "category": "capsule",
+    "pixel_ap": 0.524830745396086,
+    "image_auroc": 0.8085360989230156
+  },
+  "14_capsule": {
+    "stage": 14,
+    "category": "capsule",
+    "pixel_ap": 0.5248330603656164,
+    "image_auroc": 0.8085360989230156
+  },
+  "15_capsule": {
+    "stage": 15,
+    "category": "capsule",
+    "pixel_ap": 0.5248330603656164,
+    "image_auroc": 0.8085360989230156
+  },
+  "04_carpet": {
+    "stage": 4,
+    "category": "carpet",
+    "pixel_ap": 0.7227272410379195,
+    "image_auroc": 1.0
+  },
+  "05_carpet": {
+    "stage": 5,
+    "category": "carpet",
+    "pixel_ap": 0.7254599278823776,
+    "image_auroc": 1.0
+  },
+  "06_carpet": {
+    "stage": 6,
+    "category": "carpet",
+    "pixel_ap": 0.7179270767211258,
+    "image_auroc": 0.9991974317817015
+  },
+  "07_carpet": {
+    "stage": 7,
+    "category": "carpet",
+    "pixel_ap": 0.7179482187877411,
+    "image_auroc": 0.9991974317817015
+  },
+  "08_carpet": {
+    "stage": 8,
+    "category": "carpet",
+    "pixel_ap": 0.7197412334366065,
+    "image_auroc": 0.9991974317817015
+  },
+  "09_carpet": {
+    "stage": 9,
+    "category": "carpet",
+    "pixel_ap": 0.7235794809330861,
+    "image_auroc": 0.9995987158908507
+  },
+  "10_carpet": {
+    "stage": 10,
+    "category": "carpet",
+    "pixel_ap": 0.7537725189282348,
+    "image_auroc": 0.9995987158908507
+  },
+  "11_carpet": {
+    "stage": 11,
+    "category": "carpet",
+    "pixel_ap": 0.7539593178895028,
+    "image_auroc": 0.9995987158908507
+  },
+  "12_carpet": {
+    "stage": 12,
+    "category": "carpet",
+    "pixel_ap": 0.755134284563166,
+    "image_auroc": 0.9995987158908507
+  },
+  "13_carpet": {
+    "stage": 13,
+    "category": "carpet",
+    "pixel_ap": 0.7630814162428529,
+    "image_auroc": 0.9995987158908507
+  },
+  "14_carpet": {
+    "stage": 14,
+    "category": "carpet",
+    "pixel_ap": 0.7682511708893571,
+    "image_auroc": 0.9991974317817015
+  },
+  "15_carpet": {
+    "stage": 15,
+    "category": "carpet",
+    "pixel_ap": 0.7622318050954555,
+    "image_auroc": 0.9987961476725522
+  },
+  "05_grid": {
+    "stage": 5,
+    "category": "grid",
+    "pixel_ap": 0.4550211496011199,
+    "image_auroc": 1.0
+  },
+  "06_grid": {
+    "stage": 6,
+    "category": "grid",
+    "pixel_ap": 0.4570282787946972,
+    "image_auroc": 1.0
+  },
+  "07_grid": {
+    "stage": 7,
+    "category": "grid",
+    "pixel_ap": 0.4590627266359215,
+    "image_auroc": 1.0
+  },
+  "08_grid": {
+    "stage": 8,
+    "category": "grid",
+    "pixel_ap": 0.45483983092128694,
+    "image_auroc": 1.0
+  },
+  "09_grid": {
+    "stage": 9,
+    "category": "grid",
+    "pixel_ap": 0.4581102154796229,
+    "image_auroc": 1.0
+  },
+  "10_grid": {
+    "stage": 10,
+    "category": "grid",
+    "pixel_ap": 0.46936305217228724,
+    "image_auroc": 1.0
+  },
+  "11_grid": {
+    "stage": 11,
+    "category": "grid",
+    "pixel_ap": 0.4685185528277157,
+    "image_auroc": 1.0
+  },
+  "12_grid": {
+    "stage": 12,
+    "category": "grid",
+    "pixel_ap": 0.4631616140556044,
+    "image_auroc": 1.0
+  },
+  "13_grid": {
+    "stage": 13,
+    "category": "grid",
+    "pixel_ap": 0.4651133075360198,
+    "image_auroc": 1.0
+  },
+  "14_grid": {
+    "stage": 14,
+    "category": "grid",
+    "pixel_ap": 0.4468923481096295,
+    "image_auroc": 1.0
+  },
+  "15_grid": {
+    "stage": 15,
+    "category": "grid",
+    "pixel_ap": 0.4455084136027615,
+    "image_auroc": 1.0
+  },
+  "06_hazelnut": {
+    "stage": 6,
+    "category": "hazelnut",
+    "pixel_ap": 0.7145315180349102,
+    "image_auroc": 0.9910714285714286
+  },
+  "07_hazelnut": {
+    "stage": 7,
+    "category": "hazelnut",
+    "pixel_ap": 0.7148716930513055,
+    "image_auroc": 0.9910714285714286
+  },
+  "08_hazelnut": {
+    "stage": 8,
+    "category": "hazelnut",
+    "pixel_ap": 0.7129957055077103,
+    "image_auroc": 0.9914285714285714
+  },
+  "09_hazelnut": {
+    "stage": 9,
+    "category": "hazelnut",
+    "pixel_ap": 0.7143932454426314,
+    "image_auroc": 0.9914285714285714
+  },
+  "10_hazelnut": {
+    "stage": 10,
+    "category": "hazelnut",
+    "pixel_ap": 0.7145741172080099,
+    "image_auroc": 0.9914285714285714
+  },
+  "11_hazelnut": {
+    "stage": 11,
+    "category": "hazelnut",
+    "pixel_ap": 0.7141651262930432,
+    "image_auroc": 0.9914285714285714
+  },
+  "12_hazelnut": {
+    "stage": 12,
+    "category": "hazelnut",
+    "pixel_ap": 0.713059486034718,
+    "image_auroc": 0.9914285714285714
+  },
+  "13_hazelnut": {
+    "stage": 13,
+    "category": "hazelnut",
+    "pixel_ap": 0.7219640428439742,
+    "image_auroc": 0.9889285714285715
+  },
+  "14_hazelnut": {
+    "stage": 14,
+    "category": "hazelnut",
+    "pixel_ap": 0.7402468236047218,
+    "image_auroc": 0.9889285714285715
+  },
+  "15_hazelnut": {
+    "stage": 15,
+    "category": "hazelnut",
+    "pixel_ap": 0.7401434692700866,
+    "image_auroc": 0.9889285714285715
+  },
+  "07_leather": {
+    "stage": 7,
+    "category": "leather",
+    "pixel_ap": 0.32252199586379005,
+    "image_auroc": 1.0
+  },
+  "08_leather": {
+    "stage": 8,
+    "category": "leather",
+    "pixel_ap": 0.3225396953613887,
+    "image_auroc": 1.0
+  },
+  "09_leather": {
+    "stage": 9,
+    "category": "leather",
+    "pixel_ap": 0.32307022170808036,
+    "image_auroc": 1.0
+  },
+  "10_leather": {
+    "stage": 10,
+    "category": "leather",
+    "pixel_ap": 0.35369522447042145,
+    "image_auroc": 1.0
+  },
+  "11_leather": {
+    "stage": 11,
+    "category": "leather",
+    "pixel_ap": 0.3522532263557755,
+    "image_auroc": 1.0
+  },
+  "12_leather": {
+    "stage": 12,
+    "category": "leather",
+    "pixel_ap": 0.34920778833874494,
+    "image_auroc": 1.0
+  },
+  "13_leather": {
+    "stage": 13,
+    "category": "leather",
+    "pixel_ap": 0.34621431118546997,
+    "image_auroc": 1.0
+  },
+  "14_leather": {
+    "stage": 14,
+    "category": "leather",
+    "pixel_ap": 0.33873295852456736,
+    "image_auroc": 1.0
+  },
+  "15_leather": {
+    "stage": 15,
+    "category": "leather",
+    "pixel_ap": 0.33957725676260253,
+    "image_auroc": 1.0
+  },
+  "08_metal_nut": {
+    "stage": 8,
+    "category": "metal_nut",
+    "pixel_ap": 0.6254877493773465,
+    "image_auroc": 1.0
+  },
+  "09_metal_nut": {
+    "stage": 9,
+    "category": "metal_nut",
+    "pixel_ap": 0.6269997011640513,
+    "image_auroc": 0.9995112414467253
+  },
+  "10_metal_nut": {
+    "stage": 10,
+    "category": "metal_nut",
+    "pixel_ap": 0.6270294640755707,
+    "image_auroc": 0.9995112414467253
+  },
+  "11_metal_nut": {
+    "stage": 11,
+    "category": "metal_nut",
+    "pixel_ap": 0.6269843297132706,
+    "image_auroc": 0.9995112414467253
+  },
+  "12_metal_nut": {
+    "stage": 12,
+    "category": "metal_nut",
+    "pixel_ap": 0.6270340935227274,
+    "image_auroc": 0.9995112414467253
+  },
+  "13_metal_nut": {
+    "stage": 13,
+    "category": "metal_nut",
+    "pixel_ap": 0.6277388932187472,
+    "image_auroc": 1.0
+  },
+  "14_metal_nut": {
+    "stage": 14,
+    "category": "metal_nut",
+    "pixel_ap": 0.6267031189999906,
+    "image_auroc": 1.0
+  },
+  "15_metal_nut": {
+    "stage": 15,
+    "category": "metal_nut",
+    "pixel_ap": 0.6267031189999906,
+    "image_auroc": 1.0
+  },
+  "09_pill": {
+    "stage": 9,
+    "category": "pill",
+    "pixel_ap": 0.5175684767491642,
+    "image_auroc": 0.9549918166939444
+  },
+  "10_pill": {
+    "stage": 10,
+    "category": "pill",
+    "pixel_ap": 0.5190412000555712,
+    "image_auroc": 0.9549918166939444
+  },
+  "11_pill": {
+    "stage": 11,
+    "category": "pill",
+    "pixel_ap": 0.511797085163413,
+    "image_auroc": 0.9547190398254228
+  },
+  "12_pill": {
+    "stage": 12,
+    "category": "pill",
+    "pixel_ap": 0.514161783205192,
+    "image_auroc": 0.9563557010365521
+  },
+  "13_pill": {
+    "stage": 13,
+    "category": "pill",
+    "pixel_ap": 0.5147820101507518,
+    "image_auroc": 0.9560829241680305
+  },
+  "14_pill": {
+    "stage": 14,
+    "category": "pill",
+    "pixel_ap": 0.5147710429718705,
+    "image_auroc": 0.9560829241680305
+  },
+  "15_pill": {
+    "stage": 15,
+    "category": "pill",
+    "pixel_ap": 0.5147710429718705,
+    "image_auroc": 0.9560829241680305
+  },
+  "10_screw": {
+    "stage": 10,
+    "category": "screw",
+    "pixel_ap": 0.32735831568297014,
+    "image_auroc": 0.8093871695019471
+  },
+  "11_screw": {
+    "stage": 11,
+    "category": "screw",
+    "pixel_ap": 0.3274501883197248,
+    "image_auroc": 0.8093871695019471
+  },
+  "12_screw": {
+    "stage": 12,
+    "category": "screw",
+    "pixel_ap": 0.3262114662719685,
+    "image_auroc": 0.8091822094691535
+  },
+  "13_screw": {
+    "stage": 13,
+    "category": "screw",
+    "pixel_ap": 0.27450866518145467,
+    "image_auroc": 0.7977044476327116
+  },
+  "14_screw": {
+    "stage": 14,
+    "category": "screw",
+    "pixel_ap": 0.2886298354445831,
+    "image_auroc": 0.7966796474687436
+  },
+  "15_screw": {
+    "stage": 15,
+    "category": "screw",
+    "pixel_ap": 0.2886298354445831,
+    "image_auroc": 0.7966796474687436
+  },
+  "11_tile": {
+    "stage": 11,
+    "category": "tile",
+    "pixel_ap": 0.6231889757196714,
+    "image_auroc": 1.0
+  },
+  "12_tile": {
+    "stage": 12,
+    "category": "tile",
+    "pixel_ap": 0.6214119701232824,
+    "image_auroc": 1.0
+  },
+  "13_tile": {
+    "stage": 13,
+    "category": "tile",
+    "pixel_ap": 0.6232167928821108,
+    "image_auroc": 1.0
+  },
+  "14_tile": {
+    "stage": 14,
+    "category": "tile",
+    "pixel_ap": 0.6795297930123095,
+    "image_auroc": 1.0
+  },
+  "15_tile": {
+    "stage": 15,
+    "category": "tile",
+    "pixel_ap": 0.6801085187314913,
+    "image_auroc": 1.0
+  },
+  "12_toothbrush": {
+    "stage": 12,
+    "category": "toothbrush",
+    "pixel_ap": 0.6046395115474296,
+    "image_auroc": 1.0
+  },
+  "13_toothbrush": {
+    "stage": 13,
+    "category": "toothbrush",
+    "pixel_ap": 0.6029750235432648,
+    "image_auroc": 1.0
+  },
+  "14_toothbrush": {
+    "stage": 14,
+    "category": "toothbrush",
+    "pixel_ap": 0.6029951191202494,
+    "image_auroc": 1.0
+  },
+  "15_toothbrush": {
+    "stage": 15,
+    "category": "toothbrush",
+    "pixel_ap": 0.6029951191202494,
+    "image_auroc": 1.0
+  },
+  "13_transistor": {
+    "stage": 13,
+    "category": "transistor",
+    "pixel_ap": 0.4307036279009216,
+    "image_auroc": 0.9424999999999999
+  },
+  "14_transistor": {
+    "stage": 14,
+    "category": "transistor",
+    "pixel_ap": 0.43058301137536337,
+    "image_auroc": 0.9470833333333333
+  },
+  "15_transistor": {
+    "stage": 15,
+    "category": "transistor",
+    "pixel_ap": 0.43058301137536337,
+    "image_auroc": 0.9470833333333333
+  },
+  "14_wood": {
+    "stage": 14,
+    "category": "wood",
+    "pixel_ap": 0.6606638113304913,
+    "image_auroc": 0.9982456140350878
+  },
+  "15_wood": {
+    "stage": 15,
+    "category": "wood",
+    "pixel_ap": 0.6606993581766876,
+    "image_auroc": 0.9982456140350878
+  },
+  "15_zipper": {
+    "stage": 15,
+    "category": "zipper",
+    "pixel_ap": 0.5369784491222145,
+    "image_auroc": 0.9960609243697479
+  }
+}

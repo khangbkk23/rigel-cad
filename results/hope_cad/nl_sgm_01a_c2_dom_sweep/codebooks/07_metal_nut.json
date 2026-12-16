@@ -1,0 +1,13 @@
+{
+ "category": "metal_nut",
+ "codebook_sha256": "95cb0eb648cb95021bb97a30551a8a6efaad0c2b2ec5d5e997e52163fcefb89b",
+ "encode_seconds": 32.75181865692139,
+ "fit_pool_rows": 81536,
+ "fit_rows": 81536,
+ "fit_sample_gids_sha": "ce319a76cf4aa38f3ff6a54682b65c9f7a3eabd33c357752b4d8b3849c888e08",
+ "fit_seconds": 214.32198309898376,
+ "peak_rss_gb": 3.037212371826172,
+ "sel_nmse": 0.1327233863899272,
+ "sel_pool_rows": 81536,
+ "t": 7
+}

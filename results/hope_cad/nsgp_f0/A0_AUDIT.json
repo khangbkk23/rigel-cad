@@ -1,0 +1,589 @@
+{
+ "boundaries": {
+  "0": {
+   "capacity": 148185,
+   "categories": [
+    "bottle"
+   ],
+   "codes_reencoded_equal": {
+    "bottle": true
+   },
+   "formula": 15359965,
+   "o0_reconstruction_nmse": {
+    "bottle": 0.07336223153073967
+   },
+   "persistent_bytes_ledger": 15359965,
+   "rows": 54096,
+   "state_bytes_recomputed": 15359965
+  },
+  "1": {
+   "capacity": 144292,
+   "categories": [
+    "bottle",
+    "cable"
+   ],
+   "formula": 15359988,
+   "persistent_bytes_ledger": 15359988,
+   "rows": 126242,
+   "state_bytes_recomputed": 15359988
+  },
+  "2": {
+   "capacity": 140398,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule"
+   ],
+   "formula": 15359910,
+   "persistent_bytes_ledger": 15359910,
+   "rows": 140398,
+   "state_bytes_recomputed": 15359910
+  },
+  "3": {
+   "capacity": 136505,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet"
+   ],
+   "formula": 15359933,
+   "persistent_bytes_ledger": 15359933,
+   "rows": 136505,
+   "state_bytes_recomputed": 15359933
+  },
+  "4": {
+   "capacity": 132612,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid"
+   ],
+   "codes_reencoded_equal": {
+    "bottle": true,
+    "cable": true,
+    "capsule": true,
+    "carpet": true,
+    "grid": true
+   },
+   "formula": 15359956,
+   "o0_reconstruction_nmse": {
+    "bottle": 0.17086057483541775,
+    "cable": 0.23929083540960394,
+    "capsule": 0.12697442968678785,
+    "carpet": 0.229843807776446,
+    "grid": 0.25724574964605673
+   },
+   "persistent_bytes_ledger": 15359956,
+   "rows": 132612,
+   "state_bytes_recomputed": 15359956
+  },
+  "5": {
+   "capacity": 128719,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut"
+   ],
+   "formula": 15359979,
+   "persistent_bytes_ledger": 15359979,
+   "rows": 128719,
+   "state_bytes_recomputed": 15359979
+  },
+  "6": {
+   "capacity": 124825,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather"
+   ],
+   "formula": 15359901,
+   "persistent_bytes_ledger": 15359901,
+   "rows": 124825,
+   "state_bytes_recomputed": 15359901
+  },
+  "7": {
+   "capacity": 120932,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut"
+   ],
+   "formula": 15359924,
+   "persistent_bytes_ledger": 15359924,
+   "rows": 120932,
+   "state_bytes_recomputed": 15359924
+  },
+  "8": {
+   "capacity": 117039,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill"
+   ],
+   "formula": 15359947,
+   "persistent_bytes_ledger": 15359947,
+   "rows": 117039,
+   "state_bytes_recomputed": 15359947
+  },
+  "9": {
+   "capacity": 113146,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw"
+   ],
+   "codes_reencoded_equal": {
+    "bottle": true,
+    "cable": true,
+    "capsule": true,
+    "carpet": true,
+    "grid": true,
+    "hazelnut": true,
+    "leather": true,
+    "metal_nut": true,
+    "pill": true,
+    "screw": true
+   },
+   "formula": 15359970,
+   "o0_reconstruction_nmse": {
+    "bottle": 0.2269537511707029,
+    "cable": 0.2563518059262942,
+    "capsule": 0.16894271969631022,
+    "carpet": 0.24947434293041443,
+    "grid": 0.2646036709359727,
+    "hazelnut": 0.28826524269208514,
+    "leather": 0.26399309024568723,
+    "metal_nut": 0.2814042059407149,
+    "pill": 0.24137936176579233,
+    "screw": 0.24994633580718761
+   },
+   "persistent_bytes_ledger": 15359970,
+   "rows": 113146,
+   "state_bytes_recomputed": 15359970
+  },
+  "10": {
+   "capacity": 109253,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile"
+   ],
+   "formula": 15359993,
+   "persistent_bytes_ledger": 15359993,
+   "rows": 109253,
+   "state_bytes_recomputed": 15359993
+  },
+  "11": {
+   "capacity": 105359,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush"
+   ],
+   "formula": 15359915,
+   "persistent_bytes_ledger": 15359915,
+   "rows": 105359,
+   "state_bytes_recomputed": 15359915
+  },
+  "12": {
+   "capacity": 101466,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor"
+   ],
+   "formula": 15359938,
+   "persistent_bytes_ledger": 15359938,
+   "rows": 101466,
+   "state_bytes_recomputed": 15359938
+  },
+  "13": {
+   "capacity": 97573,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood"
+   ],
+   "formula": 15359961,
+   "persistent_bytes_ledger": 15359961,
+   "rows": 97573,
+   "state_bytes_recomputed": 15359961
+  },
+  "14": {
+   "capacity": 93680,
+   "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+   ],
+   "codes_reencoded_equal": {
+    "bottle": true,
+    "cable": true,
+    "capsule": true,
+    "carpet": true,
+    "grid": true,
+    "hazelnut": true,
+    "leather": true,
+    "metal_nut": true,
+    "pill": true,
+    "screw": true,
+    "tile": true,
+    "toothbrush": true,
+    "transistor": true,
+    "wood": true,
+    "zipper": true
+   },
+   "formula": 15359984,
+   "o0_reconstruction_nmse": {
+    "bottle": 0.24070702557761153,
+    "cable": 0.26428727496454174,
+    "capsule": 0.18936260310186984,
+    "carpet": 0.2547781402884797,
+    "grid": 0.2650909749985276,
+    "hazelnut": 0.29691925132168384,
+    "leather": 0.27089434325234746,
+    "metal_nut": 0.28514243128679284,
+    "pill": 0.2581739628590675,
+    "screw": 0.2617758005649619,
+    "tile": 0.2941885557392963,
+    "toothbrush": 0.18028205368413516,
+    "transistor": 0.2687578516244935,
+    "wood": 0.29903478205457446,
+    "zipper": 0.24490774121651776
+   },
+   "persistent_bytes_ledger": 15359984,
+   "rows": 93680,
+   "state_bytes_recomputed": 15359984
+  }
+ },
+ "c2dom_lock_sha256": "02f9aa1a1c1c2f53ab1531d739043edfd5381b7ec18ee03fbaf5c971bd5280d7",
+ "calm02_manifest_sha256": "fcfaf66c25999aaf1605e277157928093a31e058c50221f87494b2211767ce86",
+ "normal_diag_reproduction": {
+  "bottle": {
+   "abs_diff": 0.0,
+   "median_d": 7.137935467411073,
+   "ref": 7.137935467411073,
+   "rows": 6246
+  },
+  "cable": {
+   "abs_diff": 0.0,
+   "median_d": 11.509123545040197,
+   "ref": 11.509123545040197,
+   "rows": 6246
+  },
+  "capsule": {
+   "abs_diff": 0.0,
+   "median_d": 6.493640242363541,
+   "ref": 6.493640242363541,
+   "rows": 6246
+  },
+  "carpet": {
+   "abs_diff": 0.0,
+   "median_d": 10.86787232364956,
+   "ref": 10.86787232364956,
+   "rows": 6246
+  },
+  "grid": {
+   "abs_diff": 0.0,
+   "median_d": 11.997428756223194,
+   "ref": 11.997428756223194,
+   "rows": 6246
+  },
+  "hazelnut": {
+   "abs_diff": 0.0,
+   "median_d": 9.914802725076383,
+   "ref": 9.914802725076383,
+   "rows": 6245
+  },
+  "leather": {
+   "abs_diff": 0.0,
+   "median_d": 11.486215211592592,
+   "ref": 11.486215211592592,
+   "rows": 6245
+  },
+  "metal_nut": {
+   "abs_diff": 0.0,
+   "median_d": 11.92100053363245,
+   "ref": 11.92100053363245,
+   "rows": 6245
+  },
+  "pill": {
+   "abs_diff": 0.0,
+   "median_d": 7.727690183643617,
+   "ref": 7.727690183643617,
+   "rows": 6245
+  },
+  "screw": {
+   "abs_diff": 0.0,
+   "median_d": 11.059439496242723,
+   "ref": 11.059439496242723,
+   "rows": 6245
+  },
+  "tile": {
+   "abs_diff": 0.0,
+   "median_d": 12.680657779627541,
+   "ref": 12.680657779627541,
+   "rows": 6245
+  },
+  "toothbrush": {
+   "abs_diff": 0.0,
+   "median_d": 3.964784579630242,
+   "ref": 3.964784579630242,
+   "rows": 6245
+  },
+  "transistor": {
+   "abs_diff": 0.0,
+   "median_d": 11.099821241285191,
+   "ref": 11.099821241285191,
+   "rows": 6245
+  },
+  "wood": {
+   "abs_diff": 0.0,
+   "median_d": 13.530538042856046,
+   "ref": 13.530538042856046,
+   "rows": 6245
+  },
+  "zipper": {
+   "abs_diff": 0.0,
+   "median_d": 8.732554248377193,
+   "ref": 8.732554248377193,
+   "rows": 6245
+  }
+ },
+ "partition": {
+  "bottle": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": 0,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "cable": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "capsule": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "carpet": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": 0,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "grid": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "hazelnut": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": 0,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "leather": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "metal_nut": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "pill": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "screw": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "tile": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "toothbrush": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "transistor": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "wood": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  },
+  "zipper": {
+   "eval_sel_overlap": 0,
+   "fit_gids_sha_matches_c2dom_lock": true,
+   "fitq_in_sel_pool_or_probes": 0,
+   "heldout_overlap_with_r15": null,
+   "probes_in_writers": 0,
+   "sel_gids_sha_matches_c2dom_lock": true
+  }
+ },
+ "r15_digest": "2fa385feebfa87f1d1560b27462d9aa833237f0c4a17c1d2a9ab7d75b4d78035",
+ "sand_sel_reproduction": {
+  "t00_bottle": 0.0,
+  "t04_bottle": 0.0,
+  "t04_cable": 0.0,
+  "t04_capsule": 0.0,
+  "t04_carpet": 0.0,
+  "t04_grid": 0.0,
+  "t09_bottle": 0.0,
+  "t09_cable": 0.0,
+  "t09_capsule": 0.0,
+  "t09_carpet": 0.0,
+  "t09_grid": 0.0,
+  "t09_hazelnut": 0.0,
+  "t09_leather": 0.0,
+  "t09_metal_nut": 0.0,
+  "t09_pill": 0.0,
+  "t09_screw": 0.0,
+  "t14_bottle": 0.0,
+  "t14_cable": 0.0,
+  "t14_capsule": 0.0,
+  "t14_carpet": 0.0,
+  "t14_grid": 0.0,
+  "t14_hazelnut": 0.0,
+  "t14_leather": 0.0,
+  "t14_metal_nut": 0.0,
+  "t14_pill": 0.0,
+  "t14_screw": 0.0,
+  "t14_tile": 0.0,
+  "t14_toothbrush": 0.0,
+  "t14_transistor": 0.0,
+  "t14_wood": 0.0,
+  "t14_zipper": 0.0
+ },
+ "utc": "2026-11-13T21:25:32Z",
+ "verdict_A0": "PASS"
+}

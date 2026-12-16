@@ -1,0 +1,35 @@
+{
+ "checkpoint_sha256": "e12e250b24488a14571b179ffe79fe1b1339cc46c5cd811b09ca7f52039eb0d6",
+ "lock_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+ "macro_image_auroc": 0.9853501820518313,
+ "macro_pixel_ap": 0.5793326321572578,
+ "per_category": {
+  "bottle": {
+   "anomalous_image_score_mean": 0.7433177828788757,
+   "good_image_score_mean": 0.0740983635187149,
+   "good_image_score_q99": 0.2260519117116928,
+   "image_auroc": 0.9785714285714286,
+   "map_max": 1.6143798828125,
+   "map_min": 0.0012165072839707136,
+   "map_std": 0.10725226998329163,
+   "n": 83,
+   "n_anomalous": 63,
+   "pixel_ap": 0.7950481510283877
+  },
+  "cable": {
+   "anomalous_image_score_mean": 0.15110518038272858,
+   "good_image_score_mean": 0.059268854558467865,
+   "good_image_score_q99": 0.07090623676776886,
+   "image_auroc": 0.9921289355322339,
+   "map_max": 0.4396517276763916,
+   "map_min": 0.004088725429028273,
+   "map_std": 0.0226626917719841,
+   "n": 150,
+   "n_anomalous": 92,
+   "pixel_ap": 0.3636171132861281
+  }
+ },
+ "seconds": 60.66357177199097,
+ "stage": 2,
+ "utc": "2026-11-06T17:31:06.608706+00:00"
+}

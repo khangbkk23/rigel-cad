@@ -1,0 +1,80 @@
+{
+  "protocol_sha256": "d38fd2b63f862b6537727020edca143901c161ab1316fbf8e0e36dad5d248887",
+  "arms": {
+    "nested": {
+      "preprocess": {
+        "p50_ms": 55.1619220059365,
+        "p95_ms": 70.1026128459489,
+        "mean_ms": 56.57371390261687,
+        "n": 20
+      },
+      "encoder": {
+        "p50_ms": 31.197352014714852,
+        "p95_ms": 31.70172740065027,
+        "mean_ms": 31.24157634738367,
+        "n": 20
+      },
+      "detector": {
+        "p50_ms": 440.37010899046436,
+        "p95_ms": 465.0672872463474,
+        "mean_ms": 442.91892264736816,
+        "n": 20
+      },
+      "end_to_end": {
+        "p50_ms": 527.5932549848221,
+        "p95_ms": 551.2070360331563,
+        "mean_ms": 530.7342128973687,
+        "n": 20
+      },
+      "cuda_peak_bytes": 687397888,
+      "shared_encoder_tensor_bytes": 343231488,
+      "shared_decoder_tensor_bytes": 245701632,
+      "archive_tensor_bytes": 50872320,
+      "policy_tensor_bytes": 3391760,
+      "continual_tensor_bytes": 299965712,
+      "complete_model_tensor_bytes": 643197200,
+      "final_state_file_bytes": 54563158,
+      "base_file_bytes": 245731383,
+      "encoder_file_bytes": 343282995
+    },
+    "fixed": {
+      "preprocess": {
+        "p50_ms": 53.740208997623995,
+        "p95_ms": 68.2457839458948,
+        "mean_ms": 54.42458585312124,
+        "n": 20
+      },
+      "encoder": {
+        "p50_ms": 31.18100148276426,
+        "p95_ms": 32.549624258535914,
+        "mean_ms": 31.359576157410626,
+        "n": 20
+      },
+      "detector": {
+        "p50_ms": 451.3434774999041,
+        "p95_ms": 496.9903329212684,
+        "mean_ms": 457.86673359107226,
+        "n": 20
+      },
+      "end_to_end": {
+        "p50_ms": 540.0759869662579,
+        "p95_ms": 573.6307428451255,
+        "mean_ms": 543.6508956016041,
+        "n": 20
+      },
+      "cuda_peak_bytes": 687493120,
+      "shared_encoder_tensor_bytes": 343231488,
+      "shared_decoder_tensor_bytes": 245701632,
+      "archive_tensor_bytes": 50872320,
+      "policy_tensor_bytes": 3391760,
+      "continual_tensor_bytes": 299965712,
+      "complete_model_tensor_bytes": 643197200,
+      "final_state_file_bytes": 54563158,
+      "base_file_bytes": 245731383,
+      "encoder_file_bytes": 343282995
+    }
+  },
+  "query_source": "first20 bottle/train/good; no task ID supplied to detector",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "batch": 1
+}

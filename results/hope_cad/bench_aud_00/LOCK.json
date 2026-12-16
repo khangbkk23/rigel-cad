@@ -1,0 +1,46 @@
+{
+ "alt_scores": [
+  "max",
+  "top1pct_mean",
+  "gauss_max",
+  "top10cell_mean"
+ ],
+ "boot": {
+  "B": 10000,
+  "seed": 20261118
+ },
+ "caps": {
+  "rss_gb": 8.5,
+  "wall_h": 2.5
+ },
+ "sand_e2a_00": {
+  "CALIB.json": "a9e8a122cb89c5a0600abb490b0a139cd6e6bb1a0493d0e3efbfb867b7eeddde",
+  "LOCK.json": "6bee0362258adb70febb12673d515c66ad25c859d2e109d52fd44015d019cd37",
+  "RESULT.json": "34462103e9cf73df072c5e91217d10b83249973bd726550e064c24968d25385f"
+ },
+ "schema": "bench_aud_00_lock_v1",
+ "size": 224,
+ "sources": {
+  "protocols/plans/bench_aud_00_prereg.md": "5439bec7ca1c0b413807f86cd8aab37989fc1ef325dd15970cc18ab51d14bc1c",
+  "protocols/task_bench_aud_00.md": "aba664d99b24c036a753fca8c91d52a9ecc491702f3cac0139fc738760476549",
+  "docs/benchmarks/cad_literature_2026-10-27/perclass_mvtec_image_auroc.csv": "3a4627446815d9c59b9345721f038fd1d1ef405f7558236dba6275763b58302c",
+  "docs/benchmarks/cad_literature_2026-10-27/perclass_mvtec_pixel_aupr.csv": "117f0d9bd2c5a098ed12dd442daf5de33d787bdb6975e26f8ab6b96e44a45677",
+  "exps/khang/bench_aud_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/khang/bench_aud_00/run.py": "0aa66c5c47aa5c9fe5039b2e8ee3518a0a8ebc668cb008b8527bfcf5de39b6ce",
+  "exps/khang/bench_aud_00/test_bench_aud.py": "56e8ce612ff8db959b3d4d0afb1db75c77eaa8b76d7565823663d919bc9dd0ea",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/calm02/score.py": "c8db6b9f5bef5dad84fdea0e542ce5a0aae6d24212c2c4cc9ef372ea66d291e1",
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+  "exps/khang/nl_sgm_01a/exact.py": "ca0ac2a5b33edb56d7fdfae4e895f505d844b8038306c68c0f01e21144e81ff3",
+  "exps/khang/sand/common.py": "86e01e834effe7ecb790633e5a9ea5894d9cb4e631c550538b2ee77f18a4b3a7",
+  "exps/khang/sand/score.py": "1e42eec8930eed531ed02510ddf6c8c3cb054989cedf9d20650fc7901599c05d",
+  "exps/khang/sand_e2a_00/common.py": "208b54267c82ae956ef6bb68886a497876a80944024727645d8df92850a197c7",
+  "exps/khang/sand_e2a_00/run.py": "771780d3d7e30e131ddfede338c0c88e170b2fb14847a2f3b9719eb41d8b6034",
+  "exps/khang/task_p/p0_normal_support.py": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c",
+  "exps/khang/task_p/p1_readout.py": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce",
+  "exps/khang/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836"
+ },
+ "utc": "2026-11-16T23:57:28Z"
+}

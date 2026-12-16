@@ -1,0 +1,22 @@
+{
+ "cap_unchanged": {
+  "gpu_phase_wall_h": 0.5,
+  "rss_gb": 8.5
+ },
+ "cause": "all 15 CALM-02 train caches were memory-mapped at start and kept alive; pages touched per category accumulated as file-backed RSS",
+ "fix": "exps/khang/nl_drift_00/stats.py maps one category at a time, checks its row order, and releases it after the category",
+ "kind": "engineering (memory accounting); no scientific rule, arm, threshold, cap or population changed",
+ "protocol_change": false,
+ "resources_attempt_1": {
+  "gpu_note": "decoder inference on 29,015 grids before the stop",
+  "rss_peak_gb": 9.03,
+  "wall_s": 811
+ },
+ "sources": {
+  "exps/khang/nl_drift_00/stats.py": "1f01e4da552de123bd990122578d928f9260eeb785473c25b271aea4f0a0d388"
+ },
+ "statistics_seen_before": false,
+ "test_data_opened_before": false,
+ "trigger": "GPU phase attempt 1 (17:45-17:59 UTC+7 local log) stopped by the RSS cap (8.62 GB > 8.5 GB) after 9/15 categories; ru_maxrss 9.03 GB. No STATS.pt was written and no drift statistic was printed or stored (log lines report only counts, wall, RSS, VRAM).",
+ "utc": "2026-11-16T11:00:05Z"
+}

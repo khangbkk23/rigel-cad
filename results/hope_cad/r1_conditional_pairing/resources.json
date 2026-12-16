@@ -1,0 +1,47 @@
+{
+  "mean": {
+    "model_state_tensor_bytes": 98304,
+    "optimizer_tensor_bytes": 0,
+    "update_seconds": 0.007690625006034679,
+    "inference_seconds": 0.003628205002314644,
+    "inference_images": 180,
+    "inference_seconds_per_image": 2.0156694457303578e-05,
+    "update_seconds_per_arrival_image": 2.1973214302956228e-05
+  },
+  "ridge": {
+    "model_state_tensor_bytes": 14450688,
+    "optimizer_tensor_bytes": 0,
+    "update_seconds": 0.24224885900093795,
+    "inference_seconds": 0.04364958300084254,
+    "inference_images": 180,
+    "inference_seconds_per_image": 0.00024249768333801412,
+    "update_seconds_per_arrival_image": 0.000692139597145537
+  },
+  "shuffled": {
+    "model_state_tensor_bytes": 798208,
+    "optimizer_tensor_bytes": 1596432,
+    "update_seconds": 7.045624741999745,
+    "inference_seconds": 0.037091098000018974,
+    "inference_images": 180,
+    "inference_seconds_per_image": 0.00020606165555566098,
+    "update_seconds_per_arrival_image": 0.02013035640571356
+  },
+  "neural": {
+    "model_state_tensor_bytes": 798208,
+    "optimizer_tensor_bytes": 1596432,
+    "update_seconds": 6.755087275999358,
+    "inference_seconds": 0.033999528001004364,
+    "inference_images": 180,
+    "inference_seconds_per_image": 0.00018888626667224647,
+    "update_seconds_per_arrival_image": 0.019300249359998165
+  },
+  "shared": {
+    "feature_cache_file_bytes": 4239284706,
+    "checkpoint_file_bytes": 343282995,
+    "block_context_target_tensor_bytes": 983040,
+    "shuffled_target_copy_bytes": 491520,
+    "peak_process_rss_bytes": 2398973952,
+    "experiment_runtime_seconds": 25.81940904199928,
+    "timing_scope": "neural update includes per-step causal diagnostics; CPU head only; inference batch one"
+  }
+}

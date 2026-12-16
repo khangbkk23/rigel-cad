@@ -1,0 +1,140 @@
+{
+  "status": "P0_NO_GO",
+  "scope": "P0 only; no P1 authorization",
+  "files_excluding_this_manifest": {
+    "results/hope_cad/task_p/p0/access_log.json": {
+      "bytes": 106525,
+      "sha256": "c7524d0c840801cb495050ccf828b039cb4b3894abd1828ea9be88a2161af082"
+    },
+    "results/hope_cad/task_p/p0/bootstrap.json": {
+      "bytes": 278476,
+      "sha256": "cf41aaaa59a0a20ef3cd23d64983d8552b2f21a0b26769dfabaa6e2fc6717b50"
+    },
+    "results/hope_cad/task_p/p0/boundaries.json": {
+      "bytes": 20185,
+      "sha256": "14a60a1cba3be5ce019b510d66c3a64444ad5db1850293dca8ba97de33ed19b5"
+    },
+    "results/hope_cad/task_p/p0/causal_checks.json": {
+      "bytes": 298,
+      "sha256": "41047c5d6f8b07618b69566a5bf461d12d1ee4b2fcc91eaee1e827605a7c0aff"
+    },
+    "results/hope_cad/task_p/p0/feasibility.json": {
+      "bytes": 2443,
+      "sha256": "e96dce342f3a6b805d3e3849d0a771d2c5d680a9b88d98a6319cea3f53f828cf"
+    },
+    "results/hope_cad/task_p/p0/forensic_analysis.json": {
+      "bytes": 1544,
+      "sha256": "e48fc53ced08b4652f4af4ab7ee49cfaafb89bd0a3adbb54c36aa6e7e499ad9e"
+    },
+    "results/hope_cad/task_p/p0/independent_reanalysis.json": {
+      "bytes": 909,
+      "sha256": "52a0feeeda2072dd530445738f021f8f01ca0ee6e58fc7f69cbaef9c87c9dc3a"
+    },
+    "results/hope_cad/task_p/p0/input_verification.json": {
+      "bytes": 758,
+      "sha256": "6c850960f2fb1e3cb989bdfa906bf40ec27668536d0d31025066abaf55e3f12d"
+    },
+    "results/hope_cad/task_p/p0/p0_normal_support_results.pdf": {
+      "bytes": 27501,
+      "sha256": "91317f9abe3bc30be42c5baa3872b677cddf3535e3235d64d5b9527b9560b84b"
+    },
+    "results/hope_cad/task_p/p0/p0_normal_support_results.png": {
+      "bytes": 135679,
+      "sha256": "1624cc553f1eed8c718c1296e72d4c03808f5db351676a82ba3a380f773d5b02"
+    },
+    "results/hope_cad/task_p/p0/per_image_results.json": {
+      "bytes": 2356624,
+      "sha256": "7680fbdc012f222f3093584e8b0ccb18e06891ea8bffc9e73f930ac03e42f9ec"
+    },
+    "results/hope_cad/task_p/p0/posthoc_analysis_stdout.txt": {
+      "bytes": 5955,
+      "sha256": "e0402a9f818fba9a0371ea41d9bf65084f73b0829c4dabc6a68fa4260de9f11d"
+    },
+    "results/hope_cad/task_p/p0/posthoc_geometry_diagnostics.json": {
+      "bytes": 14727,
+      "sha256": "ec5668e87f7fa27faf723557f3a3eb17c4449d91a4877c1f0846bf7462bd8261"
+    },
+    "results/hope_cad/task_p/p0/postrun_integrity.json": {
+      "bytes": 1705,
+      "sha256": "66383b070a3712b872fa1fa95e439ef8317c777e6059feb5721ac19df7068609"
+    },
+    "results/hope_cad/task_p/p0/preflight_preservation.json": {
+      "bytes": 2360,
+      "sha256": "3bf92589d98f82a22a6400e004bb70d13be00ce2d0a242c372975e01e64a4bd2"
+    },
+    "results/hope_cad/task_p/p0/protocol.sha256": {
+      "bytes": 65,
+      "sha256": "432804c880a0dbcfaa426174f69d5ee8061abfe31a15024b81fe0e820fc55f1f"
+    },
+    "results/hope_cad/task_p/p0/protocol_resolved.json": {
+      "bytes": 116797,
+      "sha256": "e406745aebdbda6b96f7abe4a917baa79db246001f682cfc69f9d2f6e9a8e980"
+    },
+    "results/hope_cad/task_p/p0/resources.json": {
+      "bytes": 1580,
+      "sha256": "40d3575aa8c80ce7ff8dd0661807155e532046335d549cfb1766812e83f13485"
+    },
+    "results/hope_cad/task_p/p0/run_started.json": {
+      "bytes": 126,
+      "sha256": "3c09628de19cf53dac4a36df89b841b674fdea5b4be3956674564503529a7ada"
+    },
+    "results/hope_cad/task_p/p0/state_chain.json": {
+      "bytes": 278145,
+      "sha256": "757bd082db515b50077dd8502586c9c3f849ea6e1352f54d38845ca2f170f13c"
+    },
+    "results/hope_cad/task_p/p0/states_t100.pt": {
+      "bytes": 32792527,
+      "sha256": "7d53f25674d46ae9a75e0ef9b9dbf6c65d700a97ed35189babb6249971d5f710"
+    },
+    "results/hope_cad/task_p/p0/states_t200.pt": {
+      "bytes": 32792527,
+      "sha256": "1bf40066cfe644fd586964ab89446afc42b435ff697e2edea8fb6d59e7b4bf23"
+    },
+    "results/hope_cad/task_p/p0/states_t300.pt": {
+      "bytes": 32792527,
+      "sha256": "5f17ed035bc86f246d05c0eabc8977ac70f7a44c532197f5f9602ebf6b52906c"
+    },
+    "results/hope_cad/task_p/p0/states_t350.pt": {
+      "bytes": 32792527,
+      "sha256": "b41962d60a6050419423fc6b6aa18ae3b6d1bf72b8f5c58166a1e6c34f92169a"
+    },
+    "results/hope_cad/task_p/p0/summary.json": {
+      "bytes": 5044,
+      "sha256": "617a8eff9608c117b0ea77de9d97532bfe8cc26c74e0a4a041a518b88d8640ef"
+    },
+    "results/hope_cad/task_p/p0/unit_tests.txt": {
+      "bytes": 243,
+      "sha256": "ebfc86a48e65020a565a7dfb6433ddc95fad1b6f2e7d4296dc510b963586e8c9"
+    },
+    "results/hope_cad/task_p/p0/update_trace.json": {
+      "bytes": 3205370,
+      "sha256": "193ed28c9522fd8d57977edb7f62d22ed3ead62c59414f8e7d767fac90f2afb5"
+    },
+    "exps/khang/task_p/analyze_p0.py": {
+      "bytes": 9352,
+      "sha256": "480a2b4139837708c9eeea40dfecdaee778b47d6d7cf00147c4d9c425d47814b"
+    },
+    "exps/khang/task_p/analyze_p0_geometry.py": {
+      "bytes": 6163,
+      "sha256": "6b618293fb2d9fc0c84ee1757de7f2a92507da7aaf5099e1bd72663679fee5dc"
+    },
+    "exps/khang/task_p/p0_normal_support.py": {
+      "bytes": 13272,
+      "sha256": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c"
+    },
+    "exps/khang/task_p/p0_protocol.py": {
+      "bytes": 23463,
+      "sha256": "10bf751615b6d8262eb9c27150525363a9b450ddc85ceaac86ebef059fe10230"
+    },
+    "exps/khang/task_p/test_p0_normal_support.py": {
+      "bytes": 7586,
+      "sha256": "2e1d2091e61d29a5fcf993878a99e74b0310cfae1f2154c80229c468dd0b2aff"
+    },
+    "protocols/reports/task_p_p0_normal_support_falsification.md": {
+      "bytes": 43962,
+      "sha256": "b426f4300be746b37f3fa36e72ec287c589e9104ea14c30be32bf24c4e6c7b1d"
+    }
+  },
+  "output_bytes_excluding_this_manifest": 137733167,
+  "frozen_protocol_sha256": "e406745aebdbda6b96f7abe4a917baa79db246001f682cfc69f9d2f6e9a8e980"
+}

@@ -1,0 +1,35 @@
+{
+ "conditions": {
+  "1_delta_id_ge_min": true,
+  "2_ci_low_id_gt0": true,
+  "3_beats_cn": true,
+  "4_seeds_pos_ge2": true,
+  "5_no_cat_harm": false,
+  "6_tails_ok": true,
+  "7_integrity": true
+ },
+ "delta_cn": 0.011697067811962473,
+ "delta_cn_ci95": [
+  0.004191032222045617,
+  0.019463283028233046
+ ],
+ "delta_id": 0.010240477766133608,
+ "delta_id_ci95": [
+  0.002800341440831356,
+  0.018232975783576556
+ ],
+ "delta_id_per_seed": [
+  0.013724097948261718,
+  0.013191943869816295,
+  0.0038053914803228097
+ ],
+ "label": "Q2_MVTEC_EARLY_INCONCLUSIVE",
+ "m3_authorized": false,
+ "max_tail_ratio": 1.0533366445434373,
+ "metrics": "ff9eb5df9909def4c14f6cd440aff82d6b0902b4bd6f582ba13b085a4c24d3a3",
+ "utc": "2026-11-05T02:22:49Z",
+ "worst_category_s9": [
+  -0.034073760832132795,
+  "carpet"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "exact_ap_vs_exact_ranking_max_abs": 1.1102230246251565e-16,
+ "loo_row_provenance": {
+  "bottle": {
+   "hosts_with_rows": 1,
+   "max_own_row_distance": 0.1977203494186672,
+   "median_other_row_distance": 20.69751332827363
+  },
+  "carpet": {
+   "hosts_with_rows": 0,
+   "max_own_row_distance": null,
+   "median_other_row_distance": 20.250493154263246
+  },
+  "hazelnut": {
+   "hosts_with_rows": 1,
+   "max_own_row_distance": 0.19358544910139325,
+   "median_other_row_distance": 19.66458466698422
+  }
+ },
+ "p2_cpu_vs_gpu_max_abs": 2.86102294921875e-06,
+ "pass": true,
+ "q4_recompute_max_abs": 0.0,
+ "tau_naive_max_abs": 2.220446049250313e-16
+}

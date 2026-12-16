@@ -1,0 +1,42 @@
+{
+ "N": {
+  "bottle": {
+   "heldout": 0.04070008918642998,
+   "members": 0.016930997371673584,
+   "members_n": 2,
+   "nonmembers": 0.0399140188017407
+  },
+  "carpet": {
+   "heldout": 0.09762831777334213,
+   "members": 0.02267169952392578,
+   "members_n": 1,
+   "nonmembers": 0.09681900974475977
+  },
+  "hazelnut": {
+   "heldout": 0.09360688924789429,
+   "members": 0.02297261357307434,
+   "members_n": 2,
+   "nonmembers": 0.09007052651473454
+  }
+ },
+ "identity": {
+  "bottle": {
+   "heldout": 0.04090854525566101,
+   "members": 0.01792314648628235,
+   "members_n": 2,
+   "nonmembers": 0.040037508147793846
+  },
+  "carpet": {
+   "heldout": 0.09435364603996277,
+   "members": 0.02449089288711548,
+   "members_n": 1,
+   "nonmembers": 0.0938228585503318
+  },
+  "hazelnut": {
+   "heldout": 0.09255212545394897,
+   "members": 0.023974180221557617,
+   "members_n": 2,
+   "nonmembers": 0.08867074822892948
+  }
+ }
+}

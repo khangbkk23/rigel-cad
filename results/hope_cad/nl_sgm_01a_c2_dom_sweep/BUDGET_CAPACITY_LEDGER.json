@@ -1,0 +1,2422 @@
+{
+ "all_ledgers_ok": true,
+ "arms": {
+  "DOM_PQ_B1": [
+   {
+    "budget_bytes": 7680000,
+    "capacity": 72145,
+    "category": "bottle",
+    "codebook_bytes": 393216,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096
+    },
+    "persistent_bytes": 7679925,
+    "rows": 54096,
+    "t": 0
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 68252,
+    "category": "cable",
+    "codebook_bytes": 786432,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 34126,
+     "cable": 34126
+    },
+    "persistent_bytes": 7679948,
+    "rows": 68252,
+    "t": 1
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 64359,
+    "category": "capsule",
+    "codebook_bytes": 1179648,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 21453,
+     "cable": 21453,
+     "capsule": 21453
+    },
+    "persistent_bytes": 7679971,
+    "rows": 64359,
+    "t": 2
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 60466,
+    "category": "carpet",
+    "codebook_bytes": 1572864,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 15117,
+     "cable": 15117,
+     "capsule": 15116,
+     "carpet": 15116
+    },
+    "persistent_bytes": 7679994,
+    "rows": 60466,
+    "t": 3
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 56572,
+    "category": "grid",
+    "codebook_bytes": 1966080,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 11315,
+     "cable": 11315,
+     "capsule": 11314,
+     "carpet": 11314,
+     "grid": 11314
+    },
+    "persistent_bytes": 7679916,
+    "rows": 56572,
+    "t": 4
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 52679,
+    "category": "hazelnut",
+    "codebook_bytes": 2359296,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 8780,
+     "cable": 8780,
+     "capsule": 8780,
+     "carpet": 8780,
+     "grid": 8780,
+     "hazelnut": 8779
+    },
+    "persistent_bytes": 7679939,
+    "rows": 52679,
+    "t": 5
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 48786,
+    "category": "leather",
+    "codebook_bytes": 2752512,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 6970,
+     "cable": 6970,
+     "capsule": 6970,
+     "carpet": 6969,
+     "grid": 6969,
+     "hazelnut": 6969,
+     "leather": 6969
+    },
+    "persistent_bytes": 7679962,
+    "rows": 48786,
+    "t": 6
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 44893,
+    "category": "metal_nut",
+    "codebook_bytes": 3145728,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 5612,
+     "cable": 5612,
+     "capsule": 5612,
+     "carpet": 5612,
+     "grid": 5612,
+     "hazelnut": 5611,
+     "leather": 5611,
+     "metal_nut": 5611
+    },
+    "persistent_bytes": 7679985,
+    "rows": 44893,
+    "t": 7
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 40999,
+    "category": "pill",
+    "codebook_bytes": 3538944,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 4556,
+     "cable": 4556,
+     "capsule": 4556,
+     "carpet": 4556,
+     "grid": 4555,
+     "hazelnut": 4555,
+     "leather": 4555,
+     "metal_nut": 4555,
+     "pill": 4555
+    },
+    "persistent_bytes": 7679907,
+    "rows": 40999,
+    "t": 8
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 37106,
+    "category": "screw",
+    "codebook_bytes": 3932160,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 3711,
+     "cable": 3711,
+     "capsule": 3711,
+     "carpet": 3711,
+     "grid": 3711,
+     "hazelnut": 3711,
+     "leather": 3710,
+     "metal_nut": 3710,
+     "pill": 3710,
+     "screw": 3710
+    },
+    "persistent_bytes": 7679930,
+    "rows": 37106,
+    "t": 9
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 33213,
+    "category": "tile",
+    "codebook_bytes": 4325376,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 3020,
+     "cable": 3020,
+     "capsule": 3020,
+     "carpet": 3020,
+     "grid": 3019,
+     "hazelnut": 3019,
+     "leather": 3019,
+     "metal_nut": 3019,
+     "pill": 3019,
+     "screw": 3019,
+     "tile": 3019
+    },
+    "persistent_bytes": 7679953,
+    "rows": 33213,
+    "t": 10
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 29320,
+    "category": "toothbrush",
+    "codebook_bytes": 4718592,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2444,
+     "cable": 2444,
+     "capsule": 2444,
+     "carpet": 2444,
+     "grid": 2443,
+     "hazelnut": 2443,
+     "leather": 2443,
+     "metal_nut": 2443,
+     "pill": 2443,
+     "screw": 2443,
+     "tile": 2443,
+     "toothbrush": 2443
+    },
+    "persistent_bytes": 7679976,
+    "rows": 29320,
+    "t": 11
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 25427,
+    "category": "transistor",
+    "codebook_bytes": 5111808,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1956,
+     "cable": 1956,
+     "capsule": 1956,
+     "carpet": 1956,
+     "grid": 1956,
+     "hazelnut": 1956,
+     "leather": 1956,
+     "metal_nut": 1956,
+     "pill": 1956,
+     "screw": 1956,
+     "tile": 1956,
+     "toothbrush": 1956,
+     "transistor": 1955
+    },
+    "persistent_bytes": 7679999,
+    "rows": 25427,
+    "t": 12
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 21533,
+    "category": "wood",
+    "codebook_bytes": 5505024,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1539,
+     "cable": 1538,
+     "capsule": 1538,
+     "carpet": 1538,
+     "grid": 1538,
+     "hazelnut": 1538,
+     "leather": 1538,
+     "metal_nut": 1538,
+     "pill": 1538,
+     "screw": 1538,
+     "tile": 1538,
+     "toothbrush": 1538,
+     "transistor": 1538,
+     "wood": 1538
+    },
+    "persistent_bytes": 7679921,
+    "rows": 21533,
+    "t": 13
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 17640,
+    "category": "zipper",
+    "codebook_bytes": 5898240,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1176,
+     "cable": 1176,
+     "capsule": 1176,
+     "carpet": 1176,
+     "grid": 1176,
+     "hazelnut": 1176,
+     "leather": 1176,
+     "metal_nut": 1176,
+     "pill": 1176,
+     "screw": 1176,
+     "tile": 1176,
+     "toothbrush": 1176,
+     "transistor": 1176,
+     "wood": 1176,
+     "zipper": 1176
+    },
+    "persistent_bytes": 7679944,
+    "rows": 17640,
+    "t": 14
+   }
+  ],
+  "DOM_PQ_B2": [
+   {
+    "budget_bytes": 15360000,
+    "capacity": 148185,
+    "category": "bottle",
+    "codebook_bytes": 393216,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096
+    },
+    "persistent_bytes": 15359965,
+    "rows": 54096,
+    "t": 0
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 144292,
+    "category": "cable",
+    "codebook_bytes": 786432,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 72146
+    },
+    "persistent_bytes": 15359988,
+    "rows": 126242,
+    "t": 1
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 140398,
+    "category": "capsule",
+    "codebook_bytes": 1179648,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 46800,
+     "cable": 46799,
+     "capsule": 46799
+    },
+    "persistent_bytes": 15359910,
+    "rows": 140398,
+    "t": 2
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 136505,
+    "category": "carpet",
+    "codebook_bytes": 1572864,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 34127,
+     "cable": 34126,
+     "capsule": 34126,
+     "carpet": 34126
+    },
+    "persistent_bytes": 15359933,
+    "rows": 136505,
+    "t": 3
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 132612,
+    "category": "grid",
+    "codebook_bytes": 1966080,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 26523,
+     "cable": 26523,
+     "capsule": 26522,
+     "carpet": 26522,
+     "grid": 26522
+    },
+    "persistent_bytes": 15359956,
+    "rows": 132612,
+    "t": 4
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 128719,
+    "category": "hazelnut",
+    "codebook_bytes": 2359296,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 21454,
+     "cable": 21453,
+     "capsule": 21453,
+     "carpet": 21453,
+     "grid": 21453,
+     "hazelnut": 21453
+    },
+    "persistent_bytes": 15359979,
+    "rows": 128719,
+    "t": 5
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 124825,
+    "category": "leather",
+    "codebook_bytes": 2752512,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 17833,
+     "cable": 17832,
+     "capsule": 17832,
+     "carpet": 17832,
+     "grid": 17832,
+     "hazelnut": 17832,
+     "leather": 17832
+    },
+    "persistent_bytes": 15359901,
+    "rows": 124825,
+    "t": 6
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 120932,
+    "category": "metal_nut",
+    "codebook_bytes": 3145728,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 15117,
+     "cable": 15117,
+     "capsule": 15117,
+     "carpet": 15117,
+     "grid": 15116,
+     "hazelnut": 15116,
+     "leather": 15116,
+     "metal_nut": 15116
+    },
+    "persistent_bytes": 15359924,
+    "rows": 120932,
+    "t": 7
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 117039,
+    "category": "pill",
+    "codebook_bytes": 3538944,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 13005,
+     "cable": 13005,
+     "capsule": 13005,
+     "carpet": 13004,
+     "grid": 13004,
+     "hazelnut": 13004,
+     "leather": 13004,
+     "metal_nut": 13004,
+     "pill": 13004
+    },
+    "persistent_bytes": 15359947,
+    "rows": 117039,
+    "t": 8
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 113146,
+    "category": "screw",
+    "codebook_bytes": 3932160,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 11315,
+     "cable": 11315,
+     "capsule": 11315,
+     "carpet": 11315,
+     "grid": 11315,
+     "hazelnut": 11315,
+     "leather": 11314,
+     "metal_nut": 11314,
+     "pill": 11314,
+     "screw": 11314
+    },
+    "persistent_bytes": 15359970,
+    "rows": 113146,
+    "t": 9
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 109253,
+    "category": "tile",
+    "codebook_bytes": 4325376,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 9933,
+     "cable": 9932,
+     "capsule": 9932,
+     "carpet": 9932,
+     "grid": 9932,
+     "hazelnut": 9932,
+     "leather": 9932,
+     "metal_nut": 9932,
+     "pill": 9932,
+     "screw": 9932,
+     "tile": 9932
+    },
+    "persistent_bytes": 15359993,
+    "rows": 109253,
+    "t": 10
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 105359,
+    "category": "toothbrush",
+    "codebook_bytes": 4718592,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 8780,
+     "cable": 8780,
+     "capsule": 8780,
+     "carpet": 8780,
+     "grid": 8780,
+     "hazelnut": 8780,
+     "leather": 8780,
+     "metal_nut": 8780,
+     "pill": 8780,
+     "screw": 8780,
+     "tile": 8780,
+     "toothbrush": 8779
+    },
+    "persistent_bytes": 15359915,
+    "rows": 105359,
+    "t": 11
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 101466,
+    "category": "transistor",
+    "codebook_bytes": 5111808,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 7806,
+     "cable": 7805,
+     "capsule": 7805,
+     "carpet": 7805,
+     "grid": 7805,
+     "hazelnut": 7805,
+     "leather": 7805,
+     "metal_nut": 7805,
+     "pill": 7805,
+     "screw": 7805,
+     "tile": 7805,
+     "toothbrush": 7805,
+     "transistor": 7805
+    },
+    "persistent_bytes": 15359938,
+    "rows": 101466,
+    "t": 12
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 97573,
+    "category": "wood",
+    "codebook_bytes": 5505024,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 6970,
+     "cable": 6970,
+     "capsule": 6970,
+     "carpet": 6970,
+     "grid": 6970,
+     "hazelnut": 6970,
+     "leather": 6970,
+     "metal_nut": 6969,
+     "pill": 6969,
+     "screw": 6969,
+     "tile": 6969,
+     "toothbrush": 6969,
+     "transistor": 6969,
+     "wood": 6969
+    },
+    "persistent_bytes": 15359961,
+    "rows": 97573,
+    "t": 13
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 93680,
+    "category": "zipper",
+    "codebook_bytes": 5898240,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 6246,
+     "cable": 6246,
+     "capsule": 6246,
+     "carpet": 6246,
+     "grid": 6246,
+     "hazelnut": 6245,
+     "leather": 6245,
+     "metal_nut": 6245,
+     "pill": 6245,
+     "screw": 6245,
+     "tile": 6245,
+     "toothbrush": 6245,
+     "transistor": 6245,
+     "wood": 6245,
+     "zipper": 6245
+    },
+    "persistent_bytes": 15359984,
+    "rows": 93680,
+    "t": 14
+   }
+  ],
+  "DOM_PQ_B4": [
+   {
+    "budget_bytes": 30720000,
+    "capacity": 300264,
+    "category": "bottle",
+    "codebook_bytes": 393216,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096
+    },
+    "persistent_bytes": 30719944,
+    "rows": 54096,
+    "t": 0
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 296371,
+    "category": "cable",
+    "codebook_bytes": 786432,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104
+    },
+    "persistent_bytes": 30719967,
+    "rows": 137200,
+    "t": 1
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 292478,
+    "category": "capsule",
+    "codebook_bytes": 1179648,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104,
+     "capsule": 81536
+    },
+    "persistent_bytes": 30719990,
+    "rows": 218736,
+    "t": 2
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 288584,
+    "category": "carpet",
+    "codebook_bytes": 1572864,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 72146,
+     "capsule": 72146,
+     "carpet": 34496
+    },
+    "persistent_bytes": 30719912,
+    "rows": 232884,
+    "t": 3
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 284691,
+    "category": "grid",
+    "codebook_bytes": 1966080,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 56938,
+     "capsule": 56938,
+     "carpet": 34496,
+     "grid": 56938
+    },
+    "persistent_bytes": 30719935,
+    "rows": 259406,
+    "t": 4
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 280798,
+    "category": "hazelnut",
+    "codebook_bytes": 2359296,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 46800,
+     "cable": 46800,
+     "capsule": 46800,
+     "carpet": 34496,
+     "grid": 46799,
+     "hazelnut": 34496
+    },
+    "persistent_bytes": 30719958,
+    "rows": 256191,
+    "t": 5
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 276905,
+    "category": "leather",
+    "codebook_bytes": 2752512,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 39558,
+     "cable": 39558,
+     "capsule": 39558,
+     "carpet": 34496,
+     "grid": 39558,
+     "hazelnut": 34496,
+     "leather": 39557
+    },
+    "persistent_bytes": 30719981,
+    "rows": 266781,
+    "t": 6
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 273011,
+    "category": "metal_nut",
+    "codebook_bytes": 3145728,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 34127,
+     "cable": 34127,
+     "capsule": 34127,
+     "carpet": 34126,
+     "grid": 34126,
+     "hazelnut": 34126,
+     "leather": 34126,
+     "metal_nut": 34126
+    },
+    "persistent_bytes": 30719903,
+    "rows": 273011,
+    "t": 7
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 269118,
+    "category": "pill",
+    "codebook_bytes": 3538944,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 29902,
+     "cable": 29902,
+     "capsule": 29902,
+     "carpet": 29902,
+     "grid": 29902,
+     "hazelnut": 29902,
+     "leather": 29902,
+     "metal_nut": 29902,
+     "pill": 29902
+    },
+    "persistent_bytes": 30719926,
+    "rows": 269118,
+    "t": 8
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 265225,
+    "category": "screw",
+    "codebook_bytes": 3932160,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 26523,
+     "cable": 26523,
+     "capsule": 26523,
+     "carpet": 26523,
+     "grid": 26523,
+     "hazelnut": 26522,
+     "leather": 26522,
+     "metal_nut": 26522,
+     "pill": 26522,
+     "screw": 26522
+    },
+    "persistent_bytes": 30719949,
+    "rows": 265225,
+    "t": 9
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 261332,
+    "category": "tile",
+    "codebook_bytes": 4325376,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 23758,
+     "cable": 23758,
+     "capsule": 23758,
+     "carpet": 23758,
+     "grid": 23758,
+     "hazelnut": 23757,
+     "leather": 23757,
+     "metal_nut": 23757,
+     "pill": 23757,
+     "screw": 23757,
+     "tile": 23757
+    },
+    "persistent_bytes": 30719972,
+    "rows": 261332,
+    "t": 10
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 257439,
+    "category": "toothbrush",
+    "codebook_bytes": 4718592,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 21454,
+     "cable": 21454,
+     "capsule": 21454,
+     "carpet": 21453,
+     "grid": 21453,
+     "hazelnut": 21453,
+     "leather": 21453,
+     "metal_nut": 21453,
+     "pill": 21453,
+     "screw": 21453,
+     "tile": 21453,
+     "toothbrush": 18816
+    },
+    "persistent_bytes": 30719995,
+    "rows": 254802,
+    "t": 11
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 253545,
+    "category": "transistor",
+    "codebook_bytes": 5111808,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 19504,
+     "cable": 19504,
+     "capsule": 19504,
+     "carpet": 19504,
+     "grid": 19504,
+     "hazelnut": 19504,
+     "leather": 19503,
+     "metal_nut": 19503,
+     "pill": 19503,
+     "screw": 19503,
+     "tile": 19503,
+     "toothbrush": 18816,
+     "transistor": 19503
+    },
+    "persistent_bytes": 30719917,
+    "rows": 252858,
+    "t": 12
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 249652,
+    "category": "wood",
+    "codebook_bytes": 5505024,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 17833,
+     "cable": 17833,
+     "capsule": 17833,
+     "carpet": 17833,
+     "grid": 17832,
+     "hazelnut": 17832,
+     "leather": 17832,
+     "metal_nut": 17832,
+     "pill": 17832,
+     "screw": 17832,
+     "tile": 17832,
+     "toothbrush": 17832,
+     "transistor": 17832,
+     "wood": 17832
+    },
+    "persistent_bytes": 30719940,
+    "rows": 249652,
+    "t": 13
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 245759,
+    "category": "zipper",
+    "codebook_bytes": 5898240,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 16384,
+     "cable": 16384,
+     "capsule": 16384,
+     "carpet": 16384,
+     "grid": 16384,
+     "hazelnut": 16384,
+     "leather": 16384,
+     "metal_nut": 16384,
+     "pill": 16384,
+     "screw": 16384,
+     "tile": 16384,
+     "toothbrush": 16384,
+     "transistor": 16384,
+     "wood": 16384,
+     "zipper": 16383
+    },
+    "persistent_bytes": 30719963,
+    "rows": 245759,
+    "t": 14
+   }
+  ],
+  "DOM_PQ_B8": [
+   {
+    "budget_bytes": 61440000,
+    "capacity": 604422,
+    "category": "bottle",
+    "codebook_bytes": 393216,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096
+    },
+    "persistent_bytes": 61439902,
+    "rows": 54096,
+    "t": 0
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 600529,
+    "category": "cable",
+    "codebook_bytes": 786432,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104
+    },
+    "persistent_bytes": 61439925,
+    "rows": 137200,
+    "t": 1
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 596636,
+    "category": "capsule",
+    "codebook_bytes": 1179648,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104,
+     "capsule": 81536
+    },
+    "persistent_bytes": 61439948,
+    "rows": 218736,
+    "t": 2
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 592743,
+    "category": "carpet",
+    "codebook_bytes": 1572864,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104,
+     "capsule": 81536,
+     "carpet": 34496
+    },
+    "persistent_bytes": 61439971,
+    "rows": 253232,
+    "t": 3
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 588850,
+    "category": "grid",
+    "codebook_bytes": 1966080,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104,
+     "capsule": 81536,
+     "carpet": 34496,
+     "grid": 98784
+    },
+    "persistent_bytes": 61439994,
+    "rows": 352016,
+    "t": 4
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 584956,
+    "category": "hazelnut",
+    "codebook_bytes": 2359296,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83104,
+     "capsule": 81536,
+     "carpet": 34496,
+     "grid": 97492,
+     "hazelnut": 34496
+    },
+    "persistent_bytes": 61439916,
+    "rows": 385220,
+    "t": 5
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 581063,
+    "category": "leather",
+    "codebook_bytes": 2752512,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 83009,
+     "capsule": 81536,
+     "carpet": 34496,
+     "grid": 83009,
+     "hazelnut": 34496,
+     "leather": 83009
+    },
+    "persistent_bytes": 61439939,
+    "rows": 453651,
+    "t": 6
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 577170,
+    "category": "metal_nut",
+    "codebook_bytes": 3145728,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 72147,
+     "capsule": 72146,
+     "carpet": 34496,
+     "grid": 72146,
+     "hazelnut": 34496,
+     "leather": 72146,
+     "metal_nut": 72146
+    },
+    "persistent_bytes": 61439962,
+    "rows": 483819,
+    "t": 7
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 573277,
+    "category": "pill",
+    "codebook_bytes": 3538944,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 63698,
+     "capsule": 63698,
+     "carpet": 34496,
+     "grid": 63697,
+     "hazelnut": 34496,
+     "leather": 63697,
+     "metal_nut": 63697,
+     "pill": 63697
+    },
+    "persistent_bytes": 61439985,
+    "rows": 505272,
+    "t": 8
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 569383,
+    "category": "screw",
+    "codebook_bytes": 3932160,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 54096,
+     "cable": 56939,
+     "capsule": 56939,
+     "carpet": 34496,
+     "grid": 56938,
+     "hazelnut": 34496,
+     "leather": 56938,
+     "metal_nut": 56938,
+     "pill": 56938,
+     "screw": 56938
+    },
+    "persistent_bytes": 61439907,
+    "rows": 521656,
+    "t": 9
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 565490,
+    "category": "tile",
+    "codebook_bytes": 4325376,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 51409,
+     "cable": 51409,
+     "capsule": 51408,
+     "carpet": 34496,
+     "grid": 51408,
+     "hazelnut": 34496,
+     "leather": 51408,
+     "metal_nut": 51408,
+     "pill": 51408,
+     "screw": 51408,
+     "tile": 51408
+    },
+    "persistent_bytes": 61439930,
+    "rows": 531666,
+    "t": 10
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 561597,
+    "category": "toothbrush",
+    "codebook_bytes": 4718592,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 46800,
+     "cable": 46800,
+     "capsule": 46800,
+     "carpet": 34496,
+     "grid": 46800,
+     "hazelnut": 34496,
+     "leather": 46800,
+     "metal_nut": 46800,
+     "pill": 46800,
+     "screw": 46799,
+     "tile": 46799,
+     "toothbrush": 18816
+    },
+    "persistent_bytes": 61439953,
+    "rows": 509006,
+    "t": 11
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 557704,
+    "category": "transistor",
+    "codebook_bytes": 5111808,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 42901,
+     "cable": 42901,
+     "capsule": 42901,
+     "carpet": 34496,
+     "grid": 42900,
+     "hazelnut": 34496,
+     "leather": 42900,
+     "metal_nut": 42900,
+     "pill": 42900,
+     "screw": 42900,
+     "tile": 42900,
+     "toothbrush": 18816,
+     "transistor": 42900
+    },
+    "persistent_bytes": 61439976,
+    "rows": 516811,
+    "t": 12
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 553811,
+    "category": "wood",
+    "codebook_bytes": 5505024,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 39558,
+     "cable": 39558,
+     "capsule": 39558,
+     "carpet": 34496,
+     "grid": 39558,
+     "hazelnut": 34496,
+     "leather": 39558,
+     "metal_nut": 39558,
+     "pill": 39558,
+     "screw": 39558,
+     "tile": 39558,
+     "toothbrush": 18816,
+     "transistor": 39558,
+     "wood": 39557
+    },
+    "persistent_bytes": 61439999,
+    "rows": 522945,
+    "t": 13
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 549917,
+    "category": "zipper",
+    "codebook_bytes": 5898240,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 36662,
+     "cable": 36662,
+     "capsule": 36661,
+     "carpet": 34496,
+     "grid": 36661,
+     "hazelnut": 34496,
+     "leather": 36661,
+     "metal_nut": 36661,
+     "pill": 36661,
+     "screw": 36661,
+     "tile": 36661,
+     "toothbrush": 18816,
+     "transistor": 36661,
+     "wood": 36661,
+     "zipper": 36661
+    },
+    "persistent_bytes": 61439921,
+    "rows": 527742,
+    "t": 14
+   }
+  ],
+  "SEL_FP32_B1": [
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "bottle",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2495
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 0
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "cable",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1248,
+     "cable": 1247
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 1
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "capsule",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 832,
+     "cable": 832,
+     "capsule": 831
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 2
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "carpet",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 624,
+     "cable": 624,
+     "capsule": 624,
+     "carpet": 623
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 3
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "grid",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 499,
+     "cable": 499,
+     "capsule": 499,
+     "carpet": 499,
+     "grid": 499
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 4
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "hazelnut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 416,
+     "cable": 416,
+     "capsule": 416,
+     "carpet": 416,
+     "grid": 416,
+     "hazelnut": 415
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 5
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "leather",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 357,
+     "cable": 357,
+     "capsule": 357,
+     "carpet": 356,
+     "grid": 356,
+     "hazelnut": 356,
+     "leather": 356
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 6
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "metal_nut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 312,
+     "cable": 312,
+     "capsule": 312,
+     "carpet": 312,
+     "grid": 312,
+     "hazelnut": 312,
+     "leather": 312,
+     "metal_nut": 311
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 7
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "pill",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 278,
+     "cable": 278,
+     "capsule": 277,
+     "carpet": 277,
+     "grid": 277,
+     "hazelnut": 277,
+     "leather": 277,
+     "metal_nut": 277,
+     "pill": 277
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 8
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "screw",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 250,
+     "cable": 250,
+     "capsule": 250,
+     "carpet": 250,
+     "grid": 250,
+     "hazelnut": 249,
+     "leather": 249,
+     "metal_nut": 249,
+     "pill": 249,
+     "screw": 249
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 9
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "tile",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 227,
+     "cable": 227,
+     "capsule": 227,
+     "carpet": 227,
+     "grid": 227,
+     "hazelnut": 227,
+     "leather": 227,
+     "metal_nut": 227,
+     "pill": 227,
+     "screw": 226,
+     "tile": 226
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 10
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "toothbrush",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 208,
+     "cable": 208,
+     "capsule": 208,
+     "carpet": 208,
+     "grid": 208,
+     "hazelnut": 208,
+     "leather": 208,
+     "metal_nut": 208,
+     "pill": 208,
+     "screw": 208,
+     "tile": 208,
+     "toothbrush": 207
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 11
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "transistor",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 192,
+     "cable": 192,
+     "capsule": 192,
+     "carpet": 192,
+     "grid": 192,
+     "hazelnut": 192,
+     "leather": 192,
+     "metal_nut": 192,
+     "pill": 192,
+     "screw": 192,
+     "tile": 192,
+     "toothbrush": 192,
+     "transistor": 191
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 12
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "wood",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 179,
+     "cable": 179,
+     "capsule": 179,
+     "carpet": 178,
+     "grid": 178,
+     "hazelnut": 178,
+     "leather": 178,
+     "metal_nut": 178,
+     "pill": 178,
+     "screw": 178,
+     "tile": 178,
+     "toothbrush": 178,
+     "transistor": 178,
+     "wood": 178
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 13
+   },
+   {
+    "budget_bytes": 7680000,
+    "capacity": 2495,
+    "category": "zipper",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 167,
+     "cable": 167,
+     "capsule": 167,
+     "carpet": 167,
+     "grid": 167,
+     "hazelnut": 166,
+     "leather": 166,
+     "metal_nut": 166,
+     "pill": 166,
+     "screw": 166,
+     "tile": 166,
+     "toothbrush": 166,
+     "transistor": 166,
+     "wood": 166,
+     "zipper": 166
+    },
+    "persistent_bytes": 7677179,
+    "rows": 2495,
+    "t": 14
+   }
+  ],
+  "SEL_FP32_B2": [
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "bottle",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 4991
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 0
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "cable",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2496,
+     "cable": 2495
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 1
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "capsule",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1664,
+     "cable": 1664,
+     "capsule": 1663
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 2
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "carpet",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1248,
+     "cable": 1248,
+     "capsule": 1248,
+     "carpet": 1247
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 3
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "grid",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 999,
+     "cable": 998,
+     "capsule": 998,
+     "carpet": 998,
+     "grid": 998
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 4
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "hazelnut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 832,
+     "cable": 832,
+     "capsule": 832,
+     "carpet": 832,
+     "grid": 832,
+     "hazelnut": 831
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 5
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "leather",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 713,
+     "cable": 713,
+     "capsule": 713,
+     "carpet": 713,
+     "grid": 713,
+     "hazelnut": 713,
+     "leather": 713
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 6
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "metal_nut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 624,
+     "cable": 624,
+     "capsule": 624,
+     "carpet": 624,
+     "grid": 624,
+     "hazelnut": 624,
+     "leather": 624,
+     "metal_nut": 623
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 7
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "pill",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 555,
+     "cable": 555,
+     "capsule": 555,
+     "carpet": 555,
+     "grid": 555,
+     "hazelnut": 554,
+     "leather": 554,
+     "metal_nut": 554,
+     "pill": 554
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 8
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "screw",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 500,
+     "cable": 499,
+     "capsule": 499,
+     "carpet": 499,
+     "grid": 499,
+     "hazelnut": 499,
+     "leather": 499,
+     "metal_nut": 499,
+     "pill": 499,
+     "screw": 499
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 9
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "tile",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 454,
+     "cable": 454,
+     "capsule": 454,
+     "carpet": 454,
+     "grid": 454,
+     "hazelnut": 454,
+     "leather": 454,
+     "metal_nut": 454,
+     "pill": 453,
+     "screw": 453,
+     "tile": 453
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 10
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "toothbrush",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 416,
+     "cable": 416,
+     "capsule": 416,
+     "carpet": 416,
+     "grid": 416,
+     "hazelnut": 416,
+     "leather": 416,
+     "metal_nut": 416,
+     "pill": 416,
+     "screw": 416,
+     "tile": 416,
+     "toothbrush": 415
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 11
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "transistor",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 384,
+     "cable": 384,
+     "capsule": 384,
+     "carpet": 384,
+     "grid": 384,
+     "hazelnut": 384,
+     "leather": 384,
+     "metal_nut": 384,
+     "pill": 384,
+     "screw": 384,
+     "tile": 384,
+     "toothbrush": 384,
+     "transistor": 383
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 12
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "wood",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 357,
+     "cable": 357,
+     "capsule": 357,
+     "carpet": 357,
+     "grid": 357,
+     "hazelnut": 357,
+     "leather": 357,
+     "metal_nut": 356,
+     "pill": 356,
+     "screw": 356,
+     "tile": 356,
+     "toothbrush": 356,
+     "transistor": 356,
+     "wood": 356
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 13
+   },
+   {
+    "budget_bytes": 15360000,
+    "capacity": 4991,
+    "category": "zipper",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 333,
+     "cable": 333,
+     "capsule": 333,
+     "carpet": 333,
+     "grid": 333,
+     "hazelnut": 333,
+     "leather": 333,
+     "metal_nut": 333,
+     "pill": 333,
+     "screw": 333,
+     "tile": 333,
+     "toothbrush": 332,
+     "transistor": 332,
+     "wood": 332,
+     "zipper": 332
+    },
+    "persistent_bytes": 15357371,
+    "rows": 4991,
+    "t": 14
+   }
+  ],
+  "SEL_FP32_B4": [
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "bottle",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 9983
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 0
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "cable",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 4992,
+     "cable": 4991
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 1
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "capsule",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 3328,
+     "cable": 3328,
+     "capsule": 3327
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 2
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "carpet",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2496,
+     "cable": 2496,
+     "capsule": 2496,
+     "carpet": 2495
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 3
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "grid",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1997,
+     "cable": 1997,
+     "capsule": 1997,
+     "carpet": 1996,
+     "grid": 1996
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 4
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "hazelnut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1664,
+     "cable": 1664,
+     "capsule": 1664,
+     "carpet": 1664,
+     "grid": 1664,
+     "hazelnut": 1663
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 5
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "leather",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1427,
+     "cable": 1426,
+     "capsule": 1426,
+     "carpet": 1426,
+     "grid": 1426,
+     "hazelnut": 1426,
+     "leather": 1426
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 6
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "metal_nut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1248,
+     "cable": 1248,
+     "capsule": 1248,
+     "carpet": 1248,
+     "grid": 1248,
+     "hazelnut": 1248,
+     "leather": 1248,
+     "metal_nut": 1247
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 7
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "pill",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1110,
+     "cable": 1110,
+     "capsule": 1109,
+     "carpet": 1109,
+     "grid": 1109,
+     "hazelnut": 1109,
+     "leather": 1109,
+     "metal_nut": 1109,
+     "pill": 1109
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 8
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "screw",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 999,
+     "cable": 999,
+     "capsule": 999,
+     "carpet": 998,
+     "grid": 998,
+     "hazelnut": 998,
+     "leather": 998,
+     "metal_nut": 998,
+     "pill": 998,
+     "screw": 998
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 9
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "tile",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 908,
+     "cable": 908,
+     "capsule": 908,
+     "carpet": 908,
+     "grid": 908,
+     "hazelnut": 908,
+     "leather": 907,
+     "metal_nut": 907,
+     "pill": 907,
+     "screw": 907,
+     "tile": 907
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 10
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "toothbrush",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 832,
+     "cable": 832,
+     "capsule": 832,
+     "carpet": 832,
+     "grid": 832,
+     "hazelnut": 832,
+     "leather": 832,
+     "metal_nut": 832,
+     "pill": 832,
+     "screw": 832,
+     "tile": 832,
+     "toothbrush": 831
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 11
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "transistor",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 768,
+     "cable": 768,
+     "capsule": 768,
+     "carpet": 768,
+     "grid": 768,
+     "hazelnut": 768,
+     "leather": 768,
+     "metal_nut": 768,
+     "pill": 768,
+     "screw": 768,
+     "tile": 768,
+     "toothbrush": 768,
+     "transistor": 767
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 12
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "wood",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 714,
+     "cable": 713,
+     "capsule": 713,
+     "carpet": 713,
+     "grid": 713,
+     "hazelnut": 713,
+     "leather": 713,
+     "metal_nut": 713,
+     "pill": 713,
+     "screw": 713,
+     "tile": 713,
+     "toothbrush": 713,
+     "transistor": 713,
+     "wood": 713
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 13
+   },
+   {
+    "budget_bytes": 30720000,
+    "capacity": 9983,
+    "category": "zipper",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 666,
+     "cable": 666,
+     "capsule": 666,
+     "carpet": 666,
+     "grid": 666,
+     "hazelnut": 666,
+     "leather": 666,
+     "metal_nut": 666,
+     "pill": 665,
+     "screw": 665,
+     "tile": 665,
+     "toothbrush": 665,
+     "transistor": 665,
+     "wood": 665,
+     "zipper": 665
+    },
+    "persistent_bytes": 30717755,
+    "rows": 9983,
+    "t": 14
+   }
+  ],
+  "SEL_FP32_B8": [
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "bottle",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 19967
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 0
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "cable",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 9984,
+     "cable": 9983
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 1
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "capsule",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 6656,
+     "cable": 6656,
+     "capsule": 6655
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 2
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "carpet",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 4992,
+     "cable": 4992,
+     "capsule": 4992,
+     "carpet": 4991
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 3
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "grid",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 3994,
+     "cable": 3994,
+     "capsule": 3993,
+     "carpet": 3993,
+     "grid": 3993
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 4
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "hazelnut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 3328,
+     "cable": 3328,
+     "capsule": 3328,
+     "carpet": 3328,
+     "grid": 3328,
+     "hazelnut": 3327
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 5
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "leather",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2853,
+     "cable": 2853,
+     "capsule": 2853,
+     "carpet": 2852,
+     "grid": 2852,
+     "hazelnut": 2852,
+     "leather": 2852
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 6
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "metal_nut",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2496,
+     "cable": 2496,
+     "capsule": 2496,
+     "carpet": 2496,
+     "grid": 2496,
+     "hazelnut": 2496,
+     "leather": 2496,
+     "metal_nut": 2495
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 7
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "pill",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 2219,
+     "cable": 2219,
+     "capsule": 2219,
+     "carpet": 2219,
+     "grid": 2219,
+     "hazelnut": 2218,
+     "leather": 2218,
+     "metal_nut": 2218,
+     "pill": 2218
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 8
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "screw",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1997,
+     "cable": 1997,
+     "capsule": 1997,
+     "carpet": 1997,
+     "grid": 1997,
+     "hazelnut": 1997,
+     "leather": 1997,
+     "metal_nut": 1996,
+     "pill": 1996,
+     "screw": 1996
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 9
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "tile",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1816,
+     "cable": 1816,
+     "capsule": 1815,
+     "carpet": 1815,
+     "grid": 1815,
+     "hazelnut": 1815,
+     "leather": 1815,
+     "metal_nut": 1815,
+     "pill": 1815,
+     "screw": 1815,
+     "tile": 1815
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 10
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "toothbrush",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1664,
+     "cable": 1664,
+     "capsule": 1664,
+     "carpet": 1664,
+     "grid": 1664,
+     "hazelnut": 1664,
+     "leather": 1664,
+     "metal_nut": 1664,
+     "pill": 1664,
+     "screw": 1664,
+     "tile": 1664,
+     "toothbrush": 1663
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 11
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "transistor",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1536,
+     "cable": 1536,
+     "capsule": 1536,
+     "carpet": 1536,
+     "grid": 1536,
+     "hazelnut": 1536,
+     "leather": 1536,
+     "metal_nut": 1536,
+     "pill": 1536,
+     "screw": 1536,
+     "tile": 1536,
+     "toothbrush": 1536,
+     "transistor": 1535
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 12
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "wood",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1427,
+     "cable": 1427,
+     "capsule": 1427,
+     "carpet": 1426,
+     "grid": 1426,
+     "hazelnut": 1426,
+     "leather": 1426,
+     "metal_nut": 1426,
+     "pill": 1426,
+     "screw": 1426,
+     "tile": 1426,
+     "toothbrush": 1426,
+     "transistor": 1426,
+     "wood": 1426
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 13
+   },
+   {
+    "budget_bytes": 61440000,
+    "capacity": 19967,
+    "category": "zipper",
+    "codebook_bytes": 0,
+    "ledger_ok": true,
+    "per_category_rows": {
+     "bottle": 1332,
+     "cable": 1332,
+     "capsule": 1331,
+     "carpet": 1331,
+     "grid": 1331,
+     "hazelnut": 1331,
+     "leather": 1331,
+     "metal_nut": 1331,
+     "pill": 1331,
+     "screw": 1331,
+     "tile": 1331,
+     "toothbrush": 1331,
+     "transistor": 1331,
+     "wood": 1331,
+     "zipper": 1331
+    },
+    "persistent_bytes": 61438523,
+    "rows": 19967,
+    "t": 14
+   }
+  ]
+ },
+ "schema": "c2dom_budget_capacity_ledger_v1"
+}

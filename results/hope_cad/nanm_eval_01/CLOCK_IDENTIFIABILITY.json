@@ -1,0 +1,310 @@
+{
+ "mpdd": {
+  "W_checks": {
+   "2711": {
+    "final_W_order_maxabs": {
+     "a": 0.0,
+     "b": 0.0,
+     "c": 0.0
+    },
+    "final_W_order_bitwise": {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    "final_W_vs_stored_bitwise": true,
+    "n5_catchup_bitwise": {
+     "2": true,
+     "4": true
+    },
+    "final_key_multiset_equal_across_orders": true
+   },
+   "2712": {
+    "final_W_order_maxabs": {
+     "a": 0.0,
+     "b": 0.0,
+     "c": 0.0
+    },
+    "final_W_order_bitwise": {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    "final_W_vs_stored_bitwise": true,
+    "n5_catchup_bitwise": {
+     "2": true,
+     "4": true
+    },
+    "final_key_multiset_equal_across_orders": true
+   },
+   "2713": {
+    "final_W_order_maxabs": {
+     "a": 0.0,
+     "b": 0.0,
+     "c": 0.0
+    },
+    "final_W_order_bitwise": {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    "final_W_vs_stored_bitwise": true,
+    "n5_catchup_bitwise": {
+     "2": true,
+     "4": true
+    },
+    "final_key_multiset_equal_across_orders": true
+   }
+  },
+  "final_metrics_across_orders": {
+   "2711": {
+    "N0_final_ap_by_order": {
+     "a": 0.5003626135488352,
+     "b": 0.5003641992807388,
+     "c": 0.500365166614453
+    },
+    "max_spread": 2.553065617805217e-06
+   },
+   "2712": {
+    "N0_final_ap_by_order": {
+     "a": 0.5041746099789938,
+     "b": 0.5041751302778721,
+     "c": 0.5041775318483511
+    },
+    "max_spread": 2.9218693573529464e-06
+   },
+   "2713": {
+    "N0_final_ap_by_order": {
+     "a": 0.4945294186472893,
+     "b": 0.4945330408712228,
+     "c": 0.4945320424934228
+    },
+    "max_spread": 3.6222239335192974e-06
+   }
+  },
+  "refresh_latency": {
+   "2": {
+    "stale_stages": [
+     2,
+     4
+    ],
+    "mean_N0_minus_N5_on_stale": 0.00185277238488199,
+    "final_equal_metric": false,
+    "trajectory_N0": [
+     0.17350047826766968,
+     0.2566462755203247,
+     0.20633562405904135,
+     0.33347153291106224,
+     0.44723439663648606,
+     0.5003626135488352
+    ],
+    "trajectory_N5": [
+     0.17350047826766968,
+     0.2566462755203247,
+     0.20390367259581885,
+     0.33347269520163536,
+     0.4459608033299446,
+     0.5003627377251784
+    ]
+   },
+   "4": {
+    "stale_stages": [
+     1,
+     2,
+     4
+    ],
+    "mean_N0_minus_N5_on_stale": 0.0003412589430809021,
+    "final_equal_metric": false,
+    "trajectory_N0": [
+     0.17350047826766968,
+     0.2566462755203247,
+     0.20633562405904135,
+     0.33347153291106224,
+     0.44723439663648606,
+     0.5003626135488352
+    ],
+    "trajectory_N5": [
+     0.17350254952907562,
+     0.25893910974264145,
+     0.20429185529549918,
+     0.3334740363061428,
+     0.4459615543484688,
+     0.5003634529809157
+    ]
+   }
+  },
+  "clock_coincidence": "bench_g3._normal_ds writes the task keys (greedy k-centre over the WHOLE task FIT) and the residual statistic S_t in the same task-boundary step; stage W is recomputed at the same boundary. Fast (keys) and slow (S, W) states therefore share one clock (once per task); they differ in aggregation (append vs additive pooling), not frequency.",
+  "intra_task_clock": "NOT_IDENTIFIABLE: canonical keys need whole-task k-centre; a causal minibatch writer would change G3",
+  "proposition": "Sum S and Sum n are additive and permutation-invariant, union keys are a set: after a full catch-up the final state is independent of refresh schedule and task order (up to fp summation order). Stale-W differences are refresh latency, not a learned clock."
+ },
+ "visa": {
+  "W_checks": {
+   "2711": {
+    "final_W_order_maxabs": {
+     "a": 0.0,
+     "b": 0.0,
+     "c": 0.0
+    },
+    "final_W_order_bitwise": {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    "final_W_vs_stored_bitwise": true,
+    "n5_catchup_bitwise": {
+     "2": true,
+     "4": true
+    },
+    "final_key_multiset_equal_across_orders": true
+   },
+   "2712": {
+    "final_W_order_maxabs": {
+     "a": 0.0,
+     "b": 0.0,
+     "c": 0.0
+    },
+    "final_W_order_bitwise": {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    "final_W_vs_stored_bitwise": true,
+    "n5_catchup_bitwise": {
+     "2": true,
+     "4": true
+    },
+    "final_key_multiset_equal_across_orders": true
+   },
+   "2713": {
+    "final_W_order_maxabs": {
+     "a": 0.0,
+     "b": 0.0,
+     "c": 0.0
+    },
+    "final_W_order_bitwise": {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    "final_W_vs_stored_bitwise": true,
+    "n5_catchup_bitwise": {
+     "2": true,
+     "4": true
+    },
+    "final_key_multiset_equal_across_orders": true
+   }
+  },
+  "final_metrics_across_orders": {
+   "2711": {
+    "N0_final_ap_by_order": {
+     "a": 0.48649921889106434,
+     "b": 0.48649557555715245,
+     "c": 0.48649919405579567
+    },
+    "max_spread": 3.643333911895752e-06
+   },
+   "2712": {
+    "N0_final_ap_by_order": {
+     "a": 0.4847455422083537,
+     "b": 0.48474134256442386,
+     "c": 0.4847463381787141
+    },
+    "max_spread": 4.995614290237427e-06
+   },
+   "2713": {
+    "N0_final_ap_by_order": {
+     "a": 0.487342552592357,
+     "b": 0.48733821759621304,
+     "c": 0.48734311014413834
+    },
+    "max_spread": 4.89254792529481e-06
+   }
+  },
+  "refresh_latency": {
+   "2": {
+    "stale_stages": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "mean_N0_minus_N5_on_stale": 0.004746362409550375,
+    "final_equal_metric": false,
+    "trajectory_N0": [
+     0.4311240315437317,
+     0.5008459687232971,
+     0.5616617500782013,
+     0.6022240146994591,
+     0.5709622859954834,
+     0.5043170874317487,
+     0.4576027648789542,
+     0.5017190761864185,
+     0.4967161996497048,
+     0.4925253584980965,
+     0.48339891975576227,
+     0.48649921889106434
+    ],
+    "trajectory_N5": [
+     0.4311240315437317,
+     0.5008459687232971,
+     0.5446252226829529,
+     0.6022240146994591,
+     0.5682263314723969,
+     0.5043170526623726,
+     0.45446616624082836,
+     0.5017190836369991,
+     0.4959672424528334,
+     0.49252503365278244,
+     0.48332514546134253,
+     0.48649899040659267
+    ]
+   },
+   "4": {
+    "stale_stages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ],
+    "mean_N0_minus_N5_on_stale": 0.0016409215795529439,
+    "final_equal_metric": false,
+    "trajectory_N0": [
+     0.4311240315437317,
+     0.5008459687232971,
+     0.5616617500782013,
+     0.6022240146994591,
+     0.5709622859954834,
+     0.5043170874317487,
+     0.4576027648789542,
+     0.5017190761864185,
+     0.4967161996497048,
+     0.4925253584980965,
+     0.48339891975576227,
+     0.48649921889106434
+    ],
+    "trajectory_N5": [
+     0.4311240315437317,
+     0.5189913511276245,
+     0.5577294329802195,
+     0.6022111400961876,
+     0.5682160079479217,
+     0.4957116097211838,
+     0.4463739735739572,
+     0.5017129592597485,
+     0.495961778693729,
+     0.49069190621376035,
+     0.4812269021164287,
+     0.48649512603878975
+    ]
+   }
+  },
+  "clock_coincidence": "bench_g3._normal_ds writes the task keys (greedy k-centre over the WHOLE task FIT) and the residual statistic S_t in the same task-boundary step; stage W is recomputed at the same boundary. Fast (keys) and slow (S, W) states therefore share one clock (once per task); they differ in aggregation (append vs additive pooling), not frequency.",
+  "intra_task_clock": "NOT_IDENTIFIABLE: canonical keys need whole-task k-centre; a causal minibatch writer would change G3",
+  "proposition": "Sum S and Sum n are additive and permutation-invariant, union keys are a set: after a full catch-up the final state is independent of refresh schedule and task order (up to fp summation order). Stale-W differences are refresh latency, not a learned clock."
+ }
+}

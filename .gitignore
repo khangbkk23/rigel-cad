@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------- RIGEL-CAD project rules
+# Datasets, feature/token caches and model weights stay outside Git.
+data/
+datasets/
+cache/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.rigel
+*.tar.gz
+*.zip
+
+# Heavy run outputs: only curated summaries (json/jsonl/csv/md) under results/ are tracked.
+results/**/*.png
+results/**/*.tif
+results/**/*.tiff
+results/**/*.log
+results/**/*.out
+results/**/states/
+results/**/submission*/
+logs/
+wandb/
+tmp/
+
+# Editors
+.vscode/
+.idea/
+scripts/env.sh
+
+# Keep result folders that match generic patterns above (e.g. "cover/")
+!results/**/cover/

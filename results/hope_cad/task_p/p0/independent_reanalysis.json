@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "description": "separate vectorized check from saved raw 64-patch distances and scales; independent top7 recomputation, no feature/model read",
+  "primary_relative_gain": -0.0009227211586846362,
+  "primary_ci95": [
+    -0.001318991790444607,
+    -0.0005991007328418563
+  ],
+  "all_10000_bootstrap_samples_match": true,
+  "reopened_json_files": [
+    "access_log.json",
+    "bootstrap.json",
+    "boundaries.json",
+    "causal_checks.json",
+    "feasibility.json",
+    "forensic_analysis.json",
+    "input_verification.json",
+    "per_image_results.json",
+    "posthoc_geometry_diagnostics.json",
+    "postrun_integrity.json",
+    "preflight_preservation.json",
+    "protocol_resolved.json",
+    "resources.json",
+    "run_started.json",
+    "state_chain.json",
+    "summary.json",
+    "update_trace.json"
+  ],
+  "report_mandatory_fields_present": true,
+  "experiment_run_count": 1
+}

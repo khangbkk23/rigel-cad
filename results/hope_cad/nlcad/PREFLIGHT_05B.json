@@ -1,0 +1,28 @@
+{
+ "measured": {
+  "N1_peak_mib": 2036.64306640625,
+  "N1_stage7_15_seconds": 4435.1575102599745,
+  "identity_mean_stage7_9_seconds": 882.1238423990011,
+  "identity_stage7_15_seconds": 9576.864957355001,
+  "recorder_05A_mean_stage_seconds": 532.5135514520007,
+  "recorder_05A_peak_mib": 2159.1455078125
+ },
+ "projection": {
+  "hard_cap_gpu_hours": 2.5,
+  "outer_cost_ratio_vs_N1": 1.5,
+  "stage_d_gpu_hours": 0.16666666666666666,
+  "stage_end_audits_gpu_hours": 0.3,
+  "total_gpu_hours": 1.821853683690548,
+  "train_gpu_hours": 1.3551870170238811
+ },
+ "storage": {
+  "checkpoints_written": "9 stage-end decoder checkpoints (as every arm)",
+  "decoder_copies": 0,
+  "replay24_images": 24,
+  "slow_controller_persistent_bytes": 224,
+  "synthetic_bank_bytes_all_categories_seed2711": 6015001350,
+  "synthetic_views_used": "derived from Replay-24 members only (2 Q2 + 2 Q3 per host); the bank file also holds current-task hosts, unused by J_ret",
+  "transient_cpu_bytes_per_slow_event": "theta_old copy for the look-ahead (61.4 M FP32 params, about 246 MB, freed after the event; not persistent)"
+ },
+ "utc": "2026-10-27T17:21:06.530384+00:00"
+}

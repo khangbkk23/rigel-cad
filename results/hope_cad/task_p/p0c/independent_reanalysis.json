@@ -1,0 +1,10 @@
+{
+  "max_abs_delta_vs_recorded": 0.0,
+  "primary_recomputed": 0.1401802795823709,
+  "ci95_recomputed": [
+    0.1281405725278871,
+    0.15234030107950317
+  ],
+  "valid_execution": true,
+  "decision": "P0C_GRID_CONFIRMED"
+}

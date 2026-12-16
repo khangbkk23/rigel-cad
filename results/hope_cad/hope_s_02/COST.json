@@ -1,0 +1,36 @@
+{
+  "preprocess": {
+    "p50_ms": 48.58328749833163,
+    "p95_ms": 53.71917319971545,
+    "mean_ms": 48.402112599978864,
+    "n": 20
+  },
+  "encoder": {
+    "p50_ms": 16.447534999315394,
+    "p95_ms": 19.63588924863871,
+    "mean_ms": 16.98319605020515,
+    "n": 20
+  },
+  "detector_and_readout": {
+    "p50_ms": 338.0403129995102,
+    "p95_ms": 371.08955184994556,
+    "mean_ms": 344.7300535000977,
+    "n": 20
+  },
+  "end_to_end": {
+    "p50_ms": 407.2504184987338,
+    "p95_ms": 438.8035084510193,
+    "mean_ms": 410.1153621502817,
+    "n": 20
+  },
+  "cuda_peak_bytes": 411393536,
+  "persistent_bytes": {
+    "shared_encoder": 144806400,
+    "shared_decoder": 122850816,
+    "archive": 25436160,
+    "policy": 272
+  },
+  "total_persistent_bytes": 293093648,
+  "dtype": "torch.bfloat16",
+  "note": "encoder blocks 0-9 only; decoder/encoder/adapters half precision; policy fp32"
+}

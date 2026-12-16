@@ -1,0 +1,33 @@
+{
+ "protocol_sha256": "5193727dc29a615c35e7f1bb63146c999cb2f7dd76aab243425135f160afb8c2",
+ "schema": "nsgp_f0_lock_v1",
+ "sources": {
+  "PROTOCOL.md": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+  "protocols/plans/nsgp_f0_protocol.md": "78ceed13cbcacfe706785e0bf66119aa3fb6a72368361d0ce494a9be524f47f5",
+  "exps/khang/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/nl_sgm_01a/am02_run.py": "5aed99309810281853b65ca28e5b61dda43031beff8c9bd9d34aabae39caf8e6",
+  "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+  "exps/khang/nl_sgm_01a/codecs.py": "9d630efe465268b60a308815f1023a59c7b314b6028089ee150336553fe4aa9d",
+  "exps/khang/nl_sgm_01a/common.py": "af35baec3b4739e91e1a1a569f89a1503269a3728b9cdd3c22ec11bf470f8ca6",
+  "exps/khang/nl_sgm_01a/exact.py": "ca0ac2a5b33edb56d7fdfae4e895f505d844b8038306c68c0f01e21144e81ff3",
+  "exps/khang/nl_sgm_01a_c2dom/common.py": "ca5069a3b94b5ac200cf6a01a9cee4db37eebf3af90ce35297b0f14133657827",
+  "exps/khang/nl_sgm_01a_c2dom/stream.py": "f3f5943769ce345c4b2f468d501dbfc5bf4c360429bca2ff016acadadea4bbdb",
+  "exps/khang/nsgp_f0/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exps/khang/nsgp_f0/analyze.py": "a0e18bc828a15525cd49f0f6c6c529a2c59629fa20e2343705bbd0c34b145e1c",
+  "exps/khang/nsgp_f0/common.py": "dab8a8acc1f51c1bd12a2b521533855cee35ec073221391816477ef56e0a7ca1",
+  "exps/khang/nsgp_f0/lock.py": "1429a9acb9cb24cbdd7e041e30cb0594bda6aee0e458d91812a10ad1e87ea3c2",
+  "exps/khang/nsgp_f0/run.py": "7c1c80f14afbed1bb7b5a1adf5ec87ea7f6a131d0ec38c56b7cc1a01bde080c5",
+  "exps/khang/nsgp_f0/test_nsgp_f0.py": "3524b70e56c0b8f88d3aa292ce2b45148d001858d029675234bd88f4ce890196",
+  "exps/khang/vitb8_q2/common.py": "f8b91760796c61f4be8ef129076f2040f781fe6d472d3275a6c09217efdff836",
+  "results/hope_cad/calm02/features/mvtec/MANIFEST.json": "fcfaf66c25999aaf1605e277157928093a31e058c50221f87494b2211767ce86",
+  "results/hope_cad/nl_sgm_01a_c2_dom_sweep/LOCK.json": "02f9aa1a1c1c2f53ab1531d739043edfd5381b7ec18ee03fbaf5c971bd5280d7",
+  "results/hope_cad/nl_sgm_01a_c2_dom_sweep/NORMAL_DIAG.json": "40e8fdef056477530ae5987ab8ce98218f8287f280e0d05070df775578aa04fb",
+  "results/hope_cad/nl_sgm_01a_c2_dom_sweep/PROTOCOL.json": "8a898fa51ed9d8405a9140d3092810cf54bfa7324dd11c837bef5645d119d30d",
+  "results/hope_cad/nsgp_f0/A0_AUDIT.json": "397246398d55b6202fc6d202360381cbc414b97ea92549ee5013137c1d783c5f",
+  "results/hope_cad/nsgp_f0/SMOKE_PRELOCK.json": "4d99f737a0f085739b997015ea7a0e08c409c4e33018ecc539794fe9fe26b6de",
+  "results/hope_cad/vitb8_q2/CACHE.json": "ab8f9ef95ff3de9686c07c9fc6ad3b9dfe57187af45c2b4717f8f4bbc3e661ba"
+ },
+ "utc": "2026-11-13T21:28:18Z"
+}

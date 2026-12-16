@@ -1,0 +1,26 @@
+{
+  "amended_utc": "2026-10-21T15:59:05Z",
+  "amendment_id": "CSG00-AMEND-R1",
+  "change": "move each per-bin block to CPU (and float64) before assignment into the CPU aggregation tensor: block = per_bin[b].reshape(...).detach().cpu().to(torch.float64)",
+  "cpu_reproduction_plan": "Rerun the canonical CPU experiment under the new lock and compare state hashes and boundary metrics byte-for-byte with the original run.",
+  "data_changed": false,
+  "decision_bands_changed": false,
+  "failed_command": "python -m exps.khang.csg00.run experiment --device cuda --tag cuda",
+  "failure_location": "exps/khang/csg00/scoring.py::assemble",
+  "formula_changed": false,
+  "new_code": "block = per_bin[b].reshape(n_images, len(pos)).detach().cpu().to(torch.float64); out[:, torch.as_tensor(pos, dtype=torch.long)] = block",
+  "new_run_id": "csg00_g0g2_20261021_r2",
+  "no_anomaly_attestation": "The amendment concerns device placement only; no anomaly, mask, label, consumed DEV or sealed identity was read.",
+  "old_code": "out[:, torch.as_tensor(pos, dtype=torch.long)] = per_bin[b].reshape(n_images, len(pos))",
+  "original_lock_sha256": "4544d136eeea5454e4e7a7779f34c21db886fa9d3ac619993f1ebb79cb1741f0",
+  "original_run_id": "csg00_g0g2_20261021",
+  "parameters_changed": [],
+  "preserved_failed_artifacts": [
+    "cuda/states/b_t100.csg00",
+    "cuda/states/c_t100.csg00"
+  ],
+  "rationale": "Device placement only. On CPU the pre-fix and post-fix expressions assign the same float64 values; the fix cannot change canonical CPU numerics. The failure occurred before any CUDA boundary artifact or score was written.",
+  "schema": "csg00_g0_amendment_v1",
+  "scientific_protocol_changed": false,
+  "trigger": "CUDA execution failed at boundary 100 before any CUDA score was produced: scoring.assemble allocated its output on CPU while per-bin score tensors were on cuda:0 (RuntimeError: Expected all tensors to be on the same device)."
+}

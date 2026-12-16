@@ -1,0 +1,32 @@
+{
+ "spectrum": {
+  "mvtec": {
+   "top10_share": 0.14384146459841682,
+   "cond_raw": 2950.115319290228,
+   "cond_shrunk": 19.01419594612087
+  },
+  "visa": {
+   "top10_share": 0.15554597871237238,
+   "cond_raw": 2910.735881126181,
+   "cond_shrunk": 19.911537628813594
+  },
+  "mpdd": {
+   "top10_share": 0.18915374819838335,
+   "cond_raw": 4817.484960456333,
+   "cond_shrunk": 26.45283917611969
+  }
+ },
+ "separation": {
+  "B1": {
+   "median_z_anomalous": 3.0896546840667725,
+   "share_anomalous_above_3sd": 0.5150927175579486,
+   "share_normal_above_3sd": 0.0001634848484848485
+  },
+  "E": {
+   "median_z_anomalous": 3.900918483734131,
+   "share_anomalous_above_3sd": 0.6298632852241222,
+   "share_normal_above_3sd": 0.0026131818181818183
+  }
+ },
+ "note": "S, n from the saved 8 MiB FP16 states; (b) uses the final-stage 392x392 maps of every category, masks resized by nearest neighbour; normal pixels from normal test images, subsampled to 200k per category"
+}

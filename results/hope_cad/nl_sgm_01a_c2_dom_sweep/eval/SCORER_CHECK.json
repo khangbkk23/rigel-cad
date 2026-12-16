@@ -1,0 +1,35 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "ap": 0.8230906564341076,
+   "ap_am03": 0.823091,
+   "arm": "C1_FPS_FP32",
+   "auroc": 1.0,
+   "auroc_am03": 1.0,
+   "category": "bottle",
+   "ok": true,
+   "stage": 1
+  },
+  {
+   "ap": 0.20383018346707013,
+   "ap_am03": 0.20383018346707013,
+   "arm": "C2_FPS_PQ",
+   "auroc": 0.5263157894736843,
+   "auroc_am03": 0.5263157894736843,
+   "category": "grid",
+   "ok": true,
+   "stage": 5
+  },
+  {
+   "ap": 0.3206894580947247,
+   "ap_am03": 0.32068945809472477,
+   "arm": "C1_FPS_FP32",
+   "auroc": 0.910451680672269,
+   "auroc_am03": 0.910451680672269,
+   "category": "zipper",
+   "ok": true,
+   "stage": 15
+  }
+ ]
+}

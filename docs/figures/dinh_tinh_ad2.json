@@ -1,0 +1,72 @@
+{
+ "arm": "RIGEL-CAD FP16, final state, test_public",
+ "rule": "illustrative (chosen for clarity, not representative): among defective images whose defect covers 0.5-25 % of the image and does not touch the border, those with per-image AP >= max(0.5, 80th percentile of the category); of these, the map with the highest contrast (mean inside the defect / 99th percentile outside, above the normal median). Representative P10/P50/P90 images are in the appendix figures",
+ "threshold": "validation mean + 3 std at the scenario stage (RESULTS_ad2.json theta)",
+ "panels": [
+  {
+   "scenario": "can",
+   "image": "can/test_public/bad/009_shift_1.png",
+   "image_ap": 0.01614090288648715,
+   "theta": 569.059528049336,
+   "scenario_seg_f1": 0.0008091906191125918,
+   "scenario_au_pro_0.05": 0.11012703503826647
+  },
+  {
+   "scenario": "fabric",
+   "image": "fabric/test_public/bad/000_regular.png",
+   "image_ap": 0.46374271046022386,
+   "theta": 443.18777444809507,
+   "scenario_seg_f1": 0.05255124631937034,
+   "scenario_au_pro_0.05": 0.23842834746060196
+  },
+  {
+   "scenario": "fruit_jelly",
+   "image": "fruit_jelly/test_public/bad/013_underexposed.png",
+   "image_ap": 0.6641031180465499,
+   "theta": 666.1389159634996,
+   "scenario_seg_f1": 0.2360349859429772,
+   "scenario_au_pro_0.05": 0.39107982779899925
+  },
+  {
+   "scenario": "rice",
+   "image": "rice/test_public/bad/006_shift_3.png",
+   "image_ap": 0.6649180703374485,
+   "theta": 422.8093909939998,
+   "scenario_seg_f1": 0.05499656713644777,
+   "scenario_au_pro_0.05": 0.4898434980036712
+  },
+  {
+   "scenario": "sheet_metal",
+   "image": "sheet_metal/test_public/bad/007_underexposed.png",
+   "image_ap": 0.015451891596886995,
+   "theta": 480.1356106883585,
+   "scenario_seg_f1": 0.1143324726512512,
+   "scenario_au_pro_0.05": 0.17955534652870642
+  },
+  {
+   "scenario": "vial",
+   "image": "vial/test_public/bad/001_shift_2.png",
+   "image_ap": 0.8349233911838554,
+   "theta": 600.7174601349518,
+   "scenario_seg_f1": 0.33352238927099376,
+   "scenario_au_pro_0.05": 0.7060903697664641
+  },
+  {
+   "scenario": "wallplugs",
+   "image": "wallplugs/test_public/bad/012_underexposed.png",
+   "image_ap": 0.8867082325980458,
+   "theta": 557.5158534311614,
+   "scenario_seg_f1": 0.07793386037147068,
+   "scenario_au_pro_0.05": 0.22162084840714985
+  },
+  {
+   "scenario": "walnuts",
+   "image": "walnuts/test_public/bad/006_overexposed.png",
+   "image_ap": 0.893855446892309,
+   "theta": 554.6601909023015,
+   "scenario_seg_f1": 0.4739290254527585,
+   "scenario_au_pro_0.05": 0.5384440413107717
+  }
+ ],
+ "legend": "third panel: green = true positive, red = false positive, blue = false negative pixels"
+}

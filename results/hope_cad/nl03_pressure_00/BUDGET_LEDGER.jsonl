@@ -1,0 +1,36 @@
+{"phase": "tests", "seconds": 38.764023542404175, "gpu": true, "time": "2026-11-24T07:30:34"}
+{"phase": "cover_prep", "seconds": 142.5209367275238, "gpu": true, "time": "2026-11-24T07:33:39"}
+{"phase": "smoke_score", "seconds": 30.73959732055664, "gpu": true, "time": "2026-11-24T07:34:13"}
+{"phase": "smoke_metrics", "seconds": 114.97990465164185, "gpu": false, "time": "2026-11-24T07:36:08"}
+{"phase": "score1", "seconds": 966.4496545791626, "gpu": true, "time": "2026-11-24T07:52:21", "cell": "visa|a|2711"}
+{"phase": "score1", "seconds": 0.16104936599731445, "gpu": true, "time": "2026-11-24T07:52:23", "cell": "s33|a|2711"}
+{"phase": "score1", "seconds": 828.8208148479462, "gpu": true, "time": "2026-11-24T08:06:25", "cell": "mvtec|a|2711"}
+{"phase": "metrics1", "seconds": 1866.7713878154755, "gpu": false, "time": "2026-11-24T08:37:41"}
+{"phase": "score2", "seconds": 178.3894829750061, "gpu": true, "time": "2026-11-24T08:40:49", "cell": "mvtec|b|2711"}
+{"phase": "score2", "seconds": 180.34297037124634, "gpu": true, "time": "2026-11-24T08:43:53", "cell": "mvtec|c|2711"}
+{"phase": "score2", "seconds": 183.55431866645813, "gpu": true, "time": "2026-11-24T08:47:01", "cell": "mvtec|a|2712"}
+{"phase": "score2", "seconds": 177.79614400863647, "gpu": true, "time": "2026-11-24T08:50:04", "cell": "mvtec|b|2712"}
+{"phase": "score2", "seconds": 178.9610960483551, "gpu": true, "time": "2026-11-24T08:53:08", "cell": "mvtec|c|2712"}
+{"phase": "score2", "seconds": 179.55244660377502, "gpu": true, "time": "2026-11-24T08:56:13", "cell": "mvtec|a|2713"}
+{"phase": "score2", "seconds": 179.65297317504883, "gpu": true, "time": "2026-11-24T08:59:18", "cell": "mvtec|b|2713"}
+{"phase": "score2", "seconds": 194.96514892578125, "gpu": true, "time": "2026-11-24T09:02:38", "cell": "mvtec|c|2713"}
+{"phase": "metrics2", "seconds": 2439.9329912662506, "gpu": false, "time": "2026-11-24T09:43:35"}
+{"phase": "score1", "seconds": 2184.1809771060944, "gpu": true, "time": "2026-11-24T10:20:17", "cell": "s33|a|2711"}
+{"phase": "metrics1", "seconds": 6845.169699668884, "gpu": false, "time": "2026-11-24T12:52:10"}
+{"phase": "score2", "seconds": 194.898934841156, "gpu": true, "time": "2026-11-24T12:55:45", "cell": "visa|b|2711"}
+{"phase": "score2", "seconds": 184.99802017211914, "gpu": true, "time": "2026-11-24T12:59:00", "cell": "visa|c|2711"}
+{"phase": "score2", "seconds": 194.98457050323486, "gpu": true, "time": "2026-11-24T13:02:24", "cell": "visa|a|2712"}
+{"phase": "score2", "seconds": 188.45704174041748, "gpu": true, "time": "2026-11-24T13:05:42", "cell": "visa|b|2712"}
+{"phase": "score2", "seconds": 182.5508906841278, "gpu": true, "time": "2026-11-24T13:08:54", "cell": "visa|c|2712"}
+{"phase": "score2", "seconds": 190.61252570152283, "gpu": true, "time": "2026-11-24T13:12:15", "cell": "visa|a|2713"}
+{"phase": "score2", "seconds": 203.64667439460754, "gpu": true, "time": "2026-11-24T13:15:49", "cell": "visa|b|2713"}
+{"phase": "score2", "seconds": 185.42920756340027, "gpu": true, "time": "2026-11-24T13:19:06", "cell": "visa|c|2713"}
+{"phase": "score2", "seconds": 439.5968382358551, "gpu": true, "time": "2026-11-24T13:26:36", "cell": "s33|b|2711"}
+{"phase": "score2", "seconds": 440.712281703949, "gpu": true, "time": "2026-11-24T13:34:08", "cell": "s33|c|2711"}
+{"phase": "score2", "seconds": 420.09437227249146, "gpu": true, "time": "2026-11-24T13:41:21", "cell": "s33|a|2712"}
+{"phase": "score2", "seconds": 434.39624190330505, "gpu": true, "time": "2026-11-24T13:48:47", "cell": "s33|b|2712"}
+{"phase": "score2", "seconds": 429.9746594429016, "gpu": true, "time": "2026-11-24T13:56:10", "cell": "s33|c|2712"}
+{"phase": "score2", "seconds": 420.8735918998718, "gpu": true, "time": "2026-11-24T14:03:25", "cell": "s33|a|2713"}
+{"phase": "score2", "seconds": 423.6678445339203, "gpu": true, "time": "2026-11-24T14:10:43", "cell": "s33|b|2713"}
+{"phase": "score2", "seconds": 439.43883991241455, "gpu": true, "time": "2026-11-24T14:18:18", "cell": "s33|c|2713"}
+{"phase": "metrics2", "seconds": 9945.363836288452, "gpu": false, "time": "2026-11-24T17:04:37"}

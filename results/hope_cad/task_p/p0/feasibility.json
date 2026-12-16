@@ -1,0 +1,79 @@
+{
+  "no_probe_reads": true,
+  "first_admitted_training_path": "bottle/train/good/044.png",
+  "full_size_synthetic_state_with_one_training_image": true,
+  "measurements": {
+    "FROZEN_FIRST": {
+      "full_bank_image_update_seconds": 0.04298442600065755,
+      "ledger": {
+        "tensor_bytes": 8370448,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1475,
+        "charged_persistent_bytes": 8386832,
+        "descriptor_slots": 2702,
+        "occupied": 2702,
+        "witness_slots": 0,
+        "witness_occupied": 0,
+        "read_only_descriptor_bytes": 8300544
+      },
+      "accepted": 0
+    },
+    "RESERVOIR": {
+      "full_bank_image_update_seconds": 0.0005881740007680492,
+      "ledger": {
+        "tensor_bytes": 8370336,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1187,
+        "charged_persistent_bytes": 8386720,
+        "descriptor_slots": 2716,
+        "occupied": 2716,
+        "witness_slots": 0,
+        "witness_occupied": 0,
+        "read_only_descriptor_bytes": 8343552
+      },
+      "accepted": 16
+    },
+    "STREAM_GREEDY": {
+      "full_bank_image_update_seconds": 0.010024060999967332,
+      "ledger": {
+        "tensor_bytes": 8370448,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1460,
+        "charged_persistent_bytes": 8386832,
+        "descriptor_slots": 2702,
+        "occupied": 2702,
+        "witness_slots": 0,
+        "witness_occupied": 0,
+        "read_only_descriptor_bytes": 8300544
+      },
+      "accepted": 0
+    },
+    "WITNESS_PROTECTED": {
+      "full_bank_image_update_seconds": 0.32375745699937397,
+      "ledger": {
+        "tensor_bytes": 7674896,
+        "metadata_envelope_bytes": 16384,
+        "python_object_bytes_estimate": 1895,
+        "charged_persistent_bytes": 7691280,
+        "descriptor_slots": 2350,
+        "occupied": 2350,
+        "witness_slots": 128,
+        "witness_occupied": 128,
+        "read_only_descriptor_bytes": 7219200
+      },
+      "accepted": 14
+    }
+  },
+  "projected_update_seconds": 132.07394130026842,
+  "threefold_plus_120s_seconds": 516.2218239008052,
+  "peak_rss_bytes": 410607616,
+  "access_log": [
+    {
+      "role": "feasibility_training",
+      "path": "bottle/train/good/044.png",
+      "event": 1,
+      "positions": 16,
+      "selected_sha256": "125d7eca0eca72d17222789b8db07a2cae64810c268676ab0fe4461866a4acdb"
+    }
+  ]
+}

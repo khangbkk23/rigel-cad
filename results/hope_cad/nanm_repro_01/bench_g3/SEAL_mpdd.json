@@ -1,0 +1,9 @@
+{
+ "files": {
+  "CELLS_mpdd.json": "83551161974ce9a55ee3d8185d393182c598faa265c95af4db36d20c2a122be0",
+  "LOCK.json": "9f7fa935037b16e1282efea2b471deb23e2e7d402662c3c7a435223f5bcced49",
+  "RESULT_mpdd.json": "ca3628c251f43502e1d7a36070270b974cf8bc2907b451e7400165ebabbf37b9",
+  "SCORES_COMPLETE.json": "912bca824ceb21c44d7cc98a9b852d1311becda6b9e862df84eb861d478eacbf"
+ },
+ "lock_sha256": "9f7fa935037b16e1282efea2b471deb23e2e7d402662c3c7a435223f5bcced49"
+}

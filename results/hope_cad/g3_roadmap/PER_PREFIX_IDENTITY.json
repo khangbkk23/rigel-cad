@@ -1,0 +1,56 @@
+{
+ "inputs": {
+  "r1_coresets": "f34e93970e73cc811af55347487c09de1ea1a22f14cef630260c5b3987ac74fd",
+  "r2_stage_metrics": "e561bc83a1c8dbe0ff1d7d10489868a59c90bb8247084189a8b00442f899f916"
+ },
+ "seconds": 55.12096726501477,
+ "stages": {
+  "0": {
+   "W_rel_frobenius": 1.9948042284976332e-08,
+   "energies_bitwise_equal": [
+    true
+   ],
+   "energy_max_abs_diff_over_max_energy": 0.0,
+   "energy_max_patchwise_rel_diff": 0.0,
+   "eval_categories": [
+    "bottle"
+   ],
+   "n_residuals": 98572,
+   "note": "incremental W stored fp32 by R2; batch W fp64 cast to fp32 for scoring"
+  },
+  "7": {
+   "W_rel_frobenius": 2.3149338681901316e-08,
+   "energies_bitwise_equal": [
+    true,
+    true,
+    true
+   ],
+   "energy_max_abs_diff_over_max_energy": 0.0,
+   "energy_max_patchwise_rel_diff": 0.0,
+   "eval_categories": [
+    "bottle",
+    "grid",
+    "zipper"
+   ],
+   "n_residuals": 960882,
+   "note": "incremental W stored fp32 by R2; batch W fp64 cast to fp32 for scoring"
+  },
+  "14": {
+   "W_rel_frobenius": 2.314502797926599e-08,
+   "energies_bitwise_equal": [
+    true,
+    true,
+    true
+   ],
+   "energy_max_abs_diff_over_max_energy": 0.0,
+   "energy_max_patchwise_rel_diff": 0.0,
+   "eval_categories": [
+    "bottle",
+    "grid",
+    "zipper"
+   ],
+   "n_residuals": 1697454,
+   "note": "incremental W stored fp32 by R2; batch W fp64 cast to fp32 for scoring"
+  }
+ }
+}

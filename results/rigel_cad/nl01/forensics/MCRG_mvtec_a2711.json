@@ -1,0 +1,108 @@
+{
+ "int4_triangular": {
+  "trace_ratio": 1.1764806933639373,
+  "rel_fro_moment": 0.16786584592887147,
+  "isotropic_share_of_change": 0.3185798785012077,
+  "rel_fro_W": 0.10715499772371602,
+  "per_task": {
+   "mvtec/bottle": {
+    "trace_ratio_task": 1.248076508933107
+   },
+   "mvtec/cable": {
+    "trace_ratio_task": 1.0955900781681551
+   },
+   "mvtec/capsule": {
+    "trace_ratio_task": 1.239422387662633
+   },
+   "mvtec/carpet": {
+    "trace_ratio_task": 1.1646931093136157
+   },
+   "mvtec/grid": {
+    "trace_ratio_task": 1.1597523217429664
+   },
+   "mvtec/hazelnut": {
+    "trace_ratio_task": 1.1712977653280707
+   },
+   "mvtec/leather": {
+    "trace_ratio_task": 1.1827741795810522
+   },
+   "mvtec/metal_nut": {
+    "trace_ratio_task": 1.106679068189332
+   },
+   "mvtec/pill": {
+    "trace_ratio_task": 1.1996116097637093
+   },
+   "mvtec/screw": {
+    "trace_ratio_task": 1.229990067924533
+   },
+   "mvtec/tile": {
+    "trace_ratio_task": 1.0979896686277624
+   },
+   "mvtec/toothbrush": {
+    "trace_ratio_task": 1.1242971702051698
+   },
+   "mvtec/transistor": {
+    "trace_ratio_task": 1.12871690063005
+   },
+   "mvtec/wood": {
+    "trace_ratio_task": 1.104310873204622
+   },
+   "mvtec/zipper": {
+    "trace_ratio_task": 1.6110183171970374
+   }
+  }
+ },
+ "fp16": {
+  "trace_ratio": 1.296968662661955,
+  "rel_fro_moment": 0.49625268270446543,
+  "isotropic_share_of_change": 0.10322006723198573,
+  "rel_fro_W": 0.12277374580468514,
+  "per_task": {
+   "mvtec/bottle": {
+    "trace_ratio_task": 0.9899973144728602
+   },
+   "mvtec/cable": {
+    "trace_ratio_task": 0.9885563431358061
+   },
+   "mvtec/capsule": {
+    "trace_ratio_task": 1.2813051101347512
+   },
+   "mvtec/carpet": {
+    "trace_ratio_task": 1.1444757118330466
+   },
+   "mvtec/grid": {
+    "trace_ratio_task": 1.2003818038411416
+   },
+   "mvtec/hazelnut": {
+    "trace_ratio_task": 1.2747165337126625
+   },
+   "mvtec/leather": {
+    "trace_ratio_task": 1.5419920690946893
+   },
+   "mvtec/metal_nut": {
+    "trace_ratio_task": 1.2000214065416097
+   },
+   "mvtec/pill": {
+    "trace_ratio_task": 1.5770233354107595
+   },
+   "mvtec/screw": {
+    "trace_ratio_task": 1.6530803780233163
+   },
+   "mvtec/tile": {
+    "trace_ratio_task": 1.213697331368675
+   },
+   "mvtec/toothbrush": {
+    "trace_ratio_task": 1.208761242358974
+   },
+   "mvtec/transistor": {
+    "trace_ratio_task": 1.337596272754497
+   },
+   "mvtec/wood": {
+    "trace_ratio_task": 1.1321504047576902
+   },
+   "mvtec/zipper": {
+    "trace_ratio_task": 1.9325947694061065
+   }
+  }
+ }
+}

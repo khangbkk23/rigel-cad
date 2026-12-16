@@ -1,0 +1,23 @@
+{
+ "checkpoint_sha256": "f00365d2b5ca3fb0b63a97e0c05d51b6d2cd98f3c9b5023f4c06d1aee2373308",
+ "lock_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+ "macro_image_auroc": 1.0,
+ "macro_pixel_ap": 0.8116911888948163,
+ "per_category": {
+  "bottle": {
+   "anomalous_image_score_mean": 0.7680432796478271,
+   "good_image_score_mean": 0.03244354575872421,
+   "good_image_score_q99": 0.0413968451321125,
+   "image_auroc": 1.0,
+   "map_max": 1.6553760766983032,
+   "map_min": 0.0013017567107453942,
+   "map_std": 0.12412438541650772,
+   "n": 83,
+   "n_anomalous": 63,
+   "pixel_ap": 0.8116911888948163
+  }
+ },
+ "seconds": 25.622677995997947,
+ "stage": 1,
+ "utc": "2026-11-06T17:17:26.236121+00:00"
+}

@@ -1,0 +1,894 @@
+{
+ "scenarios": [
+  "can",
+  "fabric",
+  "fruit_jelly",
+  "rice",
+  "sheet_metal",
+  "vial",
+  "wallplugs",
+  "walnuts"
+ ],
+ "seed": 2711,
+ "arms": [
+  "V1",
+  "T16",
+  "Q8",
+  "Q8T",
+  "F",
+  "F8",
+  "U"
+ ],
+ "caps": {
+  "V1": 3925,
+  "T16": 4692,
+  "Q8": 7830,
+  "Q8T": 9360,
+  "F": 5461,
+  "F8": 10894,
+  "U": null
+ },
+ "select_log": {
+  "V1": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 7322120,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     1776,
+     2149
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 5987,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     1271,
+     1265,
+     1389
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 6379,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     1151,
+     1071,
+     1223,
+     480
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 5000,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     1086,
+     995,
+     1155,
+     447,
+     242
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 6207,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     935,
+     797,
+     951,
+     359,
+     201,
+     682
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 6223,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     780,
+     637,
+     746,
+     283,
+     169,
+     565,
+     745
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 7312,
+    "n_keys": 3925,
+    "payload": 8388104,
+    "retained_per_task": [
+     723,
+     556,
+     671,
+     238,
+     146,
+     495,
+     633,
+     463
+    ]
+   }
+  ],
+  "T16": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 6144008,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     2036,
+     2656
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 6754,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     1450,
+     1571,
+     1671
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 7146,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     1318,
+     1340,
+     1460,
+     574
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 5767,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     1261,
+     1240,
+     1375,
+     527,
+     289
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 6974,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     1099,
+     990,
+     1152,
+     422,
+     245,
+     784
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 6990,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     930,
+     778,
+     926,
+     332,
+     198,
+     655,
+     873
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 8079,
+    "n_keys": 4692,
+    "payload": 8388104,
+    "retained_per_task": [
+     838,
+     674,
+     814,
+     282,
+     173,
+     595,
+     768,
+     548
+    ]
+   }
+  ],
+  "Q8": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 4847174,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 6266,
+    "payload": 7184124,
+    "retained_per_task": [
+     3231,
+     3035
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 8328,
+    "n_keys": 7830,
+    "payload": 8388404,
+    "retained_per_task": [
+     2743,
+     3033,
+     2054
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 10284,
+    "n_keys": 7830,
+    "payload": 8388404,
+    "retained_per_task": [
+     2012,
+     2623,
+     2051,
+     1144
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 8905,
+    "n_keys": 7830,
+    "payload": 8388404,
+    "retained_per_task": [
+     1901,
+     2369,
+     2048,
+     1004,
+     508
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 10112,
+    "n_keys": 7830,
+    "payload": 8388404,
+    "retained_per_task": [
+     1628,
+     1869,
+     1896,
+     798,
+     406,
+     1233
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 10128,
+    "n_keys": 7830,
+    "payload": 8388404,
+    "retained_per_task": [
+     1390,
+     1441,
+     1529,
+     605,
+     313,
+     1017,
+     1535
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 11217,
+    "n_keys": 7830,
+    "payload": 8388404,
+    "retained_per_task": [
+     1273,
+     1258,
+     1358,
+     517,
+     282,
+     922,
+     1317,
+     903
+    ]
+   }
+  ],
+  "Q8T": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 3669062,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 6266,
+    "payload": 6006012,
+    "retained_per_task": [
+     3231,
+     3035
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 8328,
+    "n_keys": 8328,
+    "payload": 7593752,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 10782,
+    "n_keys": 9360,
+    "payload": 8388392,
+    "retained_per_task": [
+     2567,
+     3015,
+     2054,
+     1724
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 10435,
+    "n_keys": 9360,
+    "payload": 8388392,
+    "retained_per_task": [
+     2247,
+     3003,
+     2054,
+     1378,
+     678
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 11642,
+    "n_keys": 9360,
+    "payload": 8388392,
+    "retained_per_task": [
+     1911,
+     2401,
+     2033,
+     1014,
+     532,
+     1469
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 11658,
+    "n_keys": 9360,
+    "payload": 8388392,
+    "retained_per_task": [
+     1589,
+     1789,
+     1831,
+     739,
+     403,
+     1183,
+     1826
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 12747,
+    "n_keys": 9360,
+    "payload": 8388392,
+    "retained_per_task": [
+     1449,
+     1536,
+     1635,
+     641,
+     339,
+     1073,
+     1585,
+     1102
+    ]
+   }
+  ],
+  "F": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 4962816,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     2431,
+     3030
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 7523,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     1643,
+     1892,
+     1926
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 7915,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     1491,
+     1596,
+     1691,
+     683
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 6536,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     1417,
+     1479,
+     1586,
+     636,
+     343
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 7743,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     1259,
+     1183,
+     1322,
+     514,
+     276,
+     907
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 7759,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     1058,
+     903,
+     1074,
+     410,
+     219,
+     751,
+     1046
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 8848,
+    "n_keys": 5461,
+    "payload": 8388096,
+    "retained_per_task": [
+     954,
+     784,
+     958,
+     356,
+     185,
+     676,
+     914,
+     634
+    ]
+   }
+  ],
+  "F8": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 2487870,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 6266,
+    "payload": 4824820,
+    "retained_per_task": [
+     3231,
+     3035
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 8328,
+    "n_keys": 8328,
+    "payload": 6412560,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 10782,
+    "n_keys": 10782,
+    "payload": 8302140,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062,
+     2454
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 11857,
+    "n_keys": 10894,
+    "payload": 8388380,
+    "retained_per_task": [
+     2835,
+     3027,
+     2056,
+     2022,
+     954
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 13176,
+    "n_keys": 10894,
+    "payload": 8388380,
+    "retained_per_task": [
+     2195,
+     2953,
+     2041,
+     1303,
+     662,
+     1740
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 13192,
+    "n_keys": 10894,
+    "payload": 8388380,
+    "retained_per_task": [
+     1799,
+     2160,
+     2026,
+     914,
+     479,
+     1360,
+     2156
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 14281,
+    "n_keys": 10894,
+    "payload": 8388380,
+    "retained_per_task": [
+     1634,
+     1849,
+     1885,
+     798,
+     411,
+     1209,
+     1869,
+     1239
+    ]
+   }
+  ],
+  "U": [
+   {
+    "stage": 0,
+    "n_cand": 3231,
+    "n_keys": 3231,
+    "payload": 7322120,
+    "retained_per_task": [
+     3231
+    ]
+   },
+   {
+    "stage": 1,
+    "n_cand": 6266,
+    "n_keys": 6266,
+    "payload": 11983880,
+    "retained_per_task": [
+     3231,
+     3035
+    ]
+   },
+   {
+    "stage": 2,
+    "n_cand": 8328,
+    "n_keys": 8328,
+    "payload": 15151112,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062
+    ]
+   },
+   {
+    "stage": 3,
+    "n_cand": 10782,
+    "n_keys": 10782,
+    "payload": 18920456,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062,
+     2454
+    ]
+   },
+   {
+    "stage": 4,
+    "n_cand": 11857,
+    "n_keys": 11857,
+    "payload": 20571656,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062,
+     2454,
+     1075
+    ]
+   },
+   {
+    "stage": 5,
+    "n_cand": 14139,
+    "n_keys": 14139,
+    "payload": 24076808,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062,
+     2454,
+     1075,
+     2282
+    ]
+   },
+   {
+    "stage": 6,
+    "n_cand": 16437,
+    "n_keys": 16437,
+    "payload": 27606536,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062,
+     2454,
+     1075,
+     2282,
+     2298
+    ]
+   },
+   {
+    "stage": 7,
+    "n_cand": 19824,
+    "n_keys": 19824,
+    "payload": 32808968,
+    "retained_per_task": [
+     3231,
+     3035,
+     2062,
+     2454,
+     1075,
+     2282,
+     2298,
+     3387
+    ]
+   }
+  ]
+ },
+ "select_s": {
+  "V1": 5.0582966804504395,
+  "T16": 5.9246063232421875,
+  "Q8": 9.44737458229065,
+  "Q8T": 8.671229124069214,
+  "F": 7.294304609298706,
+  "F8": 7.516452789306641,
+  "U": 0.016831636428833008
+ },
+ "latency_ms_per_img_p50": {
+  "V1": 2.5197418225117216,
+  "T16": 2.4045218482162016,
+  "Q8": 3.8351496428619196,
+  "Q8T": 4.582997497759367,
+  "F": 2.492676747233244,
+  "F8": 4.967911541461945,
+  "U": 6.920821929092042
+ },
+ "cond": [
+  22.055882025115295,
+  15.682790762640167,
+  17.480711324189027,
+  16.172322885224514,
+  16.261262729301635,
+  17.168505871985495,
+  16.356037852140723,
+  16.345335388653766
+ ],
+ "finite_W": true,
+ "states": {
+  "V1": {
+   "n_keys": 3925,
+   "payload_final": 8388104,
+   "payload_max": 8388104,
+   "file_bytes": 10780660,
+   "cap": 3925
+  },
+  "T16": {
+   "n_keys": 4692,
+   "payload_final": 8388104,
+   "payload_max": 8388104,
+   "file_bytes": 8427581,
+   "cap": 4692
+  },
+  "Q8": {
+   "n_keys": 7830,
+   "payload_final": 8388404,
+   "payload_max": 8388404,
+   "file_bytes": 10812395,
+   "cap": 7830
+  },
+  "Q8T": {
+   "n_keys": 9360,
+   "payload_final": 8388392,
+   "payload_max": 8388392,
+   "file_bytes": 8465397,
+   "cap": 9360
+  },
+  "F": {
+   "n_keys": 5461,
+   "payload_final": 8388096,
+   "payload_max": 8388096,
+   "file_bytes": 8433397,
+   "cap": 5461
+  },
+  "F8": {
+   "n_keys": 10894,
+   "payload_final": 8388380,
+   "payload_max": 8388380,
+   "file_bytes": 8477428,
+   "cap": 10894
+  },
+  "U": {
+   "n_keys": 19824,
+   "payload_final": 32808968,
+   "payload_max": 32808968,
+   "file_bytes": 35328619,
+   "cap": null
+  }
+ },
+ "roundtrip": {
+  "T16": {
+   "keys_equal": true,
+   "W_equal": true,
+   "idempotent": true
+  },
+  "Q8": {
+   "keys_equal": true,
+   "W_equal": true,
+   "idempotent": true
+  },
+  "Q8T": {
+   "keys_equal": true,
+   "W_equal": true,
+   "idempotent": true
+  },
+  "F8": {
+   "keys_equal": true,
+   "W_equal": true,
+   "idempotent": true
+  }
+ },
+ "v1_parity_locked_ad2": {
+  "can": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "fabric": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "fruit_jelly": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "rice": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "sheet_metal": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "vial": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "wallplugs": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  },
+  "walnuts": {
+   "rows_equal": true,
+   "final_bitwise": true,
+   "all_stages_bitwise": true
+  }
+ },
+ "learn_s": 46.774243116378784,
+ "seconds": 205.75277876853943,
+ "prereg_sha256": "018ebd6d52dcf5c52fab8a75fdd5c5ff9794e4774bc5e4c4f51bde963f65c6f9"
+}

@@ -1,0 +1,24 @@
+{
+ "task": "NL-SGM-00",
+ "verdict": "READY_FOR_SUPPORT_SCORER_FEASIBILITY",
+ "authorises": "Proposing NL-SGM-01A (normal-only Stages A and B) only. It does not start 01A and does not authorise learned compression, a learned write policy, Stage C, GPU use or full continual training.",
+ "gates": {
+  "G0_lineage": {"pass": true, "notes": "All named families resolved to source/report paths; SOURCE_NOT_AVAILABLE: AD-01/AD-02 raw artifacts (recovered reports only), the independent architecture consultation document, and the NL-ALIGN-02 report body (0-byte file; FINAL_VERDICT.json and tables exist). PQ/codebook support compression: PROPOSED_ONLY."},
+  "G1_scoring_contract": {"pass": true, "contract": "SC-SN-01: ViT-B/8 L9 (755e9f5f) on the verified CALM-02 cache; global exact FP64 1-NN Euclidean; bilinear native map; max-patch image score", "notes": "Dinomaly lineage is FEATURE_LINEAGE_NOT_MATCHED and is kept to Track D."},
+  "G2_matched_controls": {"pass": true, "notes": "Selection, quantisation, drift and masking are separated by same-identity codec arms, matched-byte arms, fixed / refit / append-only codebooks and an offline category oracle (MATCHED_CONTROL_MATRIX.csv)."},
+  "G3_resource_accounting": {"pass": true, "notes": "Byte formulas verified from source/checkpoints. Corrections: R15 decoder 245,701,632 B + Replay-24 features 116,342,784 B = 362,044,416 B (the ledger's '≈116 MB' was the replay alone); P1 charges its derived NN graph and ids (24 B/row) whereas CALM/CADIC do not."},
+  "G4_feasibility": {"pass": true, "notes": "Existing lawful features (30/30 files hash-verified); normal probes from train/good; estimated 8-16 CPU-h, or 1-2 GPU-h if authorised; peak RAM < 6 GB."}
+ },
+ "scientific_position": {
+  "nl_novelty": "Only a narrow variant of Hypothesis C is untested: a shared, boundary-consolidated code space with explicit transport. Its two closest relatives failed: CALM-L2 (slow allocation prices) and NCSL (slow learned metric).",
+  "headroom_measured_in_this_task": false,
+  "decisive_next_falsifier": "Stage B of NL-SGM-01A, which needs no learning. If PQ at matched bytes does not cut selection error, or if fixed or append-only codebooks leave no consolidation problem, NSGC's NL claim has nothing to fix.",
+  "not_claimed": ["any anomaly-detection improvement", "any NL benefit", "any ranking against Dinomaly R15"]
+ },
+ "explicit_risks_not_blockers": [
+  "No fresh anomaly cohort exists for MVTec (exposed). Later anomaly claims must use VisA-DEV/FINAL; MVTec stays descriptive.",
+  "AD-02 fixed-partition evidence is unverifiable (recovered). 01A re-runs S4/R4 on the verified cache.",
+  "Historical support-memory AP evidence covers 3 categories of the consumed P1-DEV cohort only."
+ ],
+ "utc": "2026-11-06"
+}

@@ -1,0 +1,428 @@
+{
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261108,
+  "unit": "category (paired, resample categories with replacement)"
+ },
+ "caps": {
+  "rss_gb": 8.5,
+  "vram_gib_train": 3.5
+ },
+ "comparators": {
+  "A1": {
+   "acq_pixel_ap": 0.5584669085764369,
+   "final_image_auroc": 0.919951919418113,
+   "final_pixel_ap": 0.5312241425306976,
+   "replay_bytes": 57802752
+  },
+  "A2": {
+   "acq_pixel_ap": 0.5378149123090402,
+   "final_image_auroc": 0.9088841782225171,
+   "final_pixel_ap": 0.5322794415889963
+  }
+ },
+ "exposure": "MVTec test split historically exposed; every MVTec result is exploratory",
+ "fast": {
+  "bytes": 245701632,
+  "class": "exps.khang.vitb8_q2.common.SingleStreamDecoder",
+  "objective": "official global_cosine_hm_percent",
+  "optimizer": "StableAdamW per-block groups, WarmCosine, clip 0.1, fresh per stage, 667 iterations",
+  "q2": "off"
+ },
+ "features": "frozen CADIC ViT-B/8 layer 9, CALM-02 MVTec caches ([784,768] per image)",
+ "fusion": {
+  "calibrators": "frozen at acquisition; 6 SEL probes of the category (4,704 patches); population mean/std FP64; never refreshed",
+  "formula": "g = min((a - mu_theta)/sd_theta, (d - mu_M)/sd_M) + max(mu_theta/sd_theta, mu_M/sd_M)",
+  "non_gating_variants": [
+   "S1 Dinomaly-chain readout",
+   "D1 refreshed calibrators (not deployable)",
+   "TH theta channel under readout P"
+  ],
+  "primary_readout": "P: 28x28 -> native bilinear (am03_eval.native_maps); image = max",
+  "probes": {
+   "bottle": {
+    "eval": [
+     "bottle/train/good/010.png",
+     "bottle/train/good/012.png",
+     "bottle/train/good/054.png",
+     "bottle/train/good/071.png",
+     "bottle/train/good/128.png",
+     "bottle/train/good/136.png"
+    ],
+    "sel": [
+     "bottle/train/good/004.png",
+     "bottle/train/good/035.png",
+     "bottle/train/good/050.png",
+     "bottle/train/good/053.png",
+     "bottle/train/good/130.png",
+     "bottle/train/good/145.png"
+    ]
+   },
+   "cable": {
+    "eval": [
+     "cable/train/good/018.png",
+     "cable/train/good/066.png",
+     "cable/train/good/124.png",
+     "cable/train/good/126.png",
+     "cable/train/good/165.png",
+     "cable/train/good/179.png"
+    ],
+    "sel": [
+     "cable/train/good/065.png",
+     "cable/train/good/087.png",
+     "cable/train/good/104.png",
+     "cable/train/good/132.png",
+     "cable/train/good/191.png",
+     "cable/train/good/212.png"
+    ]
+   },
+   "capsule": {
+    "eval": [
+     "capsule/train/good/075.png",
+     "capsule/train/good/083.png",
+     "capsule/train/good/164.png",
+     "capsule/train/good/175.png",
+     "capsule/train/good/206.png",
+     "capsule/train/good/215.png"
+    ],
+    "sel": [
+     "capsule/train/good/001.png",
+     "capsule/train/good/002.png",
+     "capsule/train/good/004.png",
+     "capsule/train/good/042.png",
+     "capsule/train/good/104.png",
+     "capsule/train/good/155.png"
+    ]
+   },
+   "carpet": {
+    "eval": [
+     "carpet/train/good/001.png",
+     "carpet/train/good/006.png",
+     "carpet/train/good/018.png",
+     "carpet/train/good/025.png",
+     "carpet/train/good/084.png",
+     "carpet/train/good/087.png"
+    ],
+    "sel": [
+     "carpet/train/good/019.png",
+     "carpet/train/good/020.png",
+     "carpet/train/good/031.png",
+     "carpet/train/good/046.png",
+     "carpet/train/good/054.png",
+     "carpet/train/good/074.png"
+    ]
+   },
+   "grid": {
+    "eval": [
+     "grid/train/good/008.png",
+     "grid/train/good/027.png",
+     "grid/train/good/091.png",
+     "grid/train/good/120.png",
+     "grid/train/good/165.png",
+     "grid/train/good/240.png"
+    ],
+    "sel": [
+     "grid/train/good/019.png",
+     "grid/train/good/045.png",
+     "grid/train/good/160.png",
+     "grid/train/good/163.png",
+     "grid/train/good/202.png",
+     "grid/train/good/262.png"
+    ]
+   },
+   "hazelnut": {
+    "eval": [
+     "hazelnut/train/good/019.png",
+     "hazelnut/train/good/051.png",
+     "hazelnut/train/good/065.png",
+     "hazelnut/train/good/076.png",
+     "hazelnut/train/good/086.png",
+     "hazelnut/train/good/093.png"
+    ],
+    "sel": [
+     "hazelnut/train/good/025.png",
+     "hazelnut/train/good/039.png",
+     "hazelnut/train/good/044.png",
+     "hazelnut/train/good/050.png",
+     "hazelnut/train/good/075.png",
+     "hazelnut/train/good/077.png"
+    ]
+   },
+   "leather": {
+    "eval": [
+     "leather/train/good/043.png",
+     "leather/train/good/082.png",
+     "leather/train/good/156.png",
+     "leather/train/good/205.png",
+     "leather/train/good/213.png",
+     "leather/train/good/240.png"
+    ],
+    "sel": [
+     "leather/train/good/056.png",
+     "leather/train/good/119.png",
+     "leather/train/good/137.png",
+     "leather/train/good/144.png",
+     "leather/train/good/147.png",
+     "leather/train/good/230.png"
+    ]
+   },
+   "metal_nut": {
+    "eval": [
+     "metal_nut/train/good/037.png",
+     "metal_nut/train/good/058.png",
+     "metal_nut/train/good/152.png",
+     "metal_nut/train/good/165.png",
+     "metal_nut/train/good/203.png",
+     "metal_nut/train/good/218.png"
+    ],
+    "sel": [
+     "metal_nut/train/good/020.png",
+     "metal_nut/train/good/063.png",
+     "metal_nut/train/good/075.png",
+     "metal_nut/train/good/104.png",
+     "metal_nut/train/good/126.png",
+     "metal_nut/train/good/215.png"
+    ]
+   },
+   "pill": {
+    "eval": [
+     "pill/train/good/014.png",
+     "pill/train/good/057.png",
+     "pill/train/good/102.png",
+     "pill/train/good/187.png",
+     "pill/train/good/241.png",
+     "pill/train/good/242.png"
+    ],
+    "sel": [
+     "pill/train/good/006.png",
+     "pill/train/good/043.png",
+     "pill/train/good/048.png",
+     "pill/train/good/062.png",
+     "pill/train/good/085.png",
+     "pill/train/good/218.png"
+    ]
+   },
+   "screw": {
+    "eval": [
+     "screw/train/good/032.png",
+     "screw/train/good/042.png",
+     "screw/train/good/083.png",
+     "screw/train/good/105.png",
+     "screw/train/good/244.png",
+     "screw/train/good/315.png"
+    ],
+    "sel": [
+     "screw/train/good/016.png",
+     "screw/train/good/134.png",
+     "screw/train/good/143.png",
+     "screw/train/good/164.png",
+     "screw/train/good/197.png",
+     "screw/train/good/293.png"
+    ]
+   },
+   "tile": {
+    "eval": [
+     "tile/train/good/051.png",
+     "tile/train/good/080.png",
+     "tile/train/good/091.png",
+     "tile/train/good/124.png",
+     "tile/train/good/157.png",
+     "tile/train/good/210.png"
+    ],
+    "sel": [
+     "tile/train/good/011.png",
+     "tile/train/good/018.png",
+     "tile/train/good/056.png",
+     "tile/train/good/071.png",
+     "tile/train/good/077.png",
+     "tile/train/good/146.png"
+    ]
+   },
+   "toothbrush": {
+    "eval": [
+     "toothbrush/train/good/007.png",
+     "toothbrush/train/good/017.png",
+     "toothbrush/train/good/033.png",
+     "toothbrush/train/good/049.png",
+     "toothbrush/train/good/052.png",
+     "toothbrush/train/good/058.png"
+    ],
+    "sel": [
+     "toothbrush/train/good/018.png",
+     "toothbrush/train/good/031.png",
+     "toothbrush/train/good/042.png",
+     "toothbrush/train/good/045.png",
+     "toothbrush/train/good/047.png",
+     "toothbrush/train/good/056.png"
+    ]
+   },
+   "transistor": {
+    "eval": [
+     "transistor/train/good/051.png",
+     "transistor/train/good/066.png",
+     "transistor/train/good/151.png",
+     "transistor/train/good/162.png",
+     "transistor/train/good/168.png",
+     "transistor/train/good/170.png"
+    ],
+    "sel": [
+     "transistor/train/good/062.png",
+     "transistor/train/good/093.png",
+     "transistor/train/good/118.png",
+     "transistor/train/good/122.png",
+     "transistor/train/good/177.png",
+     "transistor/train/good/199.png"
+    ]
+   },
+   "wood": {
+    "eval": [
+     "wood/train/good/006.png",
+     "wood/train/good/030.png",
+     "wood/train/good/086.png",
+     "wood/train/good/174.png",
+     "wood/train/good/202.png",
+     "wood/train/good/231.png"
+    ],
+    "sel": [
+     "wood/train/good/056.png",
+     "wood/train/good/065.png",
+     "wood/train/good/146.png",
+     "wood/train/good/191.png",
+     "wood/train/good/227.png",
+     "wood/train/good/245.png"
+    ]
+   },
+   "zipper": {
+    "eval": [
+     "zipper/train/good/007.png",
+     "zipper/train/good/009.png",
+     "zipper/train/good/058.png",
+     "zipper/train/good/150.png",
+     "zipper/train/good/155.png",
+     "zipper/train/good/227.png"
+    ],
+    "sel": [
+     "zipper/train/good/082.png",
+     "zipper/train/good/092.png",
+     "zipper/train/good/142.png",
+     "zipper/train/good/156.png",
+     "zipper/train/good/206.png",
+     "zipper/train/good/216.png"
+    ]
+   }
+  }
+ },
+ "gate_G0": {
+  "max_final_image_auroc_loss": 0.01,
+  "min_final_pixel_ap_gain": 0.01
+ },
+ "gate_G1": {
+  "max_acq_pixel_ap_loss": 0.01,
+  "max_final_image_auroc_loss": 0.01,
+  "min_final_pixel_ap_gain": 0.005
+ },
+ "inputs": {
+  "a1_checkpoints": {
+   "STAGE01": "db3cdb9de1f9a6394fba9e8e5306ce985ddfda650855e654548ee77a569c7cc2",
+   "STAGE02": "eb540c7c01c1872208b57c2bd20b3a2b7ad1e112b782087b8992de0fec187c00",
+   "STAGE03": "84b4831faf18675f1ac2cf2f501774c58731a8287075d7749e2d4be52841fd41",
+   "STAGE04": "4faab09a5d25f1a14a5ee25d06a82f74607b92a955c5ca99b88e4ac50db619c1",
+   "STAGE05": "9b72c33692bdc712edff735892f6dbdba81bcfaa1a8e2c35971e4e7b1757da2d",
+   "STAGE06": "7744b3b3e419d9d9100ca748e727eb9443d6cba11611708c0bfd1675e52810ba",
+   "STAGE07": "74dfddd00d541419aedb1d2b516734cee09df1b847c7d50145bcbbddf21902f2",
+   "STAGE08": "6cf8143cc496de645553ca7470706d6be30817750a736e8b0c57e60d481ff231",
+   "STAGE09": "573a1bb2dc794deb084080cba4be63a52762f7a1888a4545561083362f76dcbc",
+   "STAGE10": "411523a6c263d980fa0ef31c89945f2c20b6bb646f91a1178849442984f627ce",
+   "STAGE11": "ce2bc0f97143bffb7a3e6598a8e8eca6c8b0ed7bfef3bb8f072907330a61d7cf",
+   "STAGE12": "3b533713727717e48c466f47fa368424264adaf1b47af0d90a678132900565c9",
+   "STAGE13": "b2147ed5c12e401c1a6b7053274f4ecf0ed54df60a99d811181d3659f540ec05",
+   "STAGE14": "b2dc81a3bcfb1467bb9fdd70ffd9332168845c5f00cfdff1c49f33182495d16c",
+   "STAGE15": "118cf58afb27901004dcbfff3016cc0cd502ae0ba2b8cf0cf38263a335f96c67"
+  },
+  "a1_eval": {
+   "EVAL_STAGE01": "35069c099f565ed481f689d4ed2e048a1d61b937032e5b6f087e93fbeac5d05e",
+   "EVAL_STAGE02": "5c016168a97c3ab90ca8ef5ff75320ae2e8e01939eab17239f14ef97f044a425",
+   "EVAL_STAGE03": "5ea4f50a81c9e9d800ea3d33f7f308321631e5d5691606c17e55ea58c850ed57",
+   "EVAL_STAGE04": "af9fc9f145d83cc5c804f92d15973c04148d2d059b12f2ff14572bd6dc89fc3f",
+   "EVAL_STAGE05": "426c5342e44feae59fea0d0ef79ac3bbf8958c4578cc6a8e2b601c3fa3bc52e8",
+   "EVAL_STAGE06": "57b904af4016b6cb9ed179c07c3103c9ef8c4545284fd58ad9ce82595220098d",
+   "EVAL_STAGE07": "adf7b8c5455516462f50323c8eeb8c1e487510282c16c6c2493097749a367943",
+   "EVAL_STAGE08": "647b0b2889332299b1210c6f0ed4393901dfa8099e3f450aa1d2ecd98f3a270f",
+   "EVAL_STAGE09": "f90519dec40390ebeb38d3be917233e0e3c247c379bfb6b958d1f2546b358768",
+   "EVAL_STAGE10": "2c8b1115935488f4bb705f484cbb7dbaa25f641e252ea4e76110d83371483958",
+   "EVAL_STAGE11": "f91470e1c394a0ae1afe4f64468b5f33c0d7f132bfffa7fd2f6fcfbe22633dff",
+   "EVAL_STAGE12": "d6e6e1a8188f7b88a246fdeb9c41c137adf6a2e99e827ba388ab9403b51a8020",
+   "EVAL_STAGE13": "f9b2ec01d3ba13778c84a946e71cb6477299e72ec02fc3a8d1bd0fb83a2078c3",
+   "EVAL_STAGE14": "6abf7741345f9eb1e39ba528e5225ad56d1ca3420a488552807d7d475420a7b7",
+   "EVAL_STAGE15": "f5e77b943056d634e4da1eaeb30abcd4250b59b8df7157b4b7e0e6c6a9d0905e"
+  },
+  "am03_dataset_manifest_sha256": "214571de4af829a0d65e239d1d08a3304b0002842af6e32417996a04317ed493",
+  "memory_cells_digest": "69604d08e942d3adbc2531864d55b98663914cc0d2daced8b7465f591979ad92",
+  "memory_checkpoints": {
+   "t00": "c7c0d90f8e6e607635e26f0d4b54b6c4b247e1ad79308e4130033409a7909de5",
+   "t01": "1ccc91089b1c04619c0be3606d4f68552c02622a26f9fb85275f3d9cf3b37136",
+   "t02": "469e580799d0ff2621f540a5bf6344d0e1f3e53f0d0277a01d207e0d310f6937",
+   "t03": "cabb0c69dbeee519823f017171bdf57fad6f7a78ab1370958400fdecf9f700aa",
+   "t04": "363975e0bcb15af5659308d8ad8ed20bb68a9650cbd7067a307fd249f07ad75b",
+   "t05": "a69cb5a33dd945b2b1c80b20438e2ba6b4dc46a770804528f79c53cfece5929b",
+   "t06": "ddebed1b767196973306126744f43ea47043d969b59f84dd4901f20acdc027a3",
+   "t07": "fede5298188a340d5459a6d74650778bb32d5bea4795e048102f093b46b9de67",
+   "t08": "e035beddf734418a8dc49684a2536bb35bcf83eb7c0dac4f3897f9a57ba085ef",
+   "t09": "e547340dd0a9fe768d1584f7c9cf789632d5dd0cb871a6f5b9e053a3e071fd95",
+   "t10": "6ec122e9f444355657de228e9ad5d67047d51548b13f45ce6971da0a12064041",
+   "t11": "4f9334d00790b31af3ab63214bbbba118e597e8678eda3fc9949004527d3faa5",
+   "t12": "1af4671fbf4b00f06cb75cb609150b8e326525ae8255c323213578845e75fa0a",
+   "t13": "74c81ba735a350c86d040969cc4fe07698a6368ad9703db79a74d0cc0102b15a",
+   "t14": "19c81131ec85000ccf07a0909e608771765b86cb176c38cf870e5a1056b4d62c"
+  },
+  "r15_digest": "2fa385feebfa87f1d1560b27462d9aa833237f0c4a17c1d2a9ab7d75b4d78035"
+ },
+ "phase2_claims": [
+  "BIDIRECTIONAL_NL_SUPPORTED",
+  "ONE_WAY_COUPLING_SUPPORTED",
+  "ENSEMBLE_ONLY",
+  "NOT_SUPPORTED"
+ ],
+ "pilot_seed": 2711,
+ "plan": "protocols/plans/sand_final_protocol.md",
+ "plan_sha256": "d4bd67855977485367566fa5886cf340fe320cbffd019bb7512a178b0e5e0a7e",
+ "replay_bm_capacity": 6,
+ "replay_seed": "seed * 1000 + 700 + stage",
+ "rho": 0.5,
+ "schema": "sand_final_protocol_v1",
+ "seeds": [
+  2711,
+  2712,
+  2713
+ ],
+ "slow": {
+  "budget_bytes": 15360000,
+  "calibrator_bytes": 480,
+  "final_persistent_bytes": 15359984,
+  "memory": "DOM_PQ_B2",
+  "rule": "locked C2-DOM stream rule"
+ },
+ "stream": [
+  "bottle",
+  "cable",
+  "capsule",
+  "carpet",
+  "grid",
+  "hazelnut",
+  "leather",
+  "metal_nut",
+  "pill",
+  "screw",
+  "tile",
+  "toothbrush",
+  "transistor",
+  "wood",
+  "zipper"
+ ],
+ "task": "protocols/task_sand_final.md",
+ "tolerances": {
+  "a1_image_score": 1e-05,
+  "a1_pixel_ap": 1e-06,
+  "a2_image_score": 1e-09
+ }
+}

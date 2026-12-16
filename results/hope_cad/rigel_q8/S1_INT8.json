@@ -1,0 +1,75 @@
+{
+ "keys": 3925,
+ "idempotent": true,
+ "cos_min": 0.9995696544647217,
+ "cos_median": 0.9999420642852783,
+ "rel_l2_median": 0.010774139314889908,
+ "rel_l2_max": 0.029336683452129364,
+ "whitened_err_median": 0.47133126854896545,
+ "nn_whitened_dist_median": 33.31150436401367,
+ "whitened_err_over_nn_median": 0.014188733883202076,
+ "median_rel_dE": 0.0008997847326099873,
+ "p99_rel_dE": 0.0054002911783754826,
+ "nearest_changed": 0.00543212890625,
+ "per_scenario": {
+  "can": {
+   "median_rel_dE": 0.0008179905125871301,
+   "p99_rel_dE": 0.004255115985870361,
+   "nearest_changed": 0.00341796875,
+   "mean_E_fp16": 417.7388610839844,
+   "mean_E_int8": 417.8647155761719
+  },
+  "fabric": {
+   "median_rel_dE": 0.0008524281438440084,
+   "p99_rel_dE": 0.004374569747596979,
+   "nearest_changed": 0.00634765625,
+   "mean_E_fp16": 407.99700927734375,
+   "mean_E_int8": 408.181640625
+  },
+  "fruit_jelly": {
+   "median_rel_dE": 0.000805224641226232,
+   "p99_rel_dE": 0.004283866845071316,
+   "nearest_changed": 0.00244140625,
+   "mean_E_fp16": 379.0130615234375,
+   "mean_E_int8": 379.1784973144531
+  },
+  "rice": {
+   "median_rel_dE": 0.0008571222424507141,
+   "p99_rel_dE": 0.0038568663876503706,
+   "nearest_changed": 0.009521484375,
+   "mean_E_fp16": 376.319580078125,
+   "mean_E_int8": 376.51275634765625
+  },
+  "sheet_metal": {
+   "median_rel_dE": 0.0009814214427024126,
+   "p99_rel_dE": 0.008634138852357864,
+   "nearest_changed": 0.005615234375,
+   "mean_E_fp16": 376.600830078125,
+   "mean_E_int8": 376.8896179199219
+  },
+  "vial": {
+   "median_rel_dE": 0.0011023558909073472,
+   "p99_rel_dE": 0.005060035269707441,
+   "nearest_changed": 0.00439453125,
+   "mean_E_fp16": 365.36444091796875,
+   "mean_E_int8": 365.5996398925781
+  },
+  "wallplugs": {
+   "median_rel_dE": 0.0008418083307333291,
+   "p99_rel_dE": 0.004170750733464956,
+   "nearest_changed": 0.005859375,
+   "mean_E_fp16": 397.5713195800781,
+   "mean_E_int8": 397.77667236328125
+  },
+  "walnuts": {
+   "median_rel_dE": 0.0010163997067138553,
+   "p99_rel_dE": 0.005526795983314514,
+   "nearest_changed": 0.005859375,
+   "mean_E_fp16": 360.7524719238281,
+   "mean_E_int8": 361.0111083984375
+  }
+ },
+ "verdict": "Q8_GO",
+ "prereg_sha256": "018ebd6d52dcf5c52fab8a75fdd5c5ff9794e4774bc5e4c4f51bde963f65c6f9",
+ "time": "2026-11-26T16:30:15"
+}

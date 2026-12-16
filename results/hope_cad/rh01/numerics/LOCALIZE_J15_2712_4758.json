@@ -1,0 +1,731 @@
+{
+ "bf16_original": {
+  "attention_probe": [],
+  "first_nonfinite_module": "decoder.6.attn.proj",
+  "grad_norm": NaN,
+  "largest_activations": [
+   [
+    3e+38,
+    "decoder.7.norm2"
+   ],
+   [
+    3e+38,
+    "decoder.7.norm1"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.fc2"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.fc1"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.drop"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.act"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp"
+   ],
+   [
+    3e+38,
+    "decoder.7.drop_path"
+   ]
+  ],
+  "loss": NaN,
+  "n_params_nonfinite_grad": 100,
+  "params_with_nonfinite_grad": [
+   "bottleneck.0.fc1.weight",
+   "bottleneck.0.fc1.bias",
+   "bottleneck.0.fc2.weight",
+   "bottleneck.0.fc2.bias",
+   "decoder.0.norm1.weight",
+   "decoder.0.norm1.bias",
+   "decoder.0.attn.qkv.weight",
+   "decoder.0.attn.qkv.bias",
+   "decoder.0.attn.proj.weight",
+   "decoder.0.attn.proj.bias",
+   "decoder.0.norm2.weight",
+   "decoder.0.norm2.bias",
+   "decoder.0.mlp.fc1.weight",
+   "decoder.0.mlp.fc1.bias",
+   "decoder.0.mlp.fc2.weight",
+   "decoder.0.mlp.fc2.bias",
+   "decoder.1.norm1.weight",
+   "decoder.1.norm1.bias",
+   "decoder.1.attn.qkv.weight",
+   "decoder.1.attn.qkv.bias"
+  ]
+ },
+ "fp32core": {
+  "attention_probe": [],
+  "first_nonfinite_module": null,
+  "grad_norm": 0.0036528545897454023,
+  "largest_activations": [
+   [
+    312.0,
+    "decoder.3"
+   ],
+   [
+    292.0,
+    "decoder.4"
+   ],
+   [
+    274.0,
+    "decoder.5"
+   ],
+   [
+    266.0,
+    "decoder.6"
+   ],
+   [
+    262.0,
+    "decoder.7"
+   ],
+   [
+    185.0,
+    "decoder.2"
+   ],
+   [
+    167.0,
+    "decoder.2.mlp.fc2"
+   ],
+   [
+    167.0,
+    "decoder.2.mlp.drop"
+   ]
+  ],
+  "loss": 0.050488777458667755,
+  "n_params_nonfinite_grad": 0,
+  "params_with_nonfinite_grad": []
+ },
+ "fp32full": {
+  "attention_probe": [],
+  "first_nonfinite_module": null,
+  "grad_norm": 0.0036828413140028715,
+  "largest_activations": [
+   [
+    308.9310607910156,
+    "decoder.3"
+   ],
+   [
+    289.487060546875,
+    "decoder.4"
+   ],
+   [
+    272.08941650390625,
+    "decoder.5"
+   ],
+   [
+    263.79449462890625,
+    "decoder.6"
+   ],
+   [
+    259.63037109375,
+    "decoder.7"
+   ],
+   [
+    181.90380859375,
+    "decoder.2"
+   ],
+   [
+    167.7315673828125,
+    "decoder.2.mlp.fc2"
+   ],
+   [
+    167.7315673828125,
+    "decoder.2.mlp.drop"
+   ]
+  ],
+  "loss": 0.050471723079681396,
+  "n_params_nonfinite_grad": 0,
+  "params_with_nonfinite_grad": []
+ },
+ "lr": 0.0011839443531556958,
+ "p": 0.9,
+ "probe": {
+  "attention_probe": [
+   {
+    "den_min": 1160.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 13.5,
+    "kv_absmax": 1856.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.0.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 24.375,
+    "q_raw_min": -26.0,
+    "rows": 75744,
+    "v_absmax": 3.234375
+   },
+   {
+    "den_min": 296.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 19.75,
+    "kv_absmax": 4992.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.1.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 34.75,
+    "q_raw_min": -30.125,
+    "rows": 75744,
+    "v_absmax": 3.765625
+   },
+   {
+    "den_min": 48.75,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 25.0,
+    "kv_absmax": 4128.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.2.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 45.0,
+    "q_raw_min": -31.75,
+    "rows": 75744,
+    "v_absmax": 2.9375
+   },
+   {
+    "den_min": 46.5,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 26.125,
+    "kv_absmax": 3056.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.3.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 36.0,
+    "q_raw_min": -27.125,
+    "rows": 75744,
+    "v_absmax": 2.46875
+   },
+   {
+    "den_min": 138.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 16.75,
+    "kv_absmax": 3984.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.4.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 27.0,
+    "q_raw_min": -23.0,
+    "rows": 75744,
+    "v_absmax": 4.4375
+   },
+   {
+    "den_min": 129.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 17.875,
+    "kv_absmax": 1664.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.5.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 19.125,
+    "q_raw_min": -26.0,
+    "rows": 75744,
+    "v_absmax": 6.5625
+   },
+   {
+    "den_min": 0.0,
+    "den_nonfinite": 0,
+    "den_zero": 1,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 20.125,
+    "kv_absmax": 3392.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.6.attn",
+    "nonfinite_out": 64,
+    "phi_q_zero_rows": 1,
+    "q_raw_max": 19.875,
+    "q_raw_min": -32.75,
+    "rows": 75744,
+    "v_absmax": 7.96875
+   },
+   {
+    "den_min": NaN,
+    "den_nonfinite": 9468,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": NaN,
+    "kv_absmax": NaN,
+    "kv_nonfinite": 49152,
+    "module": "decoder.7.attn",
+    "nonfinite_out": 605952,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": NaN,
+    "q_raw_min": NaN,
+    "rows": 75744,
+    "v_absmax": NaN
+   },
+   {
+    "den_min": NaN,
+    "den_nonfinite": 9468,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": NaN,
+    "kv_absmax": NaN,
+    "kv_nonfinite": 49152,
+    "module": "decoder.7.attn",
+    "nonfinite_out": 605952,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": NaN,
+    "q_raw_min": NaN,
+    "rows": 75744,
+    "v_absmax": NaN
+   },
+   {
+    "den_min": 0.0,
+    "den_nonfinite": 0,
+    "den_zero": 1,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 20.125,
+    "kv_absmax": 3392.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.6.attn",
+    "nonfinite_out": 64,
+    "phi_q_zero_rows": 1,
+    "q_raw_max": 19.875,
+    "q_raw_min": -32.75,
+    "rows": 75744,
+    "v_absmax": 7.96875
+   },
+   {
+    "den_min": 129.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 17.875,
+    "kv_absmax": 1664.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.5.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 19.125,
+    "q_raw_min": -26.0,
+    "rows": 75744,
+    "v_absmax": 6.5625
+   },
+   {
+    "den_min": 138.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 16.75,
+    "kv_absmax": 3984.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.4.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 27.0,
+    "q_raw_min": -23.0,
+    "rows": 75744,
+    "v_absmax": 4.4375
+   },
+   {
+    "den_min": 46.5,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 26.125,
+    "kv_absmax": 3056.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.3.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 36.0,
+    "q_raw_min": -27.125,
+    "rows": 75744,
+    "v_absmax": 2.46875
+   },
+   {
+    "den_min": 48.75,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 25.0,
+    "kv_absmax": 4128.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.2.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 45.0,
+    "q_raw_min": -31.75,
+    "rows": 75744,
+    "v_absmax": 2.9375
+   },
+   {
+    "den_min": 296.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 19.75,
+    "kv_absmax": 4992.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.1.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 34.75,
+    "q_raw_min": -30.125,
+    "rows": 75744,
+    "v_absmax": 3.765625
+   },
+   {
+    "den_min": 1160.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 13.5,
+    "kv_absmax": 1856.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.0.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 24.375,
+    "q_raw_min": -26.0,
+    "rows": 75744,
+    "v_absmax": 3.234375
+   },
+   {
+    "den_min": 924.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 11.1875,
+    "kv_absmax": 1720.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.0.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 24.375,
+    "q_raw_min": -26.75,
+    "rows": 75744,
+    "v_absmax": 2.671875
+   },
+   {
+    "den_min": 180.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 18.75,
+    "kv_absmax": 5184.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.1.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 33.5,
+    "q_raw_min": -30.5,
+    "rows": 75744,
+    "v_absmax": 3.6875
+   },
+   {
+    "den_min": 25.75,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 24.375,
+    "kv_absmax": 3888.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.2.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 45.0,
+    "q_raw_min": -33.0,
+    "rows": 75744,
+    "v_absmax": 3.0
+   },
+   {
+    "den_min": 35.25,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 26.0,
+    "kv_absmax": 2464.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.3.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 36.5,
+    "q_raw_min": -29.5,
+    "rows": 75744,
+    "v_absmax": 2.65625
+   },
+   {
+    "den_min": 91.5,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 16.75,
+    "kv_absmax": 4224.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.4.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 27.875,
+    "q_raw_min": -26.125,
+    "rows": 75744,
+    "v_absmax": 4.1875
+   },
+   {
+    "den_min": 63.25,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 18.375,
+    "kv_absmax": 2480.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.5.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 19.5,
+    "q_raw_min": -28.875,
+    "rows": 75744,
+    "v_absmax": 5.0
+   },
+   {
+    "den_min": 12.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 20.125,
+    "kv_absmax": 7840.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.6.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 21.875,
+    "q_raw_min": -32.75,
+    "rows": 75744,
+    "v_absmax": 9.8125
+   },
+   {
+    "den_min": 95.5,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 31.875,
+    "kv_absmax": 14848.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.7.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 34.0,
+    "q_raw_min": -29.875,
+    "rows": 75744,
+    "v_absmax": 8.3125
+   },
+   {
+    "den_min": 95.5,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 31.875,
+    "kv_absmax": 14848.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.7.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 34.0,
+    "q_raw_min": -29.875,
+    "rows": 75744,
+    "v_absmax": 8.3125
+   },
+   {
+    "den_min": 12.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 20.125,
+    "kv_absmax": 7840.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.6.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 21.875,
+    "q_raw_min": -32.75,
+    "rows": 75744,
+    "v_absmax": 9.8125
+   },
+   {
+    "den_min": 63.25,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 18.375,
+    "kv_absmax": 2480.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.5.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 19.5,
+    "q_raw_min": -28.875,
+    "rows": 75744,
+    "v_absmax": 5.0
+   },
+   {
+    "den_min": 91.5,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 16.75,
+    "kv_absmax": 4224.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.4.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 27.875,
+    "q_raw_min": -26.125,
+    "rows": 75744,
+    "v_absmax": 4.1875
+   },
+   {
+    "den_min": 35.25,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 26.0,
+    "kv_absmax": 2464.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.3.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 36.5,
+    "q_raw_min": -29.5,
+    "rows": 75744,
+    "v_absmax": 2.65625
+   },
+   {
+    "den_min": 25.75,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 24.375,
+    "kv_absmax": 3888.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.2.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 45.0,
+    "q_raw_min": -33.0,
+    "rows": 75744,
+    "v_absmax": 3.0
+   },
+   {
+    "den_min": 180.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 18.75,
+    "kv_absmax": 5184.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.1.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 33.5,
+    "q_raw_min": -30.5,
+    "rows": 75744,
+    "v_absmax": 3.6875
+   },
+   {
+    "den_min": 924.0,
+    "den_nonfinite": 0,
+    "den_zero": 0,
+    "dtype": "torch.bfloat16",
+    "k_raw_max": 11.1875,
+    "kv_absmax": 1720.0,
+    "kv_nonfinite": 0,
+    "module": "decoder.0.attn",
+    "nonfinite_out": 0,
+    "phi_q_zero_rows": 0,
+    "q_raw_max": 24.375,
+    "q_raw_min": -26.75,
+    "rows": 75744,
+    "v_absmax": 2.671875
+   }
+  ],
+  "first_nonfinite_module": "decoder.6.attn.proj",
+  "grad_norm": NaN,
+  "largest_activations": [
+   [
+    3e+38,
+    "decoder.7.norm2"
+   ],
+   [
+    3e+38,
+    "decoder.7.norm1"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.fc2"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.fc1"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.drop"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp.act"
+   ],
+   [
+    3e+38,
+    "decoder.7.mlp"
+   ],
+   [
+    3e+38,
+    "decoder.7.drop_path"
+   ]
+  ],
+  "loss": NaN,
+  "n_params_nonfinite_grad": 100,
+  "params_with_nonfinite_grad": [
+   "bottleneck.0.fc1.weight",
+   "bottleneck.0.fc1.bias",
+   "bottleneck.0.fc2.weight",
+   "bottleneck.0.fc2.bias",
+   "decoder.0.norm1.weight",
+   "decoder.0.norm1.bias",
+   "decoder.0.attn.qkv.weight",
+   "decoder.0.attn.qkv.bias",
+   "decoder.0.attn.proj.weight",
+   "decoder.0.attn.proj.bias",
+   "decoder.0.norm2.weight",
+   "decoder.0.norm2.bias",
+   "decoder.0.mlp.fc1.weight",
+   "decoder.0.mlp.fc1.bias",
+   "decoder.0.mlp.fc2.weight",
+   "decoder.0.mlp.fc2.bias",
+   "decoder.1.norm1.weight",
+   "decoder.1.norm1.bias",
+   "decoder.1.attn.qkv.weight",
+   "decoder.1.attn.qkv.bias"
+  ]
+ },
+ "replay_seconds": 2851.4656318980005,
+ "seed": 2712,
+ "target": 4758,
+ "weights_finite": true
+}

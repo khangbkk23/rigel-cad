@@ -1,0 +1,82 @@
+{
+ "A1_COMPLETE.json": {
+  "bytes": 1618,
+  "sha256": "5681c61fe658690b75783d15ded129c25107828f8a95498f80dab33385d4f163"
+ },
+ "A1_progress.json": {
+  "bytes": 11291,
+  "sha256": "c37e5c95afa673f1e21090d0efe5993ab83142ca0c63ab0f5f412f209efec71f"
+ },
+ "AMENDMENTS.json": {
+  "bytes": 1247,
+  "sha256": "d85a1c76f90187ae8f806a113539a72bb1eada3e629420c8b80be4e9641c3bd8"
+ },
+ "LOCK.json": {
+  "bytes": 30087,
+  "sha256": "d5a21bf23918699dbc6481119d3bdfca4f95feeef013d48cae01aa87c9484658"
+ },
+ "analysis.json": {
+  "bytes": 21391,
+  "sha256": "7610066d40056e9d3d05b1b8fee1de4df8c381afd23d605f0ed0b2c3a5e563a5"
+ },
+ "audit.json": {
+  "bytes": 14683,
+  "sha256": "383278146213a7e8d57d8ee4af60676725e4f9d8a6d350636c13c47bb6754643"
+ },
+ "bootstrap.npz": {
+  "bytes": 167691,
+  "sha256": "252d97ab4ee88e1c3421e7d7a533f8231bc50a3f0b035f17089a7b54d9463057"
+ },
+ "descriptive.json": {
+  "bytes": 12545,
+  "sha256": "bc1780fb3dfdc26a9dd246ad83918a3a29ea376ffabd47170a8e069793930a96"
+ },
+ "scores/FULL784_GREEDY__bottle@200.npz": {
+  "bytes": 1172633,
+  "sha256": "f9e1a2a7bd44699db8458c775c86c59fa695388088faa6c0b5b7d74ac9d0deea"
+ },
+ "scores/FULL784_GREEDY__bottle@300.npz": {
+  "bytes": 1171529,
+  "sha256": "48bca111c1ff1df180481f61c525e4da89f1cae4a98c04c757a7ba1e9887f333"
+ },
+ "scores/FULL784_GREEDY__bottle@350.npz": {
+  "bytes": 1172564,
+  "sha256": "882ccb4b00a4d812a8e2b9df7f2ef97dd3e6a290c17818d286bed62c94b05ef0"
+ },
+ "scores/FULL784_GREEDY__carpet@300.npz": {
+  "bytes": 1160260,
+  "sha256": "48fad3e03ee7bb1b2355824242dab0f66e2da0559fbec0aef936d964afc791e5"
+ },
+ "scores/FULL784_GREEDY__carpet@350.npz": {
+  "bytes": 1160353,
+  "sha256": "ab80e1c0a0951cef4a4ef3c5bd78eb213718c924b71d392908435102bfd30fa4"
+ },
+ "scores/FULL784_GREEDY__hazelnut@350.npz": {
+  "bytes": 1169545,
+  "sha256": "637d753e6e45f2bfc9cfa213a2b08c6144c3ae0afd3a00ce615b959d51154558"
+ },
+ "scores/FULL784_RESERVOIR__bottle@200.npz": {
+  "bytes": 1194996,
+  "sha256": "7bcd1c8aa413a3ce2002ce38d1c93c13fb44c39531dde89428e85e6abe5260a9"
+ },
+ "scores/FULL784_RESERVOIR__bottle@300.npz": {
+  "bytes": 1194080,
+  "sha256": "98de86f6f18df5616277554da547de4d2f870153367ef7e23f1062190b065e94"
+ },
+ "scores/FULL784_RESERVOIR__bottle@350.npz": {
+  "bytes": 1194585,
+  "sha256": "0bfd16d24c006e09552fe7b3439496a90bb5cbb627d7f598febb6e5225c20792"
+ },
+ "scores/FULL784_RESERVOIR__carpet@300.npz": {
+  "bytes": 1170567,
+  "sha256": "083218a5581918bb84a1b47ee8c559f337624723bf77dfa2f58d63b661592916"
+ },
+ "scores/FULL784_RESERVOIR__carpet@350.npz": {
+  "bytes": 1170706,
+  "sha256": "6d8f90372d5e3be924b7ed5630a5e5d2495fa4ae4eba024c01ae7604cf33681b"
+ },
+ "scores/FULL784_RESERVOIR__hazelnut@350.npz": {
+  "bytes": 1180092,
+  "sha256": "e50d2ca813ac6682b5a0489b40a3518cfac3e251ae9a9e75375ca5659c6ac7b5"
+ }
+}

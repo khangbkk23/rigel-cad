@@ -1,0 +1,10 @@
+{
+  "bitwise_equal": true,
+  "unequal_keys": [],
+  "keys": 100,
+  "seconds": 2.0304035769659095,
+  "tensor_bytes": 245701632,
+  "original_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "torch": "2.10.0+cu126",
+  "scope": "Same pinned source, seed2711, dtype and CUDA environment only; original BASE remains canonical; no weights replaced"
+}

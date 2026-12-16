@@ -1,0 +1,90 @@
+{
+ "int4_triangular": {
+  "trace_ratio": 1.4290412361935263,
+  "rel_fro_moment": 0.36063523423566785,
+  "isotropic_share_of_change": 0.37223783951830547,
+  "rel_fro_W": 0.18799118199746734,
+  "per_task": {
+   "visa/candle": {
+    "trace_ratio_task": 1.2412521664347003
+   },
+   "visa/capsules": {
+    "trace_ratio_task": 1.133831614653956
+   },
+   "visa/cashew": {
+    "trace_ratio_task": 1.2360611024104644
+   },
+   "visa/chewinggum": {
+    "trace_ratio_task": 1.18250810247853
+   },
+   "visa/fryum": {
+    "trace_ratio_task": 1.2849838516672922
+   },
+   "visa/macaroni1": {
+    "trace_ratio_task": 1.4424576489454655
+   },
+   "visa/macaroni2": {
+    "trace_ratio_task": 1.4232218330899284
+   },
+   "visa/pcb1": {
+    "trace_ratio_task": 1.5517267597528537
+   },
+   "visa/pcb2": {
+    "trace_ratio_task": 1.5271080176749021
+   },
+   "visa/pcb3": {
+    "trace_ratio_task": 1.740596965011979
+   },
+   "visa/pcb4": {
+    "trace_ratio_task": 1.6156171891510718
+   },
+   "visa/pipe_fryum": {
+    "trace_ratio_task": 1.5758802662067535
+   }
+  }
+ },
+ "fp16": {
+  "trace_ratio": 1.5840897790164243,
+  "rel_fro_moment": 0.842854753242405,
+  "isotropic_share_of_change": 0.12630265829901854,
+  "rel_fro_W": 0.1980212440560885,
+  "per_task": {
+   "visa/candle": {
+    "trace_ratio_task": 1.1653910185945144
+   },
+   "visa/capsules": {
+    "trace_ratio_task": 1.1079168925010239
+   },
+   "visa/cashew": {
+    "trace_ratio_task": 1.3266831159434946
+   },
+   "visa/chewinggum": {
+    "trace_ratio_task": 1.267940060107013
+   },
+   "visa/fryum": {
+    "trace_ratio_task": 1.5886736716799719
+   },
+   "visa/macaroni1": {
+    "trace_ratio_task": 1.6670875369661384
+   },
+   "visa/macaroni2": {
+    "trace_ratio_task": 1.6110892102862937
+   },
+   "visa/pcb1": {
+    "trace_ratio_task": 1.7506196279536117
+   },
+   "visa/pcb2": {
+    "trace_ratio_task": 1.711115988669217
+   },
+   "visa/pcb3": {
+    "trace_ratio_task": 1.9809032393566994
+   },
+   "visa/pcb4": {
+    "trace_ratio_task": 1.8732833795549624
+   },
+   "visa/pipe_fryum": {
+    "trace_ratio_task": 1.7709405812222538
+   }
+  }
+ }
+}

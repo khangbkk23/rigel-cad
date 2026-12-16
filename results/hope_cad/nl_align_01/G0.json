@@ -1,0 +1,494 @@
+{
+ "decision": "G0_PASS_CONDITIONAL_G1",
+ "decision_scope": "objective feasibility and mechanical meaning only; no anomaly efficacy claim",
+ "g1_prerequisite": [
+  "build and hash seed2712 and seed2713 DINOv2 synthetic banks",
+  "lock generator roles, disjoint hosts, fixed synthetic gradient weight and controls",
+  "seal all predictions before any consumed MVTec mask read"
+ ],
+ "generators": {
+  "families": {
+   "bottle": {
+    "boundary_positive_fraction_ratio": {
+     "Q1": 0.003959577998563232,
+     "Q2": 0.004103040032466636,
+     "Q3": 0.0
+    },
+    "declared_normal_scale": 3.2897709535528117,
+    "feature_shape": [
+     320,
+     784,
+     768
+    ],
+    "file_sha256": "4042587e8cde74505bd66c4255eafb71acf6cbbd2a9432820731e847fcfcf12c",
+    "host_count": 20,
+    "host_paths_are_normal_only": true,
+    "mask_area": {
+     "Q1": {
+      "max": 0.007823456790123457,
+      "mean": 0.005110283950617284,
+      "median": 0.005135802469135802,
+      "min": 0.002528395061728395
+     },
+     "Q2": {
+      "max": 0.24010987654320987,
+      "mean": 0.05730770370370371,
+      "median": 0.05524444444444444,
+      "min": 0.004520987654320988
+     },
+     "Q3": {
+      "max": 0.1497851851851852,
+      "mean": 0.09055671604938272,
+      "median": 0.09883703703703703,
+      "min": 0.020334567901234567
+     }
+    },
+    "q2_attempts_max": 2,
+    "q2_q3_paired_mask_equality": 0.0,
+    "q3_pixel_area": {
+     "max": 121326.0,
+     "mean": 73350.94,
+     "median": 80058.0,
+     "min": 16471.0
+    }
+   },
+   "carpet": {
+    "boundary_positive_fraction_ratio": {
+     "Q1": 0.0026019681822784706,
+     "Q2": 0.003230934256891361,
+     "Q3": 0.0
+    },
+    "declared_normal_scale": 9.937234963707601,
+    "feature_shape": [
+     320,
+     784,
+     768
+    ],
+    "file_sha256": "6897b283311fbad07f0ae5fab4896c95b9c52458dfe340a5c3445f1374b846e8",
+    "host_count": 20,
+    "host_paths_are_normal_only": true,
+    "mask_area": {
+     "Q1": {
+      "max": 0.007762908935546875,
+      "mean": 0.00536585807800293,
+      "median": 0.005169391632080078,
+      "min": 0.002506256103515625
+     },
+     "Q2": {
+      "max": 0.23053264617919922,
+      "mean": 0.055344343185424805,
+      "median": 0.05283308029174805,
+      "min": 0.000431060791015625
+     },
+     "Q3": {
+      "max": 0.1453227996826172,
+      "mean": 0.08719209671020507,
+      "median": 0.08849000930786133,
+      "min": 0.020709991455078125
+     }
+    },
+    "q2_attempts_max": 2,
+    "q2_q3_paired_mask_equality": 0.0,
+    "q3_pixel_area": {
+     "max": 152382.0,
+     "mean": 91427.54,
+     "median": 92788.5,
+     "min": 21716.0
+    }
+   },
+   "hazelnut": {
+    "boundary_positive_fraction_ratio": {
+     "Q1": 0.0026598603386058565,
+     "Q2": 0.003319617600967249,
+     "Q3": 0.0
+    },
+    "declared_normal_scale": 6.2437447054926585,
+    "feature_shape": [
+     320,
+     784,
+     768
+    ],
+    "file_sha256": "c24d3a198962e8b98b5a7422397569508203b22506a3c9c415f5c9fc6d5ba334",
+    "host_count": 20,
+    "host_paths_are_normal_only": true,
+    "mask_area": {
+     "Q1": {
+      "max": 0.007798194885253906,
+      "mean": 0.0052347278594970705,
+      "median": 0.005099296569824219,
+      "min": 0.002506256103515625
+     },
+     "Q2": {
+      "max": 0.1405181884765625,
+      "mean": 0.057476987838745115,
+      "median": 0.05585479736328125,
+      "min": 0.012704849243164062
+     },
+     "Q3": {
+      "max": 0.14678573608398438,
+      "mean": 0.08390907287597656,
+      "median": 0.08338737487792969,
+      "min": 0.0229644775390625
+     }
+    },
+    "q2_attempts_max": 2,
+    "q2_q3_paired_mask_equality": 0.0,
+    "q3_pixel_area": {
+     "max": 153916.0,
+     "mean": 87985.04,
+     "median": 87438.0,
+     "min": 24080.0
+    }
+   }
+  },
+  "interpretation": [
+   "Q2 and Q3 are structurally distinct generator families, not merely seed variants",
+   "mask-area and boundary statistics differ by category and must be reported",
+   "synthetic generator artifacts remain a Goodhart risk"
+  ],
+  "source_definitions": {
+   "Q1": "feature-space Gaussian blobs; excluded from G1",
+   "Q2": "repo Perlin mask plus DTD texture, generated from train/good hosts",
+   "Q3": "CutPaste-style within-image patch transform from train/good hosts"
+  }
+ },
+ "ptag": {
+  "cells": 635,
+  "families": {
+   "C00": 54,
+   "CALM": 74,
+   "NTM": 21,
+   "P1": 27,
+   "P2": 459
+  },
+  "limitations": [
+   "frozen-detector ranking, not adaptive optimization",
+   "real AP is the consumed P1 development cohort",
+   "within-family small-headroom alignment is weaker than pooled P2 alignment"
+  ],
+  "q2": {
+   "agreement": 0.84,
+   "heldout": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.08042435094629465,
+      "delta_real": 0.3113810163294265,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.18349282771941375,
+      "delta_real": 0.5281345972818902,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.10600160786136452,
+      "delta_real": 0.3164120133725156,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.01032438946048398,
+      "delta_real": 0.024054318063024344,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.02753586088507771,
+      "delta_real": 0.11655441618433432,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.012895866507446495,
+      "delta_real": 0.05645071217556466,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.03565249709015456,
+      "delta_real": 0.16893364348121415,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.06123468673636414,
+      "delta_real": 0.2856778187760194,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.03504640164576214,
+      "delta_real": 0.17205172393081192,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.002010023644129296,
+      "delta_real": -0.017412624346466725,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 9
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.8965331159251494,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 81,
+      "tau": 0.8913580246913579
+     },
+     "P2/carpet": {
+      "cells": 54,
+      "tau": 0.9161425576519916
+     },
+     "P2/hazelnut": {
+      "cells": 81,
+      "tau": 0.8820987654320988
+     }
+    },
+    "tau_ci95": [
+     0.8489419791909311,
+     0.9052006172839506
+    ],
+    "valid": true
+   },
+   "tau": 0.5214930630136092,
+   "tau_ci": [
+    0.46750009701748785,
+    0.6539530551251943
+   ]
+  },
+  "q3": {
+   "agreement": 0.92,
+   "heldout": {
+    "agreement": 1.0,
+    "agreement_ci95": [
+     1.0,
+     1.0
+    ],
+    "contrast_detail": [
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.15222479703642308,
+      "delta_real": 0.3113810163294265,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.03793010197015175,
+      "delta_real": 0.5281345972818902,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.09489090928140786,
+      "delta_real": 0.3164120133725156,
+      "family": "P2",
+      "name": "B-D",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.01278042838927506,
+      "delta_real": 0.024054318063024344,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.007047152127383878,
+      "delta_real": 0.11655441618433432,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.009052934355031819,
+      "delta_real": 0.05645071217556466,
+      "family": "P2",
+      "name": "D2-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "bottle",
+      "delta_proxy": 0.08165459990697636,
+      "delta_real": 0.16893364348121415,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "carpet",
+      "delta_proxy": 0.02705732079025899,
+      "delta_real": 0.2856778187760194,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 6
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": 0.047420096478377166,
+      "delta_real": 0.17205172393081192,
+      "family": "P2",
+      "name": "E-C2",
+      "pairs": 9
+     },
+     {
+      "agree": true,
+      "category": "hazelnut",
+      "delta_proxy": -0.0033482864406282125,
+      "delta_real": -0.017412624346466725,
+      "family": "P2",
+      "name": "F-E",
+      "pairs": 9
+     }
+    ],
+    "contrasts_total": 12,
+    "effective": 10,
+    "mean_tau": 0.8550896808758445,
+    "qualifying": 10,
+    "strata": {
+     "P2/bottle": {
+      "cells": 81,
+      "tau": 0.945679012345679
+     },
+     "P2/carpet": {
+      "cells": 54,
+      "tau": 0.8504542278127184
+     },
+     "P2/hazelnut": {
+      "cells": 81,
+      "tau": 0.7691358024691358
+     }
+    },
+    "tau_ci95": [
+     0.8009367963351192,
+     0.8801926585915055
+    ],
+    "valid": true
+   },
+   "tau": 0.6420886555263942,
+   "tau_ci": [
+    0.5824867098656242,
+    0.6648484096865535
+   ]
+  },
+  "verdict": "SYNTHETIC_OUTER_OBJECTIVE_ADMISSIBLE"
+ },
+ "r15_interface": {
+  "bank_build_required": true,
+  "learner": "Dinomaly-B + Replay-24 R15",
+  "mechanical_path": "existing objective_s/fast interface is causal and finite; G1 must use a new fixed-objective runner",
+  "ptag_feature_shape": [
+   784,
+   768
+  ],
+  "r15_synthetic_feature_shape": null,
+  "seed2711_bank_files": {},
+  "seed2711_bank_missing": [
+   "Q2_bottle",
+   "Q2_cable",
+   "Q2_capsule",
+   "Q2_carpet",
+   "Q2_grid",
+   "Q2_hazelnut",
+   "Q2_leather",
+   "Q2_metal_nut",
+   "Q2_pill",
+   "Q2_screw",
+   "Q2_tile",
+   "Q2_toothbrush",
+   "Q2_transistor",
+   "Q2_wood",
+   "Q2_zipper",
+   "Q3_bottle",
+   "Q3_cable",
+   "Q3_capsule",
+   "Q3_carpet",
+   "Q3_grid",
+   "Q3_hazelnut",
+   "Q3_leather",
+   "Q3_metal_nut",
+   "Q3_pill",
+   "Q3_screw",
+   "Q3_tile",
+   "Q3_toothbrush",
+   "Q3_transistor",
+   "Q3_wood",
+   "Q3_zipper"
+  ],
+  "seed2712_2713_bank_present": [
+   false,
+   false
+  ],
+  "selection": "R15 is required for the decisive test; P2 is an implementation smoke only"
+ },
+ "sources": {
+  "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/khang/nlcad/bank.py": "b10ce1e2722a9b1431ffc483e21f8f0b3849d558b3a220e0cf4f3c9a1590a35c",
+  "exps/khang/nlcad/controller.py": "075bfa041e4991fdbbf6f5b9c28f43106f377df3af7e740ea1f0aacac2ca4d5a",
+  "exps/khang/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
+  "exps/khang/nlcad/objectives_s.py": "6f4fa5bd944f290bae062d2faf71ac198070bf3575e934761d82796310deeb52",
+  "exps/khang/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
+  "exps/khang/ptag/analysis.py": "57637c16b8e1b9efaf8349a62fbfb1ed1d3d12a6a2f01bcf6b0b633db9c7dcc7",
+  "exps/khang/ptag/common.py": "30265c6fb030fbc29c8869c1168509107bc31e454f0d2863434b3ffcacd636b2",
+  "exps/khang/ptag/metrics.py": "be5cacd997d6f1aa9590ae2247cb01be9d3fc3444dd3846ddfc5cbb1f86c83a0",
+  "exps/khang/ptag/synth.py": "69469e961cd29aa3110b8c15e63dad338007732a83670d85eac4aaccc849e7bf",
+  "exps/khang/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+ },
+ "task": "NL-ALIGN-01 G0"
+}

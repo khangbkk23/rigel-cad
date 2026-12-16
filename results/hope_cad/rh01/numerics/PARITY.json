@@ -1,0 +1,31 @@
+{
+ "J15_2711_final": {
+  "bf16_original_max_rel_err": 0.005919011775404215,
+  "bf16_patched_max_rel_err": 0.00585184758529067,
+  "fp32_patched_equals_original": true,
+  "fp32_patched_max_abs_diff": 0.0,
+  "nonfinite": {
+   "bf16_original": 0,
+   "bf16_patched": 0,
+   "fp32_original": 0,
+   "fp32_patched": 0
+  }
+ },
+ "R15_2712_final": {
+  "bf16_original_max_rel_err": 0.00649215979501605,
+  "bf16_patched_max_rel_err": 0.0059190550819039345,
+  "fp32_patched_equals_original": true,
+  "fp32_patched_max_abs_diff": 0.0,
+  "nonfinite": {
+   "bf16_original": 0,
+   "bf16_patched": 0,
+   "fp32_original": 0,
+   "fp32_patched": 0
+  }
+ },
+ "peak_allocated_mib": 2014.55419921875,
+ "s_per_step": {
+  "original": 0.5920968145499984,
+  "patched": 0.6739995636000004
+ }
+}

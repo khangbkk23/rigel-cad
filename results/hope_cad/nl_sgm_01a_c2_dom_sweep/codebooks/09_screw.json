@@ -1,0 +1,13 @@
+{
+ "category": "screw",
+ "codebook_sha256": "2dfc2020cadd09f87765d15da97df952a4905ac9c4e3ce2dab28df64eb73f217",
+ "encode_seconds": 64.00683951377869,
+ "fit_pool_rows": 120736,
+ "fit_rows": 100000,
+ "fit_sample_gids_sha": "eb8211d7da7a1f23209b84ed48d92ebbc9f870b378beebd2b9ef8d2deb4af640",
+ "fit_seconds": 316.33317399024963,
+ "peak_rss_gb": 3.0567245483398438,
+ "sel_nmse": 0.1487963554353491,
+ "sel_pool_rows": 120736,
+ "t": 9
+}

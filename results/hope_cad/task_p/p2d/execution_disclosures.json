@@ -1,0 +1,16 @@
+{
+  "lock_redo": {
+    "deleted_p2d_artifacts": [
+      "inheritance.json (first audit)",
+      "protocol_resolved.json (first lock)",
+      "protocol.sha256 (first lock)"
+    ],
+    "final_protocol_sha256": "182601095371de52627e8a8e2bae26299a3573f5bcf7a63a88f07c762e44d94b",
+    "first_protocol_sha256": "2de28c887c0965a5f5c1be071abb947d183fa36d797700512f73c562b3615931",
+    "reason": "the charter was updated with Stage A results after the first inheritance audit; the exclusive write_json correctly blocked the re-audit, and the first lock (2de28c88) five minutes earlier carried a stale preserved hash for the charter; no training, evaluation or anomaly read occurred before the redo"
+  },
+  "probe_first_attempt": {
+    "reason": "device mismatch in the post-loop retention summary (CPU features on CUDA learner); the 100-image loop had completed but no artifacts were written before the crash",
+    "resolution": "stacked probe images moved to CUDA; probe rerun once pre-lock"
+  }
+}

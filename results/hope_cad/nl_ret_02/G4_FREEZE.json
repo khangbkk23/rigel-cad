@@ -1,0 +1,40 @@
+{
+ "best_fixed_LOCO": "B5_fixed_schedule",
+ "chosen_primary_for_alignment": "I4",
+ "gate_Y1": {
+  "I0+GE+GN": {
+   "I1_MAE": 0.08111774559501374,
+   "LOCO_MAE": 0.082582873230733,
+   "PASS": false,
+   "best_fixed_MAE": 0.07148229254963533,
+   "categories_beating_best_fixed": 3,
+   "i_mae_le_0.95_best_fixed": false,
+   "ii_ci_vs_best_fixed_lt0": false,
+   "iii_ci_vs_I1_lt0": false,
+   "iv_loso_seeds_beating": 0,
+   "rank_only_condition": false,
+   "v_temporal_ok": false,
+   "variance_underpowered_condition": false,
+   "vi_fsb_s>=7_ok": false
+  },
+  "I4": {
+   "I1_MAE": 0.08111774559501374,
+   "LOCO_MAE": 0.07729493004243929,
+   "PASS": false,
+   "best_fixed_MAE": 0.07148229254963533,
+   "categories_beating_best_fixed": 6,
+   "i_mae_le_0.95_best_fixed": false,
+   "ii_ci_vs_best_fixed_lt0": false,
+   "iii_ci_vs_I1_lt0": false,
+   "iv_loso_seeds_beating": 3,
+   "rank_only_condition": false,
+   "v_temporal_ok": false,
+   "variance_underpowered_condition": false,
+   "vi_fsb_s>=7_ok": false
+  }
+ },
+ "missing_primary": 0,
+ "n_events": 187,
+ "predictions_sha256": "d21eafb8f60eb5f09cb3f25892fd93be853bb3277b187283db94e3bfe2584087",
+ "utc": "2026-11-05T23:51:52Z"
+}

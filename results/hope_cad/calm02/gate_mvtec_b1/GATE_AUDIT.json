@@ -1,0 +1,21 @@
+{
+  "max_abs_ap_vs_sklearn": 2.220446049250313e-16,
+  "max_abs_image_auroc_vs_sklearn": 1.1102230246251565e-16,
+  "max_abs_pooled_ap_vs_sklearn": 1.1102230246251565e-16,
+  "p1_max_abs_diff_6dp": 0.0,
+  "p1_published": {
+    "bottle": 0.780498,
+    "carpet": 0.690916,
+    "hazelnut": 0.707176,
+    "macro": 0.726197,
+    "pooled": 0.600111
+  },
+  "p1_reproduction": {
+    "bottle": 0.780497957374199,
+    "carpet": 0.6909158668236268,
+    "hazelnut": 0.7071762990948866,
+    "macro": 0.7261967077642374,
+    "pooled": 0.6001113623163606
+  },
+  "pass": true
+}

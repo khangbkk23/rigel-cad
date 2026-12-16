@@ -1,0 +1,7 @@
+{
+  "stage": 10,
+  "category": "capsule",
+  "pixel_ap": 0.52111250370298,
+  "image_auroc": 0.8169126445951336,
+  "scores_sha256": "53fcd84ee6070334cd3e018962927cedbd307fcaa23d29be1bcf286f56434efb"
+}

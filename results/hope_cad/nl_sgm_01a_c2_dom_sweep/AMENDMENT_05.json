@@ -1,0 +1,8 @@
+{
+ "amendment": 5,
+ "protocol_change": false,
+ "reason": "Scheduling only. Two GPU FPS processes shared one GPU at ~10.5 ms/step. Forecast remaining FPS work: B4 ~100e9 row-steps, B2 ~45e9. DOM_PQ_B2 is stopped during boundary t=2 (nothing written) and resumed from its boundary t=1 on the canonical CPU function (no --gpu) while the CPU is idle, leaving the GPU to DOM_PQ_B4. DOM_PQ_B2 boundary t=1 was computed on the amendment-04 GPU path (recorded in its boundary file).",
+ "sources": {},
+ "test_data_opened_before": false,
+ "utc": "2026-11-11T19:51:56Z"
+}

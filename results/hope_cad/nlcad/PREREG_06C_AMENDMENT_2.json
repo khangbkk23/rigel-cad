@@ -1,0 +1,33 @@
+{
+ "archived_preflight": {
+  "from": "PREFLIGHT_06C.json",
+  "projected_gpu_h": 3.555404151156153,
+  "sha256": "fd6e25fbeaa2b09c4cf39e678c7a88a5a141cee5d7a78f1286f98ab092e39c65",
+  "status": "HOLD_BUDGET",
+  "to": "PREFLIGHT_06C.hold_budget_1.json"
+ },
+ "authorization": "Owner task of 2026-10-29 (protocols/task_nlcad_06c_execution_and_shock_audit.md, sha recorded below): 'There is no fixed GPU-hour budget cap for this authorization. Complete the scientifically justified, preregistered experiment regardless of whether it takes 2, 4, 6 or more GPU-hours, subject to machine resource availability, numerical integrity, operational safety and reproducibility.' and 'Do not impose a new arbitrary GPU-hours stop.' Applies only to completing the registered NLCAD-06C experiment. Task file sha256: 7ff461d3f31593849eab42c04f2c31b19e6e76f1a970c03b79d18a44911d9182",
+ "budget": {
+  "cap_gpu_h": null,
+  "previous": {
+   "cap_gpu_h": 3.0,
+   "stop_h": 3.4
+  },
+  "stop_h": null
+ },
+ "code_change": "budget() reads the latest budget amendment; gate, preflight and train honour it (None = no cap, no cumulative-time stop); amend-budget command",
+ "kind": "budget (owner authorization)",
+ "prereg_sha256": "b500a7ba8ca06341f4c933f16f00a31088e6ff122490b8ff504841996e294d80",
+ "previous_amendments": {
+  "PREREG_06C_AMENDMENT_1.json": "f16b5a82f2a9f095a758b430d7ef06bb86ef20f75cdf91cbc90fd647994b690a"
+ },
+ "results_seen_before_amendment": "preflight only (integrity and timing); no 06C training or evaluation exists",
+ "sources": {
+  "exps/khang/nlcad/anchor_06c.py": {
+   "amended_sha256": "7cab6fb3fdaf682c42efb013804d7dca1c2bee4f840498621bd92363c3e8e9a8",
+   "locked_sha256": "b464f7e2d94e40391e46819110e9d4573e2c339bf4fbb255a8f8b3c99cc57a07"
+  }
+ },
+ "unchanged": "arms, lambda, seeds, stages, steps, objectives, data, sampling, checkpoint lineage, O6' cohort, measurements, rules, decision code, tolerances; integrity / numerical / resource-safety stops",
+ "utc": "2026-10-29T05:02:55.879449+00:00"
+}

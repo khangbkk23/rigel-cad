@@ -1,0 +1,182 @@
+{
+  "bank_report": {
+    "FROZEN_FIRST": {
+      "occupied": 1600,
+      "capacity": 2702,
+      "composition_by_arrival_category": {
+        "bottle": 1600
+      },
+      "occupied_payload_bytes": 4915200,
+      "nearest_other_distance": {
+        "min": 0.30014521391929483,
+        "q10": 0.8293940315387638,
+        "median": 3.0455827815630054,
+        "mean": 3.0049101587593134,
+        "q90": 4.932303485210638,
+        "max": 11.182389199474338
+      }
+    },
+    "RESERVOIR": {
+      "occupied": 2716,
+      "capacity": 2716,
+      "composition_by_arrival_category": {
+        "hazelnut": 793,
+        "carpet": 778,
+        "bottle": 1145
+      },
+      "occupied_payload_bytes": 8343552
+    },
+    "STREAM_GREEDY": {
+      "occupied": 2702,
+      "capacity": 2702,
+      "composition_by_arrival_category": {
+        "carpet": 1600,
+        "hazelnut": 826,
+        "bottle": 276
+      },
+      "occupied_payload_bytes": 8300544,
+      "nearest_other_distance": {
+        "min": 5.599559043162358,
+        "q10": 5.798027426103688,
+        "median": 10.22797423709494,
+        "mean": 9.657515918447421,
+        "q90": 12.36688826420044,
+        "max": 21.44399391558925
+      }
+    },
+    "WITNESS_PROTECTED": {
+      "occupied": 2350,
+      "capacity": 2350,
+      "composition_by_arrival_category": {
+        "carpet": 1600,
+        "hazelnut": 612,
+        "bottle": 138
+      },
+      "occupied_payload_bytes": 7219200,
+      "nearest_other_distance": {
+        "min": 2.2480217767952992,
+        "q10": 6.641587015373853,
+        "median": 10.493132556540445,
+        "mean": 10.274488527100493,
+        "q90": 12.526675187515373,
+        "max": 21.44399391558925
+      }
+    }
+  },
+  "functional_bank_size_final": {
+    "STREAM_GREEDY": {
+      "distinct_nearest_rows_all_3840_queries": 1261,
+      "distinct_nearest_rows_score_critical_420": 216,
+      "rows_for_50pct_of_score_critical": 35,
+      "rows_for_90pct_of_score_critical": 174,
+      "rows_for_100pct_of_score_critical": 216,
+      "swap_tolerance_d2_minus_d1": {
+        "median": 0.32866602418945234,
+        "mean": 0.5139991899667546,
+        "q10": 0.04715791179358888,
+        "q90": 1.2155859098345776,
+        "fraction_below_1e-6": 0.0,
+        "fraction_below_0p1pct_of_d1": 0.026041666666666668
+      }
+    },
+    "WITNESS_PROTECTED": {
+      "distinct_nearest_rows_all_3840_queries": 1153,
+      "distinct_nearest_rows_score_critical_420": 209,
+      "rows_for_50pct_of_score_critical": 29,
+      "rows_for_90pct_of_score_critical": 167,
+      "rows_for_100pct_of_score_critical": 209,
+      "swap_tolerance_d2_minus_d1": {
+        "median": 0.28287119080994927,
+        "mean": 0.4298512032497384,
+        "q10": 0.046009455852019085,
+        "q90": 0.9318375795213789,
+        "fraction_below_1e-6": 0.0,
+        "fraction_below_0p1pct_of_d1": 0.02421875
+      }
+    }
+  },
+  "c_versus_d_functional_equivalence": {
+    "per_query_absolute_distance_difference": {
+      "mean": 0.1399286871779591,
+      "median": 0.0,
+      "q90": 0.495606522307314,
+      "max": 1.7930212116580666,
+      "fraction_below_1e-9": 0.57265625
+    },
+    "registered_macro_difference_C_minus_D": -0.0010605230266729215
+  },
+  "capacity_curve_registered_readout": {
+    "full_bank_2702": 1.149342915453741,
+    "2350": {
+      "random_subset_mean": 1.1546846824050165,
+      "random_subset_min": 1.1533092666353582,
+      "random_subset_max": 1.15682834873287,
+      "fraction_of_final_bank": 0.8697261287934863,
+      "farthest_point_subset": 1.149973439423719
+    },
+    "2000": {
+      "random_subset_mean": 1.1627110099799352,
+      "random_subset_min": 1.1592154572145101,
+      "random_subset_max": 1.173771849580051,
+      "fraction_of_final_bank": 0.7401924500370096,
+      "farthest_point_subset": 1.1537698679451445
+    },
+    "1700": {
+      "random_subset_mean": 1.1724349846313282,
+      "random_subset_min": 1.1677027929815986,
+      "random_subset_max": 1.179372356024661,
+      "fraction_of_final_bank": 0.6291635825314582,
+      "farthest_point_subset": 1.1557151842660394
+    },
+    "1350": {
+      "random_subset_mean": 1.1820694203016646,
+      "random_subset_min": 1.1757158929291143,
+      "random_subset_max": 1.1917553009596225,
+      "fraction_of_final_bank": 0.4996299037749815,
+      "farthest_point_subset": 1.1611768694543159
+    },
+    "1000": {
+      "random_subset_mean": 1.1989775664254652,
+      "random_subset_min": 1.192351969856446,
+      "random_subset_max": 1.2052642604729802,
+      "fraction_of_final_bank": 0.3700962250185048,
+      "farthest_point_subset": 1.1678608088363847
+    },
+    "700": {
+      "random_subset_mean": 1.2193846042674659,
+      "random_subset_min": 1.21301994189085,
+      "random_subset_max": 1.2310965433130583,
+      "fraction_of_final_bank": 0.25906735751295334,
+      "farthest_point_subset": 1.1757222949149584
+    },
+    "400": {
+      "random_subset_mean": 1.2460123221849417,
+      "random_subset_min": 1.2342051940131042,
+      "random_subset_max": 1.250673427189816,
+      "fraction_of_final_bank": 0.14803849000740193,
+      "farthest_point_subset": 1.1960186089683476
+    },
+    "200": {
+      "random_subset_mean": 1.2935173489096279,
+      "random_subset_min": 1.275205948554028,
+      "random_subset_max": 1.3080373762621262,
+      "fraction_of_final_bank": 0.07401924500370097,
+      "farthest_point_subset": 1.2366035741086499
+    },
+    "100": {
+      "random_subset_mean": 1.3424209850724853,
+      "random_subset_min": 1.3214472342837593,
+      "random_subset_max": 1.3854814394947155,
+      "fraction_of_final_bank": 0.037009622501850484,
+      "farthest_point_subset": 1.2814795656365576
+    },
+    "50": {
+      "random_subset_mean": 1.4041587145359427,
+      "random_subset_min": 1.3747697719341054,
+      "random_subset_max": 1.431371139937663,
+      "fraction_of_final_bank": 0.018504811250925242,
+      "farthest_point_subset": 1.354149497629025
+    }
+  },
+  "notes": "static read-only diagnostic on frozen final banks; subset selection never uses probe information; not a P0 arm and cannot change the P0 gate"
+}

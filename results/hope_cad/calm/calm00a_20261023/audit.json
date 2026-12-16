@@ -1,0 +1,470 @@
+{
+ "checks": {
+  "ap_tolerance": 1e-09,
+  "passed": true,
+  "vir_tolerance": 1e-12
+ },
+ "groups": {
+  "FULL784_GREEDY__bottle@200": {
+   "ap": {
+    "00": 0.8144013196406359,
+    "01": 0.8144013196406359,
+    "10": 0.750319240292004,
+    "11": 0.7498370126931431,
+    "oracle": 0.750319240292004
+   },
+   "role": "first_transition",
+   "shapley": {
+    "eviction": -0.06432319314806234,
+    "eviction_first": -0.06408207934863186,
+    "eviction_second": -0.06456430694749282,
+    "interaction": -0.00048222759886096256,
+    "intrusion": -0.00024111379943048128,
+    "intrusion_first": 0.0,
+    "intrusion_second": -0.00048222759886096256,
+    "shapley_sum": -0.06456430694749282,
+    "total": -0.06456430694749282
+   },
+   "vir": {
+    "affected_defect_fraction": 0.0008928571428571428,
+    "affected_defect_patches": 7,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.0010204081632653062,
+    "foreign_rate_normal": 0.0,
+    "max_restoration": 0.8646832252121452,
+    "mean_restoration": 0.5004666707583816,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.0008928571428571428,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_GREEDY__bottle@300": {
+   "ap": {
+    "00": 0.8144013196406359,
+    "01": 0.8140457413872325,
+    "10": 0.7544242269076386,
+    "11": 0.7469195426700088,
+    "oracle": 0.7544242269076386
+   },
+   "role": "primary",
+   "shapley": {
+    "eviction": -0.06355164572511052,
+    "eviction_first": -0.05997709273299734,
+    "eviction_second": -0.0671261987172237,
+    "interaction": -0.007149105984226356,
+    "intrusion": -0.003930131245516555,
+    "intrusion_first": -0.0003555782534033769,
+    "intrusion_second": -0.007504684237629733,
+    "shapley_sum": -0.06748177697062707,
+    "total": -0.06748177697062707
+   },
+   "vir": {
+    "affected_defect_fraction": 0.02346938775510204,
+    "affected_defect_patches": 184,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.026403061224489797,
+    "foreign_rate_normal": 0.0007653061224489796,
+    "max_restoration": 1.4557833102584397,
+    "mean_restoration": 0.251614080421952,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.02346938775510204,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_GREEDY__bottle@350": {
+   "ap": {
+    "00": 0.8144013196406359,
+    "01": 0.8134584234627009,
+    "10": 0.7542958211222952,
+    "11": 0.780497957374199,
+    "oracle": 0.7867807754482442
+   },
+   "role": "descriptive_reacquisition",
+   "shapley": {
+    "eviction": -0.04653298230342129,
+    "eviction_first": -0.06010549851834068,
+    "eviction_second": -0.032960466088501894,
+    "interaction": 0.02714503242983879,
+    "intrusion": 0.012629620036984424,
+    "intrusion_first": -0.0009428961779349709,
+    "intrusion_second": 0.026202136251903818,
+    "shapley_sum": -0.033903362266436865,
+    "total": -0.033903362266436865
+   },
+   "vir": {
+    "affected_defect_fraction": 0.012372448979591836,
+    "affected_defect_patches": 97,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.013903061224489796,
+    "foreign_rate_normal": 0.0005102040816326531,
+    "max_restoration": 1.3472180734909323,
+    "mean_restoration": 0.21232678284034842,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.012372448979591836,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_GREEDY__carpet@300": {
+   "ap": {
+    "00": 0.7064917992566587,
+    "01": 0.7019768533800307,
+    "10": 0.7141984811114016,
+    "11": 0.6942799403663507,
+    "oracle": 0.7141702344034208
+   },
+   "role": "primary",
+   "shapley": {
+    "eviction": 4.884420531425793e-06,
+    "eviction_first": 0.007706681854742881,
+    "eviction_second": -0.007696913013680029,
+    "interaction": -0.01540359486842291,
+    "intrusion": -0.012216743310839495,
+    "intrusion_first": -0.00451494587662804,
+    "intrusion_second": -0.01991854074505095,
+    "shapley_sum": -0.01221185889030807,
+    "total": -0.01221185889030807
+   },
+   "vir": {
+    "affected_defect_fraction": 0.0067602040816326535,
+    "affected_defect_patches": 53,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.008035714285714285,
+    "foreign_rate_normal": 0.002551020408163265,
+    "max_restoration": 1.190413265445411,
+    "mean_restoration": 0.29476116240017963,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.0067602040816326535,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_GREEDY__carpet@350": {
+   "ap": {
+    "00": 0.7064917992566587,
+    "01": 0.7019768533800307,
+    "10": 0.7110244536947323,
+    "11": 0.6909158668236268,
+    "oracle": 0.7109967272191706
+   },
+   "role": "descriptive",
+   "shapley": {
+    "eviction": -0.00326416605916513,
+    "eviction_first": 0.004532654438073602,
+    "eviction_second": -0.011060986556403862,
+    "interaction": -0.015593640994477465,
+    "intrusion": -0.012311766373866773,
+    "intrusion_first": -0.00451494587662804,
+    "intrusion_second": -0.020108586871105505,
+    "shapley_sum": -0.015575932433031903,
+    "total": -0.015575932433031903
+   },
+   "vir": {
+    "affected_defect_fraction": 0.00701530612244898,
+    "affected_defect_patches": 55,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.008290816326530613,
+    "foreign_rate_normal": 0.002551020408163265,
+    "max_restoration": 1.190413265445411,
+    "mean_restoration": 0.3141113452561018,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.00701530612244898,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_GREEDY__hazelnut@350": {
+   "ap": {
+    "00": 0.7072179073951462,
+    "01": 0.7072179073951462,
+    "10": 0.7071762990948866,
+    "11": 0.7071762990948866,
+    "oracle": 0.7042187185847764
+   },
+   "role": "primary",
+   "shapley": {
+    "eviction": -4.160830025967677e-05,
+    "eviction_first": -4.160830025967677e-05,
+    "eviction_second": -4.160830025967677e-05,
+    "interaction": 0.0,
+    "intrusion": 0.0,
+    "intrusion_first": 0.0,
+    "intrusion_second": 0.0,
+    "shapley_sum": -4.160830025967677e-05,
+    "total": -4.160830025967677e-05
+   },
+   "vir": {
+    "affected_defect_fraction": 0.0014030612244897958,
+    "affected_defect_patches": 11,
+    "affected_normal_patches": 15,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.0014030612244897958,
+    "foreign_rate_normal": 0.002423469387755102,
+    "max_restoration": 4.015634989086946,
+    "mean_restoration": 2.329398742567179,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.0014030612244897958,
+    "violating_rate_normal": 0.001913265306122449,
+    "vir": 0.7333333333333333
+   }
+  },
+  "FULL784_RESERVOIR__bottle@200": {
+   "ap": {
+    "00": 0.8164179874272942,
+    "01": 0.8212685508158836,
+    "10": 0.8084248467735508,
+    "11": 0.8131146704383022,
+    "oracle": 0.8084248467735508
+   },
+   "role": "first_transition",
+   "shapley": {
+    "eviction": -0.008073510515662408,
+    "eviction_first": -0.007993140653743458,
+    "eviction_second": -0.008153880377581357,
+    "interaction": -0.00016073972383789936,
+    "intrusion": 0.004770193526670408,
+    "intrusion_first": 0.004850563388589357,
+    "intrusion_second": 0.004689823664751458,
+    "shapley_sum": -0.003303316988992,
+    "total": -0.003303316988992
+   },
+   "vir": {
+    "affected_defect_fraction": 0.007142857142857143,
+    "affected_defect_patches": 56,
+    "affected_normal_patches": 2,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.007142857142857143,
+    "foreign_rate_normal": 0.00025510204081632655,
+    "max_restoration": 0.8022979560325236,
+    "mean_restoration": 0.2887986951965596,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.007142857142857143,
+    "violating_rate_normal": 0.00025510204081632655,
+    "vir": 27.999999999999996
+   }
+  },
+  "FULL784_RESERVOIR__bottle@300": {
+   "ap": {
+    "00": 0.8164179874272942,
+    "01": 0.8159929920240026,
+    "10": 0.7943396242930483,
+    "11": 0.7985264127146329,
+    "oracle": 0.7943396242930483
+   },
+   "role": "primary",
+   "shapley": {
+    "eviction": -0.019772471221807808,
+    "eviction_first": -0.022078363134245937,
+    "eviction_second": -0.01746657930936968,
+    "interaction": 0.004611783824876259,
+    "intrusion": 0.001880896509146468,
+    "intrusion_first": -0.0004249954032916614,
+    "intrusion_second": 0.004186788421584597,
+    "shapley_sum": -0.01789157471266134,
+    "total": -0.01789157471266134
+   },
+   "vir": {
+    "affected_defect_fraction": 0.026020408163265306,
+    "affected_defect_patches": 204,
+    "affected_normal_patches": 7,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.02691326530612245,
+    "foreign_rate_normal": 0.0016581632653061224,
+    "max_restoration": 8.698626159802755,
+    "mean_restoration": 0.7060919549418636,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.026020408163265306,
+    "violating_rate_normal": 0.0008928571428571428,
+    "vir": 29.142857142857142
+   }
+  },
+  "FULL784_RESERVOIR__bottle@350": {
+   "ap": {
+    "00": 0.8164179874272942,
+    "01": 0.8196855694961778,
+    "10": 0.7957501430949373,
+    "11": 0.8127281362974978,
+    "oracle": 0.8095948732390297
+   },
+   "role": "descriptive_reacquisition",
+   "shapley": {
+    "eviction": -0.013812638765518415,
+    "eviction_first": -0.02066784433235691,
+    "eviction_second": -0.006957433198679919,
+    "interaction": 0.013710411133676992,
+    "intrusion": 0.010122787635722053,
+    "intrusion_first": 0.0032675820688835566,
+    "intrusion_second": 0.01697799320256055,
+    "shapley_sum": -0.003689851129796362,
+    "total": -0.003689851129796362
+   },
+   "vir": {
+    "affected_defect_fraction": 0.024744897959183672,
+    "affected_defect_patches": 194,
+    "affected_normal_patches": 7,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.025127551020408163,
+    "foreign_rate_normal": 0.0014030612244897958,
+    "max_restoration": 8.698626159802755,
+    "mean_restoration": 0.7592420943793874,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.024744897959183672,
+    "violating_rate_normal": 0.0008928571428571428,
+    "vir": 27.71428571428571
+   }
+  },
+  "FULL784_RESERVOIR__carpet@300": {
+   "ap": {
+    "00": 0.7153237391562317,
+    "01": 0.7069423521171403,
+    "10": 0.7172948587144417,
+    "11": 0.7076725195255615,
+    "oracle": 0.7217125521120001
+   },
+   "role": "primary",
+   "shapley": {
+    "eviction": 0.0013506434833155945,
+    "eviction_first": 0.001971119558209944,
+    "eviction_second": 0.0007301674084212451,
+    "interaction": -0.0012409521497886988,
+    "intrusion": -0.009001863113985764,
+    "intrusion_first": -0.008381387039091415,
+    "intrusion_second": -0.009622339188880114,
+    "shapley_sum": -0.00765121963067017,
+    "total": -0.00765121963067017
+   },
+   "vir": {
+    "affected_defect_fraction": 0.004209183673469388,
+    "affected_defect_patches": 33,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.004209183673469388,
+    "foreign_rate_normal": 0.0,
+    "max_restoration": 1.1499961445115616,
+    "mean_restoration": 0.46826004528058296,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.004209183673469388,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_RESERVOIR__carpet@350": {
+   "ap": {
+    "00": 0.7153237391562317,
+    "01": 0.7081581554451174,
+    "10": 0.7271877631035326,
+    "11": 0.7175833227142794,
+    "oracle": 0.7319392775694614
+   },
+   "role": "descriptive",
+   "shapley": {
+    "eviction": 0.010644595608231444,
+    "eviction_first": 0.011864023947300906,
+    "eviction_second": 0.009425167269161983,
+    "interaction": -0.002438856678138923,
+    "intrusion": -0.008385012050183771,
+    "intrusion_first": -0.0071655837111143095,
+    "intrusion_second": -0.009604440389253233,
+    "shapley_sum": 0.002259583558047673,
+    "total": 0.002259583558047673
+   },
+   "vir": {
+    "affected_defect_fraction": 0.004336734693877551,
+    "affected_defect_patches": 34,
+    "affected_normal_patches": 0,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.004336734693877551,
+    "foreign_rate_normal": 0.0,
+    "max_restoration": 1.1499961445115616,
+    "mean_restoration": 0.43326718646006485,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.004336734693877551,
+    "violating_rate_normal": 0.0,
+    "vir": Infinity
+   }
+  },
+  "FULL784_RESERVOIR__hazelnut@350": {
+   "ap": {
+    "00": 0.5946667628541544,
+    "01": 0.5946667634202791,
+    "10": 0.5894343850352839,
+    "11": 0.5894343855877922,
+    "oracle": 0.5842925808854526
+   },
+   "role": "primary",
+   "shapley": {
+    "eviction": -0.005232377825678758,
+    "eviction_first": -0.005232377818870537,
+    "eviction_second": -0.0052323778324869785,
+    "interaction": -1.3616441307817695e-11,
+    "intrusion": 5.59316482018346e-10,
+    "intrusion_first": 5.661247026722549e-10,
+    "intrusion_second": 5.525082613644372e-10,
+    "shapley_sum": -0.005232377266362276,
+    "total": -0.005232377266362276
+   },
+   "vir": {
+    "affected_defect_fraction": 0.002295918367346939,
+    "affected_defect_patches": 18,
+    "affected_normal_patches": 16,
+    "defect_patches": 7840,
+    "foreign_rate_defect": 0.004081632653061225,
+    "foreign_rate_normal": 0.005612244897959183,
+    "max_restoration": 1.3323482501611679,
+    "mean_restoration": 0.2781562508154649,
+    "normal_patches": 7840,
+    "violating_rate_defect": 0.002295918367346939,
+    "violating_rate_normal": 0.0020408163265306124,
+    "vir": 1.125
+   }
+  }
+ },
+ "max_ap_diff": 0.0,
+ "radius_diff": {
+  "bottle": 0.0,
+  "carpet": 0.0,
+  "hazelnut": 0.0
+ },
+ "run": "results/hope_cad/calm/calm00a_20261023",
+ "schema": "calm00a_audit_v1",
+ "shapley": {
+  "FULL784_GREEDY": {
+   "eviction": -0.02119612320161292,
+   "eviction_first": -0.01743733972617138,
+   "eviction_second": -0.024954906677054467,
+   "groups": [
+    "bottle@300",
+    "carpet@300",
+    "hazelnut@350"
+   ],
+   "interaction": -0.007517566950883088,
+   "intrusion": -0.00538229151878535,
+   "intrusion_first": -0.0016235080433438058,
+   "intrusion_second": -0.009141074994226894,
+   "total": -0.026578414720398274
+  },
+  "FULL784_RESERVOIR": {
+   "eviction": -0.00788473518805699,
+   "eviction_first": -0.008446540464968844,
+   "eviction_second": -0.007322929911145137,
+   "groups": [
+    "bottle@300",
+    "carpet@300",
+    "hazelnut@350"
+   ],
+   "interaction": 0.0011236105538237062,
+   "intrusion": -0.002373655348507605,
+   "intrusion_first": -0.002935460625419458,
+   "intrusion_second": -0.0018118500715957515,
+   "total": -0.010258390536564596
+  }
+ },
+ "vir_max_diff": 0.0
+}

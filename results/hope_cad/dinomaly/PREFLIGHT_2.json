@@ -1,0 +1,118 @@
+{
+ "cap_gib": 2.6,
+ "decoder_steps": {
+  "base_bf16_ckpt_m4": {
+   "finite": true,
+   "loss_first_last": [
+    1.0318052768707275,
+    0.20593568682670593
+   ],
+   "oom": false,
+   "peak_allocated_mib": 1587.02294921875,
+   "peak_reserved_mib": 1758.0,
+   "seconds_per_step": 0.5418966168999759
+  },
+  "base_bf16_ckpt_m8": {
+   "finite": true,
+   "loss_first_last": [
+    1.0317903757095337,
+    0.19923491775989532
+   ],
+   "oom": false,
+   "peak_allocated_mib": 1881.86279296875,
+   "peak_reserved_mib": 2014.0,
+   "seconds_per_step": 0.5614781814497292
+  },
+  "base_bf16_m4": {
+   "message": "CUDA out of memory. Tried to allocate 68.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.32 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.60",
+   "oom": true
+  },
+  "base_fp32_ckpt_m4": {
+   "finite": true,
+   "loss_first_last": [
+    1.032012939453125,
+    0.1982259750366211
+   ],
+   "oom": false,
+   "peak_allocated_mib": 1793.06005859375,
+   "peak_reserved_mib": 1940.0,
+   "seconds_per_step": 1.1962967581997872
+  },
+  "base_tf32_ckpt_m4": {
+   "finite": true,
+   "loss_first_last": [
+    1.0320286750793457,
+    0.2054935246706009
+   ],
+   "oom": false,
+   "peak_allocated_mib": 1793.06005859375,
+   "peak_reserved_mib": 1940.0,
+   "seconds_per_step": 0.9004427381000824
+  },
+  "small_bf16_ckpt_shape_only": {
+   "finite": true,
+   "loss_first_last": [
+    0.9972720742225647,
+    0.5970592498779297
+   ],
+   "oom": false,
+   "peak_allocated_mib": 961.615234375,
+   "peak_reserved_mib": 1070.0,
+   "seconds_per_step": 0.22719726895002168
+  },
+  "small_bf16_shape_only": {
+   "message": "CUDA out of memory. Tried to allocate 134.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.38 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.6",
+   "oom": true
+  },
+  "small_fp32_m8_shape_only": {
+   "finite": true,
+   "loss_first_last": [
+    0.997076153755188,
+    0.5968484878540039
+   ],
+   "oom": false,
+   "peak_allocated_mib": 2261.888671875,
+   "peak_reserved_mib": 2382.0,
+   "seconds_per_step": 0.35267792014992666
+  },
+  "small_tf32_ckpt_shape_only": {
+   "finite": true,
+   "loss_first_last": [
+    0.9970672130584717,
+    0.596979022026062
+   ],
+   "oom": false,
+   "peak_allocated_mib": 1392.66015625,
+   "peak_reserved_mib": 1588.0,
+   "seconds_per_step": 0.37040878044981584
+  }
+ },
+ "gpu": {
+  "bf16": true,
+  "cuda": "12.6",
+  "free_bytes": 2783969280,
+  "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 3024 MiB, 560.94",
+  "python": "3.11.17",
+  "torch": "2.10.0+cu126",
+  "total_bytes": 6438780928
+ },
+ "inputs": [
+  "bottle/train/good/044.png",
+  "bottle/train/good/019.png",
+  "bottle/train/good/093.png",
+  "bottle/train/good/090.png",
+  "bottle/train/good/071.png",
+  "bottle/train/good/069.png",
+  "bottle/train/good/037.png",
+  "bottle/train/good/095.png",
+  "bottle/train/good/053.png",
+  "bottle/train/good/091.png",
+  "bottle/train/good/081.png",
+  "bottle/train/good/042.png",
+  "bottle/train/good/080.png",
+  "bottle/train/good/085.png",
+  "bottle/train/good/074.png",
+  "bottle/train/good/056.png"
+ ],
+ "note": "normal training identities only"
+}

@@ -1,0 +1,31 @@
+{
+ "gate_inputs": {
+  "exactness": "certified band argument + brute-force tests; BM1 screen error <= 1.1% of bound",
+  "tests": "24/24 passed (tests/pytest_v3.txt)"
+ },
+ "gate_reasons": [
+  "BM2 A3_greedy_2500: projection 3.4 h (x1.3) > per-arm cap 3 h",
+  "BM2 A8_cadic_10000: projection 6.0 h (x1.3) > per-arm cap 3 h",
+  "BM2 A9_calm_l1_9684: measured LOWER BOUND 4.0 h > per-arm cap 3 h",
+  "BM2b X=A2_cadic: measured LOWER BOUND 17.9 h > per-arm cap 3 h",
+  "BM2b X=A3_greedy: measured LOWER BOUND 39.2 h > per-arm cap 3 h",
+  "CUDA microbench (owner allowed CUDA, RAM 12 GB): canonical closest-pair rule at 75,121 rows still 22-34 s/image (CPU-side bookkeeping ~40 ms/replacement); A9 ~2.5-4.0 s/image -> ~3.2 h projected",
+  "full A0-A10/B1-B8 matrix cannot fit 16 h total / 3 h per arm on CPU or CUDA"
+ ],
+ "not_performed": [
+  "LOCK.json",
+  "A0/A1 oracle",
+  "Stage A/B arms",
+  "X selection",
+  "EVAL",
+  "seal"
+ ],
+ "phase": "P1",
+ "protocol": "original full-arm (plan \u00a71-\u00a712)",
+ "scientific_status": "No outcome was computed; no headroom, retention or NL claim of any kind.",
+ "subreason": "PREFLIGHT_BLOCKED",
+ "successor": "NL-SGM-01A-AM02 minimal historical-support retention (separate, versioned amendment; protocols/plans/nl_sgm_01a_am02_plan.md; results/hope_cad/nl_sgm_01a_am02/)",
+ "task": "NL-SGM-01A",
+ "utc": "2026-11-06T10:58:24Z",
+ "verdict": "SGM01A_BLOCKED"
+}

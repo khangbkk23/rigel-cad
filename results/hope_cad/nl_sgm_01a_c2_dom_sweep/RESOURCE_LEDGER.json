@@ -1,0 +1,375 @@
+{
+ "arms": {
+  "DOM_PQ_B1": {
+   "ambiguous_changed_gpu_top1": 1,
+   "ambiguous_distinct": 2,
+   "ambiguous_steps": 4,
+   "boundary_seconds_total": 8626.240943193436,
+   "eval_cells_computed": 120,
+   "eval_cells_reused": 0,
+   "eval_seconds_computed_cells": 3347.6660192012787,
+   "final_persistent_bytes": 7679944,
+   "final_rows": 17640,
+   "fps_impl_calls": {
+    "cpu_canonical": 105,
+    "gpu_certified": 10,
+    "gpu_certified_exact_ties": 4
+   },
+   "fps_update_seconds_total": 8195.578478336334,
+   "nn_ms_per_image_final_stage_mean": 84.17314990877075,
+   "stream_peak_rss_gb": 2.9765281677246094,
+   "stream_vram_peak_gb": 0.754807296,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.021739130434782608,
+    "cable": 0.03446052862919768,
+    "capsule": 0.05481750804083345,
+    "carpet": 0.07779835935432654,
+    "grid": 0.10394201873784692,
+    "hazelnut": 0.13395603143866044,
+    "leather": 0.16874730951356004,
+    "metal_nut": 0.2095883086793798,
+    "pill": 0.2581778265642152,
+    "screw": 0.3169811320754717,
+    "tile": 0.38953295793309045,
+    "toothbrush": 0.4813753581661891,
+    "transistor": 0.6015345268542199,
+    "wood": 0.764629388816645,
+    "zipper": 1.0
+   }
+  },
+  "DOM_PQ_B2": {
+   "ambiguous_changed_gpu_top1": 2,
+   "ambiguous_distinct": 1,
+   "ambiguous_steps": 4,
+   "boundary_seconds_total": 9370.170544862747,
+   "eval_cells_computed": 119,
+   "eval_cells_reused": 1,
+   "eval_seconds_computed_cells": 1685.8503749370575,
+   "final_persistent_bytes": 15359984,
+   "final_rows": 93680,
+   "fps_impl_calls": {
+    "cpu_canonical": 117,
+    "gpu_certified_exact_ties": 1
+   },
+   "fps_update_seconds_total": 9143.709302902222,
+   "nn_ms_per_image_final_stage_mean": 37.435154492707944,
+   "stream_peak_rss_gb": 2.6024856567382812,
+   "stream_vram_peak_gb": 1.5213696,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.11546140195208518,
+    "cable": 0.08657444626174701,
+    "capsule": 0.13346439026474924,
+    "carpet": 0.18302760358670808,
+    "grid": 0.2355026016137546,
+    "hazelnut": 0.29110147764881367,
+    "leather": 0.35021310004486317,
+    "metal_nut": 0.41313839640116434,
+    "pill": 0.4802368501999385,
+    "screw": 0.5519710093689234,
+    "tile": 0.6287756745871929,
+    "toothbrush": 0.7113566465428864,
+    "transistor": 0.8001281229980781,
+    "wood": 0.8961113502654613,
+    "zipper": 1.0
+   }
+  },
+  "DOM_PQ_B4": {
+   "ambiguous_changed_gpu_top1": 13,
+   "ambiguous_distinct": 49,
+   "ambiguous_steps": 69,
+   "boundary_seconds_total": 11184.012565374374,
+   "eval_cells_computed": 110,
+   "eval_cells_reused": 10,
+   "eval_seconds_computed_cells": 2304.9393084049225,
+   "final_persistent_bytes": 30719963,
+   "final_rows": 245759,
+   "fps_impl_calls": {
+    "gpu_certified": 58,
+    "gpu_certified_exact_ties": 46
+   },
+   "fps_update_seconds_total": 8668.593405485153,
+   "nn_ms_per_image_final_stage_mean": 79.85919590967366,
+   "stream_peak_rss_gb": 3.604877471923828,
+   "stream_vram_peak_gb": 1.807415296,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.30286897367642707,
+    "cable": 0.19715055833654216,
+    "capsule": 0.20094191522762953,
+    "carpet": 0.4749536178107607,
+    "grid": 0.2877515894481717,
+    "hazelnut": 0.4749536178107607,
+    "leather": 0.41418712238036254,
+    "metal_nut": 0.48010314716052277,
+    "pill": 0.5479232158384054,
+    "screw": 0.6177513008068773,
+    "tile": 0.6896493665025045,
+    "toothbrush": 0.8707482993197279,
+    "transistor": 0.840075885761165,
+    "wood": 0.9187976671152983,
+    "zipper": 1.0
+   }
+  },
+  "DOM_PQ_B8": {
+   "ambiguous_changed_gpu_top1": 18,
+   "ambiguous_distinct": 65,
+   "ambiguous_steps": 92,
+   "boundary_seconds_total": 14268.018370628357,
+   "eval_cells_computed": 80,
+   "eval_cells_reused": 40,
+   "eval_seconds_computed_cells": 2222.0205607414246,
+   "final_persistent_bytes": 61439921,
+   "final_rows": 527742,
+   "fps_impl_calls": {
+    "cpu_canonical_fallback": 1,
+    "gpu_certified": 26,
+    "gpu_certified_exact_ties": 46
+   },
+   "fps_update_seconds_total": 14253.461886882782,
+   "nn_ms_per_image_final_stage_mean": 139.56338973540537,
+   "stream_peak_rss_gb": 3.2607879638671875,
+   "stream_vram_peak_gb": 2.12414464,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.6777210884353742,
+    "cable": 0.44115806700038507,
+    "capsule": 0.4496296114599686,
+    "carpet": 1.0,
+    "grid": 0.37112285390346617,
+    "hazelnut": 1.0,
+    "leather": 0.44165090532351914,
+    "metal_nut": 0.5081501399939012,
+    "pill": 0.5755530087759235,
+    "screw": 0.6438757947240858,
+    "tile": 0.7131380329909741,
+    "toothbrush": 1.0,
+    "transistor": 0.8545687645687645,
+    "wood": 0.9267891902823774,
+    "zipper": 1.0
+   }
+  },
+  "SEL_FP32_B1": {
+   "ambiguous_changed_gpu_top1": 0,
+   "ambiguous_distinct": 0,
+   "ambiguous_steps": 0,
+   "boundary_seconds_total": 133.45408272743225,
+   "eval_cells_computed": 120,
+   "eval_cells_reused": 0,
+   "eval_seconds_computed_cells": 2276.980768442154,
+   "final_persistent_bytes": 7677179,
+   "final_rows": 2495,
+   "fps_impl_calls": {
+    "cpu_canonical": 120
+   },
+   "fps_update_seconds_total": 119.9951720237732,
+   "nn_ms_per_image_final_stage_mean": 63.37158849922845,
+   "stream_peak_rss_gb": 2.23199462890625,
+   "stream_vram_peak_gb": 0.0,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.06693386773547094,
+    "cable": 0.1339214113873296,
+    "capsule": 0.2009626955475331,
+    "carpet": 0.2680577849117175,
+    "grid": 0.3346693386773547,
+    "hazelnut": 0.4,
+    "leather": 0.46629213483146065,
+    "metal_nut": 0.5337620578778135,
+    "pill": 0.5992779783393501,
+    "screw": 0.6666666666666666,
+    "tile": 0.7345132743362832,
+    "toothbrush": 0.8019323671497585,
+    "transistor": 0.8691099476439791,
+    "wood": 0.9325842696629213,
+    "zipper": 1.0
+   }
+  },
+  "SEL_FP32_B2": {
+   "ambiguous_changed_gpu_top1": 0,
+   "ambiguous_distinct": 0,
+   "ambiguous_steps": 0,
+   "boundary_seconds_total": 255.59533500671387,
+   "eval_cells_computed": 120,
+   "eval_cells_reused": 0,
+   "eval_seconds_computed_cells": 1202.8810286521912,
+   "final_persistent_bytes": 15357371,
+   "final_rows": 4991,
+   "fps_impl_calls": {
+    "cpu_canonical": 120
+   },
+   "fps_update_seconds_total": 243.5712320804596,
+   "nn_ms_per_image_final_stage_mean": 24.903385087316664,
+   "stream_peak_rss_gb": 2.2797203063964844,
+   "stream_vram_peak_gb": 0.0,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.0667200961731116,
+    "cable": 0.13346693386773548,
+    "capsule": 0.20024052916416116,
+    "carpet": 0.26704089815557336,
+    "grid": 0.3336673346693387,
+    "hazelnut": 0.4007220216606498,
+    "leather": 0.4670406732117812,
+    "metal_nut": 0.5345104333868379,
+    "pill": 0.6010830324909747,
+    "screw": 0.6673346693386774,
+    "tile": 0.7350993377483444,
+    "toothbrush": 0.8,
+    "transistor": 0.8668407310704961,
+    "wood": 0.9325842696629213,
+    "zipper": 1.0
+   }
+  },
+  "SEL_FP32_B4": {
+   "ambiguous_changed_gpu_top1": 0,
+   "ambiguous_distinct": 0,
+   "ambiguous_steps": 0,
+   "boundary_seconds_total": 6186.639688253403,
+   "eval_cells_computed": 120,
+   "eval_cells_reused": 0,
+   "eval_seconds_computed_cells": 1038.3192467689514,
+   "final_persistent_bytes": 30717755,
+   "final_rows": 9983,
+   "fps_impl_calls": {
+    "cpu_canonical": 120
+   },
+   "fps_update_seconds_total": 6130.6882865428925,
+   "nn_ms_per_image_final_stage_mean": 9.153369720073941,
+   "stream_peak_rss_gb": 2.027027130126953,
+   "stream_vram_peak_gb": 0.0,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.066713412801763,
+    "cable": 0.1334401923462232,
+    "capsule": 0.20018034265103696,
+    "carpet": 0.26693386773547095,
+    "grid": 0.3336673346693387,
+    "hazelnut": 0.4004810583283223,
+    "leather": 0.4670406732117812,
+    "metal_nut": 0.5340817963111467,
+    "pill": 0.5996393146979261,
+    "screw": 0.6663326653306614,
+    "tile": 0.7331863285556781,
+    "toothbrush": 0.8002406738868832,
+    "transistor": 0.8670143415906127,
+    "wood": 0.9326788218793829,
+    "zipper": 1.0
+   }
+  },
+  "SEL_FP32_B8": {
+   "ambiguous_changed_gpu_top1": 0,
+   "ambiguous_distinct": 0,
+   "ambiguous_steps": 0,
+   "boundary_seconds_total": 2714.9990916252136,
+   "eval_cells_computed": 120,
+   "eval_cells_reused": 0,
+   "eval_seconds_computed_cells": 1603.1394488811493,
+   "final_persistent_bytes": 61438523,
+   "final_rows": 19967,
+   "fps_impl_calls": {
+    "cpu_canonical": 120
+   },
+   "fps_update_seconds_total": 2678.398232936859,
+   "nn_ms_per_image_final_stage_mean": 30.656520421501675,
+   "stream_peak_rss_gb": 2.0247802734375,
+   "stream_vram_peak_gb": 0.0,
+   "support_retention_final_over_acquisition_rows": {
+    "bottle": 0.06671007161816998,
+    "cable": 0.133426825603526,
+    "capsule": 0.2,
+    "carpet": 0.2666800240432779,
+    "grid": 0.3333333333333333,
+    "hazelnut": 0.4000601142170123,
+    "leather": 0.46669004207573633,
+    "metal_nut": 0.5334669338677355,
+    "pill": 0.6000901713255185,
+    "screw": 0.6668336673346693,
+    "tile": 0.7333333333333333,
+    "toothbrush": 0.8003607937462417,
+    "transistor": 0.867100977198697,
+    "wood": 0.9333800841514727,
+    "zipper": 1.0
+   }
+  }
+ },
+ "codebook_fit": {
+  "note": "capsule fit 1,929 s under CPU contention (others 117-380 s)",
+  "peak_rss_gb": 3.0567245483398438,
+  "per_category": {
+   "bottle": {
+    "fit_rows": 54096,
+    "fit_s": 178.59777784347534,
+    "sel_nmse": 0.07336223153073967
+   },
+   "cable": {
+    "fit_rows": 83104,
+    "fit_s": 274.7167344093323,
+    "sel_nmse": 0.16526190872271743
+   },
+   "capsule": {
+    "fit_rows": 80752,
+    "fit_s": 1928.8159873485565,
+    "sel_nmse": 0.08728305283358223
+   },
+   "carpet": {
+    "fit_rows": 34496,
+    "fit_s": 117.40600609779358,
+    "sel_nmse": 0.1536531007793087
+   },
+   "grid": {
+    "fit_rows": 98784,
+    "fit_s": 277.7459681034088,
+    "sel_nmse": 0.1741224684802642
+   },
+   "hazelnut": {
+    "fit_rows": 34496,
+    "fit_s": 103.5559983253479,
+    "sel_nmse": 0.17014479138238542
+   },
+   "leather": {
+    "fit_rows": 90944,
+    "fit_s": 242.0012538433075,
+    "sel_nmse": 0.1500567399862797
+   },
+   "metal_nut": {
+    "fit_rows": 81536,
+    "fit_s": 214.32198309898376,
+    "sel_nmse": 0.1327233863899272
+   },
+   "pill": {
+    "fit_rows": 99568,
+    "fit_s": 269.2283351421356,
+    "sel_nmse": 0.08214813384083355
+   },
+   "screw": {
+    "fit_rows": 100000,
+    "fit_s": 316.33317399024963,
+    "sel_nmse": 0.1487963554353491
+   },
+   "tile": {
+    "fit_rows": 85456,
+    "fit_s": 321.54731249809265,
+    "sel_nmse": 0.17207829538638741
+   },
+   "toothbrush": {
+    "fit_rows": 18816,
+    "fit_s": 56.883729696273804,
+    "sel_nmse": 0.09574318145454293
+   },
+   "transistor": {
+    "fit_rows": 78400,
+    "fit_s": 235.31078147888184,
+    "sel_nmse": 0.141241696330844
+   },
+   "wood": {
+    "fit_rows": 91728,
+    "fit_s": 708.2512400150299,
+    "sel_nmse": 0.20098059934577225
+   },
+   "zipper": {
+    "fit_rows": 89376,
+    "fit_s": 655.5447776317596,
+    "sel_nmse": 0.09990962604567254
+   }
+  },
+  "total_encode_seconds": 548.5895044803619,
+  "total_fit_seconds": 5900.261059522629
+ },
+ "device_notes": "CPU 12 cores (WSL2), 6 threads per process; GPU RTX 4050 Laptop 6 GB used only for certified FPS (amendments 01-04); scoring on CPU",
+ "schema": "c2dom_resource_ledger_v1"
+}

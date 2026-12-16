@@ -1,0 +1,392 @@
+[
+  {
+    "event": 100,
+    "scales": {
+      "bottle": {
+        "value": 21.788624124037703,
+        "available_at_event": 10
+      }
+    },
+    "methods": {
+      "GRID16_GREEDY_REFERENCE": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 1600,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 4915200
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "bottle": 1600
+        }
+      },
+      "FULL784_GREEDY": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "bottle": 2702
+        }
+      },
+      "FULL784_RESERVOIR": {
+        "ledger": {
+          "tensor_bytes": 8370336,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1179,
+          "charged_persistent_bytes": 8386720,
+          "descriptor_slots": 2716,
+          "occupied": 2716,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8343552
+        },
+        "serialized_state_bytes": 8372449,
+        "support_counts_audit_only": {
+          "bottle": 2716
+        }
+      }
+    },
+    "categories": {
+      "bottle": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.8720617316287536
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.426426256150435
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.4426809790401548
+        }
+      }
+    }
+  },
+  {
+    "event": 200,
+    "scales": {
+      "bottle": {
+        "value": 21.788624124037703,
+        "available_at_event": 10
+      },
+      "carpet": {
+        "value": 17.835779295349234,
+        "available_at_event": 110
+      }
+    },
+    "methods": {
+      "GRID16_GREEDY_REFERENCE": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "carpet": 1600,
+          "bottle": 1102
+        }
+      },
+      "FULL784_GREEDY": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "carpet": 2532,
+          "bottle": 170
+        }
+      },
+      "FULL784_RESERVOIR": {
+        "ledger": {
+          "tensor_bytes": 8370336,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1179,
+          "charged_persistent_bytes": 8386720,
+          "descriptor_slots": 2716,
+          "occupied": 2716,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8343552
+        },
+        "serialized_state_bytes": 8372449,
+        "support_counts_audit_only": {
+          "bottle": 1381,
+          "carpet": 1335
+        }
+      }
+    },
+    "categories": {
+      "bottle": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.8724182582443024
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.6253076191353729
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.4697867789559879
+        }
+      },
+      "carpet": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.7489275693920445
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.721337902910654
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.7167064468235138
+        }
+      }
+    }
+  },
+  {
+    "event": 300,
+    "scales": {
+      "bottle": {
+        "value": 21.788624124037703,
+        "available_at_event": 10
+      },
+      "carpet": {
+        "value": 17.835779295349234,
+        "available_at_event": 110
+      },
+      "hazelnut": {
+        "value": 8.999278426842293,
+        "available_at_event": 210
+      }
+    },
+    "methods": {
+      "GRID16_GREEDY_REFERENCE": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "carpet": 1600,
+          "hazelnut": 881,
+          "bottle": 221
+        }
+      },
+      "FULL784_GREEDY": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "hazelnut": 1997,
+          "carpet": 623,
+          "bottle": 82
+        }
+      },
+      "FULL784_RESERVOIR": {
+        "ledger": {
+          "tensor_bytes": 8370336,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1179,
+          "charged_persistent_bytes": 8386720,
+          "descriptor_slots": 2716,
+          "occupied": 2716,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8343552
+        },
+        "serialized_state_bytes": 8372449,
+        "support_counts_audit_only": {
+          "bottle": 952,
+          "carpet": 896,
+          "hazelnut": 868
+        }
+      }
+    },
+    "categories": {
+      "bottle": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.8508517110289561
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.6497483870621136
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.4873345723492216
+        }
+      },
+      "carpet": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.7489275693920445
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.8011470106661539
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.7290146020994657
+        }
+      },
+      "hazelnut": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 1.8643838479931731
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 1.5803096815705926
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 1.6647410094732091
+        }
+      }
+    }
+  },
+  {
+    "event": 350,
+    "scales": {
+      "bottle": {
+        "value": 21.788624124037703,
+        "available_at_event": 10
+      },
+      "carpet": {
+        "value": 17.835779295349234,
+        "available_at_event": 110
+      },
+      "hazelnut": {
+        "value": 8.999278426842293,
+        "available_at_event": 210
+      }
+    },
+    "methods": {
+      "GRID16_GREEDY_REFERENCE": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "carpet": 1600,
+          "hazelnut": 826,
+          "bottle": 276
+        }
+      },
+      "FULL784_GREEDY": {
+        "ledger": {
+          "tensor_bytes": 8370448,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1460,
+          "charged_persistent_bytes": 8386832,
+          "descriptor_slots": 2702,
+          "occupied": 2702,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8300544
+        },
+        "serialized_state_bytes": 8373017,
+        "support_counts_audit_only": {
+          "hazelnut": 1945,
+          "carpet": 608,
+          "bottle": 149
+        }
+      },
+      "FULL784_RESERVOIR": {
+        "ledger": {
+          "tensor_bytes": 8370336,
+          "metadata_envelope_bytes": 16384,
+          "python_object_bytes_estimate": 1179,
+          "charged_persistent_bytes": 8386720,
+          "descriptor_slots": 2716,
+          "occupied": 2716,
+          "witness_slots": 0,
+          "witness_occupied": 0,
+          "read_only_descriptor_bytes": 8343552
+        },
+        "serialized_state_bytes": 8372449,
+        "support_counts_audit_only": {
+          "bottle": 1214,
+          "carpet": 760,
+          "hazelnut": 742
+        }
+      }
+    },
+    "categories": {
+      "bottle": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.8430258327865782
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.5878765460510074
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.47487707857733324
+        }
+      },
+      "carpet": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 0.7489275693920445
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 0.8018890298084381
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 0.7367954346340001
+        }
+      },
+      "hazelnut": {
+        "GRID16_GREEDY_REFERENCE": {
+          "normalized_risk": 1.8643838479931731
+        },
+        "FULL784_GREEDY": {
+          "normalized_risk": 1.5820613522523048
+        },
+        "FULL784_RESERVOIR": {
+          "normalized_risk": 1.681938016459982
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+ "C/2711/1": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "bab66f3fc45b6d857bd175cbd819778fed9fd3285e933b598afdef107714b332",
+  "maps": "results/hope_cad/dinomaly/gate0/maps/C_seed2711_stage1.pt",
+  "sha256": "928a34e4380f65c7a3a74fa27cdaeb666329b832a52ff30a4e654daa80d8e49c"
+ },
+ "C/2712/1": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "537e506233e88e91e9d0f41e767dbd794e35dd9959a3c712bbc05867686f2fdd",
+  "maps": "results/hope_cad/dinomaly/gate0/maps/C_seed2712_stage1.pt",
+  "sha256": "3d061a18126826c37e57b5bf7e32ca93c0f694f5d7e58ad19594c2d46150b48d"
+ },
+ "C/2713/1": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "f5437ad6d8db98ae5bbd4adf955d913649f348b2cb72942560508fba07f7e924",
+  "maps": "results/hope_cad/dinomaly/gate0/maps/C_seed2713_stage1.pt",
+  "sha256": "1764f8194485fd3b3b9d7fdca60acf5060cd351516efb9349281109c00d1916c"
+ }
+}

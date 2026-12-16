@@ -1,0 +1,30 @@
+track,method,component,dtype,formula,bytes,persistent,source,verification,notes
+D,R15 decoder-only,Dinomaly-B decoder+bottleneck parameters (100 tensors),FP32,61425408 params x 4,245701632,yes,results/hope_cad/rh01b/runs/R15_seed2711/stage15_zipper.pt state,counted from checkpoint in this audit (CPU mmap),checkpoint file 245732829 B incl. torch.save container; FP32 master weights = the stored weights (training used bf16 autocast with FP32 core)
+D,R15 decoder-only,optimizer state carried across stages,FP32,StableAdamW re-created at every stage start,0,no,NL-RET-02 report (G0 facts),source-verified there,within-stage transient 2 x 245.7 MB moments = runtime workspace
+D,R15 + Replay-24,decoder,FP32,as above,245701632,yes,as above,as above,
+D,R15 + Replay-24,Replay-24 as encoder feature tensors,FP32,recorded feature_bytes,116342784,yes,STAGE15.json replay.feature_bytes,read from record,24 images total; 1-2 per old category at stage 15 (allocation in STAGE15.json)
+D,R15 + Replay-24,Replay-24 as source PNGs (alternative),PNG,sum of 24 file sizes (seed 2711 stage 15),22708197,yes,STAGE15.json replay.png_bytes; recomputed from data/mvtec,recomputed in this audit,requires frozen-encoder forward per replay step
+D,R15 + Replay-24,TOTAL (feature replay),mixed,245701632 + 116342784,362044416,yes,,,ledger shorthand '≈116 MB' referred to replay features only; corrected here
+D,R15 + Replay-24,TOTAL (PNG replay),mixed,245701632 + 22708197,268409829,yes,,,
+D,shared,DINOv2-B reg4 encoder (frozen; shared; not detector-specific),checkpoint,file size,346393545,shared,checkpoints/dinov2/dinov2_vitb14_reg4_pretrain.pth,file size,reported separately; never charged to a detector
+S/D,shared,ViT-B/8 augreg encoder (frozen; shared),checkpoint,file size,343282995,shared,checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth,sha 755e9f5f verified by CSG-01/CALM locks,reported separately
+S,CADIC-compatible B1 (A_CADIC_FP32),bank rows,FP32,2500 x 768 x 4,7680000,yes,exps/khang/calm01/arms.py row_bytes,ledger function,no owner byte (CADIC mode); serial ids + NN/closest-pair graph uncharged (derived/provenance)
+S,CADIC-compatible B2,bank rows,FP32,10000 x 768 x 4,30720000,yes,exps/khang/calm01/arms.py,ledger function,
+S,CALM-L1 B1 (L1_FIXED_U8),rows,UINT8+FP32 xmin/step+owner int8+mu/kappa FP64,9684 x (768+8+1+16),7679412,yes,exps/khang/calm01/arms.py; train_log ledger,matches charged 7679892,
+S,CALM-L1 B1,per-category table,FP64,15 x 32,480,yes,exps/khang/calm01/arms.py,,scale/price/mass/J_acq
+S,CALM-L1 B1,TOTAL,mixed,,7679892,yes,results/hope_cad/calm02/runs/mvtec/CALM_L1_B1/train_log.json,read,NN graph (derived) and serial ids uncharged
+S,CALM-L2 B1,TOTAL,mixed,identical schema to L1,7679892,yes,CALM-02A report,,slow prices live in the 32 B/category table
+S,P1 FULL784_GREEDY,bank + ids + NN graph + RNG + reserve,FP32/INT64/FP64,2702 x (3072+8+8+8) + 5056 + 16384,8386832 (<= 8 MiB budget 8388608),yes,exps/khang/task_p/p0_normal_support.py,GREEDY_CAPACITY recomputed,CONVENTION DIFFERENCE: P1 charges the derived NN graph and ids (24 B/row); CALM/CADIC do not. Matched-byte tables must state the convention.
+S,P1 FULL784_RESERVOIR,bank + ids + RNG + reserve,FP32/INT64,2716 x 3080 + 5056 + 16384,8386720,yes,same,recomputed,
+S,AD-02 S4/S7/R4/G,bank rows,FP32,2500 x 768 x 4,7680000,yes,recovered AD-02 report §4,UNVERIFIABLE artifacts,partition table derivable from a fixed rule (0 B) or 784 B int8 if stored; per-group counts 16-49 x 4 B
+S,CSG-01 B,FPS FP32 + counts/offsets,FP32,2500 x 3072 + header,7681519,yes,CSG-01 report §4.3,sealed,
+S,CSG-01 C,UINT8 + xmin/step + counts/offsets,UINT8/FP32,2500 x (768+8) + header,1941285,yes,CSG-01 report,sealed,decoded FP32 7.68 MB is runtime workspace
+S,CSG-01 E,632 FP32,FP32,632 x 3072 + header,1942660,yes,CSG-01 report,sealed,byte-matched to C
+S,NCSL C-NCSL,bank + low-rank metric U V,FP32,2500 x 3072 + 2 x 768 x 32 x 4,7876608,yes,NCSL report,sealed,Adam training state 8269824 B reported (transient if not carried)
+S,Full-support oracle (diagnostic),all writer patches so far,FP32,N_writer_images x 784 x 3072,up to 2919 x 784 x 3072 = 7030259712 (01A writer set),NO (offline oracle),NL-SGM-01A contract,formula,never deployable; never charged; never a reference for a certificate on deployable memory
+S,PQ (proposed control; NOT implemented),codebook,FP32,M x 256 x (768/M) x 4 = 256 x 768 x 4,786432,yes,NL-SGM-01A contract,formula,independent of M; FP16 variant 393216
+S,PQ (proposed control),codes,UINT8 per sub-quantiser,rows x M,B1 M=96: (7680000-786432)/96 = 71808 rows; M=48: 143616 rows,yes,formula,,owner byte (if stored) +1 B/row; version id +1 B/row if codebook versions coexist
+S,PQ per-task append-only codebooks (proposed control),15 codebooks,FP16,15 x 393216,5898240,yes,formula,,leaves 1781760 B for codes -> 18560 rows at M=96
+S,NSGC fast residual (proposed; NOT implemented),exact recent rows,UINT8 or FP32,R x (768+8) or R x 3072,charged inside the same budget,yes,formula,,
+S,NSGC slow state (proposed; NOT implemented),codebook + any learned transform/admission params + optimiser moments if carried,FP32,codebook 786432 + params x 4 (+ 2 x params x 4 if Adam carried),charged inside the same budget,yes,formula,,codebook version history for transport must be charged if kept
+S,runtime workspace (all support arms),decoded bank + query-bank distance block,FP32/FP64,rows x 768 x 4 + chunk x rows x 8,not persistent,no,formula,,report peak RAM/VRAM separately

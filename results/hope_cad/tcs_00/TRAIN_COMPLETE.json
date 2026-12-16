@@ -1,0 +1,25 @@
+{
+  "lock_sha256": "d748f9d90824dc5cd218059e8d8f5a228406a6a3d2b309052b0c4c59f3d26755",
+  "files": {
+    "g1_s2711.json": "9757b5dcb223bb4eb90657e40f822aef9bfadc34ac9e545fdfe7df641775a3c0",
+    "g1_s2711.pt": "e227c05b180425fc7fb87ecf69aa74a5db197dea82f94373ca0fbb592dc97c76",
+    "g1_s2712.json": "fabf8f78399cf422eb68849632bfa334f43f60f60026c2e93bed76dbb138e4cd",
+    "g1_s2712.pt": "051b0995e6f0fa2a121b17f8d312a1038ca0485214f17c9e2bc1a69f2b1c28bf",
+    "g2_s2711.json": "45368e3a38d1c18ae8176e45d522aff363241857298d9f9279a2fc210edb440f",
+    "g2_s2711.pt": "7c9ed29c81226d1913bcd82068c6d33f29d41c7e8e83fdaf72f2c92a10cf4bfe",
+    "g2_s2712.json": "01984171986e11a7a314c3ff7729cb2f3f25e1df2304b7d3c441b8b0f2a22906",
+    "g2_s2712.pt": "e6166cf3fe1fe02e05afa8455b57eb4567dc24d61596af3a6597d2891dfad9c5",
+    "g3_s2711.json": "745afe79b93722d6538c38f52d3c69238d520c2446580dfbcdaa88fcee4408cc",
+    "g3_s2711.pt": "ea49d3e110f12890ef1f33833a2ecf47e4e603547da6d56bbc3b4ba1092e2873",
+    "g3_s2712.json": "1d83b79b196323a466e05b890e1ebe249b797e560b042b1a6b590f0c8a1fa81e",
+    "g3_s2712.pt": "34ddc450934f3543f1273cdc0d4c6ce37d6936598f50389e6e5d55514a8c57de"
+  },
+  "resource_at_seal": {
+    "wall_seconds": 2897.6847816049994,
+    "gpu_phase_seconds": 0.0,
+    "phase_seconds": {},
+    "peak_cuda_allocated_bytes": 775178240,
+    "peak_rss_bytes": 2678128640,
+    "artifact_bytes": 246475126
+  }
+}

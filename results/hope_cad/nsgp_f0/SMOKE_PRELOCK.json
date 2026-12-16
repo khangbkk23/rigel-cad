@@ -1,0 +1,31 @@
+{
+ "note": "pre-lock mechanics smoke on bank rows only (training data); 200 steps; no probe or FITQ query read",
+ "results": {
+  "123": {
+   "bytes": 15312148,
+   "collapse_min_component_sd": 0.9994903802871704,
+   "init_mse_pca_unquantized": 0.052475941367447376,
+   "persistent_mse_fp16_int8": 0.051968555776594254,
+   "projected_seconds_4000_steps": 282.77843475341797,
+   "train_seconds": 14.138921737670898,
+   "trained_mse_continuous": 0.051911092712543905,
+   "vram_peak_bytes": 648512512
+  },
+  "90": {
+   "bytes": 11441512,
+   "collapse_min_component_sd": 0.9991658329963684,
+   "init_mse_pca_unquantized": 0.064269726164639,
+   "persistent_mse_fp16_int8": 0.06345580084057416,
+   "projected_seconds_4000_steps": 288.28526496887207,
+   "train_seconds": 14.414263248443604,
+   "trained_mse_continuous": 0.06339969206601381,
+   "vram_peak_bytes": 584437760
+  },
+  "C0_Q": {
+   "bytes": 15322564,
+   "mse": 0.05134368679183207,
+   "seconds": 1.715050458908081
+  }
+ },
+ "utc": "2026-11-13T21:25:56Z"
+}

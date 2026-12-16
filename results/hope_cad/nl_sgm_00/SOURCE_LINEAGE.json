@@ -1,0 +1,513 @@
+{
+ "utc": "2026-11-06T00:33:30Z",
+ "branch": "dikhang_space",
+ "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
+ "protocol_md_pin_expected": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+ "families": {
+  "META_NATH_NEOVIT": [
+   {
+    "path": "models/meta_nath_core.py",
+    "bytes": 17286,
+    "sha256": "ffe55b1d269dadd9cad7630a52d4809d1bbe55bc3c7f53d56982ddac934945f8"
+   },
+   {
+    "path": "models/titans_memory.py",
+    "bytes": 6590,
+    "sha256": "157d2ad5127b8de8c34e29d51c6d6b979ff768f318052e75ad82b8ea8cd5331f"
+   },
+   {
+    "path": "docs/runs.md",
+    "bytes": 9479,
+    "sha256": "1dbf25ffc0753128bd7b810a360cb0f687140aeb2a7653f39e0fd6e52c5fdb33"
+   },
+   {
+    "path": "protocols/reports/02_leakage_and_eval_audit.md",
+    "bytes": 6587,
+    "sha256": "fa5f6fd4e91381abfb1ab57f0b147e37725a55894d716267f0d0a9ef46a85b96"
+   }
+  ],
+  "TITANS_FAST_MEMORY": [
+   {
+    "path": "models/titans_memory.py",
+    "bytes": 6590,
+    "sha256": "157d2ad5127b8de8c34e29d51c6d6b979ff768f318052e75ad82b8ea8cd5331f"
+   }
+  ],
+  "HOPE_CMS": [
+   {
+    "path": "models/hope_cad/continuum_memory.py",
+    "bytes": 14151,
+    "sha256": "920135550843a33d2cc064030bd5155af349dbab0d99cddae213ddc589055581"
+   },
+   {
+    "path": "models/hope_cad/self_modifying_titans.py",
+    "bytes": 16788,
+    "sha256": "ffcd8ca7810ade758954effcb708903eb36b182835dac58e0e577cb497e1932c"
+   },
+   {
+    "path": "exps/khang/hope_image_synchronous_memory.py",
+    "bytes": 23294,
+    "sha256": "f5e022384da6195ae0429a6c172cfd5d0c0b5690f8e7439f7fb9dd3fcbee668b"
+   },
+   {
+    "path": "protocols/reports/r0_recovered_evidence/A_P1_SMT/p1_memory_learning_gate.md",
+    "bytes": 11819,
+    "sha256": "397c6636a24424caaafd9afeaa1cf8c936b3dcdba4a324a4756a6f071d24ab51"
+   },
+   {
+    "path": "protocols/reports/r0_recovered_evidence/D_CMS_NM01/cms_nm01_final_failure_audit.md",
+    "bytes": 20640,
+    "sha256": "3169fc2351de0ebc075fd32856743647d26c94261388ca8696b02ea8d6bbf703"
+   }
+  ],
+  "P0_P0C": [
+   {
+    "path": "exps/khang/task_p/p0_normal_support.py",
+    "bytes": 13272,
+    "sha256": "6a29f0c7ecc7855e6fc15f4fa87236a2eb961e8ab3b93f66de3ed99f0e89e24c"
+   },
+   {
+    "path": "protocols/reports/task_p_p0_normal_support_falsification.md",
+    "bytes": 43962,
+    "sha256": "b426f4300be746b37f3fa36e72ec287c589e9104ea14c30be32bf24c4e6c7b1d"
+   },
+   {
+    "path": "protocols/reports/task_p_p0c_full_grid_causal_verification.md",
+    "bytes": 26044,
+    "sha256": "b24cda62b6e35822b4e953f5757b0ca176c0548af6e001b4c2e0e29b290e7602"
+   }
+  ],
+  "P1": [
+   {
+    "path": "exps/khang/task_p/p1_readout.py",
+    "bytes": 9262,
+    "sha256": "03775c822abbe27a0d82f2712013397b69ea2f89ac33d0287151ad3c1ce4bdce"
+   },
+   {
+    "path": "exps/khang/task_p/p1_data.py",
+    "bytes": 11457,
+    "sha256": "aaeaf57e07e225ff69a57bf13f46650494abbefa8e25677956bfe6cb1408b12a"
+   },
+   {
+    "path": "protocols/reports/task_p_p1_anomaly_signal_validation.md",
+    "bytes": 36234,
+    "sha256": "563f8705a3db249f727ea1256a76b505710eaf48d60ec63beb80fa079dab4bc1"
+   },
+   {
+    "path": "results/hope_cad/task_p/p1/protocol_resolved.json",
+    "bytes": 155177,
+    "sha256": "11c1cc03b20cb1f79a6e8b7e472bb6f44758b43046b61043368ea11b4ce1e08f"
+   }
+  ],
+  "P2_FAMILY": [
+   {
+    "path": "exps/khang/task_p/p2/model.py",
+    "bytes": 9729,
+    "sha256": "e00d75e1f955af3d722035db2693061745da48f39058f6bc24aabd68f38ba01e"
+   },
+   {
+    "path": "protocols/reports/task_p_p2_independent_scientific_audit.md",
+    "bytes": 34984,
+    "sha256": "7d4d76adea0383205696e4d480a9caf693c3b704727617d4fb352059b56ebde5"
+   },
+   {
+    "path": "protocols/reports/task_p_p2e_fast_path_decomposition.md",
+    "bytes": 28908,
+    "sha256": "b4e60bc630078470d1ac4127b2fad44f86fddd9b824e8437944197f9131654b3"
+   },
+   {
+    "path": "protocols/reports/task_p_p2f_conditional_consolidation.md",
+    "bytes": 28417,
+    "sha256": "bb37442ec0092e2950cced0de9765b1678be138fbbd670c503ac9da7e6c80290"
+   },
+   {
+    "path": "protocols/reports/task_p_p2h_mechanism_implementation.md",
+    "bytes": 14718,
+    "sha256": "50b5da255659ef7347bf6ec7c3c4a5a32a0d1738156d316538997794ab98b64c"
+   }
+  ],
+  "AD01_AD02": [
+   {
+    "path": "exps/khang/ad01/hope_cad_ad01_normal_support.py",
+    "bytes": 25551,
+    "sha256": "a3f9c521570cdb8c7891d863d54bc2b877af3c9019eeda04ce79ece707c35081"
+   },
+   {
+    "path": "exps/khang/ad02/hope_cad_ad02_partition.py",
+    "bytes": 12386,
+    "sha256": "741ff1da6d02d36d2244bc137c73b4bf5cbbcf5dcd17218ccb54559ef72282ff"
+   },
+   {
+    "path": "exps/khang/ad02/hope_cad_ad02_run.py",
+    "bytes": 36845,
+    "sha256": "75311e01d5f0cdd3bb3fc4b94e9353ee03fe4079137aee4922016507068f02ed"
+   },
+   {
+    "path": "protocols/reports/r0_recovered_evidence/C_AD01_AD02/ad01_independent_review.md",
+    "bytes": 30179,
+    "sha256": "ce334fceaf490124c03be6d0aa8ad077ebdf8fe926f5d5a6d98e5bbc08b0f5a5"
+   },
+   {
+    "path": "protocols/reports/r0_recovered_evidence/C_AD01_AD02/ad02_capacity_allocation_validation.md",
+    "bytes": 34636,
+    "sha256": "66d49bd12af062670e286c4b5c440be076931cd889282ce95a3fc1ef0c94f6fd"
+   },
+   {
+    "path": "results/hope_cad/ad02/protocol_resolved.json",
+    "status": "SOURCE_NOT_AVAILABLE"
+   },
+   {
+    "path": "results/hope_cad/ad01_phase0/arms_gpu_v5/arms_results.json",
+    "status": "SOURCE_NOT_AVAILABLE"
+   }
+  ],
+  "ECAD_CCNM": [
+   {
+    "path": "protocols/reports/task_ecad_r0_evidence_architecture_decision.md",
+    "bytes": 103843,
+    "sha256": "ba270845b1e5cf212f14e074b346231f64b69bc839827d4608ce860554d9b02a"
+   },
+   {
+    "path": "protocols/reports/task_ecad_r1b_normal_fit.md",
+    "bytes": 7734,
+    "sha256": "5d4dde6fe50ad07a7b880ebc2a329b8488a18e7ec9c10fa5a5f08d0059a95ca4"
+   },
+   {
+    "path": "protocols/reports/task_ccnm_01_mechanism_and_results.md",
+    "bytes": 19743,
+    "sha256": "129de3e5b774dfee050d698ec8e36b75cac13f4212a236671190541b6d22764f"
+   },
+   {
+    "path": "protocols/reports/task_ccnm_02_inferred_context_results.md",
+    "bytes": 18779,
+    "sha256": "ab3965c812eac6d2469408c729755f6ed2776c2d574a30af63aac9cb12903edf"
+   }
+  ],
+  "NSG01": [
+   {
+    "path": "protocols/reports/r0_recovered_evidence/E_NSG_NS00/nsg01_g0_normal_support_geometry.md",
+    "bytes": 24390,
+    "sha256": "4e7024f53edda865a28642f49c5a7444456e232a9f89b1e86a338b8bf1db6736"
+   }
+  ],
+  "CSG00": [
+   {
+    "path": "exps/khang/csg00/fit_modes.py",
+    "bytes": 9854,
+    "sha256": "7391312a1e159de8ca02ce6724db14943391b77c9dae5f8adcba48d90b5e274c"
+   },
+   {
+    "path": "protocols/reports/task_csg00_compact_geometry.md",
+    "bytes": 36671,
+    "sha256": "4858d577c98d8e431f7c9fac613a688d4a427bafa514f1590bd2582c03f8580c"
+   }
+  ],
+  "CSG01": [
+   {
+    "path": "exps/khang/csg01/select.py",
+    "bytes": 7605,
+    "sha256": "2037a9cc917300e4b83f845d5c41ca3b732b8b24ff3d00889ec6169a95bb7470"
+   },
+   {
+    "path": "exps/khang/csg01/quantize.py",
+    "bytes": 5112,
+    "sha256": "56f07f731ecfbe1618178d09352add5c547f0a3ba52236114de99a21a44214a4"
+   },
+   {
+    "path": "exps/khang/csg01/scoring.py",
+    "bytes": 3892,
+    "sha256": "5ea7779cf05c3b5bb9e64ac7a48fbe752e1301f9bc4b8a3571ce72d6476e8805"
+   },
+   {
+    "path": "protocols/reports/task_csg01_distance_preserving_compression.md",
+    "bytes": 36932,
+    "sha256": "6560a503b10203f541ba752cc190413a432a2e73d27fbdabecd732fffe173e83"
+   }
+  ],
+  "PQ_CODEBOOK": [
+   {
+    "path": "protocols/reports/task_ncsl_01_nested_compressible_support_research.md",
+    "bytes": 76606,
+    "sha256": "07ed219334c8bef554ceb78293c5f9da5a5544b4ee1c9bd706947cee97ee2c3a"
+   }
+  ],
+  "CS_LRNSM01": [
+   {
+    "path": "protocols/reports/task_cs_lrnsm_01_compact_support.md",
+    "bytes": 14472,
+    "sha256": "3900accbe1557680e7dea131095ec7ed2a8c16f37ae83cc497cf7d6694e1b12e"
+   }
+  ],
+  "CALM": [
+   {
+    "path": "exps/khang/calm01/calm.py",
+    "bytes": 15057,
+    "sha256": "ad2cd15372bef4434436f187f62236d53180ea7ab66d78bc608b09d45271e626"
+   },
+   {
+    "path": "exps/khang/calm01/arms.py",
+    "bytes": 4841,
+    "sha256": "9dd91c4765cea00a2d327e01b15889ac4e89792e50a8b6aecc7dfe9be3a849bd"
+   },
+   {
+    "path": "exps/khang/calm01/storage.py",
+    "bytes": 10318,
+    "sha256": "cb74d199085eb78dfb185c0d7be8d2e374673737918cf0fffe83ae37017b440c"
+   },
+   {
+    "path": "exps/khang/calm01/closest_pair.py",
+    "bytes": 5082,
+    "sha256": "8102daed3c8ec56ad4c425386691495d20df2ec5d993e3cba42c6d0f2f081030"
+   },
+   {
+    "path": "exps/khang/calm02/score.py",
+    "bytes": 2279,
+    "sha256": "c8db6b9f5bef5dad84fdea0e542ce5a0aae6d24212c2c4cc9ef372ea66d291e1"
+   },
+   {
+    "path": "exps/khang/calm02/extract.py",
+    "bytes": 3619,
+    "sha256": "2a5760de0cdc5dea31c321131495adc9c4018d4578c4ff92ca44112c3681bf22"
+   },
+   {
+    "path": "exps/khang/calm02/data.py",
+    "bytes": 3128,
+    "sha256": "19a9bd02297bda50d5f6ebe3ce1c243fd02e8e935d7ccad8b4583efb88e32934"
+   },
+   {
+    "path": "protocols/reports/task_calm_01_design_repair.md",
+    "bytes": 15371,
+    "sha256": "c4efba4fced290322c39e74f487a41ac8f17758a7cd32124db5c91f73a347d83"
+   },
+   {
+    "path": "protocols/reports/task_calm_02a_early_gate.md",
+    "bytes": 13164,
+    "sha256": "05bce6bf674755115958cff1841714fdd78014d06803e702589853b2d8ffad72"
+   },
+   {
+    "path": "protocols/reports/task_calm_02b_failure_analysis.md",
+    "bytes": 20275,
+    "sha256": "7d2e8fb23590239e3a63ef424cdcd4dffe75301b603d5b063e961ec10d1ec114"
+   },
+   {
+    "path": "results/hope_cad/calm02/FREEZE_mvtec.json",
+    "bytes": 2460,
+    "sha256": "a1e0979cb0f7e5116b59c31b19d2d4de7edab8cb2a5117c55c01715eb87c4d26"
+   },
+   {
+    "path": "results/hope_cad/calm02/gate_mvtec_b1/GATE_LOCK.json",
+    "bytes": 6952,
+    "sha256": "1260a098d6623f318d7e7cfed5c703bb631abc03cf8db26bb48de105ef6217c2"
+   },
+   {
+    "path": "results/hope_cad/calm02/features/mvtec/MANIFEST.json",
+    "bytes": 9619,
+    "sha256": "fcfaf66c25999aaf1605e277157928093a31e058c50221f87494b2211767ce86"
+   },
+   {
+    "path": "results/hope_cad/calm02/runs/mvtec/CALM_L1_B1/train_log.json",
+    "bytes": 14080,
+    "sha256": "dec111a66d7996efbecec4e6f36ec6a652739981bf078a896a76ca4bb18636a6"
+   }
+  ],
+  "NCSL": [
+   {
+    "path": "exps/khang/ncsl/core.py",
+    "bytes": 5032,
+    "sha256": "7e211f9a3fe33d149a276eadc47cb0538ecd7a37cb2f072e9ef3a3216c2cbd21"
+   },
+   {
+    "path": "protocols/reports/task_ncsl_01_stage0.md",
+    "bytes": 11748,
+    "sha256": "ba89eb2404044a99fc728867cb1482dbc1b33740bf4e75777d412f606ab8dbb6"
+   },
+   {
+    "path": "protocols/reports/task_ncsl_01_nested_compressible_support_research.md",
+    "bytes": 76606,
+    "sha256": "07ed219334c8bef554ceb78293c5f9da5a5544b4ee1c9bd706947cee97ee2c3a"
+   }
+  ],
+  "NTM": [
+   {
+    "path": "exps/khang/ntm/stage0.py",
+    "bytes": 13697,
+    "sha256": "332ad71f20b8648f8657720d1392def3c3a713d01cfea9675198e5cd69e2ab6a"
+   },
+   {
+    "path": "protocols/reports/task_ntm_00r_review.md",
+    "bytes": 20164,
+    "sha256": "b00a3fe741e1de892155b87f744b49d2072bec35ef33fe59e6786ce05434bb7a"
+   }
+  ],
+  "NPIM": [
+   {
+    "path": "models/hope_cad/npim_cad.py",
+    "bytes": 17833,
+    "sha256": "5ced6af50234e20dfc3c246e4e1e3d6519eb716cd92e3c4717f14211da9ca9e5"
+   },
+   {
+    "path": "protocols/reports/task_npim_01_real_anomaly_dev_r1.md",
+    "bytes": 31752,
+    "sha256": "abeca3ed254a0837261981df04ffcaeeb394fb41d64e8e49c3417d38c2e11dcf"
+   },
+   {
+    "path": "protocols/reports/task_npim_02_forensic.md",
+    "bytes": 28779,
+    "sha256": "37c215dd322929c361ca76ef6e8aaf3c10ee693e90ea6927c3a559ab685cc3d0"
+   },
+   {
+    "path": "protocols/reports/task_npim_03_uncertainty.md",
+    "bytes": 27393,
+    "sha256": "bd500181e4900f061cf8def00a91ef8033548e4f30fc4d5851b01835916aafc0"
+   }
+  ],
+  "NLCAD": [
+   {
+    "path": "protocols/reports/task_nlcad_01_build_nested_learning.md",
+    "bytes": 8399,
+    "sha256": "07246ff99dda9e63be5465f6db021c4288b4306578b14aa3e19ff643f4ff00fd"
+   },
+   {
+    "path": "protocols/reports/task_nlcad_05b_retention_slow_objective.md",
+    "bytes": 16756,
+    "sha256": "52b28344ac4380111f7db9f33ceb21436e0723aa86334dcd699934721904ab64"
+   },
+   {
+    "path": "protocols/reports/task_nlcad_06c_equilibrium_anchor.md",
+    "bytes": 26627,
+    "sha256": "08ab786cef2818f64495fe4b558c56b49048a5828c546990fb449c2edf90aad7"
+   },
+   {
+    "path": "protocols/reports/task_nlcad_next_architecture_decision.md",
+    "bytes": 16845,
+    "sha256": "4737f83eb899977121d29542e9e0c2a232377fc8c5df009b694aa5f9e36e5e22"
+   }
+  ],
+  "R15_CADFINAL": [
+   {
+    "path": "exps/khang/dinomaly/readout.py",
+    "bytes": 1418,
+    "sha256": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f"
+   },
+   {
+    "path": "exps/khang/dinomaly/official.py",
+    "bytes": 15590,
+    "sha256": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2"
+   },
+   {
+    "path": "exps/khang/cadfinal/metrics.py",
+    "bytes": 4320,
+    "sha256": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e"
+   },
+   {
+    "path": "exps/khang/cadfinal/memory.py",
+    "bytes": 5560,
+    "sha256": "cb6c7827f739dae9dd036697f1a4b3bcbb04ec4584c57a5f1fd6d4d3c9c4063b"
+   },
+   {
+    "path": "protocols/reports/task_rh_01b_replay_headroom_fp32core.md",
+    "bytes": 20722,
+    "sha256": "6ac99c48c46ed52c8faaa33e3d61e46bf6fe955470c8f0d9c4aa3d5e5b34cd59"
+   },
+   {
+    "path": "protocols/reports/cad_reset_final_01.md",
+    "bytes": 14292,
+    "sha256": "cea23acf6d5ca97b40975090dda662238c0efdf857a445f628a857e7bed8675d"
+   },
+   {
+    "path": "protocols/reports/cad_research_evidence_ledger.md",
+    "bytes": 17047,
+    "sha256": "303451681cd7501e44271c5c1f95c71466c46ef68f108de74a823c7155c6f3a5"
+   },
+   {
+    "path": "results/hope_cad/cad_final_v1/M1_EVAL.json",
+    "bytes": 9312,
+    "sha256": "14c1fdce94b963cdc9bd310b47b44c9b5220c0040278e6ac25bb0d1c5998bf84"
+   },
+   {
+    "path": "results/hope_cad/cad_final_v1/PROTOCOL_LOCK_v1.json",
+    "bytes": 18116,
+    "sha256": "0f299905c00fd9d0cf9698c1f92b6e1a45b583b8199db7ee7ace4ff0dbca274a"
+   },
+   {
+    "path": "results/hope_cad/rh01b/runs/R15_seed2711/STAGE15.json",
+    "bytes": 3753,
+    "sha256": "72de87b9a148206df4319ea2455b775fb72229bfaca3f62649b979e8687e3302"
+   }
+  ],
+  "NL_ALIGN": [
+   {
+    "path": "protocols/reports/task_nl_align_01_decision.md",
+    "bytes": 6868,
+    "sha256": "304db8ed7a64c4c1b275c45bffb27a5ddb125615949077b2a6429081bd6b1bcd"
+   },
+   {
+    "path": "protocols/reports/task_nl_align_02_mvtec.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   {
+    "path": "results/hope_cad/nl_align_02_mvtec/FINAL_VERDICT.json",
+    "bytes": 1199,
+    "sha256": "3fc6c965bed72e901a441fa7a7f0dca4ddc40713130da74d6859b959db9bff40"
+   },
+   {
+    "path": "results/hope_cad/nl_align_02_mvtec/TABLE_15CLASS_FINAL.csv",
+    "bytes": 2480,
+    "sha256": "b4f8f213efe62a7fe9593660774392e6c4067e94c16c4c4e3f1791c83a30ef8a"
+   }
+  ],
+  "NL_RET": [
+   {
+    "path": "protocols/reports/task_nl_ret_00_forensics.md",
+    "bytes": 8043,
+    "sha256": "16800e4ac14a2f3c987cf5a0acabc3bacd7b1be565677b0a6c96b2fa98ff4fbc"
+   },
+   {
+    "path": "protocols/reports/task_nl_ret_00b_native_decomposition.md",
+    "bytes": 29343,
+    "sha256": "3c6bcbd208a0e5851b10711a6a79705f2dfb298c1677c4efe22c38cc3c4e1126"
+   },
+   {
+    "path": "protocols/reports/task_nl_ret_01a_full_signal_survey.md",
+    "bytes": 26935,
+    "sha256": "5151efc7ce2c3dcbcd4a777d6fa896c3003d37f6fce9e247fa7cf63530823800"
+   },
+   {
+    "path": "protocols/reports/task_nl_ret_02_incoming_task_risk.md",
+    "bytes": 22745,
+    "sha256": "84a9d0de76a74e3e2c620d056e050faf5a69ac9f967ed6d90454be6b4dd7db77"
+   },
+   {
+    "path": "results/hope_cad/nl_ret_01a/FINAL_VERDICT.json",
+    "bytes": 3026,
+    "sha256": "9697e26447478271f510721ecb18b8aaea0bdded724e284efcaf90efce215241"
+   },
+   {
+    "path": "results/hope_cad/nl_ret_02/FINAL_VERDICT.json",
+    "bytes": 2863,
+    "sha256": "4f3f95a5f821a78bb0f25ae590a785eb66b47839deadbf427d67b061e14b0ec2"
+   }
+  ],
+  "INDEPENDENT_ARCH_CONSULTATION": [
+   {
+    "path": null,
+    "status": "SOURCE_NOT_AVAILABLE",
+    "note": "named in the owner brief only; no report/task file in protocols/ or results/"
+   }
+  ],
+  "CONTRACT": [
+   {
+    "path": "PROTOCOL.md",
+    "bytes": 4806,
+    "sha256": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622"
+   },
+   {
+    "path": "PROTOCOL.local.md",
+    "bytes": 4142,
+    "sha256": "95e561e425e712953785d7e1d4beb3ab132cc995cc2aa1d5c32523ef8b25c41f"
+   }
+  ]
+ },
+ "protocol_md_pin_match": true
+}

@@ -1,0 +1,36 @@
+{
+ "registration": {
+  "protocols/task_nanm_geom_01.md": "02f0dd2c76990175f1b9ea0eb8746ef30c05343cbd7a57da4f5cc79b16cc9b41"
+ },
+ "code": {
+  "exps/khang/nanm_geom_01/geom.py": "0a0bb542dfaac7d385d09a9557c065e4c492598350813b7720f2c18d30528fc4",
+  "exps/khang/nanm_geom_01/run.py": "929f2068fe3b64527d726863207158928f650f210f7e7ef7bed2596593e122a6",
+  "exps/khang/nanm_geom_01/test_geom.py": "cdc4691127db826e9bba3aaf0d5bbe771512480278d1c04efa9ea04b57deaefe"
+ },
+ "canonical_g3": {
+  "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf"
+ },
+ "canonical_g3_v1_lock": {
+  "nanm/g3.py": "093e3333f153373dd00b70d4113d95cc5e1b3964c1f6cefeb0d5dbf8c540e3f8",
+  "exps/khang/nanm_r0/audit.py": "65796a6026c4ad5ce61153cfc237ee2c78f2104d056df6475186264ebe7774c2",
+  "exps/khang/nanm_r2/run.py": "f0abb92bc27f40e103397382a34e2a25e0341f6b6ae0e90b17ad283b84890376",
+  "exps/khang/nanm_r2b/run.py": "830e945f2effebe0b098b1a12eb16622918c4a84f398580ea449c77347b420f6",
+  "exps/khang/nanm_r1/run.py": "bdc996c7010c9f8baf5e0e30cf3e94e5ddb6caf3f27e263316d251c8b2e003cf"
+ },
+ "v1_prereg_lock": "fb949f348be6e724dc3b7c1d6533da922c29d358d6a829c52665af73e365a7a9",
+ "v2_prereg_lock": "6dc9050c084b56b6b84054c9753e7473a06891a4b123c7d225759f6a69f77198",
+ "v2_results": "254b5c947288460995db4066ceb85f0376957f502c923b677e43338f5e4abc84",
+ "U": 326.23421139228066,
+ "git_head": "6c85597e2b9114396d55420d7eb259dc8e922eb9",
+ "storage": {
+  "D_free": 295519645696,
+  "E_free": 207176634368,
+  "K_free": 237146136576,
+  "VHDX": 199127728128,
+  "time": "2026-11-23T07:07:38"
+ }
+}

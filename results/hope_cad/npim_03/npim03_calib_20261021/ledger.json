@@ -1,0 +1,20 @@
+{
+  "audit_stats_bytes": 110592,
+  "bytes_per_audit_readout": 9216,
+  "bytes_per_inference_readout": 6144,
+  "calibration_images_retained_in_state": false,
+  "d": 768,
+  "disabled_npim_variance_buffer_bytes": 3072,
+  "encoder_checkpoint_bytes": 343282995,
+  "inference_only_bytes": 73728,
+  "npim_state_bytes_C1_C2_C3": [
+    1423963,
+    1429500,
+    1429513
+  ],
+  "raw_features_persisted": false,
+  "readouts": 12,
+  "resumable_online_note": "mu/variance counters are sufficient to resume, but re-accumulation would require re-accessing historical normal images; source paths/hashes are recorded in stats.pt",
+  "schema": "npim03_ledger_v1",
+  "stats_file_bytes": 147235
+}

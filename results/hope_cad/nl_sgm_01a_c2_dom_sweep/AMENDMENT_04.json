@@ -1,0 +1,14 @@
+{
+ "affected_runs": "DOM_PQ_B2 resumes from t=0, DOM_PQ_B4 from t=2 (stopped mid-boundary, nothing written); a first relaunch before this file existed was refused/killed by the lock check within seconds",
+ "amendment": 4,
+ "change": "if the tie window is full, the tie set is all rows within band of the top (host nonzero); exact running minima are computed once per distinct vector; the lowest index of the winning vector is taken. If the exact maximum is <= band (only copies of selected rows remain, i.e. k > distinct rows; never the case in the registered arms) the call falls back to canonical CPU, whose order is then rounding-defined. Behaviour is unchanged wherever amendment 02 did not fall back, so DOM_PQ_B1 boundaries computed with the amendment-02 code are equivalent.",
+ "protocol_change": false,
+ "reason": "Engineering only. DOM_PQ_B2 (t=1) and DOM_PQ_B4 (t=3) again ran the canonical CPU fallback (6 MKL threads busy, GPU idle, ~50 min without a boundary): decoded PQ pools contain groups of > 8 identical rows (repeated background codes), so the amendment-02 tie set filled the top-8 window and raised the fallback.",
+ "sources": {
+  "exps/khang/nl_sgm_01a_c2dom/fps.py": "6ac5c97d5f526a84444df441dd06f178f86389c856d743ce8098354892ec0688",
+  "exps/khang/nl_sgm_01a_c2dom/test_c2dom.py": "a4fd51458bae78ebb280e2a134f814f0aae2e621a574fea07892a60fdd14c255"
+ },
+ "test_data_opened_before": false,
+ "utc": "2026-11-11T19:25:36Z",
+ "verification": "pytest -k 'duplicate or fallback or large': 3 passed (25- and 12-fold identical groups in decoded cable rows, k=7,900: GPU path without fallback, indices == select_fps; [x;x] with k > distinct -> canonical)"
+}

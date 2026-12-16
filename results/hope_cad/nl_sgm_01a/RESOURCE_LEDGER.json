@@ -1,0 +1,111 @@
+{
+ "bench_completion": "stopped by operator during BM2b (X=A3) after lower bounds exceeded caps; BM2b for A4/A5/A6 not measured; BENCH.json and RESOURCE_PROJECTION.json not written",
+ "caps_original": {
+  "device": "cpu",
+  "disk_gb": 5,
+  "per_arm_h": 3,
+  "rss_gb": 8,
+  "total_wall_h": 16
+ },
+ "caps_owner_revision_2026_11_06": {
+  "device": "cuda allowed, TF32 off",
+  "disk_gb": 5,
+  "per_arm_h": 3,
+  "rss_gb": 12,
+  "total_wall_h": 16
+ },
+ "evidence_logs": {
+  "results/hope_cad/nl_sgm_01a/logs/bench_cpu_preflight.log": "e830a06d2e23ae1b85c46dad76c6f58129c519015d504e2a2649d385422d77df",
+  "results/hope_cad/nl_sgm_01a/logs/cuda_microbench_2026-11-06.txt": "5b9eaaffe9cfedcd1397d79864c9e587e083fb648e23dad30f1a8c71560531d1"
+ },
+ "lock": "none (LOCK.json is written only after a passed gate; the gate never passed)",
+ "measured": {
+  "BM1 bottle": {
+   "candidates_per_query": 4.0654296875,
+   "pairs_per_s": 187154090.6033939,
+   "queries": 4096,
+   "rows": 108192,
+   "rss_gb": 4.627918243408203,
+   "screen_bound_ratio_max": 0.010861949782318076,
+   "seconds": 2.367858648300171
+  },
+  "BM1 screw": {
+   "candidates_per_query": 1.07763671875,
+   "pairs_per_s": 209022223.02161458,
+   "queries": 4096,
+   "rows": 241472,
+   "rss_gb": 4.627918243408203,
+   "screen_bound_ratio_max": 0.00892068348577227,
+   "seconds": 4.73188591003418
+  },
+  "BM2 A2_cadic_2500": {
+   "lower_bound_s": 864.4253213405609,
+   "new_task_mean_s": 1.3924058377742767,
+   "projected_s": 5279.262247911096,
+   "sat_mean_s": 0.9444677829742432
+  },
+  "BM2 A3_greedy_2500": {
+   "lower_bound_s": 2085.5666880607605,
+   "new_task_mean_s": 3.2135981619358063,
+   "projected_s": 12197.268360742926,
+   "sat_mean_s": 2.205288658539454
+  },
+  "BM2 A4_quota_2499": {
+   "lower_bound_s": 142.49708127975464,
+   "new_task_mean_s": 0.7761650085449219,
+   "projected_s": 3836.3250013997163,
+   "sat_mean_s": 1.0113738278547924
+  },
+  "BM2 A5_S4_2500": {
+   "lower_bound_s": 170.31496357917786,
+   "new_task_mean_s": 0.2870396673679352,
+   "projected_s": 1088.2761759370567,
+   "sat_mean_s": 0.18743786215782166
+  },
+  "BM2 A6_R4_2500": {
+   "lower_bound_s": 121.5250916481018,
+   "new_task_mean_s": 0.2633908689022064,
+   "projected_s": 998.6805131345988,
+   "sat_mean_s": 0.17051181197166443
+  },
+  "BM2 A8_cadic_10000": {
+   "lower_bound_s": 7490.257043600082,
+   "new_task_mean_s": 5.724283576011658,
+   "projected_s": 21630.972184276583,
+   "sat_mean_s": 4.331532279650371
+  },
+  "BM2 A9_calm_l1_9684": {
+   "lower_bound_s": 14247.271580696106,
+   "new_task_mean_s": 8.75510749220848,
+   "projected_s": 33097.631748455766,
+   "sat_mean_s": 8.340085605780283
+  },
+  "BM2b X=A2_cadic": {
+   "images_timed": 106,
+   "lower_bound_s": 64540.38887810707,
+   "projected_s": 113294.00580182672,
+   "sat_mean_s": 29.39403371810913,
+   "stopped_at_time_cap": false
+  },
+  "BM2b X=A3_greedy": {
+   "images_timed": 32,
+   "lower_bound_s": 141054.17041316628,
+   "projected_s": 183370.42153711617,
+   "sat_mean_s": null,
+   "stopped_at_time_cap": true
+  },
+  "BM3 bottle": {
+   "rows": 108192,
+   "rss_gb": 7.85595703125,
+   "s_per_iteration": 0.017158126831054686
+  },
+  "BM3 screw": {
+   "rows": 241472,
+   "rss_gb": 7.85595703125,
+   "s_per_iteration": 0.03817515373229981
+  }
+ },
+ "outcome_compute_performed": false,
+ "stage": "P1-C preflight, stopped",
+ "task": "NL-SGM-01A (original full-arm protocol)"
+}

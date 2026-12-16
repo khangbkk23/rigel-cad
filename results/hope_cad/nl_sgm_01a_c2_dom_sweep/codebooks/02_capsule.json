@@ -1,0 +1,13 @@
+{
+ "category": "capsule",
+ "codebook_sha256": "f5eb247e99bce8a53dbec7fc734883dcc54dfb63c5712a550a334829ee2b4e8e",
+ "encode_seconds": 54.10051155090332,
+ "fit_pool_rows": 80752,
+ "fit_rows": 80752,
+ "fit_sample_gids_sha": "89b1fc9915e51a3e8dc14f44161a9e37fec1f17bf0311c0bb3f63715f1425684",
+ "fit_seconds": 1928.8159873485565,
+ "peak_rss_gb": 2.8673095703125,
+ "sel_nmse": 0.08728305283358223,
+ "sel_pool_rows": 81536,
+ "t": 2
+}

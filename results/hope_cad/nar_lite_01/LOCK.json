@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "exps/khang/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+    "exps/khang/nar_lite_01/test_run.py": "a25b05c814a4ea06446501cfd03982e3ab47add585788f8b4dd22a8f22663bc0",
+    "exps/khang/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+    "exps/khang/nar_patch_01/run.py": "eb0ef4730cdfd7cbf608136be2284df5ec62d716e926aaa50e7e0953d4ed82bf",
+    "exps/khang/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/khang/nar_pilot_00/cost.py": "3ef1f4fef964dfe32b482b88fe5dc3d60cacadecaabcdc605b501f40f1d3bbfa",
+    "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+    "exps/khang/dinomaly/encoder.py": "46b03801cf3da868cb8641a5669be34b8a0ff6e89d7ccdfbd8db072b735e2357",
+    "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "protocols/task_nar_lite_01.md": "5b7cdcd6fccdeb59f651078801e7f4db8d3a4bf58ab282edfae4cefe3ec85692"
+  },
+  "reference_result_sha256": "07b0d3e6616ae00855a06b07bbbe45517311e7f017bc5563c7c2948fefa623c9",
+  "reference_stage15_sha256": "65bfe50ba7b48c0113d51df63c9bbcdb14ae3646c39a1a25e46069c4d53850dd",
+  "reference_train_seal_sha256": "f7b3823569be0042f0222e6d28b293c16af0f7498a40cd4ff1a62d3dc40599fa",
+  "b8_result_sha256": "7b24a63c986992dea4f9c17b048419fadd4a9697fa696cb33d425c1a5c34eda3",
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "keep_blocks": 10,
+  "precision_rule": "fp16 else bf16 if normal-only relative grid error <= 0.05",
+  "readout_a1": {
+    "sigma": 4,
+    "kernel": 33,
+    "padding": "zero",
+    "map_size": 392,
+    "image_score": "mean top 1%"
+  },
+  "caps": {
+    "wall_seconds": 3600,
+    "gpu_seconds": 2400,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 400000000
+  },
+  "ref_bytes": 646299920,
+  "gates": {
+    "LITE_GATE": "bytes<=0.60*ref; AP, AUROC, acquisition AP >= ref-0.005",
+    "SMOOTH_GATE": "W.gate(L+A1, L raw, CI): +0.010, CI lo>0, tolerances 0.010"
+  },
+  "torch": "2.10.0+cu126"
+}

@@ -1,0 +1,13 @@
+{
+ "category": "hazelnut",
+ "codebook_sha256": "fcb300bbe52f1164b6f348897f5ae7cc5f5f6ebea646495bd80b8c3abfbae959",
+ "encode_seconds": 15.675292730331421,
+ "fit_pool_rows": 34496,
+ "fit_rows": 34496,
+ "fit_sample_gids_sha": "e0a28414df26115e5d30ae533bebfcb1da4de38ead8926fa2f4a30a3cffd0efa",
+ "fit_seconds": 103.5559983253479,
+ "peak_rss_gb": 3.037212371826172,
+ "sel_nmse": 0.17014479138238542,
+ "sel_pool_rows": 34496,
+ "t": 5
+}

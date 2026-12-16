@@ -1,0 +1,48 @@
+{
+  "alternatives_audited": {
+    "MPDD": {
+      "access": "author-linked SharePoint open failed (web internal error)",
+      "decision": "not selected after user v1-only restriction",
+      "license": "CC BY-NC-SA 4.0",
+      "license_source": "https://raw.githubusercontent.com/stepanje/MPDD/main/LICENSE",
+      "official_source": "https://github.com/stepanje/MPDD"
+    },
+    "MVTec AD 2": {
+      "access": "official form; no official archive locally; no form submitted",
+      "decision": "not selected after user v1-only restriction",
+      "license": "CC BY-NC-SA 4.0",
+      "official_source": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2",
+      "private": "test_private/test_private_mixed server-only ground truth; sealed",
+      "public": "annotated test_public suitable for development"
+    },
+    "VisA": "historical ReplayCAD-derived assets; exposure unauditable; quarantined"
+  },
+  "evidence_status": "DEVELOPMENT EVIDENCE, historically consumed",
+  "exposure_evidence": [
+    "protocols/reports/r0_recovered_evidence/E_NSG_NS00/ns00_p0_unblock.md",
+    "protocols/reports/r0_recovered_evidence/A_P1_SMT/p1_anomaly_mechanism_decision.md",
+    "exps/khang/anomaly/hope_anomaly_signal.py"
+  ],
+  "historical_manifests_present": false,
+  "independence_limit": "Recovered membership cannot be byte-compared to missing historical parquet manifests; all official test identities treated as historically exposed",
+  "license": "CC BY-NC-SA 4.0",
+  "local_license_sha256": {
+    "bottle": "a355a57937552790ebd751f8a8026b23882160ab73f1c38f8030456dfcf1a330",
+    "carpet": "a355a57937552790ebd751f8a8026b23882160ab73f1c38f8030456dfcf1a330",
+    "hazelnut": "a355a57937552790ebd751f8a8026b23882160ab73f1c38f8030456dfcf1a330"
+  },
+  "membership_recovery": "source-defined deterministic first-10 good and first-10 round-robin defects; next-10 names excluded, payloads untouched",
+  "no_alternative_download": true,
+  "official_source": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad",
+  "original_archive": {
+    "bytes": 5264982680,
+    "hashed": false,
+    "path": "data/mvtec_anomaly_detection.tar.xz",
+    "reason": "original archive includes non-development data; development source identities hashed separately"
+  },
+  "selected": "MVTec AD v1",
+  "user_amendments": [
+    "we only use MVTec AD version 1",
+    "Authorize exposed development evaluation only"
+  ]
+}

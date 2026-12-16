@@ -1,0 +1,76 @@
+{
+ "NORM-05": {
+  "operator": {
+   "comp_ratio_max_dev": null,
+   "norm_ratio_max_dev": 6.663397268402704e-07,
+   "real_ratio_max_dev": null,
+   "steps": 24
+  },
+  "operator_ok": true
+ },
+ "REP-05": {
+  "finite": true,
+  "operator": {
+   "comp_ratio_max_dev": 2.011951860669825e-08,
+   "norm_ratio_max_dev": null,
+   "real_ratio_max_dev": 6.81023469839559e-08,
+   "steps": 110
+  },
+  "operator_ok": true,
+  "s_per_step": 0.7135718890181372
+ },
+ "REP-10": {
+  "finite": true,
+  "operator": {
+   "comp_ratio_max_dev": 3.314030648350012e-07,
+   "norm_ratio_max_dev": null,
+   "real_ratio_max_dev": 1.5137999896115452e-05,
+   "steps": 24
+  },
+  "operator_ok": true,
+  "s_per_step": 0.7132027998747313
+ },
+ "acq_shared_summaries_s": 21.521705295992433,
+ "budget_pass": false,
+ "id_operator": {
+  "comp_ratio_max_dev": 0.0,
+  "norm_ratio_max_dev": null,
+  "real_ratio_max_dev": 0.0,
+  "removed_max": 0.0,
+  "steps": 110
+ },
+ "id_s_per_step": 0.7198519680545856,
+ "integrity_pass": true,
+ "iters": 110,
+ "loop_parity_bitwise": true,
+ "oracle_basis_s_stage7": 3.4129111369984457,
+ "peak_allocated_mib": 2150.447265625,
+ "prereg_sha256": "b99195e904f65486aec4b091aa5b5e053c9de60091328b370ba597cb7ed87d47",
+ "probe_images_stage7": 118,
+ "probe_s_stage7": 2.642286857502768,
+ "projected_gpu_h": 3.0957472048900114,
+ "projection_s": {
+  "ACQ-05": 1619.5181751783502,
+  "ID": 1596.0097940343107,
+  "NORM-05": 1583.4433558823775,
+  "ORACLE-05": 1595.388544861872,
+  "RAND-05": 1583.4433558823775,
+  "REP-05": 1583.4433558823775,
+  "REP-10": 1583.4433558823775
+ },
+ "ref_s_per_step": 0.7216142922909718,
+ "rep_basis_s": 2.4255189999967115,
+ "rep_ranks": {
+  "decoder.0.attn.proj": 40,
+  "decoder.1.attn.proj": 62,
+  "decoder.2.attn.proj": 50,
+  "decoder.3.attn.proj": 56,
+  "decoder.4.attn.proj": 41,
+  "decoder.5.attn.proj": 206,
+  "decoder.6.attn.proj": 129,
+  "decoder.7.attn.proj": 53
+ },
+ "sampler_generator_parity": true,
+ "status": "HOLD_BUDGET",
+ "utc": "2026-10-28T04:28:46.583457+00:00"
+}

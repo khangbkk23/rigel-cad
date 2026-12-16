@@ -1,0 +1,71 @@
+{
+  "source_repo": "timm/vit_base_patch8_224.augreg_in21k",
+  "source_revision": "3c68ba3fef589ef43b862ec19254ecb1146506c3",
+  "source_url_template": "https://huggingface.co/{repo}/resolve/{revision}/{filename}",
+  "upstream_files": {
+    "pytorch_model.bin": {
+      "path": "/tmp/npim_vit_b8_upstream/pytorch_model.bin",
+      "size": 410475437,
+      "sha256": "6c22b721047efbfae19cb5d52e2cf1bd65bd35aa80b65948c8a3c29e46a7efe8",
+      "url": "https://huggingface.co/timm/vit_base_patch8_224.augreg_in21k/resolve/3c68ba3fef589ef43b862ec19254ecb1146506c3/pytorch_model.bin",
+      "reused_existing_download": false,
+      "expected_size": 410475437,
+      "expected_sha256": "6c22b721047efbfae19cb5d52e2cf1bd65bd35aa80b65948c8a3c29e46a7efe8",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    "model.safetensors": {
+      "path": "/tmp/npim_vit_b8_upstream/model.safetensors",
+      "size": 410434646,
+      "sha256": "2c4839589adbbf701573dd155e1814f8adb145cd4d235bb86a93269369e111ec",
+      "url": "https://huggingface.co/timm/vit_base_patch8_224.augreg_in21k/resolve/3c68ba3fef589ef43b862ec19254ecb1146506c3/model.safetensors",
+      "reused_existing_download": false,
+      "expected_size": 410434646,
+      "expected_sha256": "2c4839589adbbf701573dd155e1814f8adb145cd4d235bb86a93269369e111ec",
+      "size_matches": true,
+      "sha256_matches": true
+    }
+  },
+  "upstream_cross_check": {
+    "keys": 152,
+    "bitwise_identical": true,
+    "nonfinite_tensors": []
+  },
+  "upstream_config": {
+    "url": "https://huggingface.co/timm/vit_base_patch8_224.augreg_in21k/resolve/3c68ba3fef589ef43b862ec19254ecb1146506c3/config.json",
+    "sha256": "fc1850d333dec2f479a82d4c01fcc10d2cd6540fc3e57a6734ef7cef874467bf",
+    "bytes": 579,
+    "path": "results/hope_cad/npim_00/_provisioning_20261021/upstream_config.json"
+  },
+  "serialization": {
+    "format": "torch.save of a flat state dict (pickle protocol default of this torch build)",
+    "torch_version": "2.10.0+cu126",
+    "timm_version": "1.0.30",
+    "num_classes": 0,
+    "dropped_upstream_keys": [
+      "head.bias",
+      "head.weight"
+    ],
+    "key_count": 150,
+    "tensor_dtype": "float32",
+    "numerical_transform": "none (identity copy of upstream tensors)"
+  },
+  "canonical_path": "./checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+  "canonical_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "canonical_bytes": 343282995,
+  "historical_checkpoint_sha256": "ae3012808a9b406a19b799381bd26b253634ad26125937c26d02dbcbbc85dd92",
+  "historical_sha_reproduced": false,
+  "historical_sha_investigation": {
+    "historical_sha256": "ae3012808a9b406a19b799381bd26b253634ad26125937c26d02dbcbbc85dd92",
+    "byte_identity_established": false,
+    "reason": "the historical file is absent, so byte-level serialization cannot be compared; torch.save output depends on the writer's torch version, pickle protocol, tensor storage layout and dict insertion order, and possibly on whether the payload was wrapped in a container dict or retained the 21843-class head",
+    "tensor_level_provenance_established": [
+      "both upstream serializations (pytorch_model.bin, model.safetensors) match their published Hugging Face LFS sha256 values at the pinned revision",
+      "the two upstream serializations are bitwise identical tensor-by-tensor",
+      "the selected .pt payload loads with strict=True into timm vit_base_patch8_224 num_classes=0",
+      "upstream config.json declares architecture vit_base_patch8_224, tag augreg_in21k, num_features 768"
+    ],
+    "consequence": "the rebuilt checkpoint is a NEW, explicitly versioned frozen representation; it must not be represented as the exact historical artifact, and historical hashes in production code must not be edited to accept it"
+  },
+  "parameter_bytes": 343231488
+}

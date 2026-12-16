@@ -1,0 +1,1838 @@
+{
+  "alternate/2711/100/bottle/B": {
+    "anomaly_image_mean": 18.20991802215576,
+    "negative_pixel_mean": 6.322055260661458,
+    "normal_image_mean": 14.257820796966552,
+    "normal_image_median": 14.616260528564453,
+    "normal_image_p95": 15.891792488098144,
+    "positive_pixel_mean": 12.880299051287123
+  },
+  "alternate/2711/100/bottle/C2": {
+    "anomaly_image_mean": 24.246557235717773,
+    "negative_pixel_mean": 7.964189530638905,
+    "normal_image_mean": 23.906966590881346,
+    "normal_image_median": 23.667461395263672,
+    "normal_image_p95": 25.52797842025757,
+    "positive_pixel_mean": 14.157359650364663
+  },
+  "alternate/2711/100/bottle/D2": {
+    "anomaly_image_mean": 19.33156261444092,
+    "negative_pixel_mean": 7.460284197165498,
+    "normal_image_mean": 16.334802913665772,
+    "normal_image_median": 16.752704620361328,
+    "normal_image_p95": 17.83041114807129,
+    "positive_pixel_mean": 13.78004928542637
+  },
+  "alternate/2711/100/bottle/E": {
+    "anomaly_image_mean": 18.20646228790283,
+    "normal_image_mean": 14.255034255981446,
+    "normal_image_p95": 15.885125398635864
+  },
+  "alternate/2711/100/bottle/F": {
+    "anomaly_image_mean": 18.20646228790283,
+    "normal_image_mean": 14.255034255981446,
+    "normal_image_p95": 15.885125398635864
+  },
+  "alternate/2711/200/bottle/B": {
+    "anomaly_image_mean": 19.83641662597656,
+    "negative_pixel_mean": 7.5473951421950005,
+    "normal_image_mean": 19.329112434387206,
+    "normal_image_median": 19.281777381896973,
+    "normal_image_p95": 20.88851728439331,
+    "positive_pixel_mean": 12.998895386485128
+  },
+  "alternate/2711/200/bottle/C2": {
+    "anomaly_image_mean": 31.605223083496092,
+    "negative_pixel_mean": 10.90362585886599,
+    "normal_image_mean": 31.43027687072754,
+    "normal_image_median": 31.210634231567383,
+    "normal_image_p95": 33.518806838989256,
+    "positive_pixel_mean": 14.658037367552689
+  },
+  "alternate/2711/200/bottle/D2": {
+    "anomaly_image_mean": 25.35514678955078,
+    "negative_pixel_mean": 10.16034238929469,
+    "normal_image_mean": 25.22680721282959,
+    "normal_image_median": 25.05275535583496,
+    "normal_image_p95": 27.181533432006834,
+    "positive_pixel_mean": 14.323514691867175
+  },
+  "alternate/2711/200/bottle/E": {
+    "anomaly_image_mean": 19.864069938659668,
+    "normal_image_mean": 19.385853576660157,
+    "normal_image_p95": 20.947299671173095
+  },
+  "alternate/2711/200/bottle/F": {
+    "anomaly_image_mean": 20.554880142211914,
+    "normal_image_mean": 20.244047927856446,
+    "normal_image_p95": 21.858253955841064
+  },
+  "alternate/2711/200/hazelnut/B": {
+    "anomaly_image_mean": 21.20861110687256,
+    "negative_pixel_mean": 8.935713717049708,
+    "normal_image_mean": 20.87460651397705,
+    "normal_image_median": 20.366628646850586,
+    "normal_image_p95": 24.50772190093994,
+    "positive_pixel_mean": 16.286065873175033
+  },
+  "alternate/2711/200/hazelnut/C2": {
+    "anomaly_image_mean": 28.672038269042968,
+    "negative_pixel_mean": 11.089630505878667,
+    "normal_image_mean": 31.24296455383301,
+    "normal_image_median": 30.694209098815918,
+    "normal_image_p95": 33.71895351409912,
+    "positive_pixel_mean": 17.320650576467276
+  },
+  "alternate/2711/200/hazelnut/D2": {
+    "anomaly_image_mean": 23.12900905609131,
+    "negative_pixel_mean": 10.440992337929869,
+    "normal_image_mean": 24.233801460266115,
+    "normal_image_median": 23.742138862609863,
+    "normal_image_p95": 26.416523551940916,
+    "positive_pixel_mean": 17.111186662917213
+  },
+  "alternate/2711/200/hazelnut/E": {
+    "anomaly_image_mean": 21.19426612854004,
+    "normal_image_mean": 20.877193450927734,
+    "normal_image_p95": 24.509148120880127
+  },
+  "alternate/2711/200/hazelnut/F": {
+    "anomaly_image_mean": 21.316651916503908,
+    "normal_image_mean": 21.165144538879396,
+    "normal_image_p95": 24.774716281890868
+  },
+  "alternate/2711/300/bottle/B": {
+    "anomaly_image_mean": 18.240727996826173,
+    "negative_pixel_mean": 7.547639894457101,
+    "normal_image_mean": 16.27417058944702,
+    "normal_image_median": 16.22938060760498,
+    "normal_image_p95": 17.865194416046144,
+    "positive_pixel_mean": 13.007031033139016
+  },
+  "alternate/2711/300/bottle/C2": {
+    "anomaly_image_mean": 28.51007137298584,
+    "negative_pixel_mean": 9.600510584296487,
+    "normal_image_mean": 28.375792503356934,
+    "normal_image_median": 28.358839988708496,
+    "normal_image_p95": 30.18822431564331,
+    "positive_pixel_mean": 14.401409478343927
+  },
+  "alternate/2711/300/bottle/D2": {
+    "anomaly_image_mean": 25.77964553833008,
+    "negative_pixel_mean": 9.397032542899106,
+    "normal_image_mean": 25.665320777893065,
+    "normal_image_median": 25.659191131591797,
+    "normal_image_p95": 27.318141365051268,
+    "positive_pixel_mean": 14.274477716776643
+  },
+  "alternate/2711/300/bottle/E": {
+    "anomaly_image_mean": 18.221174907684325,
+    "normal_image_mean": 16.28501377105713,
+    "normal_image_p95": 17.776146793365477
+  },
+  "alternate/2711/300/bottle/F": {
+    "anomaly_image_mean": 20.05770835876465,
+    "normal_image_mean": 19.463823509216308,
+    "normal_image_p95": 20.68489999771118
+  },
+  "alternate/2711/300/carpet/B": {
+    "anomaly_image_mean": 19.54770383834839,
+    "negative_pixel_mean": 8.798370244719116,
+    "normal_image_mean": 13.268518543243408,
+    "normal_image_median": 12.623039722442627,
+    "normal_image_p95": 16.056424903869626,
+    "positive_pixel_mean": 16.110891845190068
+  },
+  "alternate/2711/300/carpet/C2": {
+    "anomaly_image_mean": 24.96692008972168,
+    "negative_pixel_mean": 10.875849088117167,
+    "normal_image_mean": 26.2513370513916,
+    "normal_image_median": 25.945584297180176,
+    "normal_image_p95": 28.82537097930908,
+    "positive_pixel_mean": 17.3952630767936
+  },
+  "alternate/2711/300/carpet/D2": {
+    "anomaly_image_mean": 22.208169746398926,
+    "negative_pixel_mean": 9.986213540262748,
+    "normal_image_mean": 22.213694953918456,
+    "normal_image_median": 23.09290885925293,
+    "normal_image_p95": 25.990960025787352,
+    "positive_pixel_mean": 16.997903585008153
+  },
+  "alternate/2711/300/carpet/E": {
+    "anomaly_image_mean": 19.59594202041626,
+    "normal_image_mean": 13.300831604003907,
+    "normal_image_p95": 16.07661128044128
+  },
+  "alternate/2711/300/carpet/F": {
+    "anomaly_image_mean": 20.05532455444336,
+    "normal_image_mean": 15.705371570587157,
+    "normal_image_p95": 18.11491994857788
+  },
+  "alternate/2711/300/hazelnut/B": {
+    "anomaly_image_mean": 21.165778350830077,
+    "negative_pixel_mean": 9.204512307176262,
+    "normal_image_mean": 20.99714813232422,
+    "normal_image_median": 20.274967193603516,
+    "normal_image_p95": 24.93723440170288,
+    "positive_pixel_mean": 16.37622112403369
+  },
+  "alternate/2711/300/hazelnut/C2": {
+    "anomaly_image_mean": 24.815805625915527,
+    "negative_pixel_mean": 11.500361314577043,
+    "normal_image_mean": 26.128918838500976,
+    "normal_image_median": 25.78321361541748,
+    "normal_image_p95": 28.45301923751831,
+    "positive_pixel_mean": 17.57260220276449
+  },
+  "alternate/2711/300/hazelnut/D2": {
+    "anomaly_image_mean": 23.394740295410156,
+    "negative_pixel_mean": 11.213420185711746,
+    "normal_image_mean": 24.244038772583007,
+    "normal_image_median": 24.15339946746826,
+    "normal_image_p95": 26.55072031021118,
+    "positive_pixel_mean": 17.35313582423856
+  },
+  "alternate/2711/300/hazelnut/E": {
+    "anomaly_image_mean": 21.17388858795166,
+    "normal_image_mean": 21.039384651184083,
+    "normal_image_p95": 24.988365459442136
+  },
+  "alternate/2711/300/hazelnut/F": {
+    "anomaly_image_mean": 21.418881988525392,
+    "normal_image_mean": 21.32789764404297,
+    "normal_image_p95": 25.278298091888427
+  },
+  "alternate/2711/350/bottle/B": {
+    "anomaly_image_mean": 16.901161193847656,
+    "negative_pixel_mean": 6.128015443970321,
+    "normal_image_mean": 13.158252811431884,
+    "normal_image_median": 13.330350875854492,
+    "normal_image_p95": 14.671327972412108,
+    "positive_pixel_mean": 12.059726421462983
+  },
+  "alternate/2711/350/bottle/C2": {
+    "anomaly_image_mean": 19.848050117492676,
+    "negative_pixel_mean": 8.040844279026464,
+    "normal_image_mean": 18.60920810699463,
+    "normal_image_median": 18.237677574157715,
+    "normal_image_p95": 20.08600149154663,
+    "positive_pixel_mean": 13.526328973894888
+  },
+  "alternate/2711/350/bottle/D2": {
+    "anomaly_image_mean": 18.824519538879393,
+    "negative_pixel_mean": 7.4503049650109485,
+    "normal_image_mean": 17.019202423095702,
+    "normal_image_median": 16.99747085571289,
+    "normal_image_p95": 17.889861679077146,
+    "positive_pixel_mean": 13.173446644688722
+  },
+  "alternate/2711/350/bottle/E": {
+    "anomaly_image_mean": 16.899077033996583,
+    "normal_image_mean": 13.152218055725097,
+    "normal_image_p95": 14.636748218536376
+  },
+  "alternate/2711/350/bottle/F": {
+    "anomaly_image_mean": 17.26849546432495,
+    "normal_image_mean": 13.958484840393066,
+    "normal_image_p95": 15.669003582000732
+  },
+  "alternate/2711/350/carpet/B": {
+    "anomaly_image_mean": 19.532595729827882,
+    "negative_pixel_mean": 9.092488378034336,
+    "normal_image_mean": 13.543604469299316,
+    "normal_image_median": 13.016934871673584,
+    "normal_image_p95": 16.16896877288818,
+    "positive_pixel_mean": 16.153275843670365
+  },
+  "alternate/2711/350/carpet/C2": {
+    "anomaly_image_mean": 28.022272872924805,
+    "negative_pixel_mean": 11.902603371874052,
+    "normal_image_mean": 28.189401626586914,
+    "normal_image_median": 28.15502643585205,
+    "normal_image_p95": 29.54586238861084,
+    "positive_pixel_mean": 17.539597715307025
+  },
+  "alternate/2711/350/carpet/D2": {
+    "anomaly_image_mean": 25.002161598205568,
+    "negative_pixel_mean": 11.177411150064504,
+    "normal_image_mean": 25.10270881652832,
+    "normal_image_median": 25.13720703125,
+    "normal_image_p95": 26.314032077789307,
+    "positive_pixel_mean": 17.22677318993877
+  },
+  "alternate/2711/350/carpet/E": {
+    "anomaly_image_mean": 19.546270179748536,
+    "normal_image_mean": 13.513860321044922,
+    "normal_image_p95": 16.12055602073669
+  },
+  "alternate/2711/350/carpet/F": {
+    "anomaly_image_mean": 20.024153900146484,
+    "normal_image_mean": 14.702579402923584,
+    "normal_image_p95": 16.903614330291745
+  },
+  "alternate/2711/350/hazelnut/B": {
+    "anomaly_image_mean": 20.95796604156494,
+    "negative_pixel_mean": 9.085585228846897,
+    "normal_image_mean": 20.798036766052245,
+    "normal_image_median": 20.060791015625,
+    "normal_image_p95": 24.608696365356444,
+    "positive_pixel_mean": 16.232303134707063
+  },
+  "alternate/2711/350/hazelnut/C2": {
+    "anomaly_image_mean": 22.4492618560791,
+    "negative_pixel_mean": 12.198297167595474,
+    "normal_image_mean": 22.939007186889647,
+    "normal_image_median": 22.156559944152832,
+    "normal_image_p95": 26.441002750396727,
+    "positive_pixel_mean": 17.426956909726755
+  },
+  "alternate/2711/350/hazelnut/D2": {
+    "anomaly_image_mean": 22.29619312286377,
+    "negative_pixel_mean": 11.841749857291076,
+    "normal_image_mean": 22.62437686920166,
+    "normal_image_median": 21.714205741882324,
+    "normal_image_p95": 26.11026391983032,
+    "positive_pixel_mean": 17.304954452189804
+  },
+  "alternate/2711/350/hazelnut/E": {
+    "anomaly_image_mean": 20.94114570617676,
+    "normal_image_mean": 20.81209354400635,
+    "normal_image_p95": 24.646929073333737
+  },
+  "alternate/2711/350/hazelnut/F": {
+    "anomaly_image_mean": 21.187652015686034,
+    "normal_image_mean": 20.991552925109865,
+    "normal_image_p95": 24.835900211334227
+  },
+  "alternate/2712/100/bottle/B": {
+    "anomaly_image_mean": 18.054581451416016,
+    "negative_pixel_mean": 6.364904596896197,
+    "normal_image_mean": 14.074352931976318,
+    "normal_image_median": 14.439161777496338,
+    "normal_image_p95": 15.934814214706421,
+    "positive_pixel_mean": 12.908127856954813
+  },
+  "alternate/2712/100/bottle/C2": {
+    "anomaly_image_mean": 29.77056751251221,
+    "negative_pixel_mean": 7.969031469258193,
+    "normal_image_mean": 29.34357318878174,
+    "normal_image_median": 29.079944610595703,
+    "normal_image_p95": 30.797700309753417,
+    "positive_pixel_mean": 14.175168637472664
+  },
+  "alternate/2712/100/bottle/D2": {
+    "anomaly_image_mean": 19.243626594543457,
+    "negative_pixel_mean": 7.4239563414520005,
+    "normal_image_mean": 16.799408626556396,
+    "normal_image_median": 16.718810081481934,
+    "normal_image_p95": 17.923298358917236,
+    "positive_pixel_mean": 13.689337063946246
+  },
+  "alternate/2712/100/bottle/E": {
+    "anomaly_image_mean": 18.055078315734864,
+    "normal_image_mean": 14.074116516113282,
+    "normal_image_p95": 15.931992387771606
+  },
+  "alternate/2712/100/bottle/F": {
+    "anomaly_image_mean": 18.055078315734864,
+    "normal_image_mean": 14.074116516113282,
+    "normal_image_p95": 15.931992387771606
+  },
+  "alternate/2712/200/bottle/B": {
+    "anomaly_image_mean": 18.407844161987306,
+    "negative_pixel_mean": 7.284461871764302,
+    "normal_image_mean": 17.334296417236327,
+    "normal_image_median": 17.20201015472412,
+    "normal_image_p95": 18.43373203277588,
+    "positive_pixel_mean": 13.158162555850094
+  },
+  "alternate/2712/200/bottle/C2": {
+    "anomaly_image_mean": 34.8015380859375,
+    "negative_pixel_mean": 9.793106021783148,
+    "normal_image_mean": 34.59692153930664,
+    "normal_image_median": 34.37210655212402,
+    "normal_image_p95": 36.585424995422365,
+    "positive_pixel_mean": 14.540963329259553
+  },
+  "alternate/2712/200/bottle/D2": {
+    "anomaly_image_mean": 25.877434921264648,
+    "negative_pixel_mean": 9.36570723210765,
+    "normal_image_mean": 25.690865325927735,
+    "normal_image_median": 25.545656204223633,
+    "normal_image_p95": 27.51960391998291,
+    "positive_pixel_mean": 14.261223878237265
+  },
+  "alternate/2712/200/bottle/E": {
+    "anomaly_image_mean": 18.402642059326173,
+    "normal_image_mean": 17.31313533782959,
+    "normal_image_p95": 18.41550760269165
+  },
+  "alternate/2712/200/bottle/F": {
+    "anomaly_image_mean": 19.29949035644531,
+    "normal_image_mean": 18.469548988342286,
+    "normal_image_p95": 20.095412826538084
+  },
+  "alternate/2712/200/hazelnut/B": {
+    "anomaly_image_mean": 21.14225196838379,
+    "negative_pixel_mean": 8.962551701364392,
+    "normal_image_mean": 21.024239921569823,
+    "normal_image_median": 20.536523818969727,
+    "normal_image_p95": 24.613251972198483,
+    "positive_pixel_mean": 16.303916870517337
+  },
+  "alternate/2712/200/hazelnut/C2": {
+    "anomaly_image_mean": 32.66965579986572,
+    "negative_pixel_mean": 11.177551644176136,
+    "normal_image_mean": 35.309949493408205,
+    "normal_image_median": 34.776594161987305,
+    "normal_image_p95": 37.784203910827635,
+    "positive_pixel_mean": 17.289128171272196
+  },
+  "alternate/2712/200/hazelnut/D2": {
+    "anomaly_image_mean": 23.81627502441406,
+    "negative_pixel_mean": 10.522596797171834,
+    "normal_image_mean": 25.41746711730957,
+    "normal_image_median": 24.759424209594727,
+    "normal_image_p95": 27.50692777633667,
+    "positive_pixel_mean": 17.03803692419201
+  },
+  "alternate/2712/200/hazelnut/E": {
+    "anomaly_image_mean": 21.145331192016602,
+    "normal_image_mean": 21.06609973907471,
+    "normal_image_p95": 24.68717746734619
+  },
+  "alternate/2712/200/hazelnut/F": {
+    "anomaly_image_mean": 21.342304229736328,
+    "normal_image_mean": 21.49319190979004,
+    "normal_image_p95": 25.086351108551025
+  },
+  "alternate/2712/300/bottle/B": {
+    "anomaly_image_mean": 18.35939884185791,
+    "negative_pixel_mean": 7.44250466203778,
+    "normal_image_mean": 16.155102443695068,
+    "normal_image_median": 16.648621559143066,
+    "normal_image_p95": 18.23751735687256,
+    "positive_pixel_mean": 13.119600042656737
+  },
+  "alternate/2712/300/bottle/C2": {
+    "anomaly_image_mean": 28.20492515563965,
+    "negative_pixel_mean": 9.930712314744607,
+    "normal_image_mean": 28.03218822479248,
+    "normal_image_median": 28.00051498413086,
+    "normal_image_p95": 29.836851406097413,
+    "positive_pixel_mean": 14.59716114584272
+  },
+  "alternate/2712/300/bottle/D2": {
+    "anomaly_image_mean": 24.509107780456542,
+    "negative_pixel_mean": 9.534043536578569,
+    "normal_image_mean": 24.314808654785157,
+    "normal_image_median": 24.33465003967285,
+    "normal_image_p95": 25.877110862731932,
+    "positive_pixel_mean": 14.303609385363387
+  },
+  "alternate/2712/300/bottle/E": {
+    "anomaly_image_mean": 18.332554817199707,
+    "normal_image_mean": 16.11046257019043,
+    "normal_image_p95": 18.206382942199706
+  },
+  "alternate/2712/300/bottle/F": {
+    "anomaly_image_mean": 18.445834159851074,
+    "normal_image_mean": 16.427307987213133,
+    "normal_image_p95": 18.35362148284912
+  },
+  "alternate/2712/300/carpet/B": {
+    "anomaly_image_mean": 19.55945234298706,
+    "negative_pixel_mean": 8.806176978281778,
+    "normal_image_mean": 13.308686065673829,
+    "normal_image_median": 12.920876026153564,
+    "normal_image_p95": 16.000073480606076,
+    "positive_pixel_mean": 16.0820406716282
+  },
+  "alternate/2712/300/carpet/C2": {
+    "anomaly_image_mean": 25.042852210998536,
+    "negative_pixel_mean": 10.931102682175393,
+    "normal_image_mean": 26.219977188110352,
+    "normal_image_median": 25.846595764160156,
+    "normal_image_p95": 28.684333038330077,
+    "positive_pixel_mean": 17.457769059423423
+  },
+  "alternate/2712/300/carpet/D2": {
+    "anomaly_image_mean": 21.533991432189943,
+    "negative_pixel_mean": 10.033748690220277,
+    "normal_image_mean": 21.71817626953125,
+    "normal_image_median": 21.60117816925049,
+    "normal_image_p95": 24.626068401336667,
+    "positive_pixel_mean": 16.986551082750434
+  },
+  "alternate/2712/300/carpet/E": {
+    "anomaly_image_mean": 19.5822190284729,
+    "normal_image_mean": 13.296590042114257,
+    "normal_image_p95": 16.026599836349483
+  },
+  "alternate/2712/300/carpet/F": {
+    "anomaly_image_mean": 19.992840385437013,
+    "normal_image_mean": 14.23690481185913,
+    "normal_image_p95": 16.936230230331418
+  },
+  "alternate/2712/300/hazelnut/B": {
+    "anomaly_image_mean": 21.321817016601564,
+    "negative_pixel_mean": 9.49961744635746,
+    "normal_image_mean": 21.007918548583984,
+    "normal_image_median": 20.296740531921387,
+    "normal_image_p95": 24.858848762512206,
+    "positive_pixel_mean": 16.577942939719172
+  },
+  "alternate/2712/300/hazelnut/C2": {
+    "anomaly_image_mean": 25.056827354431153,
+    "negative_pixel_mean": 12.335905078965972,
+    "normal_image_mean": 26.43489990234375,
+    "normal_image_median": 26.02583122253418,
+    "normal_image_p95": 28.62288522720337,
+    "positive_pixel_mean": 17.76658637750211
+  },
+  "alternate/2712/300/hazelnut/D2": {
+    "anomaly_image_mean": 23.286052703857422,
+    "negative_pixel_mean": 11.854498336444921,
+    "normal_image_mean": 24.119523811340333,
+    "normal_image_median": 24.27100658416748,
+    "normal_image_p95": 26.833847141265867,
+    "positive_pixel_mean": 17.5596248598359
+  },
+  "alternate/2712/300/hazelnut/E": {
+    "anomaly_image_mean": 21.31278076171875,
+    "normal_image_mean": 21.027915000915527,
+    "normal_image_p95": 24.905667209625243
+  },
+  "alternate/2712/300/hazelnut/F": {
+    "anomaly_image_mean": 21.506737899780273,
+    "normal_image_mean": 21.39331340789795,
+    "normal_image_p95": 25.302072143554685
+  },
+  "alternate/2712/350/bottle/B": {
+    "anomaly_image_mean": 17.10377902984619,
+    "negative_pixel_mean": 6.164081545846559,
+    "normal_image_mean": 13.731921768188476,
+    "normal_image_median": 13.877857685089111,
+    "normal_image_p95": 15.552388095855713,
+    "positive_pixel_mean": 12.143751299686999
+  },
+  "alternate/2712/350/bottle/C2": {
+    "anomaly_image_mean": 19.727582359313963,
+    "negative_pixel_mean": 8.039749241037377,
+    "normal_image_mean": 18.570505714416505,
+    "normal_image_median": 18.370319366455078,
+    "normal_image_p95": 20.043429374694824,
+    "positive_pixel_mean": 13.571295592629975
+  },
+  "alternate/2712/350/bottle/D2": {
+    "anomaly_image_mean": 18.618871879577636,
+    "negative_pixel_mean": 7.496269771111578,
+    "normal_image_mean": 16.400469017028808,
+    "normal_image_median": 16.386166095733643,
+    "normal_image_p95": 17.72215347290039,
+    "positive_pixel_mean": 13.174765435610954
+  },
+  "alternate/2712/350/bottle/E": {
+    "anomaly_image_mean": 17.072899341583252,
+    "normal_image_mean": 13.715234470367431,
+    "normal_image_p95": 15.529197120666504
+  },
+  "alternate/2712/350/bottle/F": {
+    "anomaly_image_mean": 17.449725532531737,
+    "normal_image_mean": 14.300554561614991,
+    "normal_image_p95": 16.231621837615968
+  },
+  "alternate/2712/350/carpet/B": {
+    "anomaly_image_mean": 19.62773895263672,
+    "negative_pixel_mean": 9.373609920676111,
+    "normal_image_mean": 13.848760032653809,
+    "normal_image_median": 13.418028354644775,
+    "normal_image_p95": 16.21424899101257,
+    "positive_pixel_mean": 16.227684606781303
+  },
+  "alternate/2712/350/carpet/C2": {
+    "anomaly_image_mean": 32.815011978149414,
+    "negative_pixel_mean": 13.960974431349849,
+    "normal_image_mean": 33.0510612487793,
+    "normal_image_median": 33.04806900024414,
+    "normal_image_p95": 34.37904815673828,
+    "positive_pixel_mean": 17.925847597847874
+  },
+  "alternate/2712/350/carpet/D2": {
+    "anomaly_image_mean": 29.517965698242186,
+    "negative_pixel_mean": 12.422030862449235,
+    "normal_image_mean": 29.68299217224121,
+    "normal_image_median": 29.706522941589355,
+    "normal_image_p95": 30.915234279632568,
+    "positive_pixel_mean": 17.520653038965115
+  },
+  "alternate/2712/350/carpet/E": {
+    "anomaly_image_mean": 19.637051391601563,
+    "normal_image_mean": 13.792545604705811,
+    "normal_image_p95": 16.21900916099548
+  },
+  "alternate/2712/350/carpet/F": {
+    "anomaly_image_mean": 19.9449462890625,
+    "normal_image_mean": 15.873473072052002,
+    "normal_image_p95": 17.85542001724243
+  },
+  "alternate/2712/350/hazelnut/B": {
+    "anomaly_image_mean": 21.084219551086427,
+    "negative_pixel_mean": 9.238331409206165,
+    "normal_image_mean": 20.69434013366699,
+    "normal_image_median": 19.93581771850586,
+    "normal_image_p95": 24.594485092163087,
+    "positive_pixel_mean": 16.37835053556681
+  },
+  "alternate/2712/350/hazelnut/C2": {
+    "anomaly_image_mean": 22.49446220397949,
+    "negative_pixel_mean": 11.344566633478784,
+    "normal_image_mean": 23.283839225769043,
+    "normal_image_median": 22.69462013244629,
+    "normal_image_p95": 27.16295404434204,
+    "positive_pixel_mean": 17.364648253040524
+  },
+  "alternate/2712/350/hazelnut/D2": {
+    "anomaly_image_mean": 22.327898216247558,
+    "negative_pixel_mean": 10.965061456914746,
+    "normal_image_mean": 22.940408134460448,
+    "normal_image_median": 22.348033905029297,
+    "normal_image_p95": 26.85092658996582,
+    "positive_pixel_mean": 17.227102733942072
+  },
+  "alternate/2712/350/hazelnut/E": {
+    "anomaly_image_mean": 21.084786224365235,
+    "normal_image_mean": 20.731838035583497,
+    "normal_image_p95": 24.664171981811524
+  },
+  "alternate/2712/350/hazelnut/F": {
+    "anomaly_image_mean": 21.28233699798584,
+    "normal_image_mean": 21.136716651916505,
+    "normal_image_p95": 25.04541959762573
+  },
+  "alternate/2713/100/bottle/B": {
+    "anomaly_image_mean": 18.007783126831054,
+    "negative_pixel_mean": 6.363620722066131,
+    "normal_image_mean": 14.200323104858398,
+    "normal_image_median": 14.736343383789062,
+    "normal_image_p95": 15.793771076202393,
+    "positive_pixel_mean": 12.843533800116559
+  },
+  "alternate/2713/100/bottle/C2": {
+    "anomaly_image_mean": 28.233545875549318,
+    "negative_pixel_mean": 7.861088564261473,
+    "normal_image_mean": 27.621008110046386,
+    "normal_image_median": 27.756909370422363,
+    "normal_image_p95": 28.77351655960083,
+    "positive_pixel_mean": 13.998951421064449
+  },
+  "alternate/2713/100/bottle/D2": {
+    "anomaly_image_mean": 19.08208484649658,
+    "negative_pixel_mean": 7.357366700549589,
+    "normal_image_mean": 16.41808624267578,
+    "normal_image_median": 16.395257472991943,
+    "normal_image_p95": 17.66813020706177,
+    "positive_pixel_mean": 13.611859577024042
+  },
+  "alternate/2713/100/bottle/E": {
+    "anomaly_image_mean": 18.0074161529541,
+    "normal_image_mean": 14.200743007659913,
+    "normal_image_p95": 15.793915367126464
+  },
+  "alternate/2713/100/bottle/F": {
+    "anomaly_image_mean": 18.0074161529541,
+    "normal_image_mean": 14.200743007659913,
+    "normal_image_p95": 15.793915367126464
+  },
+  "alternate/2713/200/bottle/B": {
+    "anomaly_image_mean": 18.426848030090333,
+    "negative_pixel_mean": 7.3596244451281025,
+    "normal_image_mean": 17.29890308380127,
+    "normal_image_median": 17.13597583770752,
+    "normal_image_p95": 18.41632843017578,
+    "positive_pixel_mean": 13.019792421414552
+  },
+  "alternate/2713/200/bottle/C2": {
+    "anomaly_image_mean": 32.985327911376956,
+    "negative_pixel_mean": 10.008988586029169,
+    "normal_image_mean": 32.72395610809326,
+    "normal_image_median": 32.635995864868164,
+    "normal_image_p95": 34.698107910156246,
+    "positive_pixel_mean": 14.522058529469978
+  },
+  "alternate/2713/200/bottle/D2": {
+    "anomaly_image_mean": 25.073061752319337,
+    "negative_pixel_mean": 9.564816440534141,
+    "normal_image_mean": 24.84122791290283,
+    "normal_image_median": 24.729736328125,
+    "normal_image_p95": 26.6940710067749,
+    "positive_pixel_mean": 14.239474554891935
+  },
+  "alternate/2713/200/bottle/E": {
+    "anomaly_image_mean": 18.424525451660156,
+    "normal_image_mean": 17.297508811950685,
+    "normal_image_p95": 18.416204357147215
+  },
+  "alternate/2713/200/bottle/F": {
+    "anomaly_image_mean": 19.120200157165527,
+    "normal_image_mean": 18.168875694274902,
+    "normal_image_p95": 19.790709590911863
+  },
+  "alternate/2713/200/hazelnut/B": {
+    "anomaly_image_mean": 21.05372905731201,
+    "negative_pixel_mean": 9.008931379872394,
+    "normal_image_mean": 20.9963098526001,
+    "normal_image_median": 20.282832145690918,
+    "normal_image_p95": 24.570635032653808,
+    "positive_pixel_mean": 16.360807620300093
+  },
+  "alternate/2713/200/hazelnut/C2": {
+    "anomaly_image_mean": 31.042573928833008,
+    "negative_pixel_mean": 11.028168039829875,
+    "normal_image_mean": 33.792199325561526,
+    "normal_image_median": 33.21764945983887,
+    "normal_image_p95": 36.286805152893066,
+    "positive_pixel_mean": 17.33304876417216
+  },
+  "alternate/2713/200/hazelnut/D2": {
+    "anomaly_image_mean": 23.774830627441407,
+    "negative_pixel_mean": 10.376341957970558,
+    "normal_image_mean": 25.434427070617676,
+    "normal_image_median": 24.914499282836914,
+    "normal_image_p95": 27.528102111816406,
+    "positive_pixel_mean": 17.124077885311948
+  },
+  "alternate/2713/200/hazelnut/E": {
+    "anomaly_image_mean": 21.053427124023436,
+    "normal_image_mean": 20.994048881530762,
+    "normal_image_p95": 24.574445152282713
+  },
+  "alternate/2713/200/hazelnut/F": {
+    "anomaly_image_mean": 21.149745559692384,
+    "normal_image_mean": 21.23774948120117,
+    "normal_image_p95": 24.869626426696776
+  },
+  "alternate/2713/300/bottle/B": {
+    "anomaly_image_mean": 18.870690536499023,
+    "negative_pixel_mean": 8.144780816064971,
+    "normal_image_mean": 16.978656768798828,
+    "normal_image_median": 17.212363243103027,
+    "normal_image_p95": 19.073762512207033,
+    "positive_pixel_mean": 13.52936972812416
+  },
+  "alternate/2713/300/bottle/C2": {
+    "anomaly_image_mean": 27.90670566558838,
+    "negative_pixel_mean": 10.877803376071258,
+    "normal_image_mean": 27.82204818725586,
+    "normal_image_median": 27.72989845275879,
+    "normal_image_p95": 29.721003627777097,
+    "positive_pixel_mean": 14.97522223862487
+  },
+  "alternate/2713/300/bottle/D2": {
+    "anomaly_image_mean": 24.59129104614258,
+    "negative_pixel_mean": 10.760308504783358,
+    "normal_image_mean": 24.470086288452148,
+    "normal_image_median": 24.42227268218994,
+    "normal_image_p95": 26.15890188217163,
+    "positive_pixel_mean": 14.741476471193543
+  },
+  "alternate/2713/300/bottle/E": {
+    "anomaly_image_mean": 18.857864379882812,
+    "normal_image_mean": 16.936530113220215,
+    "normal_image_p95": 18.95367298126221
+  },
+  "alternate/2713/300/bottle/F": {
+    "anomaly_image_mean": 18.863154220581055,
+    "normal_image_mean": 18.057238388061524,
+    "normal_image_p95": 18.789190196990965
+  },
+  "alternate/2713/300/carpet/B": {
+    "anomaly_image_mean": 19.60462055206299,
+    "negative_pixel_mean": 8.903025292614924,
+    "normal_image_mean": 13.420952987670898,
+    "normal_image_median": 12.893326759338379,
+    "normal_image_p95": 15.90004844665527,
+    "positive_pixel_mean": 16.1329153649271
+  },
+  "alternate/2713/300/carpet/C2": {
+    "anomaly_image_mean": 23.881538963317873,
+    "negative_pixel_mean": 10.73812310170275,
+    "normal_image_mean": 25.07992877960205,
+    "normal_image_median": 24.94194221496582,
+    "normal_image_p95": 28.04011831283569,
+    "positive_pixel_mean": 17.30776700736088
+  },
+  "alternate/2713/300/carpet/D2": {
+    "anomaly_image_mean": 21.233221817016602,
+    "negative_pixel_mean": 9.836106530882411,
+    "normal_image_mean": 20.482343196868896,
+    "normal_image_median": 21.3508882522583,
+    "normal_image_p95": 24.12294063568115,
+    "positive_pixel_mean": 16.887799419111232
+  },
+  "alternate/2713/300/carpet/E": {
+    "anomaly_image_mean": 19.59824934005737,
+    "normal_image_mean": 13.40691843032837,
+    "normal_image_p95": 15.873669815063472
+  },
+  "alternate/2713/300/carpet/F": {
+    "anomaly_image_mean": 19.957959175109863,
+    "normal_image_mean": 14.399816417694092,
+    "normal_image_p95": 16.835084629058834
+  },
+  "alternate/2713/300/hazelnut/B": {
+    "anomaly_image_mean": 21.35040416717529,
+    "negative_pixel_mean": 9.10334012988452,
+    "normal_image_mean": 21.388648796081544,
+    "normal_image_median": 20.572744369506836,
+    "normal_image_p95": 25.20505666732788,
+    "positive_pixel_mean": 16.539055007353543
+  },
+  "alternate/2713/300/hazelnut/C2": {
+    "anomaly_image_mean": 24.41625385284424,
+    "negative_pixel_mean": 11.644123355913056,
+    "normal_image_mean": 25.69590835571289,
+    "normal_image_median": 25.292365074157715,
+    "normal_image_p95": 27.74403610229492,
+    "positive_pixel_mean": 17.750065836052794
+  },
+  "alternate/2713/300/hazelnut/D2": {
+    "anomaly_image_mean": 23.091379928588868,
+    "negative_pixel_mean": 11.165388621980252,
+    "normal_image_mean": 23.63219509124756,
+    "normal_image_median": 23.820817947387695,
+    "normal_image_p95": 26.748108959197996,
+    "positive_pixel_mean": 17.440035623159496
+  },
+  "alternate/2713/300/hazelnut/E": {
+    "anomaly_image_mean": 21.32698631286621,
+    "normal_image_mean": 21.31856174468994,
+    "normal_image_p95": 25.16538677215576
+  },
+  "alternate/2713/300/hazelnut/F": {
+    "anomaly_image_mean": 21.394699478149413,
+    "normal_image_mean": 21.549015235900878,
+    "normal_image_p95": 25.34686412811279
+  },
+  "alternate/2713/350/bottle/B": {
+    "anomaly_image_mean": 17.290270709991454,
+    "negative_pixel_mean": 6.304652960127991,
+    "normal_image_mean": 13.903209781646728,
+    "normal_image_median": 14.029240131378174,
+    "normal_image_p95": 15.44681715965271,
+    "positive_pixel_mean": 12.172320436046963
+  },
+  "alternate/2713/350/bottle/C2": {
+    "anomaly_image_mean": 19.229821014404298,
+    "negative_pixel_mean": 8.150257116778723,
+    "normal_image_mean": 17.910085105895995,
+    "normal_image_median": 17.941012382507324,
+    "normal_image_p95": 18.742586517333983,
+    "positive_pixel_mean": 13.57189172249506
+  },
+  "alternate/2713/350/bottle/D2": {
+    "anomaly_image_mean": 18.402245140075685,
+    "negative_pixel_mean": 7.56343377023083,
+    "normal_image_mean": 16.547061347961424,
+    "normal_image_median": 16.751798629760742,
+    "normal_image_p95": 17.360266971588135,
+    "positive_pixel_mean": 13.08067024451741
+  },
+  "alternate/2713/350/bottle/E": {
+    "anomaly_image_mean": 17.27597770690918,
+    "normal_image_mean": 13.871038818359375,
+    "normal_image_p95": 15.403008270263673
+  },
+  "alternate/2713/350/bottle/F": {
+    "anomaly_image_mean": 17.563524150848387,
+    "normal_image_mean": 14.41295804977417,
+    "normal_image_p95": 16.009448194503783
+  },
+  "alternate/2713/350/carpet/B": {
+    "anomaly_image_mean": 19.64026861190796,
+    "negative_pixel_mean": 9.275226447507167,
+    "normal_image_mean": 13.737695026397706,
+    "normal_image_median": 13.274827480316162,
+    "normal_image_p95": 16.084071063995356,
+    "positive_pixel_mean": 16.183801550358922
+  },
+  "alternate/2713/350/carpet/C2": {
+    "anomaly_image_mean": 28.55561943054199,
+    "negative_pixel_mean": 12.039415748117746,
+    "normal_image_mean": 28.68922576904297,
+    "normal_image_median": 28.62763023376465,
+    "normal_image_p95": 29.94184989929199,
+    "positive_pixel_mean": 17.510445228474307
+  },
+  "alternate/2713/350/carpet/D2": {
+    "anomaly_image_mean": 23.96887035369873,
+    "negative_pixel_mean": 11.25372189812987,
+    "normal_image_mean": 23.919540786743163,
+    "normal_image_median": 23.89847469329834,
+    "normal_image_p95": 24.799506759643556,
+    "positive_pixel_mean": 17.19662975767063
+  },
+  "alternate/2713/350/carpet/E": {
+    "anomaly_image_mean": 19.571296787261964,
+    "normal_image_mean": 13.724454021453857,
+    "normal_image_p95": 16.066184806823728
+  },
+  "alternate/2713/350/carpet/F": {
+    "anomaly_image_mean": 19.86167221069336,
+    "normal_image_mean": 14.571730613708496,
+    "normal_image_p95": 16.821236991882323
+  },
+  "alternate/2713/350/hazelnut/B": {
+    "anomaly_image_mean": 21.13228569030762,
+    "negative_pixel_mean": 9.128261395241138,
+    "normal_image_mean": 21.12167892456055,
+    "normal_image_median": 20.295909881591797,
+    "normal_image_p95": 24.917508697509763,
+    "positive_pixel_mean": 16.366595126060307
+  },
+  "alternate/2713/350/hazelnut/C2": {
+    "anomaly_image_mean": 22.551191139221192,
+    "negative_pixel_mean": 11.259964221758507,
+    "normal_image_mean": 23.158675956726075,
+    "normal_image_median": 22.34160327911377,
+    "normal_image_p95": 27.075098991394043,
+    "positive_pixel_mean": 17.35749142491566
+  },
+  "alternate/2713/350/hazelnut/D2": {
+    "anomaly_image_mean": 22.348773384094237,
+    "negative_pixel_mean": 11.04551398148352,
+    "normal_image_mean": 22.770063591003417,
+    "normal_image_median": 21.888925552368164,
+    "normal_image_p95": 26.669130039215087,
+    "positive_pixel_mean": 17.170647113188014
+  },
+  "alternate/2713/350/hazelnut/E": {
+    "anomaly_image_mean": 21.099721717834473,
+    "normal_image_mean": 21.05754680633545,
+    "normal_image_p95": 24.861575317382812
+  },
+  "alternate/2713/350/hazelnut/F": {
+    "anomaly_image_mean": 21.225816535949708,
+    "normal_image_mean": 21.365396308898926,
+    "normal_image_p95": 25.148753070831297
+  },
+  "canonical/2711/100/bottle/B": {
+    "anomaly_image_mean": 18.20991802215576,
+    "negative_pixel_mean": 6.322055260661458,
+    "normal_image_mean": 14.257820796966552,
+    "normal_image_median": 14.616260528564453,
+    "normal_image_p95": 15.891792488098144,
+    "positive_pixel_mean": 12.880299051287123
+  },
+  "canonical/2711/100/bottle/C2": {
+    "anomaly_image_mean": 24.246557235717773,
+    "negative_pixel_mean": 7.964189530638905,
+    "normal_image_mean": 23.906966590881346,
+    "normal_image_median": 23.667461395263672,
+    "normal_image_p95": 25.52797842025757,
+    "positive_pixel_mean": 14.157359650364663
+  },
+  "canonical/2711/100/bottle/D2": {
+    "anomaly_image_mean": 19.33156261444092,
+    "negative_pixel_mean": 7.460284197165498,
+    "normal_image_mean": 16.334802913665772,
+    "normal_image_median": 16.752704620361328,
+    "normal_image_p95": 17.83041114807129,
+    "positive_pixel_mean": 13.78004928542637
+  },
+  "canonical/2711/100/bottle/E": {
+    "anomaly_image_mean": 18.20646228790283,
+    "normal_image_mean": 14.255034255981446,
+    "normal_image_p95": 15.885125398635864
+  },
+  "canonical/2711/100/bottle/F": {
+    "anomaly_image_mean": 18.20646228790283,
+    "normal_image_mean": 14.255034255981446,
+    "normal_image_p95": 15.885125398635864
+  },
+  "canonical/2711/200/bottle/B": {
+    "anomaly_image_mean": 18.689990234375,
+    "negative_pixel_mean": 7.249022082930509,
+    "normal_image_mean": 16.169918155670167,
+    "normal_image_median": 16.052643299102783,
+    "normal_image_p95": 17.485970211029052,
+    "positive_pixel_mean": 13.299981484142933
+  },
+  "canonical/2711/200/bottle/C2": {
+    "anomaly_image_mean": 28.619554901123045,
+    "negative_pixel_mean": 10.581510609529913,
+    "normal_image_mean": 28.518577003479002,
+    "normal_image_median": 28.447890281677246,
+    "normal_image_p95": 30.32690668106079,
+    "positive_pixel_mean": 15.218464108981102
+  },
+  "canonical/2711/200/bottle/D2": {
+    "anomaly_image_mean": 26.73233814239502,
+    "negative_pixel_mean": 10.062749329067964,
+    "normal_image_mean": 26.623339653015137,
+    "normal_image_median": 26.557941436767578,
+    "normal_image_p95": 28.395504570007322,
+    "positive_pixel_mean": 15.002626347259183
+  },
+  "canonical/2711/200/bottle/E": {
+    "anomaly_image_mean": 18.685946655273437,
+    "normal_image_mean": 16.175486755371093,
+    "normal_image_p95": 17.490378856658936
+  },
+  "canonical/2711/200/bottle/F": {
+    "anomaly_image_mean": 18.685946655273437,
+    "normal_image_mean": 16.175486755371093,
+    "normal_image_p95": 17.490378856658936
+  },
+  "canonical/2711/200/carpet/B": {
+    "anomaly_image_mean": 19.88358144760132,
+    "negative_pixel_mean": 8.815504151160034,
+    "normal_image_mean": 13.171155261993409,
+    "normal_image_median": 12.571969985961914,
+    "normal_image_p95": 15.967646169662471,
+    "positive_pixel_mean": 16.353416700607376
+  },
+  "canonical/2711/200/carpet/C2": {
+    "anomaly_image_mean": 24.77920455932617,
+    "negative_pixel_mean": 10.701419414452058,
+    "normal_image_mean": 25.948228073120116,
+    "normal_image_median": 25.874125480651855,
+    "normal_image_p95": 29.01491928100586,
+    "positive_pixel_mean": 17.62336771387751
+  },
+  "canonical/2711/200/carpet/D2": {
+    "anomaly_image_mean": 22.687711334228517,
+    "negative_pixel_mean": 10.161555296810768,
+    "normal_image_mean": 23.364754486083985,
+    "normal_image_median": 23.498947143554688,
+    "normal_image_p95": 26.582010078430173,
+    "positive_pixel_mean": 17.39329155306009
+  },
+  "canonical/2711/200/carpet/E": {
+    "anomaly_image_mean": 19.87928686141968,
+    "normal_image_mean": 13.172819423675538,
+    "normal_image_p95": 15.967142200469967
+  },
+  "canonical/2711/200/carpet/F": {
+    "anomaly_image_mean": 19.87928686141968,
+    "normal_image_mean": 13.172819423675538,
+    "normal_image_p95": 15.967142200469967
+  },
+  "canonical/2711/300/bottle/B": {
+    "anomaly_image_mean": 18.446518898010254,
+    "negative_pixel_mean": 7.893280929197418,
+    "normal_image_mean": 16.697991847991943,
+    "normal_image_median": 16.561806678771973,
+    "normal_image_p95": 18.37275791168213,
+    "positive_pixel_mean": 13.222752954382756
+  },
+  "canonical/2711/300/bottle/C2": {
+    "anomaly_image_mean": 25.946930122375488,
+    "negative_pixel_mean": 10.349648755445978,
+    "normal_image_mean": 25.678268241882325,
+    "normal_image_median": 25.504072189331055,
+    "normal_image_p95": 27.676496505737305,
+    "positive_pixel_mean": 14.495294696149296
+  },
+  "canonical/2711/300/bottle/D2": {
+    "anomaly_image_mean": 23.989719963073732,
+    "negative_pixel_mean": 10.101185062543506,
+    "normal_image_mean": 23.723120880126952,
+    "normal_image_median": 23.560880661010742,
+    "normal_image_p95": 25.66690902709961,
+    "positive_pixel_mean": 14.354489038226028
+  },
+  "canonical/2711/300/bottle/E": {
+    "anomaly_image_mean": 18.432261562347414,
+    "normal_image_mean": 16.627527236938477,
+    "normal_image_p95": 18.304606628417968
+  },
+  "canonical/2711/300/bottle/F": {
+    "anomaly_image_mean": 18.646426582336424,
+    "normal_image_mean": 16.865393257141115,
+    "normal_image_p95": 18.509317207336426
+  },
+  "canonical/2711/300/carpet/B": {
+    "anomaly_image_mean": 20.237171173095703,
+    "negative_pixel_mean": 9.515745108549474,
+    "normal_image_mean": 16.149711513519286,
+    "normal_image_median": 16.330151557922363,
+    "normal_image_p95": 18.081929683685303,
+    "positive_pixel_mean": 16.586592363822046
+  },
+  "canonical/2711/300/carpet/C2": {
+    "anomaly_image_mean": 31.010560989379883,
+    "negative_pixel_mean": 12.07266627014113,
+    "normal_image_mean": 31.422860145568848,
+    "normal_image_median": 31.519432067871094,
+    "normal_image_p95": 33.137475395202635,
+    "positive_pixel_mean": 17.80723046939295
+  },
+  "canonical/2711/300/carpet/D2": {
+    "anomaly_image_mean": 30.113948822021484,
+    "negative_pixel_mean": 11.892479941745982,
+    "normal_image_mean": 30.48862419128418,
+    "normal_image_median": 30.588945388793945,
+    "normal_image_p95": 32.13275032043457,
+    "positive_pixel_mean": 17.528483235971425
+  },
+  "canonical/2711/300/carpet/E": {
+    "anomaly_image_mean": 20.209533882141113,
+    "normal_image_mean": 16.126261711120605,
+    "normal_image_p95": 18.059112548828125
+  },
+  "canonical/2711/300/carpet/F": {
+    "anomaly_image_mean": 20.23334369659424,
+    "normal_image_mean": 16.3934947013855,
+    "normal_image_p95": 18.28367862701416
+  },
+  "canonical/2711/300/hazelnut/B": {
+    "anomaly_image_mean": 21.01746349334717,
+    "negative_pixel_mean": 9.047337630214198,
+    "normal_image_mean": 20.53016891479492,
+    "normal_image_median": 19.84922218322754,
+    "normal_image_p95": 24.497431659698485,
+    "positive_pixel_mean": 16.375383523535355
+  },
+  "canonical/2711/300/hazelnut/C2": {
+    "anomaly_image_mean": 23.469587326049805,
+    "negative_pixel_mean": 11.282883425287569,
+    "normal_image_mean": 24.69365520477295,
+    "normal_image_median": 24.23275089263916,
+    "normal_image_p95": 26.811056327819824,
+    "positive_pixel_mean": 17.32977822707058
+  },
+  "canonical/2711/300/hazelnut/D2": {
+    "anomaly_image_mean": 22.580599212646483,
+    "negative_pixel_mean": 10.594442069515782,
+    "normal_image_mean": 23.09852867126465,
+    "normal_image_median": 23.30024242401123,
+    "normal_image_p95": 26.34419527053833,
+    "positive_pixel_mean": 17.106438108790837
+  },
+  "canonical/2711/300/hazelnut/E": {
+    "anomaly_image_mean": 20.97903347015381,
+    "normal_image_mean": 20.489696502685547,
+    "normal_image_p95": 24.48006296157837
+  },
+  "canonical/2711/300/hazelnut/F": {
+    "anomaly_image_mean": 21.20480899810791,
+    "normal_image_mean": 20.9919677734375,
+    "normal_image_p95": 24.928133010864258
+  },
+  "canonical/2711/350/bottle/B": {
+    "anomaly_image_mean": 16.954576683044433,
+    "negative_pixel_mean": 6.151954111908302,
+    "normal_image_mean": 13.437191104888916,
+    "normal_image_median": 13.623506546020508,
+    "normal_image_p95": 15.202938842773436,
+    "positive_pixel_mean": 12.045318395771051
+  },
+  "canonical/2711/350/bottle/C2": {
+    "anomaly_image_mean": 19.221339607238768,
+    "negative_pixel_mean": 8.07146803229568,
+    "normal_image_mean": 17.750803756713868,
+    "normal_image_median": 17.772759437561035,
+    "normal_image_p95": 18.594314765930175,
+    "positive_pixel_mean": 13.610597197851336
+  },
+  "canonical/2711/350/bottle/D2": {
+    "anomaly_image_mean": 18.640742301940918,
+    "negative_pixel_mean": 7.423333733462695,
+    "normal_image_mean": 15.820112895965575,
+    "normal_image_median": 16.352665901184082,
+    "normal_image_p95": 17.422929668426512,
+    "positive_pixel_mean": 13.107210768450274
+  },
+  "canonical/2711/350/bottle/E": {
+    "anomaly_image_mean": 16.93944787979126,
+    "normal_image_mean": 13.420540809631348,
+    "normal_image_p95": 15.163186073303223
+  },
+  "canonical/2711/350/bottle/F": {
+    "anomaly_image_mean": 17.323503494262695,
+    "normal_image_mean": 14.062804412841796,
+    "normal_image_p95": 15.923403692245483
+  },
+  "canonical/2711/350/carpet/B": {
+    "anomaly_image_mean": 19.88837833404541,
+    "negative_pixel_mean": 9.956406903658015,
+    "normal_image_mean": 14.15132703781128,
+    "normal_image_median": 13.590420246124268,
+    "normal_image_p95": 16.5752682685852,
+    "positive_pixel_mean": 16.407177635003432
+  },
+  "canonical/2711/350/carpet/C2": {
+    "anomaly_image_mean": 30.782383918762207,
+    "negative_pixel_mean": 13.463888452919619,
+    "normal_image_mean": 30.967884254455566,
+    "normal_image_median": 30.971604347229004,
+    "normal_image_p95": 32.27593154907227,
+    "positive_pixel_mean": 17.810477730748772
+  },
+  "canonical/2711/350/carpet/D2": {
+    "anomaly_image_mean": 32.07734622955322,
+    "negative_pixel_mean": 12.908876240702735,
+    "normal_image_mean": 32.227301025390624,
+    "normal_image_median": 32.22811317443848,
+    "normal_image_p95": 33.56280155181885,
+    "positive_pixel_mean": 17.399072907499836
+  },
+  "canonical/2711/350/carpet/E": {
+    "anomaly_image_mean": 19.912329387664794,
+    "normal_image_mean": 14.048691749572754,
+    "normal_image_p95": 16.526070785522457
+  },
+  "canonical/2711/350/carpet/F": {
+    "anomaly_image_mean": 19.94487762451172,
+    "normal_image_mean": 14.070565128326416,
+    "normal_image_p95": 16.50163888931274
+  },
+  "canonical/2711/350/hazelnut/B": {
+    "anomaly_image_mean": 20.88444709777832,
+    "negative_pixel_mean": 8.892448604744336,
+    "normal_image_mean": 20.548147201538086,
+    "normal_image_median": 19.89701271057129,
+    "normal_image_p95": 24.361003208160398,
+    "positive_pixel_mean": 16.211730120031152
+  },
+  "canonical/2711/350/hazelnut/C2": {
+    "anomaly_image_mean": 22.507094383239746,
+    "negative_pixel_mean": 11.387126046572368,
+    "normal_image_mean": 22.921535110473634,
+    "normal_image_median": 22.046405792236328,
+    "normal_image_p95": 26.463090515136717,
+    "positive_pixel_mean": 17.460478373062962
+  },
+  "canonical/2711/350/hazelnut/D2": {
+    "anomaly_image_mean": 22.23224811553955,
+    "negative_pixel_mean": 10.712918985294124,
+    "normal_image_mean": 22.524335861206055,
+    "normal_image_median": 21.696765899658203,
+    "normal_image_p95": 26.04296426773071,
+    "positive_pixel_mean": 17.181105324435286
+  },
+  "canonical/2711/350/hazelnut/E": {
+    "anomaly_image_mean": 20.906862831115724,
+    "normal_image_mean": 20.555104637145995,
+    "normal_image_p95": 24.393184852600097
+  },
+  "canonical/2711/350/hazelnut/F": {
+    "anomaly_image_mean": 21.12679500579834,
+    "normal_image_mean": 20.96706352233887,
+    "normal_image_p95": 24.721927642822266
+  },
+  "canonical/2712/100/bottle/B": {
+    "anomaly_image_mean": 18.054581451416016,
+    "negative_pixel_mean": 6.364904596896197,
+    "normal_image_mean": 14.074352931976318,
+    "normal_image_median": 14.439161777496338,
+    "normal_image_p95": 15.934814214706421,
+    "positive_pixel_mean": 12.908127856954813
+  },
+  "canonical/2712/100/bottle/C2": {
+    "anomaly_image_mean": 29.77056751251221,
+    "negative_pixel_mean": 7.969031469258193,
+    "normal_image_mean": 29.34357318878174,
+    "normal_image_median": 29.079944610595703,
+    "normal_image_p95": 30.797700309753417,
+    "positive_pixel_mean": 14.175168637472664
+  },
+  "canonical/2712/100/bottle/D2": {
+    "anomaly_image_mean": 19.243626594543457,
+    "negative_pixel_mean": 7.4239563414520005,
+    "normal_image_mean": 16.799408626556396,
+    "normal_image_median": 16.718810081481934,
+    "normal_image_p95": 17.923298358917236,
+    "positive_pixel_mean": 13.689337063946246
+  },
+  "canonical/2712/100/bottle/E": {
+    "anomaly_image_mean": 18.055078315734864,
+    "normal_image_mean": 14.074116516113282,
+    "normal_image_p95": 15.931992387771606
+  },
+  "canonical/2712/100/bottle/F": {
+    "anomaly_image_mean": 18.055078315734864,
+    "normal_image_mean": 14.074116516113282,
+    "normal_image_p95": 15.931992387771606
+  },
+  "canonical/2712/200/bottle/B": {
+    "anomaly_image_mean": 18.59833183288574,
+    "negative_pixel_mean": 7.104908240883492,
+    "normal_image_mean": 15.990222549438476,
+    "normal_image_median": 16.258912086486816,
+    "normal_image_p95": 17.468212795257568,
+    "positive_pixel_mean": 13.428484955413245
+  },
+  "canonical/2712/200/bottle/C2": {
+    "anomaly_image_mean": 27.043153762817383,
+    "negative_pixel_mean": 9.366487011781945,
+    "normal_image_mean": 26.896697998046875,
+    "normal_image_median": 26.833234786987305,
+    "normal_image_p95": 28.654612255096435,
+    "positive_pixel_mean": 14.864428504870107
+  },
+  "canonical/2712/200/bottle/D2": {
+    "anomaly_image_mean": 25.514145278930663,
+    "negative_pixel_mean": 9.143500161808596,
+    "normal_image_mean": 25.452878952026367,
+    "normal_image_median": 25.397408485412598,
+    "normal_image_p95": 27.12437105178833,
+    "positive_pixel_mean": 14.693375541643288
+  },
+  "canonical/2712/200/bottle/E": {
+    "anomaly_image_mean": 18.59504814147949,
+    "normal_image_mean": 15.960845756530762,
+    "normal_image_p95": 17.440832996368407
+  },
+  "canonical/2712/200/bottle/F": {
+    "anomaly_image_mean": 18.59504814147949,
+    "normal_image_mean": 15.960845756530762,
+    "normal_image_p95": 17.440832996368407
+  },
+  "canonical/2712/200/carpet/B": {
+    "anomaly_image_mean": 19.809114074707033,
+    "negative_pixel_mean": 8.805232057352962,
+    "normal_image_mean": 13.258041858673096,
+    "normal_image_median": 12.811450004577637,
+    "normal_image_p95": 16.006752920150753,
+    "positive_pixel_mean": 16.40440606691833
+  },
+  "canonical/2712/200/carpet/C2": {
+    "anomaly_image_mean": 24.283459281921388,
+    "negative_pixel_mean": 10.685404150527214,
+    "normal_image_mean": 25.442117118835448,
+    "normal_image_median": 25.157876014709473,
+    "normal_image_p95": 27.79256362915039,
+    "positive_pixel_mean": 17.64053004160524
+  },
+  "canonical/2712/200/carpet/D2": {
+    "anomaly_image_mean": 22.139989280700682,
+    "negative_pixel_mean": 10.223261373817031,
+    "normal_image_mean": 22.955339431762695,
+    "normal_image_median": 22.465590476989746,
+    "normal_image_p95": 25.641082286834717,
+    "positive_pixel_mean": 17.33263529209746
+  },
+  "canonical/2712/200/carpet/E": {
+    "anomaly_image_mean": 19.803981590270997,
+    "normal_image_mean": 13.256524467468262,
+    "normal_image_p95": 15.99834184646606
+  },
+  "canonical/2712/200/carpet/F": {
+    "anomaly_image_mean": 19.803981590270997,
+    "normal_image_mean": 13.256524467468262,
+    "normal_image_p95": 15.99834184646606
+  },
+  "canonical/2712/300/bottle/B": {
+    "anomaly_image_mean": 18.362230110168458,
+    "negative_pixel_mean": 7.814674929052311,
+    "normal_image_mean": 16.203555297851562,
+    "normal_image_median": 16.429850578308105,
+    "normal_image_p95": 18.406231594085693,
+    "positive_pixel_mean": 13.300524701344774
+  },
+  "canonical/2712/300/bottle/C2": {
+    "anomaly_image_mean": 26.161218070983885,
+    "negative_pixel_mean": 10.142449071562275,
+    "normal_image_mean": 25.89872932434082,
+    "normal_image_median": 25.689610481262207,
+    "normal_image_p95": 27.84907875061035,
+    "positive_pixel_mean": 14.518952176258985
+  },
+  "canonical/2712/300/bottle/D2": {
+    "anomaly_image_mean": 24.614347076416017,
+    "negative_pixel_mean": 10.20664939712724,
+    "normal_image_mean": 24.3946195602417,
+    "normal_image_median": 24.274006843566895,
+    "normal_image_p95": 26.236633205413817,
+    "positive_pixel_mean": 14.406800255762132
+  },
+  "canonical/2712/300/bottle/E": {
+    "anomaly_image_mean": 18.350135040283202,
+    "normal_image_mean": 16.185312747955322,
+    "normal_image_p95": 18.418473625183104
+  },
+  "canonical/2712/300/bottle/F": {
+    "anomaly_image_mean": 18.48057403564453,
+    "normal_image_mean": 16.335907173156738,
+    "normal_image_p95": 18.40502576828003
+  },
+  "canonical/2712/300/carpet/B": {
+    "anomaly_image_mean": 20.04940071105957,
+    "negative_pixel_mean": 9.624284289040274,
+    "normal_image_mean": 14.394805335998536,
+    "normal_image_median": 13.956894874572754,
+    "normal_image_p95": 16.552648258209224,
+    "positive_pixel_mean": 16.544420683041565
+  },
+  "canonical/2712/300/carpet/C2": {
+    "anomaly_image_mean": 31.28917350769043,
+    "negative_pixel_mean": 12.50564784015743,
+    "normal_image_mean": 31.75274543762207,
+    "normal_image_median": 31.830342292785645,
+    "normal_image_p95": 33.37466545104981,
+    "positive_pixel_mean": 17.84609501431507
+  },
+  "canonical/2712/300/carpet/D2": {
+    "anomaly_image_mean": 29.419865798950195,
+    "negative_pixel_mean": 12.580182027084385,
+    "normal_image_mean": 29.84979953765869,
+    "normal_image_median": 29.97201156616211,
+    "normal_image_p95": 31.501254558563232,
+    "positive_pixel_mean": 17.67565223754055
+  },
+  "canonical/2712/300/carpet/E": {
+    "anomaly_image_mean": 20.095443344116212,
+    "normal_image_mean": 14.385748100280761,
+    "normal_image_p95": 16.55824003219604
+  },
+  "canonical/2712/300/carpet/F": {
+    "anomaly_image_mean": 20.015681076049805,
+    "normal_image_mean": 14.864823913574218,
+    "normal_image_p95": 17.148582553863523
+  },
+  "canonical/2712/300/hazelnut/B": {
+    "anomaly_image_mean": 20.976721382141115,
+    "negative_pixel_mean": 9.07042035562399,
+    "normal_image_mean": 20.564351654052736,
+    "normal_image_median": 19.790282249450684,
+    "normal_image_p95": 24.36132297515869,
+    "positive_pixel_mean": 16.3331916153747
+  },
+  "canonical/2712/300/hazelnut/C2": {
+    "anomaly_image_mean": 23.865559577941895,
+    "negative_pixel_mean": 11.173825705003072,
+    "normal_image_mean": 25.317345237731935,
+    "normal_image_median": 24.827630043029785,
+    "normal_image_p95": 27.439362812042237,
+    "positive_pixel_mean": 17.268369975340118
+  },
+  "canonical/2712/300/hazelnut/D2": {
+    "anomaly_image_mean": 22.887764167785644,
+    "negative_pixel_mean": 10.522539670735329,
+    "normal_image_mean": 23.837103271484374,
+    "normal_image_median": 23.87882709503174,
+    "normal_image_p95": 26.53788213729858,
+    "positive_pixel_mean": 17.011792609992007
+  },
+  "canonical/2712/300/hazelnut/E": {
+    "anomaly_image_mean": 20.962606620788574,
+    "normal_image_mean": 20.5541898727417,
+    "normal_image_p95": 24.286037826538085
+  },
+  "canonical/2712/300/hazelnut/F": {
+    "anomaly_image_mean": 21.19471893310547,
+    "normal_image_mean": 20.882719039916992,
+    "normal_image_p95": 24.60685110092163
+  },
+  "canonical/2712/350/bottle/B": {
+    "anomaly_image_mean": 17.015942668914796,
+    "negative_pixel_mean": 6.16096751527924,
+    "normal_image_mean": 13.424838829040528,
+    "normal_image_median": 13.63207483291626,
+    "normal_image_p95": 15.264382696151733,
+    "positive_pixel_mean": 12.15041066434356
+  },
+  "canonical/2712/350/bottle/C2": {
+    "anomaly_image_mean": 20.04078540802002,
+    "negative_pixel_mean": 8.046522636049634,
+    "normal_image_mean": 18.93811950683594,
+    "normal_image_median": 18.70212745666504,
+    "normal_image_p95": 20.57222318649292,
+    "positive_pixel_mean": 13.656772103482426
+  },
+  "canonical/2712/350/bottle/D2": {
+    "anomaly_image_mean": 18.905518341064454,
+    "negative_pixel_mean": 7.430360284878499,
+    "normal_image_mean": 17.333785820007325,
+    "normal_image_median": 17.21743392944336,
+    "normal_image_p95": 18.491912937164305,
+    "positive_pixel_mean": 13.127039107130756
+  },
+  "canonical/2712/350/bottle/E": {
+    "anomaly_image_mean": 16.986851692199707,
+    "normal_image_mean": 13.41728916168213,
+    "normal_image_p95": 15.262157154083251
+  },
+  "canonical/2712/350/bottle/F": {
+    "anomaly_image_mean": 17.35394105911255,
+    "normal_image_mean": 14.150492286682129,
+    "normal_image_p95": 16.131162929534913
+  },
+  "canonical/2712/350/carpet/B": {
+    "anomaly_image_mean": 19.69707555770874,
+    "negative_pixel_mean": 9.338520405170517,
+    "normal_image_mean": 13.848981666564942,
+    "normal_image_median": 13.486537456512451,
+    "normal_image_p95": 16.0921290397644,
+    "positive_pixel_mean": 16.316516864991065
+  },
+  "canonical/2712/350/carpet/C2": {
+    "anomaly_image_mean": 25.949703979492188,
+    "negative_pixel_mean": 11.615349899138742,
+    "normal_image_mean": 26.0426233291626,
+    "normal_image_median": 26.025041580200195,
+    "normal_image_p95": 27.264538383483888,
+    "positive_pixel_mean": 17.56898727254091
+  },
+  "canonical/2712/350/carpet/D2": {
+    "anomaly_image_mean": 25.275298500061034,
+    "negative_pixel_mean": 11.413995459992668,
+    "normal_image_mean": 25.315047454833984,
+    "normal_image_median": 25.3240909576416,
+    "normal_image_p95": 26.549795627593994,
+    "positive_pixel_mean": 17.315926058358517
+  },
+  "canonical/2712/350/carpet/E": {
+    "anomaly_image_mean": 19.715394306182862,
+    "normal_image_mean": 13.862243843078613,
+    "normal_image_p95": 16.086406421661373
+  },
+  "canonical/2712/350/carpet/F": {
+    "anomaly_image_mean": 19.70108518600464,
+    "normal_image_mean": 13.601760292053223,
+    "normal_image_p95": 15.913957118988034
+  },
+  "canonical/2712/350/hazelnut/B": {
+    "anomaly_image_mean": 20.901976585388184,
+    "negative_pixel_mean": 9.073908179316646,
+    "normal_image_mean": 20.639177322387695,
+    "normal_image_median": 19.825416564941406,
+    "normal_image_p95": 24.415405845642088,
+    "positive_pixel_mean": 16.30181165025939
+  },
+  "canonical/2712/350/hazelnut/C2": {
+    "anomaly_image_mean": 22.6379451751709,
+    "negative_pixel_mean": 12.270927748431168,
+    "normal_image_mean": 23.443763542175294,
+    "normal_image_median": 22.66770839691162,
+    "normal_image_p95": 27.42658109664917,
+    "positive_pixel_mean": 17.6659055153655
+  },
+  "canonical/2712/350/hazelnut/D2": {
+    "anomaly_image_mean": 22.221691703796388,
+    "negative_pixel_mean": 11.267464777212794,
+    "normal_image_mean": 22.91720314025879,
+    "normal_image_median": 22.209428787231445,
+    "normal_image_p95": 26.794410800933836,
+    "positive_pixel_mean": 17.29425796653123
+  },
+  "canonical/2712/350/hazelnut/E": {
+    "anomaly_image_mean": 20.897944450378418,
+    "normal_image_mean": 20.5756555557251,
+    "normal_image_p95": 24.28667631149292
+  },
+  "canonical/2712/350/hazelnut/F": {
+    "anomaly_image_mean": 21.12466468811035,
+    "normal_image_mean": 20.89474105834961,
+    "normal_image_p95": 24.51873197555542
+  },
+  "canonical/2713/100/bottle/B": {
+    "anomaly_image_mean": 18.007783126831054,
+    "negative_pixel_mean": 6.363620722066131,
+    "normal_image_mean": 14.200323104858398,
+    "normal_image_median": 14.736343383789062,
+    "normal_image_p95": 15.793771076202393,
+    "positive_pixel_mean": 12.843533800116559
+  },
+  "canonical/2713/100/bottle/C2": {
+    "anomaly_image_mean": 28.233545875549318,
+    "negative_pixel_mean": 7.861088564261473,
+    "normal_image_mean": 27.621008110046386,
+    "normal_image_median": 27.756909370422363,
+    "normal_image_p95": 28.77351655960083,
+    "positive_pixel_mean": 13.998951421064449
+  },
+  "canonical/2713/100/bottle/D2": {
+    "anomaly_image_mean": 19.08208484649658,
+    "negative_pixel_mean": 7.357366700549589,
+    "normal_image_mean": 16.41808624267578,
+    "normal_image_median": 16.395257472991943,
+    "normal_image_p95": 17.66813020706177,
+    "positive_pixel_mean": 13.611859577024042
+  },
+  "canonical/2713/100/bottle/E": {
+    "anomaly_image_mean": 18.0074161529541,
+    "normal_image_mean": 14.200743007659913,
+    "normal_image_p95": 15.793915367126464
+  },
+  "canonical/2713/100/bottle/F": {
+    "anomaly_image_mean": 18.0074161529541,
+    "normal_image_mean": 14.200743007659913,
+    "normal_image_p95": 15.793915367126464
+  },
+  "canonical/2713/200/bottle/B": {
+    "anomaly_image_mean": 18.48740577697754,
+    "negative_pixel_mean": 7.170254232375893,
+    "normal_image_mean": 15.633573722839355,
+    "normal_image_median": 15.935773372650146,
+    "normal_image_p95": 17.264719009399414,
+    "positive_pixel_mean": 13.331830566956663
+  },
+  "canonical/2713/200/bottle/C2": {
+    "anomaly_image_mean": 27.159617805480956,
+    "negative_pixel_mean": 9.478063900043448,
+    "normal_image_mean": 27.05899143218994,
+    "normal_image_median": 26.96519660949707,
+    "normal_image_p95": 28.868435287475585,
+    "positive_pixel_mean": 15.004610493329926
+  },
+  "canonical/2713/200/bottle/D2": {
+    "anomaly_image_mean": 24.979611968994142,
+    "negative_pixel_mean": 9.162896583341537,
+    "normal_image_mean": 24.81976909637451,
+    "normal_image_median": 24.748937606811523,
+    "normal_image_p95": 26.576590538024902,
+    "positive_pixel_mean": 14.727177144057357
+  },
+  "canonical/2713/200/bottle/E": {
+    "anomaly_image_mean": 18.49170837402344,
+    "normal_image_mean": 15.636378383636474,
+    "normal_image_p95": 17.267406272888184
+  },
+  "canonical/2713/200/bottle/F": {
+    "anomaly_image_mean": 18.49170837402344,
+    "normal_image_mean": 15.636378383636474,
+    "normal_image_p95": 17.267406272888184
+  },
+  "canonical/2713/200/carpet/B": {
+    "anomaly_image_mean": 19.703939151763915,
+    "negative_pixel_mean": 8.83973140435712,
+    "normal_image_mean": 13.361381149291992,
+    "normal_image_median": 12.90922737121582,
+    "normal_image_p95": 15.900743484497067,
+    "positive_pixel_mean": 16.308443153561825
+  },
+  "canonical/2713/200/carpet/C2": {
+    "anomaly_image_mean": 23.98371238708496,
+    "negative_pixel_mean": 10.678228428111192,
+    "normal_image_mean": 25.189121627807616,
+    "normal_image_median": 24.810996055603027,
+    "normal_image_p95": 27.935261917114257,
+    "positive_pixel_mean": 17.516086452491695
+  },
+  "canonical/2713/200/carpet/D2": {
+    "anomaly_image_mean": 21.81374397277832,
+    "negative_pixel_mean": 10.07704132240618,
+    "normal_image_mean": 22.524836921691893,
+    "normal_image_median": 22.25124454498291,
+    "normal_image_p95": 25.219686412811278,
+    "positive_pixel_mean": 17.191552995845854
+  },
+  "canonical/2713/200/carpet/E": {
+    "anomaly_image_mean": 19.70137310028076,
+    "normal_image_mean": 13.358143329620361,
+    "normal_image_p95": 15.89613637924194
+  },
+  "canonical/2713/200/carpet/F": {
+    "anomaly_image_mean": 19.70137310028076,
+    "normal_image_mean": 13.358143329620361,
+    "normal_image_p95": 15.89613637924194
+  },
+  "canonical/2713/300/bottle/B": {
+    "anomaly_image_mean": 18.59143009185791,
+    "negative_pixel_mean": 8.547809595104495,
+    "normal_image_mean": 16.689140033721923,
+    "normal_image_median": 16.700467109680176,
+    "normal_image_p95": 18.671055030822753,
+    "positive_pixel_mean": 13.575544938270342
+  },
+  "canonical/2713/300/bottle/C2": {
+    "anomaly_image_mean": 25.588207244873047,
+    "negative_pixel_mean": 11.557094351588391,
+    "normal_image_mean": 25.392872047424316,
+    "normal_image_median": 25.213233947753906,
+    "normal_image_p95": 27.330670452117918,
+    "positive_pixel_mean": 14.981941348486558
+  },
+  "canonical/2713/300/bottle/D2": {
+    "anomaly_image_mean": 24.171431159973146,
+    "negative_pixel_mean": 11.54660257365842,
+    "normal_image_mean": 23.99533805847168,
+    "normal_image_median": 23.858574867248535,
+    "normal_image_p95": 25.93438320159912,
+    "positive_pixel_mean": 14.736419291846657
+  },
+  "canonical/2713/300/bottle/E": {
+    "anomaly_image_mean": 18.58867130279541,
+    "normal_image_mean": 16.67020263671875,
+    "normal_image_p95": 18.60885877609253
+  },
+  "canonical/2713/300/bottle/F": {
+    "anomaly_image_mean": 18.612447929382324,
+    "normal_image_mean": 16.660970878601074,
+    "normal_image_p95": 18.61005573272705
+  },
+  "canonical/2713/300/carpet/B": {
+    "anomaly_image_mean": 20.001762294769286,
+    "negative_pixel_mean": 9.421709306472243,
+    "normal_image_mean": 14.567789554595947,
+    "normal_image_median": 14.408856391906738,
+    "normal_image_p95": 16.85659599304199,
+    "positive_pixel_mean": 16.45303589996696
+  },
+  "canonical/2713/300/carpet/C2": {
+    "anomaly_image_mean": 30.24103832244873,
+    "negative_pixel_mean": 11.953245934025778,
+    "normal_image_mean": 30.759981536865233,
+    "normal_image_median": 30.787500381469727,
+    "normal_image_p95": 32.37598991394043,
+    "positive_pixel_mean": 17.558213408101018
+  },
+  "canonical/2713/300/carpet/D2": {
+    "anomaly_image_mean": 30.417445182800293,
+    "negative_pixel_mean": 11.646484948414594,
+    "normal_image_mean": 30.919935989379884,
+    "normal_image_median": 31.020100593566895,
+    "normal_image_p95": 32.69536819458008,
+    "positive_pixel_mean": 17.382468195479802
+  },
+  "canonical/2713/300/carpet/E": {
+    "anomaly_image_mean": 20.026479530334473,
+    "normal_image_mean": 14.554561138153076,
+    "normal_image_p95": 16.850572490692134
+  },
+  "canonical/2713/300/carpet/F": {
+    "anomaly_image_mean": 20.055917263031006,
+    "normal_image_mean": 15.408382511138916,
+    "normal_image_p95": 17.5106255531311
+  },
+  "canonical/2713/300/hazelnut/B": {
+    "anomaly_image_mean": 21.077830696105956,
+    "negative_pixel_mean": 9.071390654654902,
+    "normal_image_mean": 20.814183235168457,
+    "normal_image_median": 20.05492401123047,
+    "normal_image_p95": 24.56347131729126,
+    "positive_pixel_mean": 16.402924594251612
+  },
+  "canonical/2713/300/hazelnut/C2": {
+    "anomaly_image_mean": 23.521495056152343,
+    "negative_pixel_mean": 11.271228750360798,
+    "normal_image_mean": 24.850833320617674,
+    "normal_image_median": 24.440433502197266,
+    "normal_image_p95": 27.048209857940673,
+    "positive_pixel_mean": 17.343451358189036
+  },
+  "canonical/2713/300/hazelnut/D2": {
+    "anomaly_image_mean": 22.72859306335449,
+    "negative_pixel_mean": 10.546858789150345,
+    "normal_image_mean": 23.44655075073242,
+    "normal_image_median": 23.64162826538086,
+    "normal_image_p95": 26.491251468658447,
+    "positive_pixel_mean": 17.07870104878512
+  },
+  "canonical/2713/300/hazelnut/E": {
+    "anomaly_image_mean": 21.08458023071289,
+    "normal_image_mean": 20.741123008728028,
+    "normal_image_p95": 24.45651502609253
+  },
+  "canonical/2713/300/hazelnut/F": {
+    "anomaly_image_mean": 21.263848876953126,
+    "normal_image_mean": 21.220166969299317,
+    "normal_image_p95": 24.989386081695557
+  },
+  "canonical/2713/350/bottle/B": {
+    "anomaly_image_mean": 16.892977046966553,
+    "negative_pixel_mean": 6.269369827416602,
+    "normal_image_mean": 13.485673522949218,
+    "normal_image_median": 13.441213130950928,
+    "normal_image_p95": 15.104006671905518,
+    "positive_pixel_mean": 12.107826730585135
+  },
+  "canonical/2713/350/bottle/C2": {
+    "anomaly_image_mean": 19.41170177459717,
+    "negative_pixel_mean": 8.17160231734474,
+    "normal_image_mean": 18.1332576751709,
+    "normal_image_median": 18.018014907836914,
+    "normal_image_p95": 19.164836120605468,
+    "positive_pixel_mean": 13.601004496346116
+  },
+  "canonical/2713/350/bottle/D2": {
+    "anomaly_image_mean": 18.44448585510254,
+    "negative_pixel_mean": 7.541503298422207,
+    "normal_image_mean": 16.414563846588134,
+    "normal_image_median": 16.532018661499023,
+    "normal_image_p95": 17.371915912628175,
+    "positive_pixel_mean": 13.098457136972167
+  },
+  "canonical/2713/350/bottle/E": {
+    "anomaly_image_mean": 16.910676956176758,
+    "normal_image_mean": 13.492169857025146,
+    "normal_image_p95": 15.117990636825562
+  },
+  "canonical/2713/350/bottle/F": {
+    "anomaly_image_mean": 17.265898323059083,
+    "normal_image_mean": 14.124588203430175,
+    "normal_image_p95": 15.824041843414307
+  },
+  "canonical/2713/350/carpet/B": {
+    "anomaly_image_mean": 19.750920963287353,
+    "negative_pixel_mean": 9.553699381768336,
+    "normal_image_mean": 14.106840705871582,
+    "normal_image_median": 13.745606422424316,
+    "normal_image_p95": 16.34884839057922,
+    "positive_pixel_mean": 16.246235222091393
+  },
+  "canonical/2713/350/carpet/C2": {
+    "anomaly_image_mean": 27.040589141845704,
+    "negative_pixel_mean": 11.658231531690516,
+    "normal_image_mean": 27.170436668395997,
+    "normal_image_median": 27.060612678527832,
+    "normal_image_p95": 28.44414014816284,
+    "positive_pixel_mean": 17.394773264624767
+  },
+  "canonical/2713/350/carpet/D2": {
+    "anomaly_image_mean": 27.135115814208984,
+    "negative_pixel_mean": 11.606167660708843,
+    "normal_image_mean": 27.290064811706543,
+    "normal_image_median": 27.273727416992188,
+    "normal_image_p95": 28.540850257873537,
+    "positive_pixel_mean": 17.18671246905699
+  },
+  "canonical/2713/350/carpet/E": {
+    "anomaly_image_mean": 19.752708148956298,
+    "normal_image_mean": 14.158405876159668,
+    "normal_image_p95": 16.356199693679805
+  },
+  "canonical/2713/350/carpet/F": {
+    "anomaly_image_mean": 19.722748851776124,
+    "normal_image_mean": 13.965170669555665,
+    "normal_image_p95": 16.38102178573608
+  },
+  "canonical/2713/350/hazelnut/B": {
+    "anomaly_image_mean": 21.028369140625,
+    "negative_pixel_mean": 9.132058916953792,
+    "normal_image_mean": 20.716623878479005,
+    "normal_image_median": 20.222185134887695,
+    "normal_image_p95": 24.424673366546628,
+    "positive_pixel_mean": 16.29431238509249
+  },
+  "canonical/2713/350/hazelnut/C2": {
+    "anomaly_image_mean": 22.43987045288086,
+    "negative_pixel_mean": 11.700091570315923,
+    "normal_image_mean": 22.976119613647462,
+    "normal_image_median": 21.971766471862793,
+    "normal_image_p95": 26.93934688568115,
+    "positive_pixel_mean": 17.470319680460697
+  },
+  "canonical/2713/350/hazelnut/D2": {
+    "anomaly_image_mean": 22.161617851257326,
+    "negative_pixel_mean": 11.080680756754603,
+    "normal_image_mean": 22.599085807800293,
+    "normal_image_median": 21.789045333862305,
+    "normal_image_p95": 26.522488498687743,
+    "positive_pixel_mean": 17.166864074107547
+  },
+  "canonical/2713/350/hazelnut/E": {
+    "anomaly_image_mean": 20.981522369384766,
+    "normal_image_mean": 20.650573921203613,
+    "normal_image_p95": 24.330742359161377
+  },
+  "canonical/2713/350/hazelnut/F": {
+    "anomaly_image_mean": 21.197355461120605,
+    "normal_image_mean": 21.093220710754395,
+    "normal_image_p95": 24.822303009033202
+  }
+}

@@ -1,0 +1,826 @@
+{
+  "schema": "task_p_p0c_summary",
+  "protocol_sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+  "decision": "P0C_GRID_CONFIRMED",
+  "primary": {
+    "reference_arm": "GRID16_GREEDY_REFERENCE",
+    "candidate_arm": "FULL784_GREEDY",
+    "reference_macro": 1.1521124167239318,
+    "candidate_macro": 0.9906089760372501,
+    "benefit": 0.1401802795823709,
+    "ci95": [
+      0.1281405725278871,
+      0.15234030107950317
+    ],
+    "reference_per_category": {
+      "bottle": 0.8430258327865782,
+      "carpet": 0.7489275693920445,
+      "hazelnut": 1.8643838479931731
+    },
+    "candidate_per_category": {
+      "bottle": 0.5878765460510074,
+      "carpet": 0.8018890298084381,
+      "hazelnut": 1.5820613522523048
+    },
+    "per_category_benefit": {
+      "bottle": 0.3026589184013354,
+      "carpet": -0.07071639846211841,
+      "hazelnut": 0.15142938298074238
+    }
+  },
+  "descriptive_arms": {
+    "FULL784_RESERVOIR": {
+      "macro": 0.9645368432237719,
+      "per_category": {
+        "bottle": 0.47487707857733324,
+        "carpet": 0.7367954346340001,
+        "hazelnut": 1.681938016459982
+      }
+    }
+  },
+  "gates": {
+    "valid_execution": true,
+    "final_gain_at_least_8pct": true,
+    "gain_ci_lower_above_zero": true,
+    "per_category_within_10pct": true
+  },
+  "gate_thresholds": {
+    "final_gain": 0.08,
+    "ci_lower": 0.0,
+    "per_category_final_deterioration": 0.1,
+    "near_zero_normalized_risk": 1e-10,
+    "all_integrity_required": true,
+    "offline_calibration_within": 0.15
+  },
+  "recomputation": {
+    "max_abs_delta_vs_recorded": 0.0,
+    "recomputed": {
+      "GRID16_GREEDY_REFERENCE@100": {
+        "per_category": {
+          "bottle": 0.8720617316287536
+        },
+        "macro": 0.8720617316287536
+      },
+      "FULL784_GREEDY@100": {
+        "per_category": {
+          "bottle": 0.426426256150435
+        },
+        "macro": 0.426426256150435
+      },
+      "FULL784_RESERVOIR@100": {
+        "per_category": {
+          "bottle": 0.4426809790401548
+        },
+        "macro": 0.4426809790401548
+      },
+      "GRID16_GREEDY_REFERENCE@200": {
+        "per_category": {
+          "bottle": 0.8724182582443024,
+          "carpet": 0.7489275693920445
+        },
+        "macro": 0.8106729138181734
+      },
+      "FULL784_GREEDY@200": {
+        "per_category": {
+          "bottle": 0.6253076191353729,
+          "carpet": 0.721337902910654
+        },
+        "macro": 0.6733227610230135
+      },
+      "FULL784_RESERVOIR@200": {
+        "per_category": {
+          "bottle": 0.4697867789559879,
+          "carpet": 0.7167064468235138
+        },
+        "macro": 0.5932466128897509
+      },
+      "GRID16_GREEDY_REFERENCE@300": {
+        "per_category": {
+          "bottle": 0.8508517110289561,
+          "carpet": 0.7489275693920445,
+          "hazelnut": 1.8643838479931731
+        },
+        "macro": 1.1547210428047245
+      },
+      "FULL784_GREEDY@300": {
+        "per_category": {
+          "bottle": 0.6497483870621136,
+          "carpet": 0.8011470106661539,
+          "hazelnut": 1.5803096815705926
+        },
+        "macro": 1.01040169309962
+      },
+      "FULL784_RESERVOIR@300": {
+        "per_category": {
+          "bottle": 0.4873345723492216,
+          "carpet": 0.7290146020994657,
+          "hazelnut": 1.6647410094732091
+        },
+        "macro": 0.9603633946406321
+      },
+      "GRID16_GREEDY_REFERENCE@350": {
+        "per_category": {
+          "bottle": 0.8430258327865782,
+          "carpet": 0.7489275693920445,
+          "hazelnut": 1.8643838479931731
+        },
+        "macro": 1.1521124167239318
+      },
+      "FULL784_GREEDY@350": {
+        "per_category": {
+          "bottle": 0.5878765460510074,
+          "carpet": 0.8018890298084381,
+          "hazelnut": 1.5820613522523048
+        },
+        "macro": 0.9906089760372501
+      },
+      "FULL784_RESERVOIR@350": {
+        "per_category": {
+          "bottle": 0.47487707857733324,
+          "carpet": 0.7367954346340001,
+          "hazelnut": 1.681938016459982
+        },
+        "macro": 0.9645368432237719
+      }
+    },
+    "recorded": {
+      "GRID16_GREEDY_REFERENCE@100": {
+        "per_category": {
+          "bottle": 0.8720617316287536
+        },
+        "macro": 0.8720617316287536
+      },
+      "FULL784_GREEDY@100": {
+        "per_category": {
+          "bottle": 0.426426256150435
+        },
+        "macro": 0.426426256150435
+      },
+      "FULL784_RESERVOIR@100": {
+        "per_category": {
+          "bottle": 0.4426809790401548
+        },
+        "macro": 0.4426809790401548
+      },
+      "GRID16_GREEDY_REFERENCE@200": {
+        "per_category": {
+          "bottle": 0.8724182582443024,
+          "carpet": 0.7489275693920445
+        },
+        "macro": 0.8106729138181734
+      },
+      "FULL784_GREEDY@200": {
+        "per_category": {
+          "bottle": 0.6253076191353729,
+          "carpet": 0.721337902910654
+        },
+        "macro": 0.6733227610230135
+      },
+      "FULL784_RESERVOIR@200": {
+        "per_category": {
+          "bottle": 0.4697867789559879,
+          "carpet": 0.7167064468235138
+        },
+        "macro": 0.5932466128897509
+      },
+      "GRID16_GREEDY_REFERENCE@300": {
+        "per_category": {
+          "bottle": 0.8508517110289561,
+          "carpet": 0.7489275693920445,
+          "hazelnut": 1.8643838479931731
+        },
+        "macro": 1.1547210428047245
+      },
+      "FULL784_GREEDY@300": {
+        "per_category": {
+          "bottle": 0.6497483870621136,
+          "carpet": 0.8011470106661539,
+          "hazelnut": 1.5803096815705926
+        },
+        "macro": 1.01040169309962
+      },
+      "FULL784_RESERVOIR@300": {
+        "per_category": {
+          "bottle": 0.4873345723492216,
+          "carpet": 0.7290146020994657,
+          "hazelnut": 1.6647410094732091
+        },
+        "macro": 0.9603633946406321
+      },
+      "GRID16_GREEDY_REFERENCE@350": {
+        "per_category": {
+          "bottle": 0.8430258327865782,
+          "carpet": 0.7489275693920445,
+          "hazelnut": 1.8643838479931731
+        },
+        "macro": 1.1521124167239318
+      },
+      "FULL784_GREEDY@350": {
+        "per_category": {
+          "bottle": 0.5878765460510074,
+          "carpet": 0.8018890298084381,
+          "hazelnut": 1.5820613522523048
+        },
+        "macro": 0.9906089760372501
+      },
+      "FULL784_RESERVOIR@350": {
+        "per_category": {
+          "bottle": 0.47487707857733324,
+          "carpet": 0.7367954346340001,
+          "hazelnut": 1.681938016459982
+        },
+        "macro": 0.9645368432237719
+      }
+    }
+  },
+  "calibration": {
+    "performed": true,
+    "helper_validation": {
+      "max_abs_difference_vs_frozen_scorer": 7.105427357601002e-15,
+      "min_distance_max_abs_difference": 0.0,
+      "bitwise_equal": false,
+      "repair_factor": 1.4210854715202004e-14
+    },
+    "proposal_oracle_5600": {
+      "bottle": {
+        "u_raw": 18.322437782597614,
+        "u_normalized": 0.8409176127089131
+      },
+      "carpet": {
+        "u_raw": 13.357706835878849,
+        "u_normalized": 0.7489275693920444
+      },
+      "hazelnut": {
+        "u_raw": 16.778109342598178,
+        "u_normalized": 1.8643838479931731
+      },
+      "macro_normalized": 1.1514096766980435,
+      "label": "proposal_oracle_5600"
+    },
+    "full_grid_oracle_274400": {
+      "bottle": {
+        "u_raw": 7.133490908274402,
+        "u_normalized": 0.3273951979558256
+      },
+      "carpet": {
+        "u_raw": 11.156522592419416,
+        "u_normalized": 0.6255136042936196
+      },
+      "hazelnut": {
+        "u_raw": 12.455212724290543,
+        "u_normalized": 1.3840234887210712
+      },
+      "macro_normalized": 0.7789774303235054,
+      "label": "full_grid_oracle_274400"
+    },
+    "offline_fps_2702": {
+      "bottle": {
+        "u_raw": 12.930989626296988,
+        "u_normalized": 0.593474353987833
+      },
+      "carpet": {
+        "u_raw": 13.828853161762718,
+        "u_normalized": 0.7753433664302326
+      },
+      "hazelnut": {
+        "u_raw": 14.397734445686012,
+        "u_normalized": 1.5998765415171126
+      },
+      "macro_normalized": 0.9895647539783927,
+      "label": "offline_fps_2702"
+    },
+    "causal_banks": {
+      "GRID16_GREEDY_REFERENCE": {
+        "bottle": {
+          "u_raw": 18.36837299744061,
+          "u_normalized": 0.8430258327865782
+        },
+        "carpet": {
+          "u_raw": 13.357706835878849,
+          "u_normalized": 0.7489275693920444
+        },
+        "hazelnut": {
+          "u_raw": 16.778109342598178,
+          "u_normalized": 1.8643838479931731
+        },
+        "macro_normalized": 1.1521124167239318,
+        "label": "causal_GRID16_GREEDY_REFERENCE"
+      },
+      "FULL784_GREEDY": {
+        "bottle": {
+          "u_raw": 12.809021093242942,
+          "u_normalized": 0.5878765460510075
+        },
+        "carpet": {
+          "u_raw": 14.302315755025024,
+          "u_normalized": 0.8018890298084379
+        },
+        "hazelnut": {
+          "u_raw": 14.23741059726511,
+          "u_normalized": 1.5820613522523046
+        },
+        "macro_normalized": 0.9906089760372501,
+        "label": "causal_FULL784_GREEDY"
+      },
+      "FULL784_RESERVOIR": {
+        "bottle": {
+          "u_raw": 10.346918170242631,
+          "u_normalized": 0.47487707857733313
+        },
+        "carpet": {
+          "u_raw": 13.14132075795294,
+          "u_normalized": 0.7367954346340003
+        },
+        "hazelnut": {
+          "u_raw": 15.136228506814234,
+          "u_normalized": 1.681938016459982
+        },
+        "macro_normalized": 0.9645368432237719,
+        "label": "causal_FULL784_RESERVOIR"
+      }
+    },
+    "reference_arm_macro_from_summary": 1.1521124167239318,
+    "fps_reference_benefit_vs_reference_arm": 0.14108663389615095,
+    "candidate_benefit_vs_fps_reference": -0.0010552336819387165,
+    "candidate_within_15pct_of_fps_reference": true,
+    "seconds": 207.92636374700032,
+    "notes": "all calibration banks are evaluator-only and were never read by a learner; the offline farthest-point bank uses the identical scorer and the 350 authorised update images"
+  },
+  "resources": {
+    "methods": {
+      "GRID16_GREEDY_REFERENCE": {
+        "update_seconds": 57.81292028701182,
+        "read_seconds": 1.831133133001913,
+        "read_images": 176,
+        "descriptors": 5600,
+        "max_persistent_bytes": 8386832,
+        "update_ms_per_arrival": 165.1797722486052,
+        "descriptors_per_second": 96.86416067894237,
+        "inference_ms_per_image": 10.40416552841996
+      },
+      "FULL784_GREEDY": {
+        "update_seconds": 582.6825940649919,
+        "read_seconds": 2.060632224001438,
+        "read_images": 176,
+        "descriptors": 274400,
+        "max_persistent_bytes": 8386832,
+        "update_ms_per_arrival": 1664.8074116142627,
+        "descriptors_per_second": 470.9253421930665,
+        "inference_ms_per_image": 11.708137636371806
+      },
+      "FULL784_RESERVOIR": {
+        "update_seconds": 3.917143237993969,
+        "read_seconds": 1.801892252003654,
+        "read_images": 176,
+        "descriptors": 274400,
+        "max_persistent_bytes": 8386720,
+        "update_ms_per_arrival": 11.191837822839911,
+        "descriptors_per_second": 70051.05081133683,
+        "inference_ms_per_image": 10.23802415911167
+      }
+    },
+    "shared": {
+      "runtime_seconds": 730.4089691939998,
+      "peak_rss_bytes": 756125696,
+      "transient_full_grid_input_bytes": 2408448,
+      "checkpoint_file_bytes": 343282995,
+      "clean_cache_file_bytes": 2119609073
+    }
+  },
+  "boundary_trajectories": {
+    "GRID16_GREEDY_REFERENCE": {
+      "100": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8720617316287536
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.426426256150435
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4426809790401548
+          }
+        }
+      },
+      "200": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8724182582443024
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.6253076191353729
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4697867789559879
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.721337902910654
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7167064468235138
+          }
+        }
+      },
+      "300": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8508517110289561
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.6497483870621136
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4873345723492216
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.8011470106661539
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7290146020994657
+          }
+        },
+        "hazelnut": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 1.8643838479931731
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 1.5803096815705926
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 1.6647410094732091
+          }
+        }
+      },
+      "350": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8430258327865782
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.5878765460510074
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.47487707857733324
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.8018890298084381
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7367954346340001
+          }
+        },
+        "hazelnut": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 1.8643838479931731
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 1.5820613522523048
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 1.681938016459982
+          }
+        }
+      }
+    },
+    "FULL784_GREEDY": {
+      "100": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8720617316287536
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.426426256150435
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4426809790401548
+          }
+        }
+      },
+      "200": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8724182582443024
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.6253076191353729
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4697867789559879
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.721337902910654
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7167064468235138
+          }
+        }
+      },
+      "300": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8508517110289561
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.6497483870621136
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4873345723492216
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.8011470106661539
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7290146020994657
+          }
+        },
+        "hazelnut": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 1.8643838479931731
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 1.5803096815705926
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 1.6647410094732091
+          }
+        }
+      },
+      "350": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8430258327865782
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.5878765460510074
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.47487707857733324
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.8018890298084381
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7367954346340001
+          }
+        },
+        "hazelnut": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 1.8643838479931731
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 1.5820613522523048
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 1.681938016459982
+          }
+        }
+      }
+    },
+    "FULL784_RESERVOIR": {
+      "100": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8720617316287536
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.426426256150435
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4426809790401548
+          }
+        }
+      },
+      "200": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8724182582443024
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.6253076191353729
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4697867789559879
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.721337902910654
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7167064468235138
+          }
+        }
+      },
+      "300": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8508517110289561
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.6497483870621136
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.4873345723492216
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.8011470106661539
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7290146020994657
+          }
+        },
+        "hazelnut": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 1.8643838479931731
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 1.5803096815705926
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 1.6647410094732091
+          }
+        }
+      },
+      "350": {
+        "bottle": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.8430258327865782
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.5878765460510074
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.47487707857733324
+          }
+        },
+        "carpet": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 0.7489275693920445
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 0.8018890298084381
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 0.7367954346340001
+          }
+        },
+        "hazelnut": {
+          "GRID16_GREEDY_REFERENCE": {
+            "normalized_risk": 1.8643838479931731
+          },
+          "FULL784_GREEDY": {
+            "normalized_risk": 1.5820613522523048
+          },
+          "FULL784_RESERVOIR": {
+            "normalized_risk": 1.681938016459982
+          }
+        }
+      }
+    }
+  },
+  "bank_composition_final": {
+    "GRID16_GREEDY_REFERENCE": {
+      "occupied": 2702,
+      "capacity": 2702,
+      "by_category": {
+        "carpet": 1600,
+        "hazelnut": 826,
+        "bottle": 276
+      },
+      "share_at_train16_positions": 1.0,
+      "distinct_positions_used": 16,
+      "top_positions": [
+        {
+          "position": 5,
+          "count": 206
+        },
+        {
+          "position": 10,
+          "count": 203
+        },
+        {
+          "position": 6,
+          "count": 202
+        },
+        {
+          "position": 9,
+          "count": 201
+        },
+        {
+          "position": 1,
+          "count": 200
+        }
+      ]
+    },
+    "FULL784_GREEDY": {
+      "occupied": 2702,
+      "capacity": 2702,
+      "by_category": {
+        "hazelnut": 1945,
+        "carpet": 608,
+        "bottle": 149
+      },
+      "share_at_train16_positions": 0.008512213175425611,
+      "distinct_positions_used": 633,
+      "top_positions": [
+        {
+          "position": 313,
+          "count": 24
+        },
+        {
+          "position": 273,
+          "count": 23
+        },
+        {
+          "position": 341,
+          "count": 22
+        },
+        {
+          "position": 496,
+          "count": 19
+        },
+        {
+          "position": 386,
+          "count": 19
+        }
+      ]
+    },
+    "FULL784_RESERVOIR": {
+      "occupied": 2716,
+      "capacity": 2716,
+      "by_category": {
+        "bottle": 1214,
+        "carpet": 760,
+        "hazelnut": 742
+      },
+      "share_at_train16_positions": 0.01914580265095729,
+      "distinct_positions_used": 769,
+      "top_positions": [
+        {
+          "position": 484,
+          "count": 11
+        },
+        {
+          "position": 690,
+          "count": 9
+        },
+        {
+          "position": 250,
+          "count": 9
+        },
+        {
+          "position": 407,
+          "count": 9
+        },
+        {
+          "position": 766,
+          "count": 9
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "new probes are disjoint from R1/P0/P0b probe sets but not certified fresh to the historical project",
+    "unknown object/acquisition grouping",
+    "one seed/order",
+    "normal-support metric only; no anomaly claim"
+  ]
+}

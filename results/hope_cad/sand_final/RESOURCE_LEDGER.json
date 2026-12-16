@@ -1,0 +1,45 @@
+{
+ "disk_bytes": 148120295,
+ "phase0": {
+  "decoder_grid_step": {
+   "device": "cuda (RTX 4050 Laptop)",
+   "note": "15 checkpoints x acquired categories, test images + 12 probes (+ held-out normals for 3 categories), incl. 3 full Pixel-AP spot checks",
+   "seconds": 667.0122449398041,
+   "vram_peak_bytes": 1077747712
+  },
+  "final_stage_support_nn_ms_per_image": {
+   "bottle": 121.06193404599844,
+   "cable": 73.11354955037434,
+   "capsule": 96.69930826533924,
+   "carpet": 65.08617930942111,
+   "grid": 79.2929117496197,
+   "hazelnut": 45.27765620838512,
+   "leather": 41.33268133286507,
+   "metal_nut": 98.09402797533119,
+   "pill": 38.2203556106476,
+   "screw": 96.91285341978073,
+   "tile": 44.98975908654368,
+   "toothbrush": 98.7242857615153,
+   "transistor": 67.41876363754272,
+   "wood": 114.13702783705313,
+   "zipper": 79.60309887563946
+  },
+  "fusion_cells": {
+   "cell_seconds_sum": 3467.2131197452545,
+   "cells": 120,
+   "cells_with_cached_distances": 1,
+   "device": "cpu, 2 processes x 6 threads",
+   "nn_seconds_sum": 1976.564467906952,
+   "peak_rss_gb": 4.174098968505859,
+   "worker_wall_seconds": [
+    1762,
+    1755
+   ]
+  },
+  "gpu_hours_total": 0.18528117914994557,
+  "training_gpu_hours": 0.0
+ },
+ "phase1": "not run (gate G0 failed)",
+ "phase2": "not run (gate G0 failed)",
+ "schema": "sand_resource_ledger_v1"
+}

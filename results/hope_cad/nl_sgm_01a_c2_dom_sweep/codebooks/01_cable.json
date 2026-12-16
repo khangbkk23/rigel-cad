@@ -1,0 +1,13 @@
+{
+ "category": "cable",
+ "codebook_sha256": "7b6a6aca50577da5ef2b2e58e8fe8e19f433c6ca13cdb588f1ffb93de90d7588",
+ "encode_seconds": 36.373154640197754,
+ "fit_pool_rows": 83104,
+ "fit_rows": 83104,
+ "fit_sample_gids_sha": "2e1814ff7fe4c7fecf39a6839682f90fdfff1dd0dd2b29285e4d6cf22004929c",
+ "fit_seconds": 274.7167344093323,
+ "peak_rss_gb": 2.8451309204101562,
+ "sel_nmse": 0.16526190872271743,
+ "sel_pool_rows": 83104,
+ "t": 1
+}

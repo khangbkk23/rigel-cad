@@ -1,0 +1,37 @@
+{
+ "calm02_mvtec_bad": [],
+ "calm02_mvtec_features_n": 30,
+ "calm02_mvtec_features_ok": 30,
+ "calm02_visa_bad": [],
+ "calm02_visa_features_n": 24,
+ "calm02_visa_features_ok": 24,
+ "encoders": {
+  "dinomaly_base": {
+   "actual": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "expected": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+   "path": "./checkpoints/dinov2/dinov2_vitb14_reg4_pretrain.pth"
+  },
+  "vit_b8": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415"
+ },
+ "r15_checkpoints_n": 45,
+ "r15_checkpoints_ok": 45,
+ "rh01_cache": {
+  "bottle": true,
+  "cable": true,
+  "capsule": true,
+  "carpet": true,
+  "grid": true,
+  "hazelnut": true,
+  "leather": true,
+  "metal_nut": true,
+  "pill": true,
+  "screw": true,
+  "tile": true,
+  "toothbrush": true,
+  "transistor": true,
+  "wood": true,
+  "zipper": true
+ },
+ "rh01b_lock": "PASS",
+ "utc": "2026-11-04T00:00:16Z"
+}

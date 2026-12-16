@@ -1,0 +1,1601 @@
+{
+  "analysis_seconds": 128.2564723429996,
+  "both_order_mean_pixel_ap": {
+    "A": 0.39627025438607466,
+    "B": 0.6160089159578112,
+    "C": 0.25775340423540355,
+    "D": 0.23913610438541638,
+    "D_noinner": 0.2370543247176548
+  },
+  "contrasts": {
+    "alternate": {
+      "D_minus_strongest": -0.400266948636142,
+      "conservative_paired_ci": [
+        -0.4691085925699046,
+        -0.329798029543763
+      ],
+      "pairwise": {
+        "A": {
+          "ci": [
+            -0.23922555482602567,
+            -0.13880303920802156
+          ],
+          "difference": -0.1817870946426223
+        },
+        "B": {
+          "ci": [
+            -0.4691085925699046,
+            -0.329798029543763
+          ],
+          "difference": -0.400266948636142
+        },
+        "C": {
+          "ci": [
+            -0.027069332057160427,
+            -0.01504561409136332
+          ],
+          "difference": -0.021130748825959667
+        },
+        "D_noinner": {
+          "ci": [
+            -0.03564687160309297,
+            0.007140972730913034
+          ],
+          "difference": -0.01591369291293837
+        }
+      },
+      "strongest_control": "B"
+    },
+    "canonical": {
+      "D_minus_strongest": -0.3534786745086475,
+      "conservative_paired_ci": [
+        -0.4090416401733789,
+        -0.2939758033557732
+      ],
+      "pairwise": {
+        "A": {
+          "ci": [
+            -0.17313752249868042,
+            -0.098224050117706
+          ],
+          "difference": -0.13248120535869423
+        },
+        "B": {
+          "ci": [
+            -0.4090416401733789,
+            -0.2939758033557732
+          ],
+          "difference": -0.3534786745086475
+        },
+        "C": {
+          "ci": [
+            -0.023269884229725143,
+            -0.009749812795733306
+          ],
+          "difference": -0.01610385087401467
+        },
+        "D_noinner": {
+          "ci": [
+            0.007291893641472749,
+            0.040668969374403445
+          ],
+          "difference": 0.02007725224846152
+        }
+      },
+      "strongest_control": "B"
+    }
+  },
+  "exposure": "DEVELOPMENT EVIDENCE ONLY; consumed P1 MVTec AD v1 fixture, never blind validation",
+  "final": {
+    "alternate": {
+      "A": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 1.0,
+            "pixel_ap": 0.7522124435159826,
+            "pixel_ap_ci": [
+              0.7132921970960221,
+              0.7776044417853525
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.5,
+            "pixel_ap": 0.18860388490204802,
+            "pixel_ap_ci": [
+              0.0861169056082938,
+              0.2819968495370043
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.4766666666666666,
+            "pixel_ap": 0.249406510240176,
+            "pixel_ap_ci": [
+              0.10733005837001021,
+              0.506438092769019
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.6588888888888889,
+        "image_auroc_ci": [
+          0.5499722222222222,
+          0.7811111111111111
+        ],
+        "pixel_ap": 0.3967409462194022,
+        "pixel_ap_ci": [
+          0.3372153628127487,
+          0.49234481304818467
+        ]
+      },
+      "B": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.9933333333333333,
+            "pixel_ap": 0.7377312826299333,
+            "pixel_ap_ci": [
+              0.6969387869137919,
+              0.7678640379540094
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.98,
+            "pixel_ap": 0.6583662922857642,
+            "pixel_ap_ci": [
+              0.4647177083321504,
+              0.7997992345204681
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.5466666666666666,
+            "pixel_ap": 0.4495648257230682,
+            "pixel_ap_ci": [
+              0.26161746244984335,
+              0.6793566045740914
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.8399999999999999,
+        "image_auroc_ci": [
+          0.7455277777777779,
+          0.9300277777777776
+        ],
+        "pixel_ap": 0.6152208002129219,
+        "pixel_ap_ci": [
+          0.5331324189657108,
+          0.7098335312658396
+        ]
+      },
+      "C": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.5633333333333334,
+            "pixel_ap": 0.5851902645416921,
+            "pixel_ap_ci": [
+              0.47756717754002254,
+              0.6538234660120446
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.3666666666666667,
+            "pixel_ap": 0.013922330100404862,
+            "pixel_ap_ci": [
+              0.007089910743101084,
+              0.022782580140081027
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.12666666666666668,
+            "pixel_ap": 0.10914120656612174,
+            "pixel_ap_ci": [
+              0.042217772893261105,
+              0.2594251133419278
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.3522222222222222,
+        "image_auroc_ci": [
+          0.21222222222222223,
+          0.4855833333333333
+        ],
+        "pixel_ap": 0.23608460040273957,
+        "pixel_ap_ci": [
+          0.19304821854982185,
+          0.2884502264938205
+        ]
+      },
+      "D": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.5433333333333333,
+            "pixel_ap": 0.5048463118972221,
+            "pixel_ap_ci": [
+              0.40007827874276836,
+              0.576647219016893
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.30000000000000004,
+            "pixel_ap": 0.012190262248791729,
+            "pixel_ap_ci": [
+              0.006043858652366805,
+              0.01994339400344357
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.1566666666666667,
+            "pixel_ap": 0.12782498058432587,
+            "pixel_ap_ci": [
+              0.05232697902444584,
+              0.2766766629353124
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.3333333333333333,
+        "image_auroc_ci": [
+          0.1966388888888889,
+          0.4611111111111111
+        ],
+        "pixel_ap": 0.2149538515767799,
+        "pixel_ap_ci": [
+          0.1723388632681023,
+          0.2694647575015994
+        ]
+      },
+      "D_noinner": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.5533333333333333,
+            "pixel_ap": 0.42389718176492447,
+            "pixel_ap_ci": [
+              0.3207203766910815,
+              0.49757523350768657
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.3,
+            "pixel_ap": 0.11342120634280868,
+            "pixel_ap_ci": [
+              0.04643540762268238,
+              0.1744794785768543
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.1366666666666667,
+            "pixel_ap": 0.15528424536142177,
+            "pixel_ap_ci": [
+              0.07618087702904482,
+              0.2881163152639616
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.33,
+        "image_auroc_ci": [
+          0.2033055555555556,
+          0.4444999999999999
+        ],
+        "pixel_ap": 0.23086754448971827,
+        "pixel_ap_ci": [
+          0.18267776290370846,
+          0.2850216687753096
+        ]
+      }
+    },
+    "canonical": {
+      "A": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.9966666666666667,
+            "pixel_ap": 0.7524854124743839,
+            "pixel_ap_ci": [
+              0.7100918213472351,
+              0.7810316625779791
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.4466666666666666,
+            "pixel_ap": 0.10525393396010167,
+            "pixel_ap_ci": [
+              0.043928099040681526,
+              0.17631480275085928
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.48666666666666664,
+            "pixel_ap": 0.3296593412237559,
+            "pixel_ap_ci": [
+              0.15858806054070007,
+              0.5866278415575753
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.6433333333333333,
+        "image_auroc_ci": [
+          0.5366666666666667,
+          0.7633333333333333
+        ],
+        "pixel_ap": 0.3957995625527471,
+        "pixel_ap_ci": [
+          0.33530886414261674,
+          0.48947186137853194
+        ]
+      },
+      "B": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.9899999999999999,
+            "pixel_ap": 0.7396111485006807,
+            "pixel_ap_ci": [
+              0.7007411295652103,
+              0.769294007187049
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.9899999999999999,
+            "pixel_ap": 0.6573983378427329,
+            "pixel_ap_ci": [
+              0.4660400840703641,
+              0.7963756613198879
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.56,
+            "pixel_ap": 0.4533816087646875,
+            "pixel_ap_ci": [
+              0.26695059916211983,
+              0.6808763751536737
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.8466666666666667,
+        "image_auroc_ci": [
+          0.7544444444444444,
+          0.9366666666666666
+        ],
+        "pixel_ap": 0.6167970317027004,
+        "pixel_ap_ci": [
+          0.5351676114822334,
+          0.7107798840706521
+        ]
+      },
+      "C": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.61,
+            "pixel_ap": 0.6210776125646351,
+            "pixel_ap_ci": [
+              0.5282630305620978,
+              0.687434192563839
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.39999999999999997,
+            "pixel_ap": 0.0925655305903713,
+            "pixel_ap_ci": [
+              0.040310080335401524,
+              0.14563877952341456
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.16,
+            "pixel_ap": 0.12462348104919614,
+            "pixel_ap_ci": [
+              0.04505555740906695,
+              0.3270968221300144
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.38999999999999996,
+        "image_auroc_ci": [
+          0.26333333333333336,
+          0.5166666666666667
+        ],
+        "pixel_ap": 0.27942220806806756,
+        "pixel_ap_ci": [
+          0.23243859997763303,
+          0.3481122813682161
+        ]
+      },
+      "D": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.5800000000000001,
+            "pixel_ap": 0.5589680230198445,
+            "pixel_ap_ci": [
+              0.4568754005795631,
+              0.6317159865527775
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.41,
+            "pixel_ap": 0.09114646965086709,
+            "pixel_ap_ci": [
+              0.03892841746073766,
+              0.1433939989597815
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.12666666666666668,
+            "pixel_ap": 0.13984057891144708,
+            "pixel_ap_ci": [
+              0.050938944967335094,
+              0.3363732198362607
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.37222222222222223,
+        "image_auroc_ci": [
+          0.23997222222222225,
+          0.5011666666666666
+        ],
+        "pixel_ap": 0.2633183571940529,
+        "pixel_ap_ci": [
+          0.2125849468000823,
+          0.33264700072955566
+        ]
+      },
+      "D_noinner": {
+        "categories": {
+          "bottle": {
+            "image_auroc": 0.57,
+            "pixel_ap": 0.42490283742433094,
+            "pixel_ap_ci": [
+              0.3241524458003816,
+              0.49762564785181884
+            ],
+            "prevalence": 0.04278320987654321
+          },
+          "carpet": {
+            "image_auroc": 0.29000000000000004,
+            "pixel_ap": 0.14451066360558315,
+            "pixel_ap_ci": [
+              0.06069745712594168,
+              0.21637992281540414
+            ],
+            "prevalence": 0.010172414779663085
+          },
+          "hazelnut": {
+            "image_auroc": 0.1466666666666667,
+            "pixel_ap": 0.16030981380686,
+            "pixel_ap_ci": [
+              0.0717281152232293,
+              0.3134723206344702
+            ],
+            "prevalence": 0.012319087982177734
+          }
+        },
+        "image_auroc": 0.33555555555555555,
+        "image_auroc_ci": [
+          0.2088611111111111,
+          0.4577777777777778
+        ],
+        "pixel_ap": 0.24324110494559137,
+        "pixel_ap_ci": [
+          0.19317470378631044,
+          0.3045300869681508
+        ]
+      }
+    }
+  },
+  "forgetting": {
+    "alternate/200/bottle/A": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.41333333333333344,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.725797832384742,
+      "pixel_ap_loss_ci": [
+        0.6898495857528644,
+        0.752350949703032
+      ]
+    },
+    "alternate/200/bottle/B": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.2533333333333333,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.089742606331637,
+      "pixel_ap_loss_ci": [
+        0.06460194869779394,
+        0.12973221468690416
+      ]
+    },
+    "alternate/200/bottle/C": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.016666666666666607,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.5274490479891154,
+      "pixel_ap_loss_ci": [
+        0.42872303569356685,
+        0.5744326242841508
+      ]
+    },
+    "alternate/200/bottle/D": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.09666666666666668,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.435739111487354,
+      "pixel_ap_loss_ci": [
+        0.37568292727662067,
+        0.4675452864209942
+      ]
+    },
+    "alternate/200/bottle/D_noinner": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.0033333333333334103,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.03226033269211298,
+      "pixel_ap_loss_ci": [
+        0.016757564396444234,
+        0.041147511481774264
+      ]
+    },
+    "alternate/300/bottle/A": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.5833333333333333,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.7324741896458464,
+      "pixel_ap_loss_ci": [
+        0.6969183641282463,
+        0.7608383718695368
+      ]
+    },
+    "alternate/300/bottle/B": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.16999999999999993,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.1153296602098205,
+      "pixel_ap_loss_ci": [
+        0.08981983839698326,
+        0.15130605144773113
+      ]
+    },
+    "alternate/300/bottle/C": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.026666666666666616,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.31273372770619917,
+      "pixel_ap_loss_ci": [
+        0.19535925124796272,
+        0.3612737178895273
+      ]
+    },
+    "alternate/300/bottle/D": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.09666666666666668,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.2933657902313592,
+      "pixel_ap_loss_ci": [
+        0.24178656726752243,
+        0.32733090349091093
+      ]
+    },
+    "alternate/300/bottle/D_noinner": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": -0.006666666666666599,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.002838094216215503,
+      "pixel_ap_loss_ci": [
+        -0.007954966877982007,
+        0.0022345342574611373
+      ]
+    },
+    "alternate/300/hazelnut/A": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.0500000000000001,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.1060781377231027,
+      "pixel_ap_loss_ci": [
+        0.04828570506350152,
+        0.15880754464755484
+      ]
+    },
+    "alternate/300/hazelnut/B": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.023333333333333317,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.01648980723221849,
+      "pixel_ap_loss_ci": [
+        -0.009517037185810965,
+        0.041225408411670716
+      ]
+    },
+    "alternate/300/hazelnut/C": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.13666666666666666,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.06225172588595279,
+      "pixel_ap_loss_ci": [
+        -0.05945101374171052,
+        0.12888231077326925
+      ]
+    },
+    "alternate/300/hazelnut/D": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.06333333333333335,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.02948980482188235,
+      "pixel_ap_loss_ci": [
+        -0.06916594821281481,
+        0.08263028572992574
+      ]
+    },
+    "alternate/300/hazelnut/D_noinner": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.003333333333333327,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.018072820840875067,
+      "pixel_ap_loss_ci": [
+        -0.033653117674273376,
+        -0.008171933931269802
+      ]
+    },
+    "alternate/350/bottle/A": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.0,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.01582176367469057,
+      "pixel_ap_loss_ci": [
+        0.006359008669698749,
+        0.03254157483383701
+      ]
+    },
+    "alternate/350/bottle/B": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.00666666666666671,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.030485050821334347,
+      "pixel_ap_loss_ci": [
+        0.022704516004265953,
+        0.04640458413395865
+      ]
+    },
+    "alternate/350/bottle/C": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.0,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.04370011705986321,
+      "pixel_ap_loss_ci": [
+        0.03624349845137293,
+        0.05761279031941778
+      ]
+    },
+    "alternate/350/bottle/D": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.08000000000000007,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.1747573000148892,
+      "pixel_ap_loss_ci": [
+        0.14817998233783503,
+        0.20738585947734814
+      ]
+    },
+    "alternate/350/bottle/D_noinner": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": -0.026666666666666616,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": -0.059068252635270935,
+      "pixel_ap_loss_ci": [
+        -0.06950846578401684,
+        -0.04466355949756295
+      ]
+    },
+    "alternate/350/carpet/A": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": 0.4866666666666667,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.49436161006861545,
+      "pixel_ap_loss_ci": [
+        0.3929856917583909,
+        0.5921793550465054
+      ]
+    },
+    "alternate/350/carpet/B": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": -0.00666666666666671,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.002584677324698359,
+      "pixel_ap_loss_ci": [
+        -0.002963245681987503,
+        0.006810390269322733
+      ]
+    },
+    "alternate/350/carpet/C": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": -0.013333333333333364,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.5465570226815647,
+      "pixel_ap_loss_ci": [
+        0.32714913783116684,
+        0.6624122148824865
+      ]
+    },
+    "alternate/350/carpet/D": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": 0.03999999999999998,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.23866754283486286,
+      "pixel_ap_loss_ci": [
+        0.1095413892846148,
+        0.331449854104124
+      ]
+    },
+    "alternate/350/carpet/D_noinner": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": 0.03666666666666668,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.03381456914077402,
+      "pixel_ap_loss_ci": [
+        -0.048277700175658717,
+        -0.014799014310815557
+      ]
+    },
+    "alternate/350/hazelnut/A": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.06000000000000011,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.21849491093933868,
+      "pixel_ap_loss_ci": [
+        0.13558408133330488,
+        0.27940719317219226
+      ]
+    },
+    "alternate/350/hazelnut/B": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.020000000000000018,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.030527984569571343,
+      "pixel_ap_loss_ci": [
+        0.002106576049222703,
+        0.05767154720749587
+      ]
+    },
+    "alternate/350/hazelnut/C": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.003333333333333327,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.11270193643439978,
+      "pixel_ap_loss_ci": [
+        0.0621538069809695,
+        0.15763363262337224
+      ]
+    },
+    "alternate/350/hazelnut/D": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.0266666666666667,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.04501973101374335,
+      "pixel_ap_loss_ci": [
+        -0.016757224289386658,
+        0.08348058897903896
+      ]
+    },
+    "alternate/350/hazelnut/D_noinner": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.006666666666666682,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.04685990099557526,
+      "pixel_ap_loss_ci": [
+        -0.09807228122674079,
+        -0.017156455287799036
+      ]
+    },
+    "canonical/200/bottle/A": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.5333333333333334,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.6765042457011438,
+      "pixel_ap_loss_ci": [
+        0.59531415402464,
+        0.7089371538487252
+      ]
+    },
+    "canonical/200/bottle/B": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.05666666666666664,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.04012894886376139,
+      "pixel_ap_loss_ci": [
+        0.021574237751472124,
+        0.0583581323062294
+      ]
+    },
+    "canonical/200/bottle/C": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.026666666666666616,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.5010519207741193,
+      "pixel_ap_loss_ci": [
+        0.3857601271054589,
+        0.5553643716577122
+      ]
+    },
+    "canonical/200/bottle/D": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.10333333333333339,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.4234437843319076,
+      "pixel_ap_loss_ci": [
+        0.32243956005994096,
+        0.46522093238270446
+      ]
+    },
+    "canonical/200/bottle/D_noinner": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.0,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.029826533832379654,
+      "pixel_ap_loss_ci": [
+        -0.039837649871058374,
+        -0.011047917760786893
+      ]
+    },
+    "canonical/300/bottle/A": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.37,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.7412861297038355,
+      "pixel_ap_loss_ci": [
+        0.709477629125795,
+        0.7746742571043476
+      ]
+    },
+    "canonical/300/bottle/B": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.16666666666666663,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.11841878970484898,
+      "pixel_ap_loss_ci": [
+        0.09275766439174633,
+        0.15830494214224508
+      ]
+    },
+    "canonical/300/bottle/C": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.00666666666666671,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.4630877803273319,
+      "pixel_ap_loss_ci": [
+        0.364076376719369,
+        0.5071935184272895
+      ]
+    },
+    "canonical/300/bottle/D": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.08333333333333337,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.4092740537904656,
+      "pixel_ap_loss_ci": [
+        0.33785120815264275,
+        0.44551320755890605
+      ]
+    },
+    "canonical/300/bottle/D_noinner": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": -0.006666666666666599,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.02984006049153204,
+      "pixel_ap_loss_ci": [
+        0.005392020493984312,
+        0.04378313884430525
+      ]
+    },
+    "canonical/300/carpet/A": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.53,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.5379000171635583,
+      "pixel_ap_loss_ci": [
+        0.4170935569357338,
+        0.6344198128981421
+      ]
+    },
+    "canonical/300/carpet/B": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.01333333333333342,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.008837350723992388,
+      "pixel_ap_loss_ci": [
+        -0.009572659254704201,
+        0.017277045919299686
+      ]
+    },
+    "canonical/300/carpet/C": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.0,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.5450892741275941,
+      "pixel_ap_loss_ci": [
+        0.3360256708164312,
+        0.6477397609614421
+      ]
+    },
+    "canonical/300/carpet/D": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.08000000000000002,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.2691888636862419,
+      "pixel_ap_loss_ci": [
+        0.13148581966889886,
+        0.35378453842523755
+      ]
+    },
+    "canonical/300/carpet/D_noinner": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.036666666666666625,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.030541022191053507,
+      "pixel_ap_loss_ci": [
+        -0.044211323982333225,
+        -0.012419567925291686
+      ]
+    },
+    "canonical/350/bottle/A": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.0033333333333332993,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.015548794716289227,
+      "pixel_ap_loss_ci": [
+        0.00716149624230375,
+        0.03256432737970074
+      ]
+    },
+    "canonical/350/bottle/B": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.01000000000000012,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.028605184950586948,
+      "pixel_ap_loss_ci": [
+        0.021365118414813748,
+        0.04216861248692229
+      ]
+    },
+    "canonical/350/bottle/C": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": -0.046666666666666634,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.007812769036920186,
+      "pixel_ap_loss_ci": [
+        -0.0019353148535124765,
+        0.016598660220336684
+      ]
+    },
+    "canonical/350/bottle/D": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": 0.043333333333333335,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": 0.12063558889226678,
+      "pixel_ap_loss_ci": [
+        0.10053920990975583,
+        0.14626964200812653
+      ]
+    },
+    "canonical/350/bottle/D_noinner": {
+      "acquired_boundary": 100,
+      "image_auroc_loss": -0.043333333333333224,
+      "is_bottle_reacquisition": true,
+      "pixel_ap_loss": -0.0600739082946774,
+      "pixel_ap_loss_ci": [
+        -0.07011517341671386,
+        -0.05127194785182893
+      ]
+    },
+    "canonical/350/carpet/A": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.54,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.5835809198360183,
+      "pixel_ap_loss_ci": [
+        0.44463923909698105,
+        0.6747532421421678
+      ]
+    },
+    "canonical/350/carpet/B": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.0033333333333331883,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.015086732460674601,
+      "pixel_ap_loss_ci": [
+        0.004079130750675966,
+        0.020089927033670057
+      ]
+    },
+    "canonical/350/carpet/C": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.030000000000000027,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.4948303732995011,
+      "pixel_ap_loss_ci": [
+        0.31566641611660806,
+        0.5808822868014484
+      ]
+    },
+    "canonical/350/carpet/D": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": -0.04333333333333328,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.21042178986278726,
+      "pixel_ap_loss_ci": [
+        0.10683833439932205,
+        0.2616027096969705
+      ]
+    },
+    "canonical/350/carpet/D_noinner": {
+      "acquired_boundary": 200,
+      "image_auroc_loss": 0.07333333333333325,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.07143994725165585,
+      "pixel_ap_loss_ci": [
+        -0.10001838145630583,
+        -0.03261841106523374
+      ]
+    },
+    "canonical/350/hazelnut/A": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": 0.08333333333333331,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.16189490583091315,
+      "pixel_ap_loss_ci": [
+        0.11118038812776114,
+        0.2020174836740416
+      ]
+    },
+    "canonical/350/hazelnut/B": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": 0.013333333333333308,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.03684221155935785,
+      "pixel_ap_loss_ci": [
+        0.02077041869469052,
+        0.05013232182891258
+      ]
+    },
+    "canonical/350/hazelnut/C": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": -0.013333333333333308,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.11691081629083504,
+      "pixel_ap_loss_ci": [
+        0.04782631685393578,
+        0.16992350360128827
+      ]
+    },
+    "canonical/350/hazelnut/D": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": 0.003333333333333327,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": 0.022737747610591885,
+      "pixel_ap_loss_ci": [
+        -0.07354668643257113,
+        0.07220464248021025
+      ]
+    },
+    "canonical/350/hazelnut/D_noinner": {
+      "acquired_boundary": 300,
+      "image_auroc_loss": -0.010000000000000009,
+      "is_bottle_reacquisition": false,
+      "pixel_ap_loss": -0.024335789244011224,
+      "pixel_ap_loss_ci": [
+        -0.07022176326243665,
+        -0.0021508690218210247
+      ]
+    }
+  },
+  "historical_p1_external_macro": {
+    "FULL784_GREEDY": {
+      "image_auroc": 0.9333333333333332,
+      "pixel_ap": 0.7261967077642374,
+      "pixel_auroc": 0.9843217563500875,
+      "prevalence": 0.021758237546128007
+    },
+    "FULL784_RESERVOIR": {
+      "image_auroc": 0.8933333333333332,
+      "pixel_ap": 0.7065819481998564,
+      "pixel_auroc": 0.9869162072616499,
+      "prevalence": 0.021758237546128007
+    }
+  },
+  "max_bootstrap_ap_bound_width": 0.000310121720041856,
+  "metric_groups": 270,
+  "old_category_harm": {
+    "alternate/200/bottle": {
+      "ci": [
+        -0.4676191756467637,
+        -0.38013398150686317
+      ],
+      "difference": -0.43460922669487334,
+      "no_material_harm_supported": false
+    },
+    "alternate/300/bottle": {
+      "ci": [
+        -0.31377915969374087,
+        -0.21522996413016968
+      ],
+      "difference": -0.26664885156069507,
+      "no_material_harm_supported": false
+    },
+    "alternate/300/hazelnut": {
+      "ci": [
+        -0.4017809157155181,
+        -0.21354666972747277
+      ],
+      "difference": -0.32024809628423423,
+      "no_material_harm_supported": false
+    },
+    "alternate/350/bottle": {
+      "ci": [
+        -0.32404172333297415,
+        -0.1916508076909518
+      ],
+      "difference": -0.24736613161876053,
+      "no_material_harm_supported": false
+    },
+    "alternate/350/carpet": {
+      "ci": [
+        -0.7844504073621382,
+        -0.45627313713760626
+      ],
+      "difference": -0.6461760300369724,
+      "no_material_harm_supported": false
+    },
+    "alternate/350/hazelnut": {
+      "ci": [
+        -0.43079461730457186,
+        -0.20484394217536792
+      ],
+      "difference": -0.3217398451387423,
+      "no_material_harm_supported": false
+    },
+    "canonical/200/bottle": {
+      "ci": [
+        -0.5161181401919261,
+        -0.3953610122293807
+      ],
+      "difference": -0.47192755700730254,
+      "no_material_harm_supported": false
+    },
+    "canonical/300/bottle": {
+      "ci": [
+        -0.417044702909793,
+        -0.3229774415044376
+      ],
+      "difference": -0.37946798562477296,
+      "no_material_harm_supported": false
+    },
+    "canonical/300/carpet": {
+      "ci": [
+        -0.7590222291340213,
+        -0.4569017495345688
+      ],
+      "difference": -0.6312683237520027,
+      "no_material_harm_supported": false
+    },
+    "canonical/350/bottle": {
+      "ci": [
+        -0.2651310578058913,
+        -0.1449863162325369
+      ],
+      "difference": -0.19351738945453945,
+      "no_material_harm_supported": false
+    },
+    "canonical/350/carpet": {
+      "ci": [
+        -0.688725983928206,
+        -0.41718453964166574
+      ],
+      "difference": -0.5662518681918658,
+      "no_material_harm_supported": false
+    },
+    "canonical/350/hazelnut": {
+      "ci": [
+        -0.3932543190032163,
+        -0.21045943277387966
+      ],
+      "difference": -0.31354102985324045,
+      "no_material_harm_supported": false
+    }
+  },
+  "peak_cuda_allocated_bytes": 1466000384,
+  "signal": {
+    "alternate": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "D_noinner": false
+    },
+    "canonical": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "D_noinner": false
+    }
+  },
+  "trajectories": {
+    "alternate/100/bottle/A": {
+      "image_auroc": 1.0,
+      "pixel_ap": 0.7680342071906732
+    },
+    "alternate/100/bottle/B": {
+      "image_auroc": 1.0,
+      "pixel_ap": 0.7682163334512676
+    },
+    "alternate/100/bottle/C": {
+      "image_auroc": 0.5633333333333334,
+      "pixel_ap": 0.6288903816015553
+    },
+    "alternate/100/bottle/D": {
+      "image_auroc": 0.6233333333333334,
+      "pixel_ap": 0.6796036119121113
+    },
+    "alternate/100/bottle/D_noinner": {
+      "image_auroc": 0.5266666666666667,
+      "pixel_ap": 0.36482892912965353
+    },
+    "alternate/200/bottle/A": {
+      "image_auroc": 0.5866666666666666,
+      "pixel_ap": 0.0422363748059311
+    },
+    "alternate/200/bottle/B": {
+      "image_auroc": 0.7466666666666667,
+      "pixel_ap": 0.6784737271196306
+    },
+    "alternate/200/bottle/C": {
+      "image_auroc": 0.5466666666666667,
+      "pixel_ap": 0.10144133361243994
+    },
+    "alternate/200/bottle/D": {
+      "image_auroc": 0.5266666666666667,
+      "pixel_ap": 0.24386450042475727
+    },
+    "alternate/200/bottle/D_noinner": {
+      "image_auroc": 0.5233333333333333,
+      "pixel_ap": 0.33256859643754055
+    },
+    "alternate/200/hazelnut/A": {
+      "image_auroc": 0.5366666666666667,
+      "pixel_ap": 0.46790142117951466
+    },
+    "alternate/200/hazelnut/B": {
+      "image_auroc": 0.5666666666666667,
+      "pixel_ap": 0.48009281029263956
+    },
+    "alternate/200/hazelnut/C": {
+      "image_auroc": 0.13,
+      "pixel_ap": 0.22184314300052152
+    },
+    "alternate/200/hazelnut/D": {
+      "image_auroc": 0.13,
+      "pixel_ap": 0.17284471159806922
+    },
+    "alternate/200/hazelnut/D_noinner": {
+      "image_auroc": 0.13,
+      "pixel_ap": 0.10842434436584651
+    },
+    "alternate/300/bottle/A": {
+      "image_auroc": 0.4166666666666667,
+      "pixel_ap": 0.03556001754482669
+    },
+    "alternate/300/bottle/B": {
+      "image_auroc": 0.8300000000000001,
+      "pixel_ap": 0.6528866732414471
+    },
+    "alternate/300/bottle/C": {
+      "image_auroc": 0.5366666666666667,
+      "pixel_ap": 0.31615665389535613
+    },
+    "alternate/300/bottle/D": {
+      "image_auroc": 0.5266666666666667,
+      "pixel_ap": 0.38623782168075205
+    },
+    "alternate/300/bottle/D_noinner": {
+      "image_auroc": 0.5333333333333333,
+      "pixel_ap": 0.36766702334586904
+    },
+    "alternate/300/carpet/A": {
+      "image_auroc": 0.9866666666666667,
+      "pixel_ap": 0.6829654949706635
+    },
+    "alternate/300/carpet/B": {
+      "image_auroc": 0.9733333333333333,
+      "pixel_ap": 0.6609509696104625
+    },
+    "alternate/300/carpet/C": {
+      "image_auroc": 0.35333333333333333,
+      "pixel_ap": 0.5604793527819696
+    },
+    "alternate/300/carpet/D": {
+      "image_auroc": 0.34,
+      "pixel_ap": 0.2508578050836546
+    },
+    "alternate/300/carpet/D_noinner": {
+      "image_auroc": 0.33666666666666667,
+      "pixel_ap": 0.07960663720203466
+    },
+    "alternate/300/hazelnut/A": {
+      "image_auroc": 0.48666666666666664,
+      "pixel_ap": 0.36182328345641196
+    },
+    "alternate/300/hazelnut/B": {
+      "image_auroc": 0.5433333333333333,
+      "pixel_ap": 0.46360300306042107
+    },
+    "alternate/300/hazelnut/C": {
+      "image_auroc": 0.26666666666666666,
+      "pixel_ap": 0.15959141711456873
+    },
+    "alternate/300/hazelnut/D": {
+      "image_auroc": 0.19333333333333336,
+      "pixel_ap": 0.14335490677618687
+    },
+    "alternate/300/hazelnut/D_noinner": {
+      "image_auroc": 0.13333333333333333,
+      "pixel_ap": 0.12649716520672158
+    },
+    "alternate/350/bottle/A": {
+      "image_auroc": 1.0,
+      "pixel_ap": 0.7522124435159826
+    },
+    "alternate/350/bottle/B": {
+      "image_auroc": 0.9933333333333333,
+      "pixel_ap": 0.7377312826299333
+    },
+    "alternate/350/bottle/C": {
+      "image_auroc": 0.5633333333333334,
+      "pixel_ap": 0.5851902645416921
+    },
+    "alternate/350/bottle/D": {
+      "image_auroc": 0.5433333333333333,
+      "pixel_ap": 0.5048463118972221
+    },
+    "alternate/350/bottle/D_noinner": {
+      "image_auroc": 0.5533333333333333,
+      "pixel_ap": 0.42389718176492447
+    },
+    "alternate/350/carpet/A": {
+      "image_auroc": 0.5,
+      "pixel_ap": 0.18860388490204802
+    },
+    "alternate/350/carpet/B": {
+      "image_auroc": 0.98,
+      "pixel_ap": 0.6583662922857642
+    },
+    "alternate/350/carpet/C": {
+      "image_auroc": 0.3666666666666667,
+      "pixel_ap": 0.013922330100404862
+    },
+    "alternate/350/carpet/D": {
+      "image_auroc": 0.30000000000000004,
+      "pixel_ap": 0.012190262248791729
+    },
+    "alternate/350/carpet/D_noinner": {
+      "image_auroc": 0.3,
+      "pixel_ap": 0.11342120634280868
+    },
+    "alternate/350/hazelnut/A": {
+      "image_auroc": 0.4766666666666666,
+      "pixel_ap": 0.249406510240176
+    },
+    "alternate/350/hazelnut/B": {
+      "image_auroc": 0.5466666666666666,
+      "pixel_ap": 0.4495648257230682
+    },
+    "alternate/350/hazelnut/C": {
+      "image_auroc": 0.12666666666666668,
+      "pixel_ap": 0.10914120656612174
+    },
+    "alternate/350/hazelnut/D": {
+      "image_auroc": 0.1566666666666667,
+      "pixel_ap": 0.12782498058432587
+    },
+    "alternate/350/hazelnut/D_noinner": {
+      "image_auroc": 0.1366666666666667,
+      "pixel_ap": 0.15528424536142177
+    },
+    "canonical/100/bottle/A": {
+      "image_auroc": 1.0,
+      "pixel_ap": 0.7680342071906732
+    },
+    "canonical/100/bottle/B": {
+      "image_auroc": 1.0,
+      "pixel_ap": 0.7682163334512676
+    },
+    "canonical/100/bottle/C": {
+      "image_auroc": 0.5633333333333334,
+      "pixel_ap": 0.6288903816015553
+    },
+    "canonical/100/bottle/D": {
+      "image_auroc": 0.6233333333333334,
+      "pixel_ap": 0.6796036119121113
+    },
+    "canonical/100/bottle/D_noinner": {
+      "image_auroc": 0.5266666666666667,
+      "pixel_ap": 0.36482892912965353
+    },
+    "canonical/200/bottle/A": {
+      "image_auroc": 0.4666666666666666,
+      "pixel_ap": 0.09152996148952945
+    },
+    "canonical/200/bottle/B": {
+      "image_auroc": 0.9433333333333334,
+      "pixel_ap": 0.7280873845875062
+    },
+    "canonical/200/bottle/C": {
+      "image_auroc": 0.5366666666666667,
+      "pixel_ap": 0.12783846082743602
+    },
+    "canonical/200/bottle/D": {
+      "image_auroc": 0.52,
+      "pixel_ap": 0.25615982758020367
+    },
+    "canonical/200/bottle/D_noinner": {
+      "image_auroc": 0.5266666666666667,
+      "pixel_ap": 0.3946554629620332
+    },
+    "canonical/200/carpet/A": {
+      "image_auroc": 0.9866666666666667,
+      "pixel_ap": 0.68883485379612
+    },
+    "canonical/200/carpet/B": {
+      "image_auroc": 0.9866666666666667,
+      "pixel_ap": 0.6724850703034075
+    },
+    "canonical/200/carpet/C": {
+      "image_auroc": 0.36999999999999994,
+      "pixel_ap": 0.5873959038898724
+    },
+    "canonical/200/carpet/D": {
+      "image_auroc": 0.3666666666666667,
+      "pixel_ap": 0.30156825951365435
+    },
+    "canonical/200/carpet/D_noinner": {
+      "image_auroc": 0.3633333333333333,
+      "pixel_ap": 0.0730707163539273
+    },
+    "canonical/300/bottle/A": {
+      "image_auroc": 0.63,
+      "pixel_ap": 0.02674807748683768
+    },
+    "canonical/300/bottle/B": {
+      "image_auroc": 0.8333333333333334,
+      "pixel_ap": 0.6497975437464186
+    },
+    "canonical/300/bottle/C": {
+      "image_auroc": 0.5566666666666666,
+      "pixel_ap": 0.1658026012742234
+    },
+    "canonical/300/bottle/D": {
+      "image_auroc": 0.54,
+      "pixel_ap": 0.27032955812164566
+    },
+    "canonical/300/bottle/D_noinner": {
+      "image_auroc": 0.5333333333333333,
+      "pixel_ap": 0.3349888686381215
+    },
+    "canonical/300/carpet/A": {
+      "image_auroc": 0.4566666666666666,
+      "pixel_ap": 0.15093483663256171
+    },
+    "canonical/300/carpet/B": {
+      "image_auroc": 0.9733333333333333,
+      "pixel_ap": 0.6636477195794152
+    },
+    "canonical/300/carpet/C": {
+      "image_auroc": 0.36999999999999994,
+      "pixel_ap": 0.04230662976227826
+    },
+    "canonical/300/carpet/D": {
+      "image_auroc": 0.2866666666666667,
+      "pixel_ap": 0.03237939582741246
+    },
+    "canonical/300/carpet/D_noinner": {
+      "image_auroc": 0.32666666666666666,
+      "pixel_ap": 0.1036117385449808
+    },
+    "canonical/300/hazelnut/A": {
+      "image_auroc": 0.57,
+      "pixel_ap": 0.49155424705466905
+    },
+    "canonical/300/hazelnut/B": {
+      "image_auroc": 0.5733333333333334,
+      "pixel_ap": 0.4902238203240454
+    },
+    "canonical/300/hazelnut/C": {
+      "image_auroc": 0.1466666666666667,
+      "pixel_ap": 0.24153429734003118
+    },
+    "canonical/300/hazelnut/D": {
+      "image_auroc": 0.13,
+      "pixel_ap": 0.16257832652203896
+    },
+    "canonical/300/hazelnut/D_noinner": {
+      "image_auroc": 0.1366666666666667,
+      "pixel_ap": 0.13597402456284877
+    },
+    "canonical/350/bottle/A": {
+      "image_auroc": 0.9966666666666667,
+      "pixel_ap": 0.7524854124743839
+    },
+    "canonical/350/bottle/B": {
+      "image_auroc": 0.9899999999999999,
+      "pixel_ap": 0.7396111485006807
+    },
+    "canonical/350/bottle/C": {
+      "image_auroc": 0.61,
+      "pixel_ap": 0.6210776125646351
+    },
+    "canonical/350/bottle/D": {
+      "image_auroc": 0.5800000000000001,
+      "pixel_ap": 0.5589680230198445
+    },
+    "canonical/350/bottle/D_noinner": {
+      "image_auroc": 0.57,
+      "pixel_ap": 0.42490283742433094
+    },
+    "canonical/350/carpet/A": {
+      "image_auroc": 0.4466666666666666,
+      "pixel_ap": 0.10525393396010167
+    },
+    "canonical/350/carpet/B": {
+      "image_auroc": 0.9899999999999999,
+      "pixel_ap": 0.6573983378427329
+    },
+    "canonical/350/carpet/C": {
+      "image_auroc": 0.39999999999999997,
+      "pixel_ap": 0.0925655305903713
+    },
+    "canonical/350/carpet/D": {
+      "image_auroc": 0.41,
+      "pixel_ap": 0.09114646965086709
+    },
+    "canonical/350/carpet/D_noinner": {
+      "image_auroc": 0.29000000000000004,
+      "pixel_ap": 0.14451066360558315
+    },
+    "canonical/350/hazelnut/A": {
+      "image_auroc": 0.48666666666666664,
+      "pixel_ap": 0.3296593412237559
+    },
+    "canonical/350/hazelnut/B": {
+      "image_auroc": 0.56,
+      "pixel_ap": 0.4533816087646875
+    },
+    "canonical/350/hazelnut/C": {
+      "image_auroc": 0.16,
+      "pixel_ap": 0.12462348104919614
+    },
+    "canonical/350/hazelnut/D": {
+      "image_auroc": 0.12666666666666668,
+      "pixel_ap": 0.13984057891144708
+    },
+    "canonical/350/hazelnut/D_noinner": {
+      "image_auroc": 0.1466666666666667,
+      "pixel_ap": 0.16030981380686
+    }
+  },
+  "verdict": "P2_NL_NOT_SUPPORTED"
+}

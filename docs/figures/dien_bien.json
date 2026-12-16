@@ -1,0 +1,73 @@
+{
+ "rule": "Same test image under FP16 and Q4T at acquisition / middle / final. Categories: the largest-FM task of\n    MVTec AD and VisA under FP16 (fig_stage rule). Image (illustrative): visible defect with AP >= 0.5 at acquisition\n    under FP16 and the largest FP16 drop to the final stage; the same image is shown for Q4T.",
+ "rows": [
+  {
+   "dataset": "mvtec",
+   "category": "capsule",
+   "image": "capsule/test/faulty_imprint/012.png",
+   "stages_task_count": [
+    3,
+    9,
+    15
+   ],
+   "FP16": {
+    "image_ap": [
+     0.7981216311454773,
+     0.6887856125831604,
+     0.164641335606575
+    ],
+    "category_ap": [
+     0.5924091339111328,
+     0.5349244475364685,
+     0.47223448753356934
+    ]
+   },
+   "Q4T": {
+    "image_ap": [
+     0.8144934773445129,
+     0.793901801109314,
+     0.6126357913017273
+    ],
+    "category_ap": [
+     0.5978177785873413,
+     0.5927513241767883,
+     0.5747829675674438
+    ]
+   }
+  },
+  {
+   "dataset": "visa",
+   "category": "fryum",
+   "image": "fryum/Data/Images/Anomaly/057.JPG",
+   "stages_task_count": [
+    5,
+    8,
+    12
+   ],
+   "FP16": {
+    "image_ap": [
+     0.6914898157119751,
+     0.6372566223144531,
+     0.5710608959197998
+    ],
+    "category_ap": [
+     0.4314497709274292,
+     0.43911904096603394,
+     0.41054555773735046
+    ]
+   },
+   "Q4T": {
+    "image_ap": [
+     0.6764273643493652,
+     0.7010692358016968,
+     0.6851240992546082
+    ],
+    "category_ap": [
+     0.4403594136238098,
+     0.45609164237976074,
+     0.451774001121521
+    ]
+   }
+  }
+ ]
+}

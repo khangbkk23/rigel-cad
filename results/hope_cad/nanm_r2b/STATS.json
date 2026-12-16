@@ -1,0 +1,107 @@
+{
+ "bottle": {
+  "n_fit": 99568,
+  "n_res_2pct": 97576,
+  "n_res_full": 99568,
+  "seconds": 6.019977054005722,
+  "sha256": "c23cd2c2730d094d8c71d1a7c6a1599c64f10141c8bba8f68d8c010f74dc6804"
+ },
+ "cable": {
+  "n_fit": 106624,
+  "n_res_2pct": 104491,
+  "n_res_full": 106624,
+  "seconds": 6.439604817001964,
+  "sha256": "5ad156dadae70d8b178086ff5bd45bf241dc8581538e09a6e456ff4a183a636c"
+ },
+ "capsule": {
+  "n_fit": 104272,
+  "n_res_2pct": 102186,
+  "n_res_full": 104272,
+  "seconds": 6.161859072002699,
+  "sha256": "5650562eb0145e91e134d1d049b80502ddfe5df59212d124aac4a2b26c722cf1"
+ },
+ "carpet": {
+  "n_fit": 131712,
+  "n_res_2pct": 129077,
+  "n_res_full": 131712,
+  "seconds": 9.727551718999166,
+  "sha256": "e50cac7fc0c87bf28f6a519c16004406a34997d4f405f24dff19e02f1689955a"
+ },
+ "grid": {
+  "n_fit": 125440,
+  "n_res_2pct": 122931,
+  "n_res_full": 125440,
+  "seconds": 8.827277554999455,
+  "sha256": "2240f85432a1b58c2cc3f03f7d2b7aad605854e19319c59f2d01e1826ee6114c"
+ },
+ "hazelnut": {
+  "n_fit": 184240,
+  "n_res_2pct": 180555,
+  "n_res_full": 184240,
+  "seconds": 18.84975558600854,
+  "sha256": "6bf0177ad4cf74d63bb6127999742cc8a87126a84ff190a9eca660ca4a054496"
+ },
+ "leather": {
+  "n_fit": 115248,
+  "n_res_2pct": 112943,
+  "n_res_full": 115248,
+  "seconds": 7.564153070008615,
+  "sha256": "0d2cc63ec66e14632231c330e7420451240303c72b38dd386c1bbac377489f27"
+ },
+ "metal_nut": {
+  "n_fit": 103488,
+  "n_res_2pct": 101418,
+  "n_res_full": 103488,
+  "seconds": 6.124522415993852,
+  "sha256": "d073bf953eb61b423268c233baead4662cd369704ee1cd62746fdc704408f469"
+ },
+ "pill": {
+  "n_fit": 126224,
+  "n_res_2pct": 123699,
+  "n_res_full": 126224,
+  "seconds": 9.034625868996955,
+  "sha256": "5860eebfbcc3e4a92255e1cce63c3b4b0e20bbf78da9382b60b38423eae4515b"
+ },
+ "screw": {
+  "n_fit": 150528,
+  "n_res_2pct": 147517,
+  "n_res_full": 150528,
+  "seconds": 12.75530814800004,
+  "sha256": "cf9f11c813bfc24a415e63d598c503fdc1a1135aeff308b84a42c08d13e3fefc"
+ },
+ "tile": {
+  "n_fit": 108192,
+  "n_res_2pct": 106028,
+  "n_res_full": 108192,
+  "seconds": 6.692840813004295,
+  "sha256": "2fa36ba69b52d24aae3867e6e298801933b9f5e3232aa3aac1d44f84ba8042a2"
+ },
+ "toothbrush": {
+  "n_fit": 28224,
+  "n_res_2pct": 27659,
+  "n_res_full": 28224,
+  "seconds": 0.5441865069878986,
+  "sha256": "44ce6d2f0ec85bff6d0e4e12dba01d0fe3b17d9d2669b4dad7fed8fc1c76e994"
+ },
+ "transistor": {
+  "n_fit": 101136,
+  "n_res_2pct": 99113,
+  "n_res_full": 101136,
+  "seconds": 5.872545209000236,
+  "sha256": "6293a5642914743343003503c3a24f094c4f8981fad65c1b85cadf6b5b1434b1"
+ },
+ "wood": {
+  "n_fit": 116816,
+  "n_res_2pct": 114479,
+  "n_res_full": 116816,
+  "seconds": 7.764076009989367,
+  "sha256": "bb442df222f2273b3953de019f592b31782c510fb2dda1d3bde204325fe5ada0"
+ },
+ "zipper": {
+  "n_fit": 112896,
+  "n_res_2pct": 110638,
+  "n_res_full": 112896,
+  "seconds": 7.278077219001716,
+  "sha256": "04820ba9d6afb9fda26b737c0c25ec04b9fc458b52f54c0f80670a06b9c5602f"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "verdict": "EVAL01_ADDITIONAL_CONTROLS_REQUIRED",
+ "measured_datasets": [
+  "mpdd",
+  "mvtec",
+  "visa"
+ ],
+ "tier_A_cad_efficacy": "NOT_EVALUABLE_3_OF_4_DATASETS",
+ "tier_A_provisional_per_dataset": {
+  "mpdd": false,
+  "visa": true,
+  "mvtec": false
+ },
+ "tier_B_two_component": "TIER_B_NOT_DEMONSTRATED",
+ "tier_B_per_dataset": {
+  "mpdd": {
+   "B_i_pass": true,
+   "B_ii_pass": false,
+   "B_iii_pass": true,
+   "B_iv_pass": true,
+   "provisional_pass": false
+  },
+  "visa": {
+   "B_i_pass": true,
+   "B_ii_pass": false,
+   "B_iii_pass": true,
+   "B_iv_pass": true,
+   "provisional_pass": false
+  },
+  "mvtec": {
+   "B_i_pass": true,
+   "B_ii_pass": false,
+   "B_iii_pass": true,
+   "B_iv_pass": true,
+   "provisional_pass": false
+  }
+ },
+ "tier_C_nl_specific": "NL_MECHANISM_UNIDENTIFIABLE",
+ "nl_specific_claim": "NL_SPECIFIC_ADVANTAGE_NOT_ESTABLISHED",
+ "blockers": [
+  "EVAL01_DATA_GO_REQUIRED: realiad (dataset access not granted / not on disk)"
+ ],
+ "base_verdict_sha256": "294526e4c3db2fd2f350e96a91e9f4d0200f511ad008ad7b16147d3fb00f55bb",
+ "a1_verdict_sha256": "0289318c3e32961a9715ee95412ec80783cf93c766ca47f7fd528455ab429559",
+ "gates_per_dataset": {
+  "mpdd": {
+   "tierA": {
+    "strongest_ap": "A2",
+    "strongest_auroc": "A1",
+    "delta_ap": 0.010947893063227354,
+    "ci95_ap": [
+     0.006885723676532507,
+     0.016119549050927162
+    ],
+    "delta_auroc": -0.02182796129948139,
+    "ci95_auroc": [
+     -0.03822942450642586,
+     -0.007875564508140087
+    ],
+    "worst_task_ap_delta": -0.036990776658058167,
+    "worst_task_auroc_delta": -0.035555555555555673,
+    "seeds_delta_ap": {
+     "2711": 0.010947893063227354,
+     "2712": 0.010837146391471264,
+     "2713": 0.005486972630023956
+    },
+    "provisional_pass": false
+   },
+   "tierB": {
+    "B_i_fast_N0_minus_N2": 0.32326758947844314,
+    "B_i_pass": true,
+    "B_ii_N0_minus_N1": 0.0010811549921830865,
+    "B_ii_N0_minus_N1_ci95": [
+     -0.0015832424396649003,
+     0.0035588189493864775
+    ],
+    "B_ii_N0_minus_N4": 0.004256786157687542,
+    "B_ii_N0_minus_N4_ci95": [
+     -0.001763434731401503,
+     0.009472737088799477
+    ],
+    "B_ii_pass": false,
+    "B_iii_N0_minus_best_flat": 0.010947893063227354,
+    "B_iii_ci95": [
+     0.006885723676532507,
+     0.016119549050927162
+    ],
+    "B_iii_pass": true,
+    "B_iv_caps_positive": 4,
+    "B_iv_caps_feasible": 4,
+    "B_iv_pass": true,
+    "interaction_final": 0.0006103245541453917,
+    "interaction_ci95": [
+     -0.0022479426115751266,
+     0.0033877145033329725
+    ],
+    "provisional_pass": false
+   }
+  },
+  "visa": {
+   "tierA": {
+    "strongest_ap": "A2",
+    "strongest_auroc": "A2",
+    "delta_ap": 0.013321903844674465,
+    "ci95_ap": [
+     0.008632265962660313,
+     0.017552778124809265
+    ],
+    "delta_auroc": 0.006801746424642485,
+    "ci95_auroc": [
+     0.004875631537288427,
+     0.008939245715737343
+    ],
+    "worst_task_ap_delta": -0.017091810703277588,
+    "worst_task_auroc_delta": 0.0013999999999999568,
+    "seeds_delta_ap": {
+     "2711": 0.013321903844674465,
+     "2712": 0.014179480572541592,
+     "2713": 0.012929490456978443
+    },
+    "provisional_pass": true
+   },
+   "tierB": {
+    "B_i_fast_N0_minus_N2": 0.3238425101638617,
+    "B_i_pass": true,
+    "B_ii_N0_minus_N1": 0.018035002052783966,
+    "B_ii_N0_minus_N1_ci95": [
+     0.013272503390908241,
+     0.021570589393377304
+    ],
+    "B_ii_N0_minus_N4": 0.0015669800341129303,
+    "B_ii_N0_minus_N4_ci95": [
+     -0.0007546573760919273,
+     0.0045336163602769375
+    ],
+    "B_ii_pass": false,
+    "B_iii_N0_minus_best_flat": 0.013321903844674465,
+    "B_iii_ci95": [
+     0.008632265962660313,
+     0.017552778124809265
+    ],
+    "B_iii_pass": true,
+    "B_iv_caps_positive": 4,
+    "B_iv_caps_feasible": 4,
+    "B_iv_pass": true,
+    "interaction_final": -0.03742562994981806,
+    "interaction_ci95": [
+     -0.04525887593626976,
+     -0.02901005744934082
+    ],
+    "provisional_pass": false
+   }
+  },
+  "mvtec": {
+   "tierA": {
+    "strongest_ap": "A2",
+    "strongest_auroc": "A2",
+    "delta_ap": 0.006381410360336237,
+    "ci95_ap": [
+     0.0028518587350845337,
+     0.010225197300314903
+    ],
+    "delta_auroc": 0.0009429692788602839,
+    "ci95_auroc": [
+     5.6903063523350284e-05,
+     0.0025433674454689026
+    ],
+    "worst_task_ap_delta": -0.030793368816375732,
+    "worst_task_auroc_delta": -0.003273322422258529,
+    "seeds_delta_ap": {
+     "2711": 0.006381410360336237,
+     "2712": 0.006744962930679277,
+     "2713": 0.007823973894119263
+    },
+    "provisional_pass": false
+   },
+   "tierB": {
+    "B_i_fast_N0_minus_N2": 0.31826285788168507,
+    "B_i_pass": true,
+    "B_ii_N0_minus_N1": 0.02707240184148152,
+    "B_ii_N0_minus_N1_ci95": [
+     0.021881064400076866,
+     0.032720085233449936
+    ],
+    "B_ii_N0_minus_N4": 0.001206622521082501,
+    "B_ii_N0_minus_N4_ci95": [
+     -0.0021176724694669247,
+     0.004651778843253851
+    ],
+    "B_ii_pass": false,
+    "B_iii_N0_minus_best_flat": 0.006381410360336237,
+    "B_iii_ci95": [
+     0.0028518587350845337,
+     0.010225197300314903
+    ],
+    "B_iii_pass": true,
+    "B_iv_caps_positive": 4,
+    "B_iv_caps_feasible": 4,
+    "B_iv_pass": true,
+    "interaction_final": -0.13505605608224866,
+    "interaction_ci95": [
+     -0.15051323175430298,
+     -0.12002764642238617
+    ],
+    "provisional_pass": false
+   }
+  }
+ },
+ "coverage": {
+  "mpdd": "MEASURED (exposed)",
+  "visa": "MEASURED (exposed)",
+  "mvtec": "MEASURED A1 (exposed: G3 selected on MVTec)",
+  "realiad": "NOT_RUN (access gate)"
+ }
+}

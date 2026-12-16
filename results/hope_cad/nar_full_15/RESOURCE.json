@@ -1,0 +1,10 @@
+{
+  "training_estimate_s": 1325.6031491923336,
+  "inference_estimate_s": 1686.581517099512,
+  "metrics_estimate_s": 1801.396593116806,
+  "total_estimate_s": 4813.581259408651,
+  "both_arms_budget_s": 9000,
+  "passed": true,
+  "metric_s_per_1024_image": 0.05221439400338568,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

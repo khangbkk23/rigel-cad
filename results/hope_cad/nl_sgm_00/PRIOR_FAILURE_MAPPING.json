@@ -1,0 +1,28 @@
+{
+ "task": "NL-SGM-00",
+ "purpose": "Map each prior failure to the NSGC-CAD design constraint it imposes, so that NL-SGM-01A cannot re-run a failed idea under a new name.",
+ "mappings": [
+  {"prior": "AD-01 / AD-02", "evidence": "EXPLORATORY (recovered; raw artifacts SOURCE_NOT_AVAILABLE)", "finding": "Most of the image-level gain from spatial 4x4 capacity partition is reproduced by a balanced non-spatial random partition (92% I-AUROC, 47% P-AUPR); contiguity mainly helps localisation/retention via allocation evenness.",
+   "constraint": "Fixed partition (S4/S7) and balanced random partition (R4) are mandatory controls at matched bytes. No gain may be attributed to learned geometry/allocation unless it beats both, and the composition/evenness of retained support must be reported per category."},
+  {"prior": "CSG-01", "evidence": "MECHANISM_ONLY", "finding": "At 2,500 rows, selection error is 441x the UINT8 quantisation error (mean 4.72 vs 0.0107); 2,500 UINT8 rows beat 632 FP32 rows at equal bytes; the Hausdorff certificate is vacuous (26.8 vs score scale 11-16).",
+   "constraint": "01A Stage B must factor selection and compression on identical identities; the decisive conventional question is whether lower-precision codes buy enough extra rows (coverage) to cut selection error. A better codec that does not increase coverage has almost no headroom."},
+  {"prior": "NSG-01", "evidence": "MECHANISM_ONLY (recovered)", "finding": "Summarising support into 64 centroids or 32 subspaces fails (Spearman 0.32-0.74): the reference ordering lives at the scale of the nearest 8-16 exemplars.",
+   "constraint": "Codebooks may compress individual rows (PQ / per-row codes), not replace exemplars by a few centroids. Any learned consolidation that merges rows must pass the false-support and rare-mode diagnostics."},
+  {"prior": "CSG-00", "evidence": "MECHANISM_ONLY", "finding": "Compact tube geometry accepts gaps (false acceptance 0.7645).",
+   "constraint": "False-support diagnostic required for any decoded/generated support: decoded rows must lie within the real writer neighbourhood (offline oracle), and interpolation/gap probes must not be accepted more than by the uncompressed control."},
+  {"prior": "NCSL Stage 0", "evidence": "MECHANISM_ONLY / REJECTED", "finding": "A spectrally bounded learned low-rank metric that steers FPS reselection reduced held-out excess by only 3.0% (gate 25%).",
+   "constraint": "A learned transform or metric is not novelty. Learned slow state must be compared against the frozen identity-metric teacher, and a single-timescale learned arm is mandatory before any two-timescale claim."},
+  {"prior": "CALM-L2 (CALM-02A/02B)", "evidence": "REJECTED", "finding": "The only prior genuine two-clock support-native NL (fast exact-swap memory; slow boundary prices reweighting eviction) changed composition, not macro AP (+0.0008), harmed pooled AP (-0.036), has no fixed point and down-prices newcomers structurally.",
+   "constraint": "NSGC may not use a slow controller over per-category allocation weights. Its slow state must be geometric (shared code space), it must have a fixed point / stationarity argument, and pooled AP plus cross-category calibration must be co-primary later. A SameClock control is mandatory (CALM-02A never ran it)."},
+  {"prior": "CMS-NM-01, NPIM-01..03, P2/P2b, NTM", "evidence": "REJECTED", "finding": "Better normal reconstruction / prediction / test-time memory did not yield better anomaly ranking; more clocks were worse (NPIM).",
+   "constraint": "No unconstrained reconstruction/prediction objective; the native scorer stays the NN distance (SC-SN-01). Normal-only distortion improvement is a feasibility screen, never an efficacy claim."},
+  {"prior": "NLCAD-01..06C, NL-RET-01A, NL-RET-02", "evidence": "REJECTED", "finding": "No gradient gate, LR controller, projector, anchor or lawful risk signal beat fixed rules / the fixed age schedule for the decoder.",
+   "constraint": "No decoder controller in NSGC. The fixed task-boundary schedule is the default competitor for any slow clock."},
+  {"prior": "NL-RET-00B", "evidence": "MECHANISM_ONLY (descriptive, exposed)", "finding": "Native AP forgetting in R15 is a background/normal-tail inflation faster than positives, split into within-image ordering loss and cross-image calibration loss.",
+   "constraint": "Retaining normal scores is necessary but not sufficient. Later anomaly evaluation must decompose within-image vs cross-image changes; normal-score stability in 01A is only a screen."},
+  {"prior": "CALM-02A pooled-AP loss; CCNM", "evidence": "EXPLORATORY / MECHANISM_ONLY", "finding": "Changing one category's row count rescales its NN distances relative to others; conditional matching shifts separation.",
+   "constraint": "H4 (cross-category masking/calibration) must be measured separately with an offline category-oracle diagnostic; global scoring is monotone non-increasing in the bank (d(z, S U S_new) <= d(z, S))."},
+  {"prior": "R15 M1 / NL-ALIGN-02", "evidence": "EXPLORATORY (exposed MVTec)", "finding": "R15 full-test macro P-AP 0.572, forgetting 0.079, concentrated in screw/cable/capsule/grid/transistor.",
+   "constraint": "These category identities may be reported as the known problem but may not drive NSGC design or tuning (exposed test)."}
+ ]
+}

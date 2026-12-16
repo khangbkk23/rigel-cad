@@ -1,0 +1,11 @@
+# Runtime dependencies of the rigel_cad package (also read by pyproject.toml).
+# Reference environment: CPython 3.11, Linux x86_64 / WSL2, CUDA 12.6.
+# Install the torch wheel for your machine first, for example:
+#   pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu126   (or .../whl/cpu)
+torch==2.10.0
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+timm==1.0.30
+opencv-contrib-python==5.0.0.93
+Pillow==13.0.0

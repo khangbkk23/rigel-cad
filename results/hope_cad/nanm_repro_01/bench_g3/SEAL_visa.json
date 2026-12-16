@@ -1,0 +1,9 @@
+{
+ "files": {
+  "CELLS_visa.json": "ed9e8e977946f8e03ba7f6c9fc1090755d0cd2034c2cd29b55697d0383ce0a4e",
+  "LOCK.json": "9f7fa935037b16e1282efea2b471deb23e2e7d402662c3c7a435223f5bcced49",
+  "RESULT_visa.json": "1ad1191608ff1f27a15d4ee160b8e609b892823b3f2d9c0abc51067d15d42a95",
+  "SCORES_COMPLETE.json": "912bca824ceb21c44d7cc98a9b852d1311becda6b9e862df84eb861d478eacbf"
+ },
+ "lock_sha256": "9f7fa935037b16e1282efea2b471deb23e2e7d402662c3c7a435223f5bcced49"
+}

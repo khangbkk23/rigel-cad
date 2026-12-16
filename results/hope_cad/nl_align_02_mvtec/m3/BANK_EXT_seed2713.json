@@ -1,0 +1,212 @@
+{
+ "categories": [
+  "screw",
+  "tile",
+  "toothbrush",
+  "transistor",
+  "wood",
+  "zipper"
+ ],
+ "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+ "files": {
+  "Q2_screw": {
+   "n": 36,
+   "sha256": "1e80d867e0c4be1f6c346ed0d2ec316e8d21e383be6939c73a132a37d011f338"
+  },
+  "Q2_tile": {
+   "n": 36,
+   "sha256": "c298d0520bf0ad32f11aa1dc2a30e36a2260db25e6904d8df5efad00ba9a9979"
+  },
+  "Q2_toothbrush": {
+   "n": 36,
+   "sha256": "a3c0a9a7df0466a93d8c72016249817aea34243dae44dba1386247c16e37012e"
+  },
+  "Q2_transistor": {
+   "n": 34,
+   "sha256": "07497c44027736bddd4213faebd61b3180e5b2f1465b73d6734d1db3fc9aa9d2"
+  },
+  "Q2_wood": {
+   "n": 36,
+   "sha256": "98aa7ca23f65b459d429f4ba368e9dfd1033c2b9d52ce1227cb3500a55a43405"
+  },
+  "Q2_zipper": {
+   "n": 36,
+   "sha256": "e9f06462d1fb06deb205625d54de54123819dc495b0f45f9c94eead8ac3d24a3"
+  },
+  "Q3_screw": {
+   "n": 36,
+   "sha256": "ccb6d08be2180141f02ed5f4dc56356362708bf14c121c3d21beef2c378f232f"
+  },
+  "Q3_tile": {
+   "n": 36,
+   "sha256": "2e172fc7d1a207023b8d12f810ea5daaac731206c621beff4f0c6cfecbc4ca4a"
+  },
+  "Q3_toothbrush": {
+   "n": 36,
+   "sha256": "b582a86ea91257a5c2722598b46c9fdf5eb33c61ffb2b3e6129edc9f1facb251"
+  },
+  "Q3_transistor": {
+   "n": 34,
+   "sha256": "c32b9c409c9c78a4013a0a870e0c36aa8b68d370e899d3cf822a65685ac6c3c4"
+  },
+  "Q3_wood": {
+   "n": 36,
+   "sha256": "dd8c23327adf69b14aff3423b8a850fc47669b9a2d194892d61381bc2d4fc3a2"
+  },
+  "Q3_zipper": {
+   "n": 36,
+   "sha256": "11d02b725bd6fc3db6ba86e6adc1d0dc80299484223619de92c4b92d0bebc87e"
+  }
+ },
+ "generators": [
+  "Q2",
+  "Q3"
+ ],
+ "hosts": {
+  "screw": {
+   "buffer": [
+    142,
+    90
+   ],
+   "current": [
+    91,
+    161,
+    214,
+    212,
+    275,
+    258,
+    228,
+    308,
+    83,
+    113,
+    148,
+    145,
+    82,
+    60,
+    99,
+    305
+   ]
+  },
+  "tile": {
+   "buffer": [
+    101,
+    160
+   ],
+   "current": [
+    106,
+    112,
+    30,
+    45,
+    185,
+    169,
+    88,
+    73,
+    226,
+    8,
+    183,
+    75,
+    43,
+    150,
+    210,
+    93
+   ]
+  },
+  "toothbrush": {
+   "buffer": [
+    33,
+    12
+   ],
+   "current": [
+    10,
+    18,
+    58,
+    42,
+    36,
+    13,
+    29,
+    46,
+    22,
+    52,
+    6,
+    28,
+    3,
+    34,
+    44,
+    53
+   ]
+  },
+  "transistor": {
+   "buffer": [
+    149
+   ],
+   "current": [
+    30,
+    96,
+    2,
+    100,
+    182,
+    197,
+    171,
+    11,
+    101,
+    14,
+    15,
+    203,
+    146,
+    0,
+    137,
+    86
+   ]
+  },
+  "wood": {
+   "buffer": [
+    161,
+    5
+   ],
+   "current": [
+    133,
+    172,
+    122,
+    132,
+    75,
+    214,
+    144,
+    14,
+    167,
+    100,
+    232,
+    1,
+    207,
+    118,
+    109,
+    136
+   ]
+  },
+  "zipper": {
+   "buffer": [
+    206,
+    40
+   ],
+   "current": [
+    237,
+    10,
+    162,
+    186,
+    123,
+    104,
+    192,
+    217,
+    136,
+    79,
+    59,
+    33,
+    70,
+    194,
+    106,
+    48
+   ]
+  }
+ },
+ "seed": 2713,
+ "variants": 2
+}

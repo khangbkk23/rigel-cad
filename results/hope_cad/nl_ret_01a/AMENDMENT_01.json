@@ -1,0 +1,3 @@
+{"utc": "2026-11-05T19:10Z", "phase": "Phase 2 extraction (grads only), before any table exists",
+ "change": "exps/khang/nl_ret_01a/extract.py grads(): OOM (4.5 GiB cap) from holding up to 15 per-category gradient vectors on GPU. The replay gradient is now accumulated exactly as sum_c (n_c/N) g_c (global_cosine is a per-image mean; decoder in eval mode is per-sample independent) and per-category cosines with it are computed in a second pass. Gradients are also accumulated over micro-batches of 2 (exact for a batch-mean loss). Feature definitions unchanged.",
+ "extract_records_unaffected": "per-category extraction files of seed 2711 were complete and are reused unchanged"}

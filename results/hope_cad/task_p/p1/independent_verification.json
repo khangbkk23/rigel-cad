@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "metric_deltas": {
+    "100/bottle/GRID16_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "100/bottle/FULL784_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 2.220446049250313e-16,
+      "prevalence": 0.0
+    },
+    "100/bottle/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "200/bottle/GRID16_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "200/bottle/FULL784_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "200/bottle/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 2.220446049250313e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "200/carpet/GRID16_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 5.551115123125783e-17,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "200/carpet/FULL784_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "200/carpet/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "300/bottle/GRID16_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "300/bottle/FULL784_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 2.220446049250313e-16,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "300/bottle/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "300/carpet/GRID16_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "300/carpet/FULL784_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "300/carpet/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 2.220446049250313e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "300/hazelnut/GRID16_GREEDY": {
+      "image_auroc": 2.7755575615628914e-17,
+      "pixel_ap": 5.551115123125783e-17,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "300/hazelnut/FULL784_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "300/hazelnut/FULL784_RESERVOIR": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "350/bottle/GRID16_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 5.551115123125783e-17,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "350/bottle/FULL784_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "350/bottle/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "350/carpet/GRID16_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "350/carpet/FULL784_GREEDY": {
+      "image_auroc": 1.1102230246251565e-16,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "350/carpet/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 2.220446049250313e-16,
+      "prevalence": 0.0
+    },
+    "350/hazelnut/GRID16_GREEDY": {
+      "image_auroc": 2.7755575615628914e-17,
+      "pixel_ap": 0.0,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    },
+    "350/hazelnut/FULL784_GREEDY": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 0.0,
+      "prevalence": 0.0
+    },
+    "350/hazelnut/FULL784_RESERVOIR": {
+      "image_auroc": 0.0,
+      "pixel_ap": 1.1102230246251565e-16,
+      "pixel_auroc": 1.1102230246251565e-16,
+      "prevalence": 0.0
+    }
+  },
+  "native_pixel_counts": {
+    "100/bottle/GRID16_GREEDY": 16200000,
+    "100/bottle/FULL784_GREEDY": 16200000,
+    "100/bottle/FULL784_RESERVOIR": 16200000,
+    "200/bottle/GRID16_GREEDY": 16200000,
+    "200/bottle/FULL784_GREEDY": 16200000,
+    "200/bottle/FULL784_RESERVOIR": 16200000,
+    "200/carpet/GRID16_GREEDY": 20971520,
+    "200/carpet/FULL784_GREEDY": 20971520,
+    "200/carpet/FULL784_RESERVOIR": 20971520,
+    "300/bottle/GRID16_GREEDY": 16200000,
+    "300/bottle/FULL784_GREEDY": 16200000,
+    "300/bottle/FULL784_RESERVOIR": 16200000,
+    "300/carpet/GRID16_GREEDY": 20971520,
+    "300/carpet/FULL784_GREEDY": 20971520,
+    "300/carpet/FULL784_RESERVOIR": 20971520,
+    "300/hazelnut/GRID16_GREEDY": 20971520,
+    "300/hazelnut/FULL784_GREEDY": 20971520,
+    "300/hazelnut/FULL784_RESERVOIR": 20971520,
+    "350/bottle/GRID16_GREEDY": 16200000,
+    "350/bottle/FULL784_GREEDY": 16200000,
+    "350/bottle/FULL784_RESERVOIR": 16200000,
+    "350/carpet/GRID16_GREEDY": 20971520,
+    "350/carpet/FULL784_GREEDY": 20971520,
+    "350/carpet/FULL784_RESERVOIR": 20971520,
+    "350/hazelnut/GRID16_GREEDY": 20971520,
+    "350/hazelnut/FULL784_GREEDY": 20971520,
+    "350/hazelnut/FULL784_RESERVOIR": 20971520
+  },
+  "updates": 350,
+  "evaluation_accesses": 180,
+  "continuous_arm_updates": 1050,
+  "sealed_payloads_in_access_log": 0,
+  "independent_code_sha256": "80e28b3829899b441ed5dd3adf3deedb6e96c58a0b22e5af678f260433ff4948"
+}

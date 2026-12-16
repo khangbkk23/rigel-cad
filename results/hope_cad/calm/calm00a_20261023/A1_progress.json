@@ -1,0 +1,461 @@
+{
+ "created_utc": "2026-10-23T01:27:39.997136+00:00",
+ "groups": {
+  "FULL784_GREEDY__bottle@200": {
+   "n_rows": {
+    "00": 2702,
+    "10": 170,
+    "01": 5234,
+    "11": 2702,
+    "oracle": 170
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "bottle/test/broken_large/000.png",
+    "bottle/test/broken_large/001.png",
+    "bottle/test/broken_large/002.png",
+    "bottle/test/broken_large/003.png",
+    "bottle/test/broken_small/000.png",
+    "bottle/test/broken_small/001.png",
+    "bottle/test/broken_small/002.png",
+    "bottle/test/contamination/000.png",
+    "bottle/test/contamination/001.png",
+    "bottle/test/contamination/002.png",
+    "bottle/test/good/000.png",
+    "bottle/test/good/001.png",
+    "bottle/test/good/002.png",
+    "bottle/test/good/003.png",
+    "bottle/test/good/004.png",
+    "bottle/test/good/005.png",
+    "bottle/test/good/006.png",
+    "bottle/test/good/007.png",
+    "bottle/test/good/008.png",
+    "bottle/test/good/009.png"
+   ]
+  },
+  "FULL784_GREEDY__bottle@300": {
+   "n_rows": {
+    "00": 2702,
+    "10": 82,
+    "01": 5322,
+    "11": 2702,
+    "oracle": 82
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "bottle/test/broken_large/000.png",
+    "bottle/test/broken_large/001.png",
+    "bottle/test/broken_large/002.png",
+    "bottle/test/broken_large/003.png",
+    "bottle/test/broken_small/000.png",
+    "bottle/test/broken_small/001.png",
+    "bottle/test/broken_small/002.png",
+    "bottle/test/contamination/000.png",
+    "bottle/test/contamination/001.png",
+    "bottle/test/contamination/002.png",
+    "bottle/test/good/000.png",
+    "bottle/test/good/001.png",
+    "bottle/test/good/002.png",
+    "bottle/test/good/003.png",
+    "bottle/test/good/004.png",
+    "bottle/test/good/005.png",
+    "bottle/test/good/006.png",
+    "bottle/test/good/007.png",
+    "bottle/test/good/008.png",
+    "bottle/test/good/009.png"
+   ]
+  },
+  "FULL784_GREEDY__carpet@300": {
+   "n_rows": {
+    "00": 2702,
+    "10": 705,
+    "01": 4699,
+    "11": 2702,
+    "oracle": 623
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "carpet/test/color/000.png",
+    "carpet/test/color/001.png",
+    "carpet/test/cut/000.png",
+    "carpet/test/cut/001.png",
+    "carpet/test/good/000.png",
+    "carpet/test/good/001.png",
+    "carpet/test/good/002.png",
+    "carpet/test/good/003.png",
+    "carpet/test/good/004.png",
+    "carpet/test/good/005.png",
+    "carpet/test/good/006.png",
+    "carpet/test/good/007.png",
+    "carpet/test/good/008.png",
+    "carpet/test/good/009.png",
+    "carpet/test/hole/000.png",
+    "carpet/test/hole/001.png",
+    "carpet/test/metal_contamination/000.png",
+    "carpet/test/metal_contamination/001.png",
+    "carpet/test/thread/000.png",
+    "carpet/test/thread/001.png"
+   ]
+  },
+  "FULL784_GREEDY__hazelnut@350": {
+   "n_rows": {
+    "00": 2702,
+    "10": 2634,
+    "01": 2770,
+    "11": 2702,
+    "oracle": 1945
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "hazelnut/test/crack/000.png",
+    "hazelnut/test/crack/001.png",
+    "hazelnut/test/crack/002.png",
+    "hazelnut/test/cut/000.png",
+    "hazelnut/test/cut/001.png",
+    "hazelnut/test/cut/002.png",
+    "hazelnut/test/good/000.png",
+    "hazelnut/test/good/001.png",
+    "hazelnut/test/good/002.png",
+    "hazelnut/test/good/003.png",
+    "hazelnut/test/good/004.png",
+    "hazelnut/test/good/005.png",
+    "hazelnut/test/good/006.png",
+    "hazelnut/test/good/007.png",
+    "hazelnut/test/good/008.png",
+    "hazelnut/test/good/009.png",
+    "hazelnut/test/hole/000.png",
+    "hazelnut/test/hole/001.png",
+    "hazelnut/test/print/000.png",
+    "hazelnut/test/print/001.png"
+   ]
+  },
+  "FULL784_GREEDY__bottle@350": {
+   "n_rows": {
+    "00": 2702,
+    "10": 81,
+    "01": 5323,
+    "11": 2702,
+    "oracle": 149
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "bottle/test/broken_large/000.png",
+    "bottle/test/broken_large/001.png",
+    "bottle/test/broken_large/002.png",
+    "bottle/test/broken_large/003.png",
+    "bottle/test/broken_small/000.png",
+    "bottle/test/broken_small/001.png",
+    "bottle/test/broken_small/002.png",
+    "bottle/test/contamination/000.png",
+    "bottle/test/contamination/001.png",
+    "bottle/test/contamination/002.png",
+    "bottle/test/good/000.png",
+    "bottle/test/good/001.png",
+    "bottle/test/good/002.png",
+    "bottle/test/good/003.png",
+    "bottle/test/good/004.png",
+    "bottle/test/good/005.png",
+    "bottle/test/good/006.png",
+    "bottle/test/good/007.png",
+    "bottle/test/good/008.png",
+    "bottle/test/good/009.png"
+   ]
+  },
+  "FULL784_GREEDY__carpet@350": {
+   "n_rows": {
+    "00": 2702,
+    "10": 689,
+    "01": 4715,
+    "11": 2702,
+    "oracle": 608
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "carpet/test/color/000.png",
+    "carpet/test/color/001.png",
+    "carpet/test/cut/000.png",
+    "carpet/test/cut/001.png",
+    "carpet/test/good/000.png",
+    "carpet/test/good/001.png",
+    "carpet/test/good/002.png",
+    "carpet/test/good/003.png",
+    "carpet/test/good/004.png",
+    "carpet/test/good/005.png",
+    "carpet/test/good/006.png",
+    "carpet/test/good/007.png",
+    "carpet/test/good/008.png",
+    "carpet/test/good/009.png",
+    "carpet/test/hole/000.png",
+    "carpet/test/hole/001.png",
+    "carpet/test/metal_contamination/000.png",
+    "carpet/test/metal_contamination/001.png",
+    "carpet/test/thread/000.png",
+    "carpet/test/thread/001.png"
+   ]
+  },
+  "FULL784_RESERVOIR__bottle@200": {
+   "n_rows": {
+    "00": 2716,
+    "10": 1381,
+    "01": 4051,
+    "11": 2716,
+    "oracle": 1381
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "bottle/test/broken_large/000.png",
+    "bottle/test/broken_large/001.png",
+    "bottle/test/broken_large/002.png",
+    "bottle/test/broken_large/003.png",
+    "bottle/test/broken_small/000.png",
+    "bottle/test/broken_small/001.png",
+    "bottle/test/broken_small/002.png",
+    "bottle/test/contamination/000.png",
+    "bottle/test/contamination/001.png",
+    "bottle/test/contamination/002.png",
+    "bottle/test/good/000.png",
+    "bottle/test/good/001.png",
+    "bottle/test/good/002.png",
+    "bottle/test/good/003.png",
+    "bottle/test/good/004.png",
+    "bottle/test/good/005.png",
+    "bottle/test/good/006.png",
+    "bottle/test/good/007.png",
+    "bottle/test/good/008.png",
+    "bottle/test/good/009.png"
+   ]
+  },
+  "FULL784_RESERVOIR__bottle@300": {
+   "n_rows": {
+    "00": 2716,
+    "10": 952,
+    "01": 4480,
+    "11": 2716,
+    "oracle": 952
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "bottle/test/broken_large/000.png",
+    "bottle/test/broken_large/001.png",
+    "bottle/test/broken_large/002.png",
+    "bottle/test/broken_large/003.png",
+    "bottle/test/broken_small/000.png",
+    "bottle/test/broken_small/001.png",
+    "bottle/test/broken_small/002.png",
+    "bottle/test/contamination/000.png",
+    "bottle/test/contamination/001.png",
+    "bottle/test/contamination/002.png",
+    "bottle/test/good/000.png",
+    "bottle/test/good/001.png",
+    "bottle/test/good/002.png",
+    "bottle/test/good/003.png",
+    "bottle/test/good/004.png",
+    "bottle/test/good/005.png",
+    "bottle/test/good/006.png",
+    "bottle/test/good/007.png",
+    "bottle/test/good/008.png",
+    "bottle/test/good/009.png"
+   ]
+  },
+  "FULL784_RESERVOIR__carpet@300": {
+   "n_rows": {
+    "00": 2716,
+    "10": 1848,
+    "01": 3584,
+    "11": 2716,
+    "oracle": 896
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "carpet/test/color/000.png",
+    "carpet/test/color/001.png",
+    "carpet/test/cut/000.png",
+    "carpet/test/cut/001.png",
+    "carpet/test/good/000.png",
+    "carpet/test/good/001.png",
+    "carpet/test/good/002.png",
+    "carpet/test/good/003.png",
+    "carpet/test/good/004.png",
+    "carpet/test/good/005.png",
+    "carpet/test/good/006.png",
+    "carpet/test/good/007.png",
+    "carpet/test/good/008.png",
+    "carpet/test/good/009.png",
+    "carpet/test/hole/000.png",
+    "carpet/test/hole/001.png",
+    "carpet/test/metal_contamination/000.png",
+    "carpet/test/metal_contamination/001.png",
+    "carpet/test/thread/000.png",
+    "carpet/test/thread/001.png"
+   ]
+  },
+  "FULL784_RESERVOIR__hazelnut@350": {
+   "n_rows": {
+    "00": 2716,
+    "10": 2316,
+    "01": 3116,
+    "11": 2716,
+    "oracle": 742
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "hazelnut/test/crack/000.png",
+    "hazelnut/test/crack/001.png",
+    "hazelnut/test/crack/002.png",
+    "hazelnut/test/cut/000.png",
+    "hazelnut/test/cut/001.png",
+    "hazelnut/test/cut/002.png",
+    "hazelnut/test/good/000.png",
+    "hazelnut/test/good/001.png",
+    "hazelnut/test/good/002.png",
+    "hazelnut/test/good/003.png",
+    "hazelnut/test/good/004.png",
+    "hazelnut/test/good/005.png",
+    "hazelnut/test/good/006.png",
+    "hazelnut/test/good/007.png",
+    "hazelnut/test/good/008.png",
+    "hazelnut/test/good/009.png",
+    "hazelnut/test/hole/000.png",
+    "hazelnut/test/hole/001.png",
+    "hazelnut/test/print/000.png",
+    "hazelnut/test/print/001.png"
+   ]
+  },
+  "FULL784_RESERVOIR__bottle@350": {
+   "n_rows": {
+    "00": 2716,
+    "10": 814,
+    "01": 4618,
+    "11": 2716,
+    "oracle": 1214
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "bottle/test/broken_large/000.png",
+    "bottle/test/broken_large/001.png",
+    "bottle/test/broken_large/002.png",
+    "bottle/test/broken_large/003.png",
+    "bottle/test/broken_small/000.png",
+    "bottle/test/broken_small/001.png",
+    "bottle/test/broken_small/002.png",
+    "bottle/test/contamination/000.png",
+    "bottle/test/contamination/001.png",
+    "bottle/test/contamination/002.png",
+    "bottle/test/good/000.png",
+    "bottle/test/good/001.png",
+    "bottle/test/good/002.png",
+    "bottle/test/good/003.png",
+    "bottle/test/good/004.png",
+    "bottle/test/good/005.png",
+    "bottle/test/good/006.png",
+    "bottle/test/good/007.png",
+    "bottle/test/good/008.png",
+    "bottle/test/good/009.png"
+   ]
+  },
+  "FULL784_RESERVOIR__carpet@350": {
+   "n_rows": {
+    "00": 2716,
+    "10": 1574,
+    "01": 3858,
+    "11": 2716,
+    "oracle": 760
+   },
+   "cells": [
+    "00",
+    "01",
+    "10",
+    "11",
+    "oracle"
+   ],
+   "images": [
+    "carpet/test/color/000.png",
+    "carpet/test/color/001.png",
+    "carpet/test/cut/000.png",
+    "carpet/test/cut/001.png",
+    "carpet/test/good/000.png",
+    "carpet/test/good/001.png",
+    "carpet/test/good/002.png",
+    "carpet/test/good/003.png",
+    "carpet/test/good/004.png",
+    "carpet/test/good/005.png",
+    "carpet/test/good/006.png",
+    "carpet/test/good/007.png",
+    "carpet/test/good/008.png",
+    "carpet/test/good/009.png",
+    "carpet/test/hole/000.png",
+    "carpet/test/hole/001.png",
+    "carpet/test/metal_contamination/000.png",
+    "carpet/test/metal_contamination/001.png",
+    "carpet/test/thread/000.png",
+    "carpet/test/thread/001.png"
+   ]
+  }
+ }
+}

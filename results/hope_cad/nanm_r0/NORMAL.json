@@ -1,0 +1,140 @@
+{
+ "lock_sha256": "3fc5d84530239a644d6a715ed3ad7c78a8e0fe807007822624aedb0e8b315560",
+ "per_task": {
+  "bottle": {
+   "eval_sha256": "6a0770cdd424feaa4ad3f77e2d8ff231f7dcc912b89638e509dcba2d7bd255e5",
+   "n_coreset": 996,
+   "n_eval_images": 41,
+   "n_fit_images": 127,
+   "n_fit_patches": 99568,
+   "seconds": 8.495505910002976,
+   "sha256": "d2e1f3a7188541b53ab213a0815b8aa80ec61dabc99814f2640aeaeb8be426ed"
+  },
+  "cable": {
+   "eval_sha256": "de1ee0d67bf8618c92bcc493c19cb06c6d6ba5e25eb65c2449f904cb46f63c7a",
+   "n_coreset": 1067,
+   "n_eval_images": 44,
+   "n_fit_images": 136,
+   "n_fit_patches": 106624,
+   "seconds": 8.734242423990509,
+   "sha256": "c66de92e9bee5614f59eed7096a8c486d8a43164ee454e70fa0c741b950e2e0e"
+  },
+  "capsule": {
+   "eval_sha256": "2f3098362a833d9ae74fd5294068c28127846e069f60af18625e894eca4b7201",
+   "n_coreset": 1043,
+   "n_eval_images": 43,
+   "n_fit_images": 133,
+   "n_fit_patches": 104272,
+   "seconds": 8.54193427899736,
+   "sha256": "5838c271c276570b90a6233fbf1747dbf0eaabc0794ed803a4dbc709ecde361d"
+  },
+  "carpet": {
+   "eval_sha256": "d7837a111ff34f5f47d75bb7504a4bfbc4033ff8b1ccbce1ce40a8f668f75efc",
+   "n_coreset": 1318,
+   "n_eval_images": 56,
+   "n_fit_images": 168,
+   "n_fit_patches": 131712,
+   "seconds": 11.511054773000069,
+   "sha256": "ce168135b149826dbca98c652fb582a32fdea9075622a68d0f8b8389a1583c48"
+  },
+  "grid": {
+   "eval_sha256": "5a7a74300fe919c9aa23059e642d85ff3f23fd78d646467d5590e7ffb05e4711",
+   "n_coreset": 1255,
+   "n_eval_images": 52,
+   "n_fit_images": 160,
+   "n_fit_patches": 125440,
+   "seconds": 10.746015291995718,
+   "sha256": "afdea403df91e3aed8caf4df988ce07114e1c3f725536bcaef18237823134340"
+  },
+  "hazelnut": {
+   "eval_sha256": "294256a45c71d3bbc40015ce0a4a9204e3410d371b4698094292187edba5fce6",
+   "n_coreset": 1843,
+   "n_eval_images": 78,
+   "n_fit_images": 235,
+   "n_fit_patches": 184240,
+   "seconds": 17.892825187998824,
+   "sha256": "62a88346a9830ae6e091da3cc736ccd9a0ceda18a97f4a5c8687163f4564b791"
+  },
+  "leather": {
+   "eval_sha256": "bb71fd407272c4c532e35a6e66eca9bef6a9a09d682f55dcaea570b24881984a",
+   "n_coreset": 1153,
+   "n_eval_images": 49,
+   "n_fit_images": 147,
+   "n_fit_patches": 115248,
+   "seconds": 10.104314316995442,
+   "sha256": "bfad4135e7d0c4f4d419db0968508496e7364397fc30e012a52431f15b737177"
+  },
+  "metal_nut": {
+   "eval_sha256": "61834406bff64df7891ea9c017731484b88faeb1516f827a9df42c6f9b36e31d",
+   "n_coreset": 1035,
+   "n_eval_images": 44,
+   "n_fit_images": 132,
+   "n_fit_patches": 103488,
+   "seconds": 8.941523022003821,
+   "sha256": "0a6a975e746b495ea56eb52c971fcd29d3b7c8759099f12b2c7201fdad5899ce"
+  },
+  "pill": {
+   "eval_sha256": "ffe6eed715c384482f38a75021a0cc18f5e6f62b32eb40622c2b11b395dd4a13",
+   "n_coreset": 1263,
+   "n_eval_images": 53,
+   "n_fit_images": 161,
+   "n_fit_patches": 126224,
+   "seconds": 11.48219086798781,
+   "sha256": "b8b72b4a6267ae6bb91de9e37474254e36ceaa97fb81a032b01bb2d4e95ecce0"
+  },
+  "screw": {
+   "eval_sha256": "4590bc03eac8aefb9214a3ef0c6b6e93446d09122cf704abde566f0cbcd2be67",
+   "n_coreset": 1506,
+   "n_eval_images": 64,
+   "n_fit_images": 192,
+   "n_fit_patches": 150528,
+   "seconds": 13.904341296001803,
+   "sha256": "5d344d53415625c4afad763bc2ad30c1c15f756628de687f30ecd01d913b8f44"
+  },
+  "tile": {
+   "eval_sha256": "8d597d88266350d4d97d3a55d7b63330c2db3eaa61aee6c3a7f50a24a2b824a6",
+   "n_coreset": 1082,
+   "n_eval_images": 46,
+   "n_fit_images": 138,
+   "n_fit_patches": 108192,
+   "seconds": 9.232294317000196,
+   "sha256": "69bcfe9095489789ee138080b5a240528b4ef3755ecca52db9536d79f619a3c1"
+  },
+  "toothbrush": {
+   "eval_sha256": "9be01139d70f86bf0f6ad9bd85cb27ad9462c6eba7315b911f46e84551a063eb",
+   "n_coreset": 283,
+   "n_eval_images": 12,
+   "n_fit_images": 36,
+   "n_fit_patches": 28224,
+   "seconds": 2.038595598991378,
+   "sha256": "6a7b2ceb3330e27c55f86d1e520f0427e7dbd2e61f1035157fd527981194b00a"
+  },
+  "transistor": {
+   "eval_sha256": "299995bf3b861ba0ec25004123454af752119402c88606314f686c5757427f58",
+   "n_coreset": 1012,
+   "n_eval_images": 42,
+   "n_fit_images": 129,
+   "n_fit_patches": 101136,
+   "seconds": 8.447796630993253,
+   "sha256": "21281842ec76e65c5bb65d8774df62bc3e01367d84a1947f5a21fb7aef91fa4e"
+  },
+  "wood": {
+   "eval_sha256": "7c1481f863e7555d3cb4bf257874c91d9fafc5113c2c93188dc74a971336c925",
+   "n_coreset": 1169,
+   "n_eval_images": 49,
+   "n_fit_images": 149,
+   "n_fit_patches": 116816,
+   "seconds": 10.234933347994229,
+   "sha256": "c706c3f2d13cb7e4e6e09f998d1bf08ab71e8ac13752902f7e254689171bc8ac"
+  },
+  "zipper": {
+   "eval_sha256": "2f1459eefcc7d4541abc023435e8f759d5cc2f9aeb6ceb6cf9c13543fbd86e1c",
+   "n_coreset": 1129,
+   "n_eval_images": 48,
+   "n_fit_images": 144,
+   "n_fit_patches": 112896,
+   "seconds": 9.635887990996707,
+   "sha256": "fd4317f23de72ff99b41d708b55322c8f62736ac2c7893e1b30a7d16256b5b0d"
+  }
+ }
+}

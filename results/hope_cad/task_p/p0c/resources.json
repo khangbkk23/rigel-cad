@@ -1,0 +1,41 @@
+{
+  "methods": {
+    "GRID16_GREEDY_REFERENCE": {
+      "update_seconds": 57.81292028701182,
+      "read_seconds": 1.831133133001913,
+      "read_images": 176,
+      "descriptors": 5600,
+      "max_persistent_bytes": 8386832,
+      "update_ms_per_arrival": 165.1797722486052,
+      "descriptors_per_second": 96.86416067894237,
+      "inference_ms_per_image": 10.40416552841996
+    },
+    "FULL784_GREEDY": {
+      "update_seconds": 582.6825940649919,
+      "read_seconds": 2.060632224001438,
+      "read_images": 176,
+      "descriptors": 274400,
+      "max_persistent_bytes": 8386832,
+      "update_ms_per_arrival": 1664.8074116142627,
+      "descriptors_per_second": 470.9253421930665,
+      "inference_ms_per_image": 11.708137636371806
+    },
+    "FULL784_RESERVOIR": {
+      "update_seconds": 3.917143237993969,
+      "read_seconds": 1.801892252003654,
+      "read_images": 176,
+      "descriptors": 274400,
+      "max_persistent_bytes": 8386720,
+      "update_ms_per_arrival": 11.191837822839911,
+      "descriptors_per_second": 70051.05081133683,
+      "inference_ms_per_image": 10.23802415911167
+    }
+  },
+  "shared": {
+    "runtime_seconds": 730.4089691939998,
+    "peak_rss_bytes": 756125696,
+    "transient_full_grid_input_bytes": 2408448,
+    "checkpoint_file_bytes": 343282995,
+    "clean_cache_file_bytes": 2119609073
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tie_lower_id": true,
+  "strict_better": true,
+  "heldout_not_used": true,
+  "bootstrap_deterministic": true,
+  "sign_flip_vs_brute": true,
+  "order": true,
+  "e2e_pass": true,
+  "e2e_fail": true,
+  "e2e_auroc_fail": true,
+  "pass": true
+}

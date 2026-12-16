@@ -1,0 +1,103 @@
+{
+ "lock_sha256": "02f9aa1a1c1c2f53ab1531d739043edfd5381b7ec18ee03fbaf5c971bd5280d7",
+ "recommendation": {
+  "best_accuracy": "DOM_PQ_B4",
+  "best_retention": "DOM_PQ_B8",
+  "best_retention_eligible": [
+   "DOM_PQ_B2",
+   "DOM_PQ_B4",
+   "DOM_PQ_B8"
+  ],
+  "max_final_image_auroc": 0.9289285230094873,
+  "near_best_failed_constraints": {
+   "C1_FPS_FP32": [
+    "pixel_ap",
+    "image_auroc",
+    "pixel_fm"
+   ],
+   "C2_FPS_PQ": [
+    "pixel_ap",
+    "image_auroc"
+   ],
+   "DOM_PQ_B1": [
+    "pixel_ap",
+    "image_auroc",
+    "pixel_fm"
+   ],
+   "DOM_PQ_B2": [
+    "image_auroc"
+   ],
+   "DOM_PQ_B4": [
+    "image_auroc"
+   ],
+   "DOM_PQ_B8": [
+    "image_auroc"
+   ],
+   "SEL_FP32_B1": [
+    "pixel_ap",
+    "image_auroc",
+    "pixel_fm"
+   ],
+   "SEL_FP32_B2": [
+    "pixel_ap",
+    "image_auroc",
+    "pixel_fm"
+   ],
+   "SEL_FP32_B4": [
+    "pixel_ap",
+    "pixel_fm"
+   ],
+   "SEL_FP32_B8": [
+    "pixel_ap",
+    "pixel_fm"
+   ]
+  },
+  "near_best_set": [],
+  "pareto_frontier_2d": [
+   "SEL_FP32_B1",
+   "C1_FPS_FP32",
+   "DOM_PQ_B1",
+   "DOM_PQ_B2",
+   "DOM_PQ_B4"
+  ],
+  "pareto_frontier_3d": [
+   "SEL_FP32_B1",
+   "C1_FPS_FP32",
+   "DOM_PQ_B1",
+   "C2_FPS_PQ",
+   "SEL_FP32_B2",
+   "DOM_PQ_B2",
+   "DOM_PQ_B4",
+   "DOM_PQ_B8"
+  ],
+  "pareto_recommendation": null,
+  "smallest_near_best": null,
+  "status": "exploratory: MVTec test split historically exposed; not independently confirmed"
+ },
+ "verdict": {
+  "V1_domain_resolved_in_stream": true,
+  "V2_fixed_budget": {
+   "B1": "ADVANTAGE",
+   "B2": "ADVANTAGE",
+   "B4": "PARITY",
+   "B8": "PARITY"
+  },
+  "V3_capacity": "USEFUL",
+  "V4_credible_detector": true,
+  "V4_credible_detector_budgets": [
+   "B1",
+   "B2",
+   "B4"
+  ],
+  "overall": "PQ_ADVANTAGE",
+  "rules": {
+   "V1_domain_resolved_in_stream": "DOM_PQ_B1 - C2_FPS_PQ acquisition Pixel AP CI lower > 0 AND DOM_PQ_B1 acquisition Pixel AP >= C1 acquisition - 0.02",
+   "V2_fixed_budget_x": "final Pixel AP (DOM_PQ_Bx - SEL_FP32_Bx): ADVANTAGE if CI lower > 0 and final Image AUROC difference point >= -0.01; INFERIOR if CI upper < 0; else PARITY",
+   "V3_capacity": "DOM_PQ_B4 - DOM_PQ_B1 final Pixel AP: USEFUL if CI lower > 0 and point >= 0.01; SATURATED_BY_B2 if additionally DOM_PQ_B4 - DOM_PQ_B2 point < 0.005; NOT_USEFUL otherwise",
+   "V4_credible_detector": "some registered DOM_PQ_Bx has acquisition Pixel AP >= C1 - 0.02, final Pixel AP >= C1 - 0.01 and final Image AUROC >= C1 - 0.02 (C1 = original B1 FP32 baseline)",
+   "limitation_attribution": "descriptive: acquisition gap to C1, FM, final gap, codec (DOM_PQ vs F2/C1 acquisition), update cost (FPS seconds, codebook fit seconds)",
+   "overall": "PQ_INFERIOR_STOP_COMPRESSION if V2 = INFERIOR at every registered budget; else PQ_ADVANTAGE if V2 = ADVANTAGE at >= 1 registered budget (report the smallest); else PQ_PARITY_NO_ADVANTAGE"
+  },
+  "smallest_advantage_budget": "B1"
+ }
+}

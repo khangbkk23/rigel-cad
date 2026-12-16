@@ -1,0 +1,13 @@
+{
+ "audit_lock_sha256": "6592467a97778e72e8babb3d57711ca708b6398814d74e9abbeb4a7aa01d004b",
+ "note": "written before FEATURE_TABLE/OUTCOME_TABLE exist",
+ "sources": {
+  "exps/khang/nl_ret_01a/common.py": "c07434d5bd807a5597796cef4a7ac5da3f7dff261ef3bb8e9a86048979f8bd48",
+  "exps/khang/nl_ret_01a/extract.py": "2ebf9d544cd1c8d9489e0ea48a3b82773edd10a2fb34d38b0a1c84d9a6fdbc3a",
+  "exps/khang/nl_ret_01a/features.py": "f55e448a49e90de3983b775389e4f9bcbc42fc2a9543da0def8d7d3e969d3e61",
+  "exps/khang/nl_ret_01a/prereg.py": "76e971eb63a3bae09b0caecf03bd183f204db104eb7d7bb0d5ca6b21b5cc2982",
+  "exps/khang/nl_ret_01a/test_nl_ret_01a.py": "e7bbf6160221551157b55a8edfb96b6511882f43c8557377f458522635b03cb7",
+  "exps/khang/nl_ret_01a/validate.py": "eb6859bf6378589510bd528cb4a11e0ed4ceb146c84cf879f16793c1c077ef8d"
+ },
+ "utc": "2026-11-05T19:21:02Z"
+}

@@ -1,0 +1,38 @@
+{
+  "cuda_initialized": false,
+  "device": "cpu",
+  "disk_bytes": 1835579,
+  "final_diagnostic_seconds_by_arm": {
+    "C1_FPS_FP32": 435.80963134765625,
+    "C2_FPS_PQ": 468.79640889167786,
+    "C4_SAMEID_PQ": 430.8410587310791
+  },
+  "final_diagnostic_seconds_total": 1335.4470989704132,
+  "limitations": [
+    "Peak RSS was not captured by the first scoring wrapper; no GPU initialized.",
+    "Primary score cells were completed in the first pass and materialized from its immutable log after a post-score zipper aggregation bug; no scoring values were changed."
+  ],
+  "lock_sha256": "21f9809242e2169fa6615a1d2c3e7ee282377e742358ccb72f46f93b8350f481",
+  "logs": [
+    "results/hope_cad/nl_sgm_01a_am03/logs_full_stdout.log",
+    "results/hope_cad/nl_sgm_01a_am03/logs_final_diagnostics.log",
+    "results/hope_cad/nl_sgm_01a_am03/logs_first_aggregation_failure.log"
+  ],
+  "peak_rss_gb": null,
+  "peak_vram_mib": 0,
+  "persistent_bytes": {
+    "C1_FPS_FP32": 7679427,
+    "C2_FPS_PQ": 7679953,
+    "C4_SAMEID_PQ": 635619
+  },
+  "reported_wall_seconds": 12112.367339468003,
+  "schema": "nl_sgm_01a_am03_resource_ledger_v1",
+  "score_cell_seconds_by_arm": {
+    "C1_FPS_FP32": 3469.7096313476563,
+    "C2_FPS_PQ": 3901.769550418853,
+    "C4_SAMEID_PQ": 3405.44105873108
+  },
+  "score_cell_seconds_total": 10776.92024049759,
+  "score_cells": 360,
+  "threads": 6
+}

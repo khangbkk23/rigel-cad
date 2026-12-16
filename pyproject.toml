@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rigel-cad"
+version = "1.1.1"
+description = "RIGEL-CAD: two-level (fast exemplar keys + slow residual whitening) continual anomaly detection under a fixed memory budget"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Khang Bui Tran Duy" }]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.scripts]
+rigel-cad = "rigel_cad.cli:main"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+# Only the RIGEL-CAD package is installable. The research code (exps/, models/, ...) runs from the repository root.
+include = ["rigel_cad*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["rigel_cad/tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = [
+    "E501",   # long lines are allowed where a table/formula reads better on one line
+    "E731",   # small lambdas are used as local helpers
+    "E741",   # single-letter names (l, I) follow the paper notation
+    "B905",   # zip(strict=...) would change behaviour of the frozen code paths
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Research scripts set up sys.path or keep verbatim copied blocks before their imports.
+# F401/F811/F841: modules are imported for re-export (module.attr access) or kept as research records.
+"exps/khang/**" = ["E402", "E701", "E702", "E703", "E741", "F401", "F403", "F405", "F811", "F821", "F841", "UP031", "UP035", "B"]
+"scripts/**" = ["E402", "E701", "E702", "E703", "F401", "F403", "F405", "F811", "F821", "F841", "UP031", "UP035", "B"]
+"dataset/load_dataset.py" = ["E402"]
+"training/run_experiment.py" = ["E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["rigel_cad", "exps", "models", "training", "dataset", "conf", "utils", "scripts"]
+
+[tool.ruff.format]
+quote-style = "preserve"

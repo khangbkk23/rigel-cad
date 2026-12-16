@@ -1,0 +1,38 @@
+{
+ "a": {
+  "bottleneck.0": 0.7030667127316707,
+  "decoder.0": 0.6952195176835578,
+  "decoder.1": 0.8462138020888074,
+  "decoder.2": 1.1566971641207997,
+  "decoder.3": 1.161697528043572,
+  "decoder.4": 0.9553206046892845,
+  "decoder.5": 1.110317296349843,
+  "decoder.6": 1.1762271378508902,
+  "decoder.7": 1.1952402364415737
+ },
+ "centred_log_a_norm": 0.6285570517235222,
+ "events": 180,
+ "phi": {
+  "bottleneck.0": -1.017554325495997,
+  "decoder.0": -1.1021068586986444,
+  "decoder.1": -0.23857282352715126,
+  "decoder.2": 0.8065576076075889,
+  "decoder.3": 0.8293623149530993,
+  "decoder.4": 0.1162997814497691,
+  "decoder.5": 0.6178202223550338,
+  "decoder.6": 0.8993841097298799,
+  "decoder.7": 1.0016010304895033
+ },
+ "rule": "phi_F1 = arithmetic mean of N1's recorded post-step phi over all slow events of stages 7-15; arm F (learn=False), same slow-event machinery; retrospective fixed-profile diagnostic",
+ "source_events_sha256": {
+  "EVENTS10.json": "c1c67a970b2a127f0033a1cfa80cc7d456f4d5dcef7713db5aab557c4c59e624",
+  "EVENTS11.json": "ea5570fe9b89aacfe42fa0bdbda09e753e140624adb1304bf22b5f1c3355f9a0",
+  "EVENTS12.json": "6ee847732f08bd1ce9c4347d2f1da27b0819683f657f819eadd33039dcaf1ed1",
+  "EVENTS13.json": "f062403a111788b6aa22dc766dddc80d22824b92a331881b65c49a11a6d6dbee",
+  "EVENTS14.json": "3516f45ad3fef41f5475fa2d6c95477aeddef9873852242460df149fec1be08b",
+  "EVENTS15.json": "393e503fec2c844f184ee3e15da3d096b30e0bcef4beed26b033e991f83a076f",
+  "EVENTS7.json": "e7e324867fbfb36c10c39b2bf1d063d0e3d01ae862811a7333ba839fdae6f72c",
+  "EVENTS8.json": "bcafdc0db3ad91102274561974cade805db6038f85387f840f81eb4862e5b02d",
+  "EVENTS9.json": "a9eeed0d3a7996f72031cc6d074a2f6dfbc02dd4f4b6547eed3c8b55e1d48663"
+ }
+}

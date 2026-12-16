@@ -1,0 +1,52 @@
+{
+ "task": "NL-SGM-00",
+ "selection_basis": "architecture/protocol evidence only (shared lineage, bound applicability, task-free inference, existing parity tests). No anomaly label, mask or AP value was used to choose.",
+ "canonical": {
+  "id": "SC-SN-01 (support-native scoring contract, version 1)",
+  "status": "PROPOSED_FOR_NL_SGM_01A (frozen once 01A is preregistered)",
+  "encoder": {
+   "model": "timm vit_base_patch8_224, ImageNet-21k augreg",
+   "checkpoint": "checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+   "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+   "extractor_source": "models/feature_extractors/cadic_vit_v1.py (hook on blocks[8], one-based layer 9, before final LayerNorm; CLS dropped)",
+   "preprocessing": "dataset/benchmark_protocol_v1._ImageDataset: RGB, PIL bilinear direct square resize to 224, ToTensor, ImageNet mean/std",
+   "output": "[784,768] FP32, 28x28 grid, row-major position p = 28*row + col",
+   "feature_normalisation": "none",
+   "cache": "results/hope_cad/calm02/features/mvtec/{task}_{train,test}.pt (CUDA, TF32 off); MANIFEST sha256 in CACHE_HASH_CHECK.json; 30/30 files verified"
+  },
+  "memory_read": {
+   "bank": "decoded rows exactly as stored (FP32 as-is; UINT8 via xmin + step*q in FP64 then FP32, exps/khang/calm02/score.decode; PQ via codebook lookup, to be specified in 01A)",
+   "distance": "unsquared Euclidean",
+   "precision": "exact FP64 minimum (exps/khang/task_p/p0_normal_support.distances semantics). The calm02 Scorer (FP32 argmin, FP64 recompute) is permitted only as an accelerator after a preregistered parity check on the probe set (report max |delta| and NN-identity disagreements).",
+   "scope": "GLOBAL over all occupied rows; no category id; no position restriction; no per-category calibration",
+   "ties": "lowest row index"
+  },
+  "patch_score": "s(p) = min_{m in decoded bank} ||z_p - m||_2",
+  "spatial_postprocess": "none (no Gaussian smoothing)",
+  "native_map": "28x28 -> native HxW bilinear, align_corners=False, antialias=False (exps/khang/task_p/p1_readout.native_map); masks never resized",
+  "image_score_primary": "max over 784 patch scores",
+  "image_score_secondary_report_only": "CADIC Eq.(9), b=9 (exps/khang/calm02/score.Scorer.image_cadic)",
+  "why": [
+   "Only scorer family shared by P1, CALM-01/02, CADIC-compatible and AD-02 (global arms) on one verified encoder lineage; CALM-02A reproduced P1's published APs exactly from P1's predictions with this metric path.",
+   "Global max-patch NN is 1-Lipschitz in the Hausdorff distance between banks, so selection/quantisation/drift distortions are directly measurable and boundable; CADIC Eq.(9) depends on the bank's local neighbourhood and is not covered by that bound.",
+   "Task-free inference: no category id, consistent with the normal-only, no-task-oracle protocol.",
+   "Changing only the memory while freezing this scorer and encoder satisfies 'do not change scorer, backbone and memory simultaneously'."
+  ]
+ },
+ "variants_not_canonical": [
+  {"id": "SC-BIN49", "used_by": "CSG-01, NCSL", "difference": "query patch restricted to rows from its own 4x4-patch bin (49 bins)", "role_in_01A": "diagnostic arm only (spatial restriction; changes H4 exposure and the bound's scope)"},
+  {"id": "SC-CADIC9", "used_by": "CALM-02 (primary image score), AD-01/02", "difference": "image score CADIC Eq.(9) b=9", "role_in_01A": "secondary report-only"},
+  {"id": "SC-GRID16", "used_by": "P0", "difference": "sparse 16-position readout", "role_in_01A": "excluded (P0b/P0c showed it is the bottleneck)"},
+  {"id": "SC-CATORACLE", "used_by": "none (new diagnostic)", "difference": "search restricted to rows owned by the probe's true category", "role_in_01A": "OFFLINE DIAGNOSTIC ORACLE ONLY for H4; uses category labels at inference; never deployable, never reported as a detector"},
+  {"id": "R_D", "used_by": "Dinomaly R15 and descendants", "difference": "reconstruction residual 1-cos on DINOv2-B reg4 392, Gaussian, top-1% image", "role_in_01A": "Track D reference only; FEATURE_LINEAGE_NOT_MATCHED"}
+ ],
+ "bound": {
+  "statement": "For finite S, S_hat in the same metric space and any z: |d(z,S) - d(z,S_hat)| <= d_H(S,S_hat).",
+  "holds_for": ["SC-SN-01 patch scores", "SC-SN-01 max-patch image score (max of 1-Lipschitz functions)", "SC-BIN49 with d_H taken per bin (bound = max over bins of per-bin d_H)", "SC-CATORACLE with d_H per category"],
+  "does_not_hold_for": ["CADIC Eq.(9) image score (depends on bank neighbourhood of c*)", "comparisons across different metrics (learned W or transform): d_W and d_I are different functions; the bound applies only within one fixed metric, so a learned metric must be audited against the frozen identity teacher, not against itself", "R_D (no support set)"],
+  "one_sided_refinements": "Subset selection C subset of D: 0 <= d_C - d_D <= eps (covering radius of D by C). Quantisation with per-vector error delta: |d_Q - d_C| <= delta. Combined: d_D - delta <= d_Q <= d_D + eps + delta (CSG-01 Props 1-4).",
+  "practical_tightness": "Vacuous at measured scales: CSG-01 t=350 eps_max 19.55, delta_max 3.645 -> certified pairwise margin eps+2delta = 26.8 vs median normal image-max scores 11.0-15.9. Use measured per-probe distortion, not the worst-case bound, as the 01A endpoint.",
+  "distance_vs_pixel_ap": "Preserving support distances preserves the score map of the full-support reference, not native Pixel AP. AP depends on the anomaly/normal margin under the reference, on cross-image calibration, and on cross-category masking (adding rows can only lower scores: d(z, S_old U S_new) <= d(z, S_old)). A perfect copy of a reference with poor AP keeps poor AP.",
+  "custody": "The reference S used in any certificate must be either the deployable state itself or an offline diagnostic oracle that is labelled as such and never counted as persistent memory."
+ }
+}

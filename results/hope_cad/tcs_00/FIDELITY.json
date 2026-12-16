@@ -1,0 +1,30 @@
+{
+  "dtype": "torch.bfloat16",
+  "chains": {
+    "g1_s2711": {
+      "relative_mean_abs_error": 0.016692214104383884,
+      "passed": true
+    },
+    "g1_s2712": {
+      "relative_mean_abs_error": 0.016817871165613212,
+      "passed": true
+    },
+    "g2_s2711": {
+      "relative_mean_abs_error": 0.01584075676356716,
+      "passed": true
+    },
+    "g2_s2712": {
+      "relative_mean_abs_error": 0.015897538396212187,
+      "passed": true
+    },
+    "g3_s2711": {
+      "relative_mean_abs_error": 0.015024618838698458,
+      "passed": true
+    },
+    "g3_s2712": {
+      "relative_mean_abs_error": 0.0150319229163183,
+      "passed": true
+    }
+  },
+  "passed": true
+}

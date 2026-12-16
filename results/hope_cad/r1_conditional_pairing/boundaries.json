@@ -1,0 +1,265 @@
+[
+  {
+    "event": 100,
+    "phase": "bottle",
+    "ridge_solve": {
+      "lambda": 0.00027252299486414514,
+      "relative_normal_equation_residual": 2.9002264548718993e-15
+    },
+    "optimizer_steps": {
+      "shuffled": 500,
+      "neural": 500
+    },
+    "categories": {
+      "bottle": {
+        "mean": {
+          "mse": 0.059759004769541844,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.9758589191277254
+        },
+        "ridge": {
+          "mse": 0.057037930438064974,
+          "prediction_variance": 0.044034292885833916,
+          "prediction_mean_norm": 1.0025998925858532
+        },
+        "shuffled": {
+          "mse": 0.06586433853936936,
+          "prediction_variance": 0.0006292006460624315,
+          "prediction_mean_norm": 0.9766887283366656
+        },
+        "neural": {
+          "mse": 0.057377440354846786,
+          "prediction_variance": 0.005770040166032513,
+          "prediction_mean_norm": 0.9800312896682437
+        },
+        "target_variance": 0.0515209410679965
+      }
+    }
+  },
+  {
+    "event": 200,
+    "phase": "carpet",
+    "ridge_solve": {
+      "lambda": 0.015473746275947805,
+      "relative_normal_equation_residual": 1.4892415417795365e-15
+    },
+    "optimizer_steps": {
+      "shuffled": 1000,
+      "neural": 1000
+    },
+    "categories": {
+      "bottle": {
+        "mean": {
+          "mse": 0.38490522352834267,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6630512815979345
+        },
+        "ridge": {
+          "mse": 0.05633694372010258,
+          "prediction_variance": 0.020602311407747778,
+          "prediction_mean_norm": 0.9853529921616694
+        },
+        "shuffled": {
+          "mse": 1.5919046255522407,
+          "prediction_variance": 0.004357930067226382,
+          "prediction_mean_norm": 0.9951032430902824
+        },
+        "neural": {
+          "mse": 1.276880282442741,
+          "prediction_variance": 0.005567717331350981,
+          "prediction_mean_norm": 0.8261896076932171
+        },
+        "target_variance": 0.0515209410679965
+      },
+      "carpet": {
+        "mean": {
+          "mse": 0.7445055334085171,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6630512815979345
+        },
+        "ridge": {
+          "mse": 0.5269048427253528,
+          "prediction_variance": 0.12103840028589477,
+          "prediction_mean_norm": 0.8366039328431725
+        },
+        "shuffled": {
+          "mse": 0.5462388111012592,
+          "prediction_variance": 0.06329736876934358,
+          "prediction_mean_norm": 0.8126882210835493
+        },
+        "neural": {
+          "mse": 0.5150277395185179,
+          "prediction_variance": 0.04669186983307749,
+          "prediction_mean_norm": 0.8196658867908116
+        },
+        "target_variance": 0.4008448036619999
+      }
+    }
+  },
+  {
+    "event": 300,
+    "phase": "hazelnut",
+    "ridge_solve": {
+      "lambda": 0.024784143440436595,
+      "relative_normal_equation_residual": 1.3428672641019686e-15
+    },
+    "optimizer_steps": {
+      "shuffled": 1500,
+      "neural": 1500
+    },
+    "categories": {
+      "bottle": {
+        "mean": {
+          "mse": 0.49156747546415386,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6170063427332017
+        },
+        "ridge": {
+          "mse": 0.057071360062628806,
+          "prediction_variance": 0.014234404824851592,
+          "prediction_mean_norm": 0.9805413433710786
+        },
+        "shuffled": {
+          "mse": 1.2045007973654518,
+          "prediction_variance": 0.002805523121125426,
+          "prediction_mean_norm": 0.8863078230654124
+        },
+        "neural": {
+          "mse": 1.263010124887146,
+          "prediction_variance": 0.005728539215626354,
+          "prediction_mean_norm": 0.9567271584678838
+        },
+        "target_variance": 0.0515209410679965
+      },
+      "carpet": {
+        "mean": {
+          "mse": 0.8077148721066273,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6170063427332017
+        },
+        "ridge": {
+          "mse": 0.4908386327345803,
+          "prediction_variance": 0.08084865655177823,
+          "prediction_mean_norm": 0.8083059364467544
+        },
+        "shuffled": {
+          "mse": 1.3023943027817726,
+          "prediction_variance": 0.028336592231865132,
+          "prediction_mean_norm": 0.8571176248276215
+        },
+        "neural": {
+          "mse": 1.2493393029396176,
+          "prediction_variance": 0.04715631925628165,
+          "prediction_mean_norm": 0.8876610413293238
+        },
+        "target_variance": 0.4008448036619999
+      },
+      "hazelnut": {
+        "mean": {
+          "mse": 0.5502774515477963,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6170063427332017
+        },
+        "ridge": {
+          "mse": 0.20176289178991066,
+          "prediction_variance": 0.08965128818751938,
+          "prediction_mean_norm": 0.9340177627926831
+        },
+        "shuffled": {
+          "mse": 0.23840766164743296,
+          "prediction_variance": 0.02409326161228034,
+          "prediction_mean_norm": 0.9041764134336281
+        },
+        "neural": {
+          "mse": 0.19125529607994204,
+          "prediction_variance": 0.06066114541456068,
+          "prediction_mean_norm": 0.9173365823756511
+        },
+        "target_variance": 0.17814220840330017
+      }
+    }
+  },
+  {
+    "event": 350,
+    "phase": "bottle_return",
+    "ridge_solve": {
+      "lambda": 0.027479894671640723,
+      "relative_normal_equation_residual": 1.3008036430864119e-15
+    },
+    "optimizer_steps": {
+      "shuffled": 1750,
+      "neural": 1750
+    },
+    "categories": {
+      "bottle": {
+        "mean": {
+          "mse": 0.3761819190744799,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6392967820273091
+        },
+        "ridge": {
+          "mse": 0.05260798177467352,
+          "prediction_variance": 0.01346423392897642,
+          "prediction_mean_norm": 0.9795148653044367
+        },
+        "shuffled": {
+          "mse": 0.06372433112425775,
+          "prediction_variance": 0.002152348314564856,
+          "prediction_mean_norm": 0.9786901458489297
+        },
+        "neural": {
+          "mse": 0.05680806271614112,
+          "prediction_variance": 0.004955210000236144,
+          "prediction_mean_norm": 0.9803404010944299
+        },
+        "target_variance": 0.0515209410679965
+      },
+      "carpet": {
+        "mean": {
+          "mse": 0.8847681188397571,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6392967820273091
+        },
+        "ridge": {
+          "mse": 0.4869250953006069,
+          "prediction_variance": 0.07702110852033955,
+          "prediction_mean_norm": 0.8062903142508879
+        },
+        "shuffled": {
+          "mse": 1.2418348277359699,
+          "prediction_variance": 0.02675141502962703,
+          "prediction_mean_norm": 0.7648364364496312
+        },
+        "neural": {
+          "mse": 1.2066464395148324,
+          "prediction_variance": 0.04222596732808325,
+          "prediction_mean_norm": 0.7862926933404687
+        },
+        "target_variance": 0.4008448036619999
+      },
+      "hazelnut": {
+        "mean": {
+          "mse": 0.6150648173685396,
+          "prediction_variance": 0.0,
+          "prediction_mean_norm": 0.6392967820273091
+        },
+        "ridge": {
+          "mse": 0.19939349715519056,
+          "prediction_variance": 0.08645329087740905,
+          "prediction_mean_norm": 0.931174060672433
+        },
+        "shuffled": {
+          "mse": 0.7933936067041516,
+          "prediction_variance": 0.018099876299381965,
+          "prediction_mean_norm": 0.8469997079092881
+        },
+        "neural": {
+          "mse": 0.6666303643353149,
+          "prediction_variance": 0.04243194250286324,
+          "prediction_mean_norm": 0.8209746615108641
+        },
+        "target_variance": 0.17814220840330017
+      }
+    }
+  }
+]

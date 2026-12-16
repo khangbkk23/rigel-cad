@@ -1,0 +1,9 @@
+{
+  "source_sha256": "7139f3f26c2e6d7c28797bfadcfb730f3ad277d368056a23dc72d7a2788b9b6b",
+  "result_sha256": "e16e5979351dd322a9c1a397f25ecf093fee8d8357963763d80ea2eb3bf855d2",
+  "mapping": "All15 nested categories; compare acquisition prefix and final prefix on unchanged native bilinear grids. Summarize mean scores/suppression for positive versus background pixels; no thresholds or AP re-selection.",
+  "exposure": "Posthoc descriptive analysis on exposed official test; no learning/model selection.",
+  "features_context": "Historical NORM00 INC all-normal-support category-conditional results only; not a matched task-free baseline.",
+  "storage": "Streaming zlib level1 roundtrip of encoder/base/final-state files; count compressed bytes without replacing files.",
+  "caps": "CPU only, 300s wall, 8.5GB RSS; no training or GPU model evaluation."
+}

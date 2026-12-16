@@ -1,0 +1,58 @@
+{
+  "geometry": {
+    "bottle": {
+      "mean_D_C_distance_spearman": 0.9893315018315016,
+      "mean_D_C_same_nearest_descriptor_fraction": 0.225
+    },
+    "carpet": {
+      "mean_D_C_distance_spearman": 0.9999999999999998,
+      "mean_D_C_same_nearest_descriptor_fraction": 1.0
+    },
+    "hazelnut": {
+      "mean_D_C_distance_spearman": 0.9465842490842491,
+      "mean_D_C_same_nearest_descriptor_fraction": 0.49296875
+    }
+  },
+  "method_update_counts": {
+    "FROZEN_FIRST": {
+      "inserted": 1600,
+      "replaced": 0,
+      "rejected": 4000
+    },
+    "RESERVOIR": {
+      "inserted": 2716,
+      "replaced": 1975,
+      "rejected": 909
+    },
+    "STREAM_GREEDY": {
+      "inserted": 2702,
+      "replaced": 1832,
+      "rejected": 1066
+    },
+    "WITNESS_PROTECTED": {
+      "inserted": 2350,
+      "replaced": 3250,
+      "rejected": 0
+    }
+  },
+  "witness": {
+    "evaluated_replacements": 52000,
+    "guard_effect_attempts": 2964,
+    "guard_rejected_proposals": 423,
+    "nonzero_witness_cost_proposals": 37163,
+    "acquisition_gain_sum": 1535.026282230937,
+    "witness_cost_sum": 3.34136301735375
+  },
+  "integrity": {
+    "independent_tail_recompute": true,
+    "independent_boundary_recompute": true,
+    "exact_access_order": true,
+    "state_continuity": true,
+    "input_parity": true,
+    "byte_cap": true,
+    "no_write": true,
+    "frozen_bank": true,
+    "final_state_reopened": true
+  },
+  "analysis_scope": "saved per-image distances, logs and final states only; no caches, raw images, fitting or inference"
+}

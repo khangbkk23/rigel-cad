@@ -1,0 +1,77 @@
+{
+  "bottle": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/bottle_test.pt",
+    "sha256": "9bf4db590a6d264955e9a43def15c3653c4abbd92d9d58e379564e182caed8d5",
+    "n": 83
+  },
+  "cable": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/cable_test.pt",
+    "sha256": "06e7654e7c25174ea0457eec0724bb48af378080da2a6c5677465323a7af6a47",
+    "n": 150
+  },
+  "capsule": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/capsule_test.pt",
+    "sha256": "1271cfc84b3083776d3ddfc8d5843b024a9d8f1a8a269302c95fec09563c4c0a",
+    "n": 132
+  },
+  "carpet": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/carpet_test.pt",
+    "sha256": "4d8aa9f5b5c062cf84a9d2ac2637f03c84e0a8e250352970294c532f758d70db",
+    "n": 117
+  },
+  "grid": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/grid_test.pt",
+    "sha256": "f6a307328c15acdf0c5b3640bb7a87fb95fb5e8aae3c0b64097bfd3f2da6aff2",
+    "n": 78
+  },
+  "hazelnut": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/hazelnut_test.pt",
+    "sha256": "aca95b1bae6413456509eedbf393760defec7e579bb114be5446e45069f5ac78",
+    "n": 110
+  },
+  "leather": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/leather_test.pt",
+    "sha256": "bd6f45f61c7b94266f75720503b8822c0b54092b5c53ee536162d0234486d259",
+    "n": 124
+  },
+  "metal_nut": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/metal_nut_test.pt",
+    "sha256": "67f77a7c2d3209b0b0d47130018b4325cd023ed163854eb75851ab0935e83331",
+    "n": 115
+  },
+  "pill": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/pill_test.pt",
+    "sha256": "9e0e91d123f6cdef8cc7079849e236bb4a6a5b973f776b47f53bc5f29b2bc3ad",
+    "n": 167
+  },
+  "screw": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/screw_test.pt",
+    "sha256": "2e031a83e213e5647aa694bd45ba66cf5545fe3887cec6b1a1c628ad6f3101d2",
+    "n": 160
+  },
+  "tile": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/tile_test.pt",
+    "sha256": "0e9fd5f6a03984a0fed232c006658ef54ad6a922b7b694d090145af3795f7b58",
+    "n": 117
+  },
+  "toothbrush": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/toothbrush_test.pt",
+    "sha256": "a05e4ea12460d7ca66d275566fd03c1968c6db14b6e7be5e376be6e78b8be1e5",
+    "n": 42
+  },
+  "transistor": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/transistor_test.pt",
+    "sha256": "de8c1f0afce06e0a57794c1e4aae3ef72696729e46517379327e2411c932953c",
+    "n": 100
+  },
+  "wood": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/wood_test.pt",
+    "sha256": "de5ea76482ffdc831769b52496a9e05f1d89dde49c4b376179f71fde9d4fe63b",
+    "n": 79
+  },
+  "zipper": {
+    "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/zipper_test.pt",
+    "sha256": "bd4c07b2ed88b34149672342b202ba33cc4ea6e6dcbb65a24c1f3c9f8ef2196c",
+    "n": 151
+  }
+}

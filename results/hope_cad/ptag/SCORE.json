@@ -1,0 +1,22 @@
+{
+ "files": {
+  "bottle": "2bab7fe4127e01ff70a2c8e4af6cee3bf4d6b8fc2e431817bf8efad93cd826af",
+  "carpet": "18977dd879fd9bb64b264a0d73787ac6527aef943b175484aefa4631d932c78d",
+  "hazelnut": "a21c88f6bff76e5940c95a311f22ceb68ee779a2b59fec51fb3a7ae25856e5a4"
+ },
+ "timing": {
+  "bottle/calm": 65.55613331199947,
+  "bottle/nn64": 235.56004684900017,
+  "bottle/ntm": 2.3764867709996906,
+  "bottle/p2": 83.53454705700005,
+  "carpet/calm": 51.36087319499984,
+  "carpet/nn64": 171.30069386200012,
+  "carpet/ntm": 2.3976046009993297,
+  "carpet/p2": 59.62146071299958,
+  "hazelnut/calm": 43.612184429999616,
+  "hazelnut/nn64": 106.63175004500044,
+  "hazelnut/ntm": 2.417307472000175,
+  "hazelnut/p2": 59.434771597999315,
+  "peak_vram_mib": 988.0703125
+ }
+}

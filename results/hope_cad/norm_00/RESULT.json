@@ -1,0 +1,248 @@
+{
+ "per_category": {
+  "bottle": {
+   "IMN": {
+    "pixel_ap_native": 0.8359389798881487,
+    "pixel_ap_224": 0.8362577136654277,
+    "image_auroc": 1.0
+   },
+   "INC": {
+    "pixel_ap_native": 0.8395368146033533,
+    "pixel_ap_224": 0.8394273010942708,
+    "image_auroc": 1.0
+   }
+  },
+  "cable": {
+   "IMN": {
+    "pixel_ap_native": 0.27268515152879186,
+    "pixel_ap_224": 0.27322544664642223,
+    "image_auroc": 0.9332833583208396
+   },
+   "INC": {
+    "pixel_ap_native": 0.532797118805965,
+    "pixel_ap_224": 0.5335041655835553,
+    "image_auroc": 0.9559595202398801
+   }
+  },
+  "capsule": {
+   "IMN": {
+    "pixel_ap_native": 0.4942317062279884,
+    "pixel_ap_224": 0.49545085361995617,
+    "image_auroc": 0.9377742321499801
+   },
+   "INC": {
+    "pixel_ap_native": 0.5163358337099312,
+    "pixel_ap_224": 0.5172553106007292,
+    "image_auroc": 0.9609094535301156
+   }
+  },
+  "carpet": {
+   "IMN": {
+    "pixel_ap_native": 0.6986296273208574,
+    "pixel_ap_224": 0.6996428433798167,
+    "image_auroc": 0.9935794542536116
+   },
+   "INC": {
+    "pixel_ap_native": 0.6884146559977598,
+    "pixel_ap_224": 0.689268424458043,
+    "image_auroc": 0.9951845906902087
+   }
+  },
+  "grid": {
+   "IMN": {
+    "pixel_ap_native": 0.4279700287426833,
+    "pixel_ap_224": 0.4288151324640021,
+    "image_auroc": 0.9949874686716793
+   },
+   "INC": {
+    "pixel_ap_native": 0.36876153925493727,
+    "pixel_ap_224": 0.36999228807850953,
+    "image_auroc": 0.9949874686716792
+   }
+  },
+  "hazelnut": {
+   "IMN": {
+    "pixel_ap_native": 0.6866227853742137,
+    "pixel_ap_224": 0.6870123199722789,
+    "image_auroc": 0.9710714285714286
+   },
+   "INC": {
+    "pixel_ap_native": 0.7191626342229558,
+    "pixel_ap_224": 0.7200901552931435,
+    "image_auroc": 0.9989285714285714
+   }
+  },
+  "leather": {
+   "IMN": {
+    "pixel_ap_native": 0.2557969962527029,
+    "pixel_ap_224": 0.25647850419144125,
+    "image_auroc": 1.0
+   },
+   "INC": {
+    "pixel_ap_native": 0.25104182423076815,
+    "pixel_ap_224": 0.25179471015572374,
+    "image_auroc": 1.0
+   }
+  },
+  "metal_nut": {
+   "IMN": {
+    "pixel_ap_native": 0.900548853705308,
+    "pixel_ap_224": 0.9000943881786982,
+    "image_auroc": 0.9956011730205279
+   },
+   "INC": {
+    "pixel_ap_native": 0.7932510857269587,
+    "pixel_ap_224": 0.7932521272637596,
+    "image_auroc": 1.0
+   }
+  },
+  "pill": {
+   "IMN": {
+    "pixel_ap_native": 0.7870391720160765,
+    "pixel_ap_224": 0.787480370592575,
+    "image_auroc": 0.9724495362793234
+   },
+   "INC": {
+    "pixel_ap_native": 0.7126778576713404,
+    "pixel_ap_224": 0.7133197666062331,
+    "image_auroc": 0.9885433715220949
+   }
+  },
+  "screw": {
+   "IMN": {
+    "pixel_ap_native": 0.31582295918391706,
+    "pixel_ap_224": 0.3167115578254886,
+    "image_auroc": 0.6081164172986269
+   },
+   "INC": {
+    "pixel_ap_native": 0.5114821720502368,
+    "pixel_ap_224": 0.5120958165353515,
+    "image_auroc": 0.9612625538020086
+   }
+  },
+  "tile": {
+   "IMN": {
+    "pixel_ap_native": 0.6332581474712852,
+    "pixel_ap_224": 0.633445797939629,
+    "image_auroc": 0.9985569985569985
+   },
+   "INC": {
+    "pixel_ap_native": 0.6315911911030742,
+    "pixel_ap_224": 0.6318497098256696,
+    "image_auroc": 0.9985569985569986
+   }
+  },
+  "toothbrush": {
+   "IMN": {
+    "pixel_ap_native": 0.6016627060267082,
+    "pixel_ap_224": 0.6040125478685211,
+    "image_auroc": 0.9944444444444445
+   },
+   "INC": {
+    "pixel_ap_native": 0.5754789132209599,
+    "pixel_ap_224": 0.5771031382611136,
+    "image_auroc": 0.8361111111111111
+   }
+  },
+  "transistor": {
+   "IMN": {
+    "pixel_ap_native": 0.36279633652472904,
+    "pixel_ap_224": 0.3635759073640939,
+    "image_auroc": 0.90875
+   },
+   "INC": {
+    "pixel_ap_native": 0.47612203230472694,
+    "pixel_ap_224": 0.47753655566918063,
+    "image_auroc": 0.9412499999999999
+   }
+  },
+  "wood": {
+   "IMN": {
+    "pixel_ap_native": 0.6525655643226241,
+    "pixel_ap_224": 0.6533603795678136,
+    "image_auroc": 0.999122807017544
+   },
+   "INC": {
+    "pixel_ap_native": 0.6741602587593362,
+    "pixel_ap_224": 0.6750621884669832,
+    "image_auroc": 0.9947368421052631
+   }
+  },
+  "zipper": {
+   "IMN": {
+    "pixel_ap_native": 0.4805812954889232,
+    "pixel_ap_224": 0.4815812069899776,
+    "image_auroc": 0.930672268907563
+   },
+   "INC": {
+    "pixel_ap_native": 0.4647483916164755,
+    "pixel_ap_224": 0.4656917812936709,
+    "image_auroc": 0.9866071428571428
+   }
+  }
+ },
+ "parity_rel": {
+  "bottle": 1.7816385025071213e-06,
+  "cable": 2.4428213691862766e-06,
+  "capsule": 1.90531079624634e-06,
+  "carpet": 3.703861693793442e-06,
+  "grid": 3.2231316708930535e-06,
+  "hazelnut": 2.596407739474671e-06,
+  "leather": 4.255934527463978e-06,
+  "metal_nut": 1.9969395452790195e-06,
+  "pill": 1.8969127495438443e-06,
+  "screw": 2.5906122118612984e-06,
+  "tile": 4.729313332063612e-06,
+  "toothbrush": 1.7059763877114165e-06,
+  "transistor": 2.816632331814617e-06,
+  "wood": 4.843723672820488e-06,
+  "zipper": 2.485648110450711e-06
+ },
+ "INC_minus_IMN_pixel_ap_native": {
+  "point": 0.02329413421358809,
+  "lo": -0.020191167428398868,
+  "hi": 0.0744313244037324,
+  "B": 10000,
+  "seed": 20261119,
+  "unit": "category"
+ },
+ "macro_pixel_ap_native": {
+  "IMN": 0.5604100206716639,
+  "INC": 0.583704154885252
+ },
+ "INC_minus_IMN_pixel_ap_224": {
+  "point": 0.02333989792798634,
+  "lo": -0.02011246009340626,
+  "hi": 0.07445636739316047,
+  "B": 10000,
+  "seed": 20261119,
+  "unit": "category"
+ },
+ "macro_pixel_ap_224": {
+  "IMN": 0.5611429980177429,
+  "INC": 0.5844828959457292
+ },
+ "INC_minus_IMN_image_auroc": {
+  "point": 0.02497520246816712,
+  "lo": -0.018031442234094232,
+  "hi": 0.08126303560240572,
+  "B": 10000,
+  "seed": 20261119,
+  "unit": "category"
+ },
+ "macro_image_auroc": {
+  "IMN": 0.9492273058328379,
+  "INC": 0.9742025083010049
+ },
+ "weak_delta_image_auroc": {
+  "screw": 0.3531461365033818,
+  "cable": 0.022676161919040427,
+  "capsule": 0.023135221380135462,
+  "transistor": 0.03249999999999997,
+  "zipper": 0.055934873949579744
+ },
+ "verdict": "NORMALIZATION_MATTERS_GO",
+ "custody_denied": [],
+ "wall_s": 1364.382136106491,
+ "exposure": "MVTec AD official test, historically exposed; diagnostic only; adoption needs VisA-DEV confirmation"
+}

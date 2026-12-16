@@ -1,0 +1,15 @@
+{
+ "eval_outputs_existing": 0,
+ "fit_summary_sha256": "ca1df41b316fad3051441be9d9c8946d410112a12296025bff18a7443afe82d0",
+ "fitq_macro_p95": {
+  "B0": 1.3136800259342345,
+  "C0_C": 2.986607753771099,
+  "C0_Q": 2.4088593693888916,
+  "N0_C": 2.6367100619212236,
+  "N0_Q": 2.1688788288686984,
+  "P0": 2.177029361562588
+ },
+ "rule": "N0* = N0_C (0.75*B0 budget) if its training-only FITQ macro P95 error <= 1.03 x B0's; else N0_Q (B0 budget)",
+ "selected": "N0_Q",
+ "utc": "2026-11-13T21:52:23Z"
+}

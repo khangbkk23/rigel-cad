@@ -1,0 +1,19 @@
+{
+ "command": "pytest -q -s -p no:cacheprovider exps/khang/nanm_eval_01/test_eval.py",
+ "summary": "12 passed in 41.83s",
+ "pass": true,
+ "tests": [
+  "cap_ratio reproduces bench_g3 c_sizes (G3@C, A0@C)",
+  "a0b_like_sizes reproduces canonical A0b; ratio_sizes reproduces 1 %",
+  "cap infeasibility rules",
+  "orders are permutations",
+  "refresh schedule and final catch-up",
+  "binned_ap_rows == oracle binned_ap",
+  "bootstrap weights deterministic",
+  "byte ledger = BENCH-G3 bytes",
+  "stage W (G3, G1b) bitwise == stored stage W (MPDD s2711, all stages)",
+  "MPDD N0/A1/A2 grids bitwise == stored REPRO grids; stage-0 identities of N1-N4/B5; N3 constant",
+  "k-centre prefix determinism (extension)",
+  "metrics parity on stored grid vs REPRO CELLS (pre-existing)"
+ ]
+}

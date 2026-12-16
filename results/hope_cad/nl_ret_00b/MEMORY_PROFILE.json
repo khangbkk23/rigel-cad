@@ -1,0 +1,459 @@
+{
+ "cells": {
+  "FS_B|2711|bottle": {
+   "peak_rss_gib_so_far": 1.1899757385253906,
+   "rss_gib_end": 0.5513191223144531,
+   "seconds": 20.145710945129395
+  },
+  "FS_B|2711|cable": {
+   "peak_rss_gib_so_far": 1.9864501953125,
+   "rss_gib_end": 0.6472282409667969,
+   "seconds": 50.182799339294434
+  },
+  "FS_B|2711|capsule": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6989212036132812,
+   "seconds": 43.05113172531128
+  },
+  "FS_B|2711|carpet": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7062835693359375,
+   "seconds": 45.57733416557312
+  },
+  "FS_B|2711|grid": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109718322753906,
+   "seconds": 29.15750765800476
+  },
+  "FS_B|2711|hazelnut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6781883239746094,
+   "seconds": 37.782230854034424
+  },
+  "FS_B|2711|leather": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6842575073242188,
+   "seconds": 44.99619960784912
+  },
+  "FS_B|2711|metal_nut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548728942871094,
+   "seconds": 18.458474159240723
+  },
+  "FS_B|2711|pill": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548805236816406,
+   "seconds": 34.74082970619202
+  },
+  "FS_B|2711|screw": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6898994445800781,
+   "seconds": 53.11279082298279
+  },
+  "FS_B|2711|tile": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7137794494628906,
+   "seconds": 28.098386764526367
+  },
+  "FS_B|2711|toothbrush": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 13.604089498519897
+  },
+  "FS_B|2711|transistor": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 36.19991993904114
+  },
+  "FS_B|2711|wood": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6665840148925781,
+   "seconds": 28.014151096343994
+  },
+  "FS_B|2711|zipper": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7506294250488281,
+   "seconds": 49.6348819732666
+  },
+  "FS_B|2712|bottle": {
+   "peak_rss_gib_so_far": 1.1965522766113281,
+   "rss_gib_end": 0.5513191223144531,
+   "seconds": 20.091811418533325
+  },
+  "FS_B|2712|cable": {
+   "peak_rss_gib_so_far": 1.9913177490234375,
+   "rss_gib_end": 0.7394866943359375,
+   "seconds": 51.8174569606781
+  },
+  "FS_B|2712|capsule": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6989212036132812,
+   "seconds": 43.353790283203125
+  },
+  "FS_B|2712|carpet": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6820716857910156,
+   "seconds": 44.02406406402588
+  },
+  "FS_B|2712|grid": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109718322753906,
+   "seconds": 28.872384071350098
+  },
+  "FS_B|2712|hazelnut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6781692504882812,
+   "seconds": 37.453309297561646
+  },
+  "FS_B|2712|leather": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6850242614746094,
+   "seconds": 44.54414200782776
+  },
+  "FS_B|2712|metal_nut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6828269958496094,
+   "seconds": 19.473708391189575
+  },
+  "FS_B|2712|pill": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548805236816406,
+   "seconds": 33.43196654319763
+  },
+  "FS_B|2712|screw": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7367515563964844,
+   "seconds": 53.69830012321472
+  },
+  "FS_B|2712|tile": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7137794494628906,
+   "seconds": 26.931784629821777
+  },
+  "FS_B|2712|toothbrush": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 13.711593627929688
+  },
+  "FS_B|2712|transistor": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 35.95455193519592
+  },
+  "FS_B|2712|wood": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6665840148925781,
+   "seconds": 27.94539999961853
+  },
+  "FS_B|2712|zipper": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7467269897460938,
+   "seconds": 49.74278712272644
+  },
+  "FS_B|2713|bottle": {
+   "peak_rss_gib_so_far": 1.1965522766113281,
+   "rss_gib_end": 0.6069450378417969,
+   "seconds": 20.41562819480896
+  },
+  "FS_B|2713|cable": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.69891357421875,
+   "seconds": 53.31537747383118
+  },
+  "FS_B|2713|capsule": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6989212036132812,
+   "seconds": 43.20014262199402
+  },
+  "FS_B|2713|carpet": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109642028808594,
+   "seconds": 43.49976134300232
+  },
+  "FS_B|2713|grid": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109718322753906,
+   "seconds": 28.53009605407715
+  },
+  "FS_B|2713|hazelnut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6781883239746094,
+   "seconds": 37.71177387237549
+  },
+  "FS_B|2713|leather": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6850242614746094,
+   "seconds": 44.770708322525024
+  },
+  "FS_B|2713|metal_nut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6828269958496094,
+   "seconds": 18.64069676399231
+  },
+  "FS_B|2713|pill": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548805236816406,
+   "seconds": 33.31792855262756
+  },
+  "FS_B|2713|screw": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7406959533691406,
+   "seconds": 52.40822458267212
+  },
+  "FS_B|2713|tile": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 26.777989864349365
+  },
+  "FS_B|2713|toothbrush": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 13.557997941970825
+  },
+  "FS_B|2713|transistor": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 36.05785393714905
+  },
+  "FS_B|2713|wood": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6665840148925781,
+   "seconds": 27.90080690383911
+  },
+  "FS_B|2713|zipper": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7345123291015625,
+   "seconds": 49.17649555206299
+  },
+  "ID|2711|bottle": {
+   "peak_rss_gib_so_far": 1.1899757385253906,
+   "rss_gib_end": 0.5513191223144531,
+   "seconds": 20.50632929801941
+  },
+  "ID|2711|cable": {
+   "peak_rss_gib_so_far": 1.9800033569335938,
+   "rss_gib_end": 0.6472282409667969,
+   "seconds": 50.29234457015991
+  },
+  "ID|2711|capsule": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6989212036132812,
+   "seconds": 42.297481298446655
+  },
+  "ID|2711|carpet": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7044944763183594,
+   "seconds": 44.128493309020996
+  },
+  "ID|2711|grid": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109718322753906,
+   "seconds": 28.962651252746582
+  },
+  "ID|2711|hazelnut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6820335388183594,
+   "seconds": 36.867761850357056
+  },
+  "ID|2711|leather": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6842575073242188,
+   "seconds": 45.23477816581726
+  },
+  "ID|2711|metal_nut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6850242614746094,
+   "seconds": 18.91197156906128
+  },
+  "ID|2711|pill": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548805236816406,
+   "seconds": 34.26105761528015
+  },
+  "ID|2711|screw": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6898841857910156,
+   "seconds": 54.44858193397522
+  },
+  "ID|2711|tile": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7137794494628906,
+   "seconds": 28.40342950820923
+  },
+  "ID|2711|toothbrush": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 13.59039855003357
+  },
+  "ID|2711|transistor": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 35.963743686676025
+  },
+  "ID|2711|wood": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6665840148925781,
+   "seconds": 27.78189444541931
+  },
+  "ID|2711|zipper": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7137451171875,
+   "seconds": 49.7276873588562
+  },
+  "ID|2712|bottle": {
+   "peak_rss_gib_so_far": 1.1899757385253906,
+   "rss_gib_end": 0.6098785400390625,
+   "seconds": 19.967039585113525
+  },
+  "ID|2712|cable": {
+   "peak_rss_gib_so_far": 1.9886741638183594,
+   "rss_gib_end": 0.6990280151367188,
+   "seconds": 52.33661770820618
+  },
+  "ID|2712|capsule": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6989212036132812,
+   "seconds": 42.0042040348053
+  },
+  "ID|2712|carpet": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7160568237304688,
+   "seconds": 43.566943645477295
+  },
+  "ID|2712|grid": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109718322753906,
+   "seconds": 28.712304830551147
+  },
+  "ID|2712|hazelnut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6820945739746094,
+   "seconds": 36.92455244064331
+  },
+  "ID|2712|leather": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6850242614746094,
+   "seconds": 43.98221302032471
+  },
+  "ID|2712|metal_nut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6793479919433594,
+   "seconds": 19.335415601730347
+  },
+  "ID|2712|pill": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548805236816406,
+   "seconds": 34.563339948654175
+  },
+  "ID|2712|screw": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6937942504882812,
+   "seconds": 52.686158418655396
+  },
+  "ID|2712|tile": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7137794494628906,
+   "seconds": 28.083086490631104
+  },
+  "ID|2712|toothbrush": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 13.799935102462769
+  },
+  "ID|2712|transistor": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 35.77239155769348
+  },
+  "ID|2712|wood": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6665840148925781,
+   "seconds": 27.80409288406372
+  },
+  "ID|2712|zipper": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7060012817382812,
+   "seconds": 49.423686265945435
+  },
+  "ID|2713|bottle": {
+   "peak_rss_gib_so_far": 1.1965522766113281,
+   "rss_gib_end": 0.6036872863769531,
+   "seconds": 19.97128987312317
+  },
+  "ID|2713|cable": {
+   "peak_rss_gib_so_far": 1.9913177490234375,
+   "rss_gib_end": 0.7002449035644531,
+   "seconds": 52.04688024520874
+  },
+  "ID|2713|capsule": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6989212036132812,
+   "seconds": 43.0954692363739
+  },
+  "ID|2713|carpet": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7105064392089844,
+   "seconds": 42.72556805610657
+  },
+  "ID|2713|grid": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7109718322753906,
+   "seconds": 29.01555609703064
+  },
+  "ID|2713|hazelnut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6820335388183594,
+   "seconds": 37.131672382354736
+  },
+  "ID|2713|leather": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6850242614746094,
+   "seconds": 44.26600193977356
+  },
+  "ID|2713|metal_nut": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6828269958496094,
+   "seconds": 19.076849222183228
+  },
+  "ID|2713|pill": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6548805236816406,
+   "seconds": 33.28412079811096
+  },
+  "ID|2713|screw": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7367515563964844,
+   "seconds": 52.76522183418274
+  },
+  "ID|2713|tile": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 26.667532205581665
+  },
+  "ID|2713|toothbrush": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 13.45657229423523
+  },
+  "ID|2713|transistor": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7131576538085938,
+   "seconds": 35.85306906700134
+  },
+  "ID|2713|wood": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.6665840148925781,
+   "seconds": 28.267014980316162
+  },
+  "ID|2713|zipper": {
+   "peak_rss_gib_so_far": 1.997283935546875,
+   "rss_gib_end": 0.7428054809570312,
+   "seconds": 49.468578815460205
+  }
+ },
+ "max_peak_rss_gib": 1.997283935546875,
+ "method": "image-by-image streaming; one category's bool masks resident; positives/negatives preallocated float32 per state; negatives sorted in place; AP by searchsorted counts; no merged arrays",
+ "parity_peak_rss_gib": 2.261871337890625,
+ "target_gib": 3.0,
+ "total_seconds": 3180.5169537067413
+}

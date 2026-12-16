@@ -1,0 +1,53 @@
+{
+ "caps": {
+  "disk_gb": 5.0,
+  "per_arm_h": 4.0,
+  "rss_gb": 12.0,
+  "total_wall_h": 16.0
+ },
+ "disk_gb": 0.796058007,
+ "persistent_bytes_formula": "C1 2,499x(3072+1); C2/C3 75,121x(96+1)+393,216 FP16 codebook; C4 2,499x97+393,216",
+ "stages": {
+  "C1_FPS_FP32": {
+   "bytes": 7679427,
+   "device": "cpu",
+   "peak_rss_gb": 5.005832672119141,
+   "threads": 6,
+   "transient_peak_bytes": 2225405952,
+   "wall_s": 237.33869457244873
+  },
+  "C2_FPS_PQ": {
+   "bytes": 7679953,
+   "device": "cpu",
+   "peak_rss_gb": 6.5579681396484375,
+   "threads": 6,
+   "transient_peak_bytes": 2225405952,
+   "wall_s": 11832.515478610992
+  },
+  "C3_HASH_PQ": {
+   "bytes": 7679953,
+   "device": "cpu",
+   "peak_rss_gb": 5.540935516357422,
+   "threads": 6,
+   "transient_peak_bytes": 741801984,
+   "wall_s": 1035.9376237392426
+  },
+  "a0": {
+   "bytes": null,
+   "device": "cpu",
+   "peak_rss_gb": 5.307514190673828,
+   "threads": 6,
+   "transient_peak_bytes": null,
+   "wall_s": 1008.6828088760376
+  },
+  "c4": {
+   "bytes": 635619,
+   "device": "cpu",
+   "peak_rss_gb": 7.220191955566406,
+   "threads": 6,
+   "transient_peak_bytes": null,
+   "wall_s": 227.49148631095886
+  }
+ },
+ "total_wall_h": 3.9838794700304665
+}

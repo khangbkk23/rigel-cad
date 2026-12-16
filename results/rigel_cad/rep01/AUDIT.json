@@ -1,0 +1,76 @@
+{
+ "spec_sha256": "ef4fbc7f3db8a97da52dd9cb2e260145cc2243ddec130fa6250ab74509bd2fc1",
+ "C1": {
+  "canon_branch_eq_package_bitwise": true,
+  "vs_locked_max_abs": 0.0001220703125,
+  "vs_locked_frac_diff": 2.086405766021926e-05,
+  "ok": true
+ },
+ "C2": {
+  "r1_eq_reference_bitwise": true,
+  "r1_vs_reference_max_abs": 0.0,
+  "shape": [
+   16,
+   784,
+   768
+  ],
+  "dtype": "torch.float16",
+  "finite": true,
+  "norm_min": 0.9998882412910461,
+  "norm_max": 1.0001170635223389,
+  "ok": true
+ },
+ "C3": {
+  "prefix_tokens": 5,
+  "tokens_in": 789,
+  "ok": true
+ },
+ "C4": {
+  "ok": true
+ },
+ "diag_tokens": {
+  "cos_gcurrent_gearly_mean": 0.38931336998939514,
+  "cos_gcurrent_gearly_p05": 0.3153403103351593,
+  "cos_r1_canonical_mean": 0.8333155512809753
+ },
+ "encoder_s_per_img": {
+  "canonical": 0.03058759868144989,
+  "r1": 0.03126741945743561,
+  "ratio": 1.0222253725460966
+ },
+ "fit_s_3tasks": {
+  "canonical": 5.390914440155029,
+  "r1": 4.8786985874176025,
+  "ratio": 0.90498534925316,
+  "canonical_fresh_eq_cached": [
+   true,
+   true,
+   true
+  ]
+ },
+ "C5": {
+  "bytes_per_stage_E1": [
+   2055868,
+   2615954,
+   2949072,
+   3336616,
+   3500280,
+   3869682
+  ],
+  "cap_q4": 18672,
+  "cap_f4": 21732,
+  "final_keys_E1": 6965,
+  "payload_E1": 3869682,
+  "formula_E1": 3869682,
+  "payload_F1": 2688490,
+  "formula_F1": 2688490,
+  "file_bytes_after3": 2951648,
+  "ok": true
+ },
+ "C6": {
+  "resume_bitwise": true,
+  "resume_energy_equal": true,
+  "ok": true
+ },
+ "ok": true
+}

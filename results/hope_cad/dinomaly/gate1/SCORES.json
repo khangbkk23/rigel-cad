@@ -1,0 +1,140 @@
+{
+ "A/2711/1": {
+  "admitted": [
+   "bottle"
+  ],
+  "checkpoint_sha256": "a4ddbb21a51077bcd715208b1467474bc55ebfd8b3a48ab3995b7f1f2793630a",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2711_stage1.pt",
+  "sha256": "7dc5ba03f46eb2a8b5908547ae65e55e079c6e947dcdbd4dfed65e6a375dab01"
+ },
+ "A/2711/2": {
+  "admitted": [
+   "bottle",
+   "carpet"
+  ],
+  "checkpoint_sha256": "34a6aa2dc04d609c31cc33a6f53cc56df80d6cda196a17a59bba652f3b667eb6",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2711_stage2.pt",
+  "sha256": "cb67bbdec669926d1712528c538a9b852cf41f54335e55cbc48db8508e220ea1"
+ },
+ "A/2711/3": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "a10d7d6a97399aba57c0891353bf55c0f13f5c78e2640cd96b620dce537f6069",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2711_stage3.pt",
+  "sha256": "956552d940789865058bba2652c4915d107fed68543dc28a40ba86c5f6587165"
+ },
+ "A/2712/1": {
+  "admitted": [
+   "bottle"
+  ],
+  "checkpoint_sha256": "102070e7b9b8214c3495976b05dbd430ed30a8d416b259afe4b5be5fd11dd275",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2712_stage1.pt",
+  "sha256": "2f33228e3119b5100f0c450f59ffaca5c9d4f442e29ac0e4e31cee87632185d5"
+ },
+ "A/2712/2": {
+  "admitted": [
+   "bottle",
+   "carpet"
+  ],
+  "checkpoint_sha256": "dcfaaa08d0eb4f8b23b6d71774759f0377bc6226f991edd0b2f64cbb0e7b20fe",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2712_stage2.pt",
+  "sha256": "adc9a34b43157423fe0644244e212f249de5e0fe78753c56dfe5a74e3904c36d"
+ },
+ "A/2712/3": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "006c5d5da421016c8b352d11f9192bdac72ab5da26c13b13fca1720e7a3fe8cd",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2712_stage3.pt",
+  "sha256": "f1f9221217f0cc6fecaab472e3e34d180e8d7fee1c94969cd834f30b118bec90"
+ },
+ "A/2713/1": {
+  "admitted": [
+   "bottle"
+  ],
+  "checkpoint_sha256": "ff687ea8f819baaa0f27db6d1b634564427ebadf5f0cfbd87904cb91a2b431eb",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2713_stage1.pt",
+  "sha256": "790d6e44815594ff20e56acdfee3d13108bd06b2228b1cf6390e5b5391981256"
+ },
+ "A/2713/2": {
+  "admitted": [
+   "bottle",
+   "carpet"
+  ],
+  "checkpoint_sha256": "1ff6724e14f1c81772ebf82533531316bc511893f5056c4ecdc5a40a7ec7c3c0",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2713_stage2.pt",
+  "sha256": "dddea4e83e17f071c3f243e5082fc542abe0594262486f8b880a77772ab029f1"
+ },
+ "A/2713/3": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "4d18fead31ee8dbd67aa542a0bcb6d975a9e545654e0546cf1e289edac14a744",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/A_seed2713_stage3.pt",
+  "sha256": "a707abbe5551bb1e69c382db272a52211be7cfaf8a3f4d9d06015ad9f5a24408"
+ },
+ "B/2711/2": {
+  "admitted": [
+   "bottle",
+   "carpet"
+  ],
+  "checkpoint_sha256": "8659c560f73660068964296de4b1a32f2709690d09beb78ddd98fb126f6ec83c",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/B_seed2711_stage2.pt",
+  "sha256": "9bb6481fb1f2880788d1049af1c5071e7fa9b869fa86bd2d17bd50d4f6a3b022"
+ },
+ "B/2711/3": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "45f70c5793a1c4a9433f6acd783bf3b64c9ade33339a15005fc890a2ff7b9acf",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/B_seed2711_stage3.pt",
+  "sha256": "cdb9bd6044c104595286f492052f1fd53d484672340e2a594751f88c786dc11c"
+ },
+ "B/2712/2": {
+  "admitted": [
+   "bottle",
+   "carpet"
+  ],
+  "checkpoint_sha256": "f617d00afc26e6bd6c7365decc162dd47f62e767d487cd38072715f3060ab880",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/B_seed2712_stage2.pt",
+  "sha256": "267fd35c80a672d67975bea0cb36a4f5522f49b1ebfd0939a4f591feca28ecf6"
+ },
+ "B/2712/3": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "f941c656e49d79aeef5c170bc6f13698b86c491857db938f26285bed7b2f0cc2",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/B_seed2712_stage3.pt",
+  "sha256": "857853bba21de56e1937934c27b0067544bd1477d9475ec60ea6faa6e4e306b7"
+ },
+ "B/2713/2": {
+  "admitted": [
+   "bottle",
+   "carpet"
+  ],
+  "checkpoint_sha256": "0a3b4effae5f6d6fdcf0dd1309e4fbb26d0b86e54d15ef79000e511b881ba347",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/B_seed2713_stage2.pt",
+  "sha256": "0d5e915b4dd3d6e8ed719e3c13f37479ca5c581981ef917dd92848e9d25f5c05"
+ },
+ "B/2713/3": {
+  "admitted": [
+   "bottle",
+   "carpet",
+   "hazelnut"
+  ],
+  "checkpoint_sha256": "ea32f094b7d87405b1f6f14f2eb66ef734edbca718f25ccae5727614e4c4bd9b",
+  "maps": "results/hope_cad/dinomaly/gate1/maps/B_seed2713_stage3.pt",
+  "sha256": "0db8c526efa34a2ffa1ef0447019efddacebe55ed824cfb8cb2e36e70dcde334"
+ }
+}

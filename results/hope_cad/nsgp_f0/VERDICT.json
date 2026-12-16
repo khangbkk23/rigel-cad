@@ -1,0 +1,102 @@
+{
+ "N0_star": "N0_Q",
+ "bytes_final": {
+  "B0": 15359984,
+  "C0_C": 11468824,
+  "C0_Q": 15322564,
+  "N0_C": 11441512,
+  "N0_Q": 15312148,
+  "O0_fp32_rows_transient": 288253424,
+  "P0": 15359984
+ },
+ "gate": {
+  "B0_minus_N0": {
+   "B": 2000,
+   "hi": -0.2015055672392861,
+   "lo": -1.302341959761718,
+   "point": -0.723922193368413,
+   "seed": 20261108,
+   "unit": "category"
+  },
+  "N0_minus_B0": {
+   "B": 2000,
+   "hi": 1.3023419597617172,
+   "lo": 0.2015055672392856,
+   "point": 0.723922193368413,
+   "seed": 20261108,
+   "unit": "category"
+  },
+  "absolute_budget": true,
+  "bytes_B0": 15359984,
+  "bytes_N0": 15312148,
+  "bytes_ratio": 0.9968856738392435,
+  "compression_route": false,
+  "guard": false,
+  "guard_material": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "guard_violations": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "macro_p95_B0": 1.3766013196479672,
+  "macro_p95_N0": 2.100523513016381,
+  "pass": false,
+  "quality_route": false,
+  "ratio": 1.5258764342558813,
+  "route": null
+ },
+ "lock_sha256": "63f76412d7a28efff1033faddbbe52f8cd78b9e409438d5550c0a2fd7ed3421f",
+ "macro_p95_eval_final": {
+  "B0": 1.3766013196479672,
+  "C0_C": 2.8661839405075744,
+  "C0_Q": 2.2850141751683677,
+  "N0_C": 2.533479513791746,
+  "N0_Q": 2.100523513016381,
+  "P0": 2.1207430518388617
+ },
+ "results_sha256": "120c4e17514b58b47d607bc5a0be2a0592736cc2b03ac906a67a274232b9b995",
+ "route": null,
+ "rules": {
+  "compression_bytes_frac": 0.75,
+  "compression_ci_hi_frac": 0.03,
+  "compression_err_frac": 1.03,
+  "guard_frac": 1.1,
+  "guard_negligible_frac": 0.1,
+  "quality_bytes_frac": 1.0,
+  "quality_err_frac": 0.9,
+  "quantile": 0.95,
+  "select_rule_frac": 1.03
+ },
+ "schema": "nsgp_f0_verdict_v1",
+ "scope": "static normal-score fidelity only; no anomaly detection, continual learning or Nested Learning claim",
+ "utc": "2026-11-13T22:27:47Z",
+ "verdict": "F0_NOT_SUPPORTED"
+}

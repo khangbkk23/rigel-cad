@@ -1,0 +1,148 @@
+{
+  "amp_profile": {
+    "torch.bfloat16": {
+      "final_normal_train_loss": 0.2158915400505066,
+      "seconds_per_forward_backward_step": 0.014072595599964188
+    },
+    "torch.float32": {
+      "final_normal_train_loss": 0.21588031947612762,
+      "seconds_per_forward_backward_step": 0.004900592450030672
+    }
+  },
+  "arms": {
+    "A": {
+      "controller_parameters": 114,
+      "cpu_gpu_max_score_error": 7.62939453125e-06,
+      "cycle_seconds": 0.02812767468748234,
+      "cycles": 16,
+      "final_mean_normal_validation_residual": 10.473382949829102,
+      "final_mean_train_residual": 10.075023651123047,
+      "final_record": {
+        "controller_gradient_norm": 0.0,
+        "outer_gradient_norm": 0.08018089085817337,
+        "query_loss": 0.1411314159631729,
+        "support_gradient_norm": 0.08428888022899628,
+        "support_loss": 0.1659330278635025
+      },
+      "initial_mean_normal_validation_residual": 21.202789306640625,
+      "initial_mean_train_residual": 21.142902374267578,
+      "predictor_parameters": 165056,
+      "state_tensor_bytes": 3968096
+    },
+    "B": {
+      "controller_parameters": 114,
+      "cpu_gpu_max_score_error": 1.1444091796875e-05,
+      "cycle_seconds": 0.015752923812499375,
+      "cycles": 16,
+      "final_mean_normal_validation_residual": 10.473382949829102,
+      "final_mean_train_residual": 10.075023651123047,
+      "final_record": {
+        "controller_gradient_norm": 0.0,
+        "outer_gradient_norm": 0.08018087595701218,
+        "query_loss": 0.1411314159631729,
+        "support_gradient_norm": 0.08428888022899628,
+        "support_loss": 0.1659330278635025
+      },
+      "initial_mean_normal_validation_residual": 21.202789306640625,
+      "initial_mean_train_residual": 21.142902374267578,
+      "predictor_parameters": 165056,
+      "state_tensor_bytes": 3968096
+    },
+    "C": {
+      "controller_parameters": 114,
+      "cpu_gpu_max_score_error": 7.62939453125e-06,
+      "cycle_seconds": 0.031494858312498764,
+      "cycles": 16,
+      "final_mean_normal_validation_residual": 13.783975601196289,
+      "final_mean_train_residual": 13.557088851928711,
+      "final_record": {
+        "controller_gradient_norm": 0.0,
+        "inner_delta_norm": 0.25940945744514465,
+        "mix_max": 0.019999999552965164,
+        "mix_min": 0.019999999552965164,
+        "outer_gradient_norm": 0.0029559123795479536,
+        "query_loss": 0.23823879659175873,
+        "rate_max": 0.0010000000474974513,
+        "rate_min": 0.0010000000474974513,
+        "support_gradient_norm": 0.1605324000120163,
+        "support_loss": 0.2750835120677948
+      },
+      "initial_mean_normal_validation_residual": 21.202789306640625,
+      "initial_mean_train_residual": 21.142902374267578,
+      "predictor_parameters": 165056,
+      "state_tensor_bytes": 3968096
+    },
+    "D": {
+      "controller_parameters": 114,
+      "cpu_gpu_max_score_error": 3.814697265625e-06,
+      "cycle_seconds": 0.03409342937499105,
+      "cycles": 16,
+      "final_mean_normal_validation_residual": 13.5988130569458,
+      "final_mean_train_residual": 13.367265701293945,
+      "final_record": {
+        "controller_gradient_norm": 0.01893925480544567,
+        "inner_delta_norm": 0.27145394682884216,
+        "mix_max": 0.018900645896792412,
+        "mix_min": 0.018899589776992798,
+        "outer_gradient_norm": 0.0027069407515227795,
+        "query_loss": 0.23179522156715393,
+        "rate_max": 0.0010661439737305045,
+        "rate_min": 0.0010660783154889941,
+        "support_gradient_norm": 0.15737882256507874,
+        "support_loss": 0.2683793604373932
+      },
+      "initial_mean_normal_validation_residual": 21.202789306640625,
+      "initial_mean_train_residual": 21.142902374267578,
+      "predictor_parameters": 165056,
+      "state_tensor_bytes": 3969024
+    },
+    "D_noinner": {
+      "controller_parameters": 114,
+      "cpu_gpu_max_score_error": 3.814697265625e-06,
+      "cycle_seconds": 0.021919223499992313,
+      "cycles": 16,
+      "final_mean_normal_validation_residual": 21.146333694458008,
+      "final_mean_train_residual": 21.084836959838867,
+      "final_record": {
+        "controller_gradient_norm": 0.0005346760735847056,
+        "inner_delta_norm": 0.3917123079299927,
+        "mix_max": 0.021173490211367607,
+        "mix_min": 0.02117270417511463,
+        "outer_gradient_norm": 0.0015132292173802853,
+        "query_loss": 0.5835714340209961,
+        "rate_max": 0.0010000000474974513,
+        "rate_min": 0.0010000000474974513,
+        "support_gradient_norm": 0.07141309231519699,
+        "support_loss": 0.601776659488678
+      },
+      "initial_mean_normal_validation_residual": 21.202789306640625,
+      "initial_mean_train_residual": 21.142902374267578,
+      "predictor_parameters": 165056,
+      "state_tensor_bytes": 3969024
+    }
+  },
+  "bf16_supported": true,
+  "compile_decision": "eager, small dynamic functional parameter dictionaries and higher-order graphs; compile not introduced without demonstrated benefit",
+  "device_tensor_sum": 4.0,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "leakage_diagnostic": {
+    "center_feature_change_mean": 19.91059684753418,
+    "interpretation": "globally contextualized tokens respond to removed pixels; post-token masking cannot establish hidden-pixel independence",
+    "intervention": "inherited pre-backbone RGB16 simultaneous masks; normal training image only",
+    "outside_centers_changed_fraction": 1.0,
+    "outside_centers_feature_change_mean": 9.147187232971191,
+    "source": "bottle/train/good/044.png"
+  },
+  "peak_cuda_allocated_bytes": 142647808,
+  "peak_cuda_reserved_bytes": 167772160,
+  "precision_decision": "FP32 all arms: preserve one-step higher-order gradient fidelity and common numerical objective; AMP profile disclosed, no memory pressure",
+  "source_sha256": {
+    "exps/khang/task_p/p2/__init__.py": "b7c38221b8986de391a2dba2ec25de056bf4646a58470ce4003afa6ab6f92523",
+    "exps/khang/task_p/p2/data.py": "23877fe7957637aa3adee08865673c27f5d6f75c76b5a8727a971148afc59347",
+    "exps/khang/task_p/p2/experiment.py": "23460878041d6d8e83a5804df3b57e96311cf4a8393b064d3ce824ff3ba862d7",
+    "exps/khang/task_p/p2/model.py": "9e72bdd59c670c19a622ffccbc0017399ed2cdfafeea48fb5d0b376138cb271a",
+    "exps/khang/task_p/p2/preflight.py": "a12e3f47a605eb80d9c932cf4aba5c2e077220fe05a2fe04e8b7bf7fd995aeed",
+    "exps/khang/task_p/p2/test_mechanics.py": "1134e1636c77f539fa5fad7420e66b23709c4bcdbf5ae65bb6aba85ad5b5442f"
+  },
+  "torch": "2.10.0+cu126"
+}

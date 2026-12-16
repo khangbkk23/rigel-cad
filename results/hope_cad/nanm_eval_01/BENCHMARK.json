@@ -1,0 +1,904 @@
+{
+ "datasets": {
+  "mpdd": {
+   "N0": {
+    "final_ap": 0.5003626135488352,
+    "final_ap_exact": 0.5004424809882694,
+    "final_auroc": 0.939595146009652,
+    "final_ap224": 0.500388519010211,
+    "fm_ap": 0.0022779792547225953,
+    "fm_auroc": 0.0017046120685044741,
+    "acq_ap": 0.4990209812919299,
+    "acq_auroc": 0.9371787641541275,
+    "per_task": {
+     "bracket_black": {
+      "acq_ap": 0.17350047826766968,
+      "final_ap": 0.17108647525310516,
+      "acq_auroc": 0.8271276595744681,
+      "final_auroc": 0.8371010638297873,
+      "final_ap_exact": 0.17113962505770977,
+      "final_auroc_mapmax": 0.8324468085106382,
+      "final_auroc_gridmax": 0.8577127659574468
+     },
+     "bracket_brown": {
+      "acq_ap": 0.3347545862197876,
+      "final_ap": 0.33943378925323486,
+      "acq_auroc": 0.9034690799396682,
+      "final_auroc": 0.9079939668174961,
+      "final_ap_exact": 0.3395639963040665,
+      "final_auroc_mapmax": 0.9298642533936652,
+      "final_auroc_gridmax": 0.9110105580693816
+     },
+     "bracket_white": {
+      "acq_ap": 0.0990668386220932,
+      "final_ap": 0.10913027077913284,
+      "acq_auroc": 0.9622222222222222,
+      "final_auroc": 0.9622222222222221,
+      "final_ap_exact": 0.10915696698380699,
+      "final_auroc_mapmax": 0.9444444444444444,
+      "final_auroc_gridmax": 0.9111111111111111
+     },
+     "connector": {
+      "acq_ap": 0.7224188446998596,
+      "final_ap": 0.7198913097381592,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7200165258969784,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9928571428571429
+     },
+     "metal_plate": {
+      "acq_ap": 0.8923911452293396,
+      "final_ap": 0.8906398415565491,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8906850115261953,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "tubes": {
+      "acq_ap": 0.7719939947128296,
+      "final_ap": 0.7719939947128296,
+      "acq_auroc": 0.9302536231884059,
+      "final_auroc": 0.9302536231884059,
+      "final_ap_exact": 0.7720927601608596,
+      "final_auroc_mapmax": 0.9642210144927537,
+      "final_auroc_gridmax": 0.9560688405797102
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.5003626135488352,
+     "2712": 0.5041746099789938,
+     "2713": 0.4945294186472893
+    },
+    "seeds_final_auroc": {
+     "2711": 0.939595146009652,
+     "2712": 0.9493788884656545,
+     "2713": 0.944065599794398
+    },
+    "orders_final_ap": {
+     "a": 0.5003626135488352,
+     "b": 0.5003641992807388,
+     "c": 0.500365166614453
+    },
+    "bytes": 8842760
+   },
+   "A1": {
+    "final_ap": 0.4839663716653983,
+    "final_ap_exact": 0.4840513793989656,
+    "final_auroc": 0.9614231073091334,
+    "final_ap224": 0.4840033562946003,
+    "fm_ap": 0.002316834032535553,
+    "fm_auroc": 0.00425891873388744,
+    "acq_ap": 0.4762251141170661,
+    "acq_auroc": 0.9634207878143233,
+    "per_task": {
+     "bracket_black": {
+      "acq_ap": 0.18562841415405273,
+      "final_ap": 0.20807725191116333,
+      "acq_auroc": 0.8590425531914894,
+      "final_auroc": 0.8670212765957447,
+      "final_ap_exact": 0.2081680220610625,
+      "final_auroc_mapmax": 0.90625,
+      "final_auroc_gridmax": 0.9175531914893618
+     },
+     "bracket_brown": {
+      "acq_ap": 0.28982970118522644,
+      "final_ap": 0.30747190117836,
+      "acq_auroc": 0.9570135746606334,
+      "final_auroc": 0.9381598793363499,
+      "final_ap_exact": 0.3075959884799375,
+      "final_auroc_mapmax": 0.8914027149321266,
+      "final_auroc_gridmax": 0.8733031674208145
+     },
+     "bracket_white": {
+      "acq_ap": 0.0629240944981575,
+      "final_ap": 0.06724146753549576,
+      "acq_auroc": 0.9988888888888889,
+      "final_auroc": 0.9977777777777778,
+      "final_ap_exact": 0.06723301004888438,
+      "final_auroc_mapmax": 0.9911111111111112,
+      "final_auroc_gridmax": 0.9822222222222223
+     },
+     "connector": {
+      "acq_ap": 0.7010033130645752,
+      "final_ap": 0.7030766606330872,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7032101217411637,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9952380952380953
+     },
+     "metal_plate": {
+      "acq_ap": 0.8588415384292603,
+      "final_ap": 0.8588073253631592,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8588717147535517,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "tubes": {
+      "acq_ap": 0.7591236233711243,
+      "final_ap": 0.7591236233711243,
+      "acq_auroc": 0.9655797101449275,
+      "final_auroc": 0.9655797101449275,
+      "final_ap_exact": 0.7592294193091941,
+      "final_auroc_mapmax": 0.9882246376811594,
+      "final_auroc_gridmax": 0.9809782608695652
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.4839663716653983,
+     "2712": 0.48401547968387604,
+     "2713": 0.4706288588543733
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9614231073091334,
+     "2712": 0.9645282785663426,
+     "2713": 0.9536143650159131
+    },
+    "orders_final_ap": {
+     "a": 0.4839663716653983,
+     "b": 0.4839667056997617,
+     "c": 0.4839663654565811
+    },
+    "bytes": 8844288
+   },
+   "A2": {
+    "final_ap": 0.4894147204856078,
+    "final_ap_exact": 0.489499226452949,
+    "final_auroc": 0.9368684251395317,
+    "final_ap224": 0.4892208269112572,
+    "fm_ap": 0.003760024905204773,
+    "fm_auroc": 0.001341366879539585,
+    "acq_ap": 0.48841798429687816,
+    "acq_auroc": 0.9350938801242171,
+    "per_task": {
+     "bracket_black": {
+      "acq_ap": 0.16765473783016205,
+      "final_ap": 0.16842932999134064,
+      "acq_auroc": 0.8264627659574468,
+      "final_auroc": 0.8284574468085106,
+      "final_ap_exact": 0.16851230157549274,
+      "final_auroc_mapmax": 0.8224734042553192,
+      "final_auroc_gridmax": 0.8530585106382979
+     },
+     "bracket_brown": {
+      "acq_ap": 0.29899173974990845,
+      "final_ap": 0.3019956946372986,
+      "acq_auroc": 0.8996983408748115,
+      "final_auroc": 0.9072398190045249,
+      "final_ap_exact": 0.30210313947864775,
+      "final_auroc_mapmax": 0.9200603318250377,
+      "final_auroc_gridmax": 0.927601809954751
+     },
+     "bracket_white": {
+      "acq_ap": 0.0800371989607811,
+      "final_ap": 0.09355667978525162,
+      "acq_auroc": 0.97,
+      "final_auroc": 0.9711111111111111,
+      "final_ap_exact": 0.09357613328413371,
+      "final_auroc_mapmax": 0.9466666666666668,
+      "final_auroc_gridmax": 0.9133333333333333
+     },
+     "connector": {
+      "acq_ap": 0.7267448902130127,
+      "final_ap": 0.7206117510795593,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.7207341798033648,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9952380952380953
+     },
+     "metal_plate": {
+      "acq_ap": 0.8953900933265686,
+      "final_ap": 0.8902056217193604,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8902583293146091,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "tubes": {
+      "acq_ap": 0.7616892457008362,
+      "final_ap": 0.7616892457008362,
+      "acq_auroc": 0.9144021739130436,
+      "final_auroc": 0.9144021739130436,
+      "final_ap_exact": 0.7618112752614464,
+      "final_auroc_mapmax": 0.9501811594202899,
+      "final_auroc_gridmax": 0.8967391304347827
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.4894147204856078,
+     "2712": 0.4933374635875225,
+     "2713": 0.4890424460172653
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9368684251395317,
+     "2712": 0.9465189872350658,
+     "2713": 0.9432789146775039
+    },
+    "orders_final_ap": {
+     "a": 0.4894147204856078,
+     "b": 0.4894142498572667,
+     "c": 0.4894150619705518
+    },
+    "bytes": 8845832
+   },
+   "B1": {
+    "final_ap": 0.4685806315392256,
+    "final_ap_exact": 0.4686653902094345,
+    "final_auroc": 0.9519760660971142,
+    "final_ap224": 0.46844517428033433,
+    "fm_ap": 0.00240609273314476,
+    "fm_auroc": 0.0034869200817260635,
+    "acq_ap": 0.4596794992685318,
+    "acq_auroc": 0.9464598470162829,
+    "per_task": {
+     "bracket_black": {
+      "acq_ap": 0.1570264846086502,
+      "final_ap": 0.18927821516990662,
+      "acq_auroc": 0.7739361702127658,
+      "final_auroc": 0.8224734042553191,
+      "final_ap_exact": 0.18934361724151208,
+      "final_auroc_mapmax": 0.8570478723404256,
+      "final_auroc_gridmax": 0.8690159574468085
+     },
+     "bracket_brown": {
+      "acq_ap": 0.26834699511528015,
+      "final_ap": 0.2830536365509033,
+      "acq_auroc": 0.9555052790346907,
+      "final_auroc": 0.9411764705882353,
+      "final_ap_exact": 0.28317315979760266,
+      "final_auroc_mapmax": 0.9087481146304676,
+      "final_auroc_gridmax": 0.8710407239819005
+     },
+     "bracket_white": {
+      "acq_ap": 0.056612178683280945,
+      "final_ap": 0.06139858439564705,
+      "acq_auroc": 0.9977777777777778,
+      "final_auroc": 0.9966666666666667,
+      "final_ap_exact": 0.06140558241153119,
+      "final_auroc_mapmax": 0.9844444444444445,
+      "final_auroc_gridmax": 0.9822222222222223
+     },
+     "connector": {
+      "acq_ap": 0.679932177066803,
+      "final_ap": 0.6816596984863281,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.6817956572398707,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 0.9952380952380953
+     },
+     "metal_plate": {
+      "acq_ap": 0.8477120995521545,
+      "final_ap": 0.8476465940475464,
+      "acq_auroc": 1.0,
+      "final_auroc": 1.0,
+      "final_ap_exact": 0.8477141747957916,
+      "final_auroc_mapmax": 1.0,
+      "final_auroc_gridmax": 1.0
+     },
+     "tubes": {
+      "acq_ap": 0.748447060585022,
+      "final_ap": 0.748447060585022,
+      "acq_auroc": 0.9515398550724639,
+      "final_auroc": 0.9515398550724639,
+      "final_ap_exact": 0.7485601497702988,
+      "final_auroc_mapmax": 0.9764492753623188,
+      "final_auroc_gridmax": 0.967391304347826
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.4685806315392256,
+     "2712": 0.4719353672116995,
+     "2713": 0.4647446296488245
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9519760660971142,
+     "2712": 0.9630744327961978,
+     "2713": 0.9459090763925612
+    },
+    "orders_final_ap": {
+     "a": 0.4685806315392256,
+     "b": 0.4685802888125181,
+     "c": 0.4685802987466256
+    },
+    "bytes": 6483456
+   }
+  },
+  "visa": {
+   "N0": {
+    "final_ap": 0.48649921889106434,
+    "final_ap_exact": 0.4865828632767104,
+    "final_auroc": 0.9720440731573157,
+    "final_ap224": 0.4875294493703212,
+    "fm_ap": 0.003358972343531522,
+    "fm_auroc": 0.0012434893489348927,
+    "acq_ap": 0.47662261749307316,
+    "acq_auroc": 0.9700811606160614,
+    "per_task": {
+     "candle": {
+      "acq_ap": 0.4311240315437317,
+      "final_ap": 0.45404186844825745,
+      "acq_auroc": 0.9435999999999999,
+      "final_auroc": 0.9636,
+      "final_ap_exact": 0.45415625672527327,
+      "final_auroc_mapmax": 0.9583999999999999,
+      "final_auroc_gridmax": 0.9541
+     },
+     "capsules": {
+      "acq_ap": 0.5705551505088806,
+      "final_ap": 0.6262615919113159,
+      "acq_auroc": 0.9748333333333333,
+      "final_auroc": 0.9743333333333333,
+      "final_ap_exact": 0.6263437591107315,
+      "final_auroc_mapmax": 0.9703333333333333,
+      "final_auroc_gridmax": 0.9628333333333333
+     },
+     "cashew": {
+      "acq_ap": 0.6685045957565308,
+      "final_ap": 0.6839556694030762,
+      "acq_auroc": 0.9686,
+      "final_auroc": 0.9676,
+      "final_ap_exact": 0.6840754375057541,
+      "final_auroc_mapmax": 0.9668,
+      "final_auroc_gridmax": 0.9568
+     },
+     "chewinggum": {
+      "acq_ap": 0.7120199799537659,
+      "final_ap": 0.7151066064834595,
+      "acq_auroc": 0.9882,
+      "final_auroc": 0.988,
+      "final_ap_exact": 0.7151984837535833,
+      "final_auroc_mapmax": 0.9927999999999999,
+      "final_auroc_gridmax": 0.9932
+     },
+     "fryum": {
+      "acq_ap": 0.4401615560054779,
+      "final_ap": 0.4661514461040497,
+      "acq_auroc": 0.9598,
+      "final_auroc": 0.9550000000000001,
+      "final_ap_exact": 0.4662710121811023,
+      "final_auroc_mapmax": 0.9604000000000001,
+      "final_auroc_gridmax": 0.9756
+     },
+     "macaroni1": {
+      "acq_ap": 0.14069025218486786,
+      "final_ap": 0.14967170357704163,
+      "acq_auroc": 0.9239999999999999,
+      "final_auroc": 0.9339,
+      "final_ap_exact": 0.14970615690994027,
+      "final_auroc_mapmax": 0.9666,
+      "final_auroc_gridmax": 0.9695
+     },
+     "macaroni2": {
+      "acq_ap": 0.144715815782547,
+      "final_ap": 0.13837094604969025,
+      "acq_auroc": 0.9309,
+      "final_auroc": 0.9306500000000001,
+      "final_ap_exact": 0.13841508339870076,
+      "final_auroc_mapmax": 0.9578,
+      "final_auroc_gridmax": 0.9502
+     },
+     "pcb1": {
+      "acq_ap": 0.8009757995605469,
+      "final_ap": 0.8100481033325195,
+      "acq_auroc": 0.996,
+      "final_auroc": 0.9967,
+      "final_ap_exact": 0.8101125660595463,
+      "final_auroc_mapmax": 0.9934999999999999,
+      "final_auroc_gridmax": 0.9902
+     },
+     "pcb2": {
+      "acq_ap": 0.442810982465744,
+      "final_ap": 0.4278049170970917,
+      "acq_auroc": 0.9797,
+      "final_auroc": 0.9799,
+      "final_ap_exact": 0.4278885003271451,
+      "final_auroc_mapmax": 0.9825,
+      "final_auroc_gridmax": 0.9783
+     },
+     "pcb3": {
+      "acq_ap": 0.43926113843917847,
+      "final_ap": 0.4383838474750519,
+      "acq_auroc": 0.9889108910891089,
+      "final_auroc": 0.9884158415841584,
+      "final_ap_exact": 0.43846966418521144,
+      "final_auroc_mapmax": 0.990990099009901,
+      "final_auroc_gridmax": 0.9865346534653465
+     },
+     "pcb4": {
+      "acq_ap": 0.40354329347610474,
+      "final_ap": 0.4030851125717163,
+      "acq_auroc": 0.997029702970297,
+      "final_auroc": 0.997029702970297,
+      "final_ap_exact": 0.40319829142642527,
+      "final_auroc_mapmax": 0.9925742574257426,
+      "final_auroc_gridmax": 0.9853465346534653
+     },
+     "pipe_fryum": {
+      "acq_ap": 0.525108814239502,
+      "final_ap": 0.525108814239502,
+      "acq_auroc": 0.9894,
+      "final_auroc": 0.9894,
+      "final_ap_exact": 0.5251591477371121,
+      "final_auroc_mapmax": 0.9965999999999999,
+      "final_auroc_gridmax": 0.9958
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.48649921889106434,
+     "2712": 0.4847455422083537,
+     "2713": 0.487342552592357
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9720440731573157,
+     "2712": 0.9717513751375138,
+     "2713": 0.9712253300330033
+    },
+    "orders_final_ap": {
+     "a": 0.48649921889106434,
+     "b": 0.48649557555715245,
+     "c": 0.48649919405579567
+    },
+    "bytes": 64997384
+   },
+   "A1": {
+    "final_ap": 0.45043850628038246,
+    "final_ap_exact": 0.45052938369817214,
+    "final_auroc": 0.9491144389438945,
+    "final_ap224": 0.4514172963934393,
+    "fm_ap": 0.003144304183396426,
+    "fm_auroc": 0.0014667566756675658,
+    "acq_ap": 0.4473528675734997,
+    "acq_auroc": 0.9501591309130913,
+    "per_task": {
+     "candle": {
+      "acq_ap": 0.4288496673107147,
+      "final_ap": 0.4349687695503235,
+      "acq_auroc": 0.9543,
+      "final_auroc": 0.9555,
+      "final_ap_exact": 0.435071993519866,
+      "final_auroc_mapmax": 0.9486,
+      "final_auroc_gridmax": 0.9442999999999999
+     },
+     "capsules": {
+      "acq_ap": 0.5810767412185669,
+      "final_ap": 0.6035538911819458,
+      "acq_auroc": 0.9583333333333333,
+      "final_auroc": 0.953,
+      "final_ap_exact": 0.603652451851378,
+      "final_auroc_mapmax": 0.9595,
+      "final_auroc_gridmax": 0.9480000000000001
+     },
+     "cashew": {
+      "acq_ap": 0.6245129108428955,
+      "final_ap": 0.6248303651809692,
+      "acq_auroc": 0.9458,
+      "final_auroc": 0.9437999999999999,
+      "final_ap_exact": 0.624976747769788,
+      "final_auroc_mapmax": 0.9316,
+      "final_auroc_gridmax": 0.9326
+     },
+     "chewinggum": {
+      "acq_ap": 0.633880615234375,
+      "final_ap": 0.6257428526878357,
+      "acq_auroc": 0.9818,
+      "final_auroc": 0.9817999999999999,
+      "final_ap_exact": 0.6258249362492778,
+      "final_auroc_mapmax": 0.985,
+      "final_auroc_gridmax": 0.991
+     },
+     "fryum": {
+      "acq_ap": 0.3556700348854065,
+      "final_ap": 0.38228732347488403,
+      "acq_auroc": 0.9353999999999999,
+      "final_auroc": 0.9291999999999999,
+      "final_ap_exact": 0.38243028060702233,
+      "final_auroc_mapmax": 0.928,
+      "final_auroc_gridmax": 0.942
+     },
+     "macaroni1": {
+      "acq_ap": 0.10235940665006638,
+      "final_ap": 0.10375828295946121,
+      "acq_auroc": 0.8806,
+      "final_auroc": 0.8803000000000001,
+      "final_ap_exact": 0.10378656345521209,
+      "final_auroc_mapmax": 0.9323,
+      "final_auroc_gridmax": 0.934
+     },
+     "macaroni2": {
+      "acq_ap": 0.10859080404043198,
+      "final_ap": 0.10544513165950775,
+      "acq_auroc": 0.8479,
+      "final_auroc": 0.8469,
+      "final_ap_exact": 0.1054851832047211,
+      "final_auroc_mapmax": 0.8993,
+      "final_auroc_gridmax": 0.8973000000000001
+     },
+     "pcb1": {
+      "acq_ap": 0.805475115776062,
+      "final_ap": 0.8085028529167175,
+      "acq_auroc": 0.9813999999999999,
+      "final_auroc": 0.9823999999999999,
+      "final_ap_exact": 0.8085841160608237,
+      "final_auroc_mapmax": 0.9885,
+      "final_auroc_gridmax": 0.9905999999999999
+     },
+     "pcb2": {
+      "acq_ap": 0.44826918840408325,
+      "final_ap": 0.43679696321487427,
+      "acq_auroc": 0.9588,
+      "final_auroc": 0.9586,
+      "final_ap_exact": 0.4369028506637301,
+      "final_auroc_mapmax": 0.9641,
+      "final_auroc_gridmax": 0.9684000000000001
+     },
+     "pcb3": {
+      "acq_ap": 0.3920433521270752,
+      "final_ap": 0.3916734457015991,
+      "acq_auroc": 0.9818811881188119,
+      "final_auroc": 0.9820792079207921,
+      "final_ap_exact": 0.39176702265278934,
+      "final_auroc_mapmax": 0.9884158415841584,
+      "final_auroc_gridmax": 0.9817821782178218
+     },
+     "pcb4": {
+      "acq_ap": 0.38803964853286743,
+      "final_ap": 0.38823527097702026,
+      "acq_auroc": 0.9904950495049505,
+      "final_auroc": 0.9905940594059406,
+      "final_ap_exact": 0.38834643639226424,
+      "final_auroc_mapmax": 0.9904950495049505,
+      "final_auroc_gridmax": 0.9813861386138614
+     },
+     "pipe_fryum": {
+      "acq_ap": 0.4994669258594513,
+      "final_ap": 0.4994669258594513,
+      "acq_auroc": 0.9852000000000001,
+      "final_auroc": 0.9852000000000001,
+      "final_ap_exact": 0.4995240219511933,
+      "final_auroc_mapmax": 0.9898,
+      "final_auroc_gridmax": 0.9884000000000001
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.45043850628038246,
+     "2712": 0.4500569223115842,
+     "2713": 0.45133998803794384
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9491144389438945,
+     "2712": 0.949215401540154,
+     "2713": 0.9522125687568758
+    },
+    "orders_final_ap": {
+     "a": 0.45043850628038246,
+     "b": 0.4504395071417093,
+     "c": 0.4504387217263381
+    },
+    "bytes": 64998912
+   },
+   "A2": {
+    "final_ap": 0.4731773150463899,
+    "final_ap_exact": 0.4732578633335434,
+    "final_auroc": 0.9652423267326732,
+    "final_ap224": 0.47430144526081913,
+    "fm_ap": 0.006493477658791976,
+    "fm_auroc": 0.0027589858985898356,
+    "acq_ap": 0.46810207702219486,
+    "acq_auroc": 0.9659186193619362,
+    "per_task": {
+     "candle": {
+      "acq_ap": 0.43821048736572266,
+      "final_ap": 0.4372248351573944,
+      "acq_auroc": 0.9485999999999999,
+      "final_auroc": 0.9606000000000001,
+      "final_ap_exact": 0.43734416517898744,
+      "final_auroc_mapmax": 0.9575,
+      "final_auroc_gridmax": 0.9557
+     },
+     "capsules": {
+      "acq_ap": 0.5750783681869507,
+      "final_ap": 0.6240910887718201,
+      "acq_auroc": 0.9748333333333333,
+      "final_auroc": 0.967,
+      "final_ap_exact": 0.6241664175014008,
+      "final_auroc_mapmax": 0.9670000000000001,
+      "final_auroc_gridmax": 0.9655
+     },
+     "cashew": {
+      "acq_ap": 0.6526823043823242,
+      "final_ap": 0.6742841601371765,
+      "acq_auroc": 0.9633999999999999,
+      "final_auroc": 0.9610000000000001,
+      "final_ap_exact": 0.6744117955880038,
+      "final_auroc_mapmax": 0.9558,
+      "final_auroc_gridmax": 0.9438
+     },
+     "chewinggum": {
+      "acq_ap": 0.6954823136329651,
+      "final_ap": 0.6789291501045227,
+      "acq_auroc": 0.9896,
+      "final_auroc": 0.9866,
+      "final_ap_exact": 0.6790234813619982,
+      "final_auroc_mapmax": 0.9884,
+      "final_auroc_gridmax": 0.9896
+     },
+     "fryum": {
+      "acq_ap": 0.4423487186431885,
+      "final_ap": 0.4699275493621826,
+      "acq_auroc": 0.9590000000000001,
+      "final_auroc": 0.9516,
+      "final_ap_exact": 0.47005101106567243,
+      "final_auroc_mapmax": 0.9537999999999999,
+      "final_auroc_gridmax": 0.9686
+     },
+     "macaroni1": {
+      "acq_ap": 0.11776887625455856,
+      "final_ap": 0.1279861181974411,
+      "acq_auroc": 0.9048,
+      "final_auroc": 0.9101,
+      "final_ap_exact": 0.12801571297059802,
+      "final_auroc_mapmax": 0.9534,
+      "final_auroc_gridmax": 0.9606
+     },
+     "macaroni2": {
+      "acq_ap": 0.1471141278743744,
+      "final_ap": 0.13512754440307617,
+      "acq_auroc": 0.917,
+      "final_auroc": 0.9158999999999999,
+      "final_ap_exact": 0.13515900281498863,
+      "final_auroc_mapmax": 0.9505999999999999,
+      "final_auroc_gridmax": 0.9451999999999999
+     },
+     "pcb1": {
+      "acq_ap": 0.7398074865341187,
+      "final_ap": 0.742956280708313,
+      "acq_auroc": 0.995,
+      "final_auroc": 0.9944999999999999,
+      "final_ap_exact": 0.7429951704944389,
+      "final_auroc_mapmax": 0.9933000000000001,
+      "final_auroc_gridmax": 0.9907999999999999
+     },
+     "pcb2": {
+      "acq_ap": 0.435823917388916,
+      "final_ap": 0.4160275161266327,
+      "acq_auroc": 0.9758,
+      "final_auroc": 0.9744,
+      "final_ap_exact": 0.41610602990389234,
+      "final_auroc_mapmax": 0.9778,
+      "final_auroc_gridmax": 0.9758
+     },
+     "pcb3": {
+      "acq_ap": 0.43294283747673035,
+      "final_ap": 0.43229299783706665,
+      "acq_auroc": 0.9861386138613861,
+      "final_auroc": 0.9841584158415841,
+      "final_ap_exact": 0.43238370214222105,
+      "final_auroc_mapmax": 0.9859405940594059,
+      "final_auroc_gridmax": 0.9818811881188119
+     },
+     "pcb4": {
+      "acq_ap": 0.3977648615837097,
+      "final_ap": 0.3970799148082733,
+      "acq_auroc": 0.9948514851485148,
+      "final_auroc": 0.995049504950495,
+      "final_ap_exact": 0.3971818546243715,
+      "final_auroc_mapmax": 0.9905940594059406,
+      "final_auroc_gridmax": 0.9832673267326733
+     },
+     "pipe_fryum": {
+      "acq_ap": 0.5422006249427795,
+      "final_ap": 0.5422006249427795,
+      "acq_auroc": 0.9820000000000001,
+      "final_auroc": 0.9820000000000001,
+      "final_ap_exact": 0.5422560163559482,
+      "final_auroc_mapmax": 0.9932000000000001,
+      "final_auroc_gridmax": 0.991
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.4731773150463899,
+     "2712": 0.4705660616358121,
+     "2713": 0.47441306213537854
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9652423267326732,
+     "2712": 0.9637965071507151,
+     "2713": 0.9649459570957095
+    },
+    "orders_final_ap": {
+     "a": 0.4731773150463899,
+     "b": 0.4731758137543996,
+     "c": 0.47317736595869064
+    },
+    "bytes": 65000456
+   },
+   "B1": {
+    "final_ap": 0.4504416361451149,
+    "final_ap_exact": 0.4505328052356265,
+    "final_auroc": 0.9487293179317934,
+    "final_ap224": 0.45141142012043306,
+    "fm_ap": 0.0031074183908375826,
+    "fm_auroc": 0.0012516051605160742,
+    "acq_ap": 0.44728903969128925,
+    "acq_auroc": 0.9496099559955997,
+    "per_task": {
+     "candle": {
+      "acq_ap": 0.42954033613204956,
+      "final_ap": 0.43782052397727966,
+      "acq_auroc": 0.9526,
+      "final_auroc": 0.9535,
+      "final_ap_exact": 0.4379242663431089,
+      "final_auroc_mapmax": 0.9452,
+      "final_auroc_gridmax": 0.9395
+     },
+     "capsules": {
+      "acq_ap": 0.5804821252822876,
+      "final_ap": 0.6031608581542969,
+      "acq_auroc": 0.9533333333333334,
+      "final_auroc": 0.9471666666666667,
+      "final_ap_exact": 0.6032596871307898,
+      "final_auroc_mapmax": 0.9583333333333333,
+      "final_auroc_gridmax": 0.9466666666666667
+     },
+     "cashew": {
+      "acq_ap": 0.6236566305160522,
+      "final_ap": 0.6240286231040955,
+      "acq_auroc": 0.9476,
+      "final_auroc": 0.9461999999999999,
+      "final_ap_exact": 0.6241761222225716,
+      "final_auroc_mapmax": 0.9392,
+      "final_auroc_gridmax": 0.9390000000000001
+     },
+     "chewinggum": {
+      "acq_ap": 0.6338207125663757,
+      "final_ap": 0.6252216100692749,
+      "acq_auroc": 0.9812,
+      "final_auroc": 0.9806,
+      "final_ap_exact": 0.6253036866985496,
+      "final_auroc_mapmax": 0.9842000000000001,
+      "final_auroc_gridmax": 0.9900000000000001
+     },
+     "fryum": {
+      "acq_ap": 0.35515207052230835,
+      "final_ap": 0.38136109709739685,
+      "acq_auroc": 0.932,
+      "final_auroc": 0.9295999999999999,
+      "final_ap_exact": 0.38150403700949365,
+      "final_auroc_mapmax": 0.9314,
+      "final_auroc_gridmax": 0.9546
+     },
+     "macaroni1": {
+      "acq_ap": 0.10238374769687653,
+      "final_ap": 0.10325174778699875,
+      "acq_auroc": 0.8823000000000001,
+      "final_auroc": 0.8823000000000001,
+      "final_ap_exact": 0.1032803731407612,
+      "final_auroc_mapmax": 0.9321,
+      "final_auroc_gridmax": 0.9325
+     },
+     "macaroni2": {
+      "acq_ap": 0.10997416079044342,
+      "final_ap": 0.10689837485551834,
+      "acq_auroc": 0.8505,
+      "final_auroc": 0.8493,
+      "final_ap_exact": 0.10693815359183503,
+      "final_auroc_mapmax": 0.8999,
+      "final_auroc_gridmax": 0.8993
+     },
+     "pcb1": {
+      "acq_ap": 0.8071495294570923,
+      "final_ap": 0.8104604482650757,
+      "acq_auroc": 0.9796,
+      "final_auroc": 0.9804999999999999,
+      "final_ap_exact": 0.8105414313167234,
+      "final_auroc_mapmax": 0.9881,
+      "final_auroc_gridmax": 0.99
+     },
+     "pcb2": {
+      "acq_ap": 0.4483505189418793,
+      "final_ap": 0.4366267919540405,
+      "acq_auroc": 0.9596,
+      "final_auroc": 0.9589,
+      "final_ap_exact": 0.43673313422310156,
+      "final_auroc_mapmax": 0.9641,
+      "final_auroc_gridmax": 0.9701
+     },
+     "pcb3": {
+      "acq_ap": 0.3908044099807739,
+      "final_ap": 0.3901144564151764,
+      "acq_auroc": 0.9810891089108911,
+      "final_auroc": 0.9810891089108911,
+      "final_ap_exact": 0.390208185760122,
+      "final_auroc_mapmax": 0.9871287128712871,
+      "final_auroc_gridmax": 0.9806930693069307
+     },
+     "pcb4": {
+      "acq_ap": 0.38834625482559204,
+      "final_ap": 0.3885471224784851,
+      "acq_auroc": 0.9902970297029703,
+      "final_auroc": 0.9903960396039604,
+      "final_ap_exact": 0.388658992046167,
+      "final_auroc_mapmax": 0.9902970297029703,
+      "final_auroc_gridmax": 0.9814851485148515
+     },
+     "pipe_fryum": {
+      "acq_ap": 0.49780797958374023,
+      "final_ap": 0.49780797958374023,
+      "acq_auroc": 0.9852000000000001,
+      "final_auroc": 0.9852000000000001,
+      "final_ap_exact": 0.497865593344294,
+      "final_auroc_mapmax": 0.9895999999999999,
+      "final_auroc_gridmax": 0.9856
+     }
+    },
+    "seeds_final_ap": {
+     "2711": 0.4504416361451149,
+     "2712": 0.4497871045023203,
+     "2713": 0.4510431606322527
+    },
+    "seeds_final_auroc": {
+     "2711": 0.9487293179317934,
+     "2712": 0.9499817381738174,
+     "2713": 0.9521799779977997
+    },
+    "orders_final_ap": {
+     "a": 0.4504416361451149,
+     "b": 0.45044257181386155,
+     "c": 0.45044177894790965
+    },
+    "bytes": 62638080
+   }
+  }
+ },
+ "coverage": {
+  "mvtec": {
+   "status": "OWNER_GO_REQUIRED",
+   "tasks": 15,
+   "reason": "local images complete, no G3 token cache (extraction = new resource cost)"
+  },
+  "visa": {
+   "status": "MEASURED",
+   "tasks": 12,
+   "note": "exposed DEV; REPRO-01 verified caches"
+  },
+  "mpdd": {
+   "status": "MEASURED",
+   "tasks": 6,
+   "note": "exposed DEV (BENCH-G3 confirmation consumed)"
+  },
+  "realiad": {
+   "status": "OWNER_GO_REQUIRED",
+   "tasks": 30,
+   "reason": "not on disk; download/extraction need GO"
+  },
+  "four_dataset_complete": false,
+  "cross_dataset_mean_reported": false
+ }
+}

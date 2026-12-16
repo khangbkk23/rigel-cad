@@ -1,0 +1,47 @@
+{
+ "protocol_md_sha256": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+ "branch": "dikhang_space",
+ "head": "9b2fc7c1ff9bf73f58417196cd9666aa3435011d",
+ "integrity": {
+  "bad_inputs": [],
+  "bad_masks": [],
+  "inputs_ok": true,
+  "masks_ok": true,
+  "n_masks": 1258,
+  "n_test_images": 1725,
+  "start_shared": true
+ },
+ "manifest_sha256": "631e6a23a98b784f37f3af0bf26c1f5d6e6c5b8bcb3dc883e2ef2a301ef10fde",
+ "note": "frozen before any new ground-truth statistic of this task; sealed AP values were already known from M1/M4",
+ "parity_tol": 1e-06,
+ "rss_target_gib": 3.0,
+ "rules": {
+  "A_positive_suppression": "seed-mean D_P >= 0.6 * D",
+  "B_background_tail": "seed-mean D_N >= 0.6 * D",
+  "C_mixed": "seed-mean D_P >= 0.25 * D and D_N >= 0.25 * D",
+  "D_cross_image_calibration": "mean within-image AP deterioration <= 0.5 * D, OR percentile-rank-normalised pooled AP deterioration <= 0.5 * D",
+  "E_no_dominant": "none of A-D, or the dominant component (larger of D_P, D_N) agrees in < 2 of 3 seeds",
+  "high_forgetting_set": "categories with seed-mean ID signed forgetting >= 0.05 in the sealed M4 table (known before this task)",
+  "limits": "factorial mixes are artificial (not realisable decoder states); D_P/D_N are algebraic attributions, not causal; mask-conditioned quantities are never training credit",
+  "material": "a category is analysed for signatures only if seed-mean D >= 0.02 (about 4 x Delta_min); otherwise 'STABLE_OR_IMPROVING'",
+  "multi_label": "a category may carry several of A-D",
+  "unit": "category x seed x arm; D = AP(P_A,N_A) - AP(P_F,N_F) (positive = deterioration); category reading uses seed means; seed consistency counts seeds with the same sign/dominance",
+  "verdict": {
+   "INTEGRITY_OR_RESOURCE_BLOCKED": "audit or parity failure, or missing cells",
+   "MECHANISM_STILL_UNRESOLVED": "otherwise",
+   "MIXED_MECHANISMS_IDENTIFIED_DESCRIPTIVE": "not the above, and >= 75% of high-forgetting categories carry at least one of A-D with seed consistency >= 2/3",
+   "NATIVE_FORGETTING_MECHANISM_IDENTIFIED_DESCRIPTIVE": ">= 75% of high-forgetting categories (ID arm) carry the same single primary signature (A or B) with seed consistency >= 2/3"
+  }
+ },
+ "sources": {
+  "exps/khang/cadfinal/common.py": "fc7723c5d3b1d5ad42fba68ce9719eca74e0a737b07213139c04771cf88fea74",
+  "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+  "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+  "exps/khang/dinomaly/readout.py": "2ac71853e1e2b29265ba1ba71efd7abd5aa948709ccd5750a968ad39f62b431f",
+  "exps/khang/nl_ret_00b/core.py": "df54076eb14b4693df64dd038ba15d84ef1f81757515308cc9fff2cc1f3fdd45",
+  "exps/khang/nl_ret_00b/decomp.py": "03cdd3d4b0b122a16dc799a870aa15468b942336c748b64668212f97c107e53a"
+ },
+ "task": "NL-RET-00B",
+ "utc": "2026-11-05T16:35:54Z",
+ "within_weighting": "primary: unweighted mean over anomalous images with >=1 positive and >=1 negative pixel; secondary: positive-pixel-weighted mean"
+}

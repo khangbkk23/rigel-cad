@@ -1,0 +1,187 @@
+{
+  "schema": "scrc_p1_lite_00_engineering_lock_v1",
+  "utc": "2026-11-16T05:30:51Z",
+  "status": "ENGINEERING_LOCKED",
+  "sha256": {
+    "exps/khang/scrc_p1_lite_00/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exps/khang/scrc_p1_lite_00/protocol.py": "c90d36d31d5bb8aaabf2bfcd4ba1acfac9d170f875b813193a37c94cb5f14589",
+    "exps/khang/scrc_p1_lite_00/custody.py": "e9e08970344f926f4e405f8f6cab85feebbbcb1e3b1c8e9a44c753b79d8e598f",
+    "exps/khang/scrc_p1_lite_00/support.py": "70a9f65081f9ca6aa22085df001d5d243051c382a375ccd89007ca4f7ec79ca8",
+    "exps/khang/scrc_p1_lite_00/hybrid.py": "9b7a782b54fe0f090332d242d08b4ce5154961be099369ff2ae73f4fea8e4545",
+    "exps/khang/scrc_p1_lite_00/score.py": "68d3d14df020e356092a589a48b844debaf9789414780dbff0b2f87937e9169d",
+    "exps/khang/scrc_p1_lite_00/evaluate.py": "a88284dca6ba1ddee778bc257ae56c78b40d2660ab6ccac7c8caf8877bef597f",
+    "exps/khang/scrc_p1_lite_00/test_p1_lite.py": "43c4ead558635e6e79332992a7596cd7eeda7c558e2692c93d91cd1379523268",
+    "exps/khang/nl_cad_pilot_00/scrc.py": "b24f2b92a09c49351af42f2872738c436e171470244bf59e252f4619dd40a44e",
+    "exps/khang/nl_cad_pilot_00/nnx.py": "63a1c1067022002cb455718a22b118a13e2e3f4ab7bfdfbdbafcbccc6f3dc068",
+    "exps/khang/nl_sgm_01a/exact.py": "ca0ac2a5b33edb56d7fdfae4e895f505d844b8038306c68c0f01e21144e81ff3",
+    "exps/khang/nl_sgm_01a/am03_eval.py": "28346641191255f0e866947f4c31e8525c0c396d56ed822c61c0eb65c9da7176",
+    "exps/khang/nl_sgm_01a/codecs.py": "9d630efe465268b60a308815f1023a59c7b314b6028089ee150336553fe4aa9d",
+    "exps/khang/nl_sgm_01a/common.py": "af35baec3b4739e91e1a1a569f89a1503269a3728b9cdd3c22ec11bf470f8ca6",
+    "exps/khang/cadfinal/metrics.py": "fe53d393540b65b784adbb6557403ea77d980dec79f46ce3c808f1c6a4e1f47e",
+    "exps/khang/csg01/select.py": "2037a9cc917300e4b83f845d5c41ca3b732b8b24ff3d00889ec6169a95bb7470",
+    "exps/khang/ad02/hope_cad_ad02_partition.py": "741ff1da6d02d36d2244bc137c73b4bf5cbbcf5dcd17218ccb54559ef72282ff",
+    "exps/khang/nl_sgm_01a_c2dom/common.py": "ca5069a3b94b5ac200cf6a01a9cee4db37eebf3af90ce35297b0f14133657827",
+    "exps/khang/nl_sgm_01a_c2dom/stream.py": "f3f5943769ce345c4b2f468d501dbfc5bf4c360429bca2ff016acadadea4bbdb",
+    "exps/khang/nl_sgm_01a_c2dom/fps.py": "6ac5c97d5f526a84444df441dd06f178f86389c856d743ce8098354892ec0688",
+    "protocols/plans/scrc_p1_lite_00_prereg.md": "c9bb68e97504b776c5a321195a3d8ce889d2651ba797538379e7efaaa2a8f3a3",
+    "protocols/plans/scrc_p1_lite_00_implementation_plan.md": "196bfcbd6720f251cf489addcab0def28fd49dd2c041d241f496799eb0f7d196",
+    "protocols/plans/scrc_p1_lite_00_lock.json": "4e8f6899894b46052611b9917c28daa7641a94d39323d5b62c68bbf56427be66",
+    "results/hope_cad/scrc_p1_lite_00/ENGINEERING_AMENDMENT_01.json": "b8b77c26432bb65b5e66acc058e35b05349d09aa3c3bc5dd6a815b9cb78f26fa"
+  },
+  "tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. SCRC_SCRATCH=<scratchpad> python -m pytest exps/khang/scrc_p1_lite_00/test_p1_lite.py -v -s -p no:cacheprovider",
+    "log": "results/hope_cad/scrc_p1_lite_00/logs/pytest_final_20261116T052343Z.log",
+    "log_sha256": "805071a74a761dd42255e9910e94cfed4a6406ac8c9a58f58ae5e73adc90f2a4",
+    "summary": "10 passed in 373.09s",
+    "records": {
+      "U1": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U1_20261116T052345Z.json",
+        "sha256": "a697e573f679dfa92463fec5ae0fa0a8d0f7ca400a36c50efc288d3cf6a824bf",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U1_20261116T051104Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U1_20261116T052345Z.json"
+        ],
+        "failed_records": []
+      },
+      "U2": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U2_20261116T052410Z.json",
+        "sha256": "4e2e2496ffb9d7a0b903640a14bdaf6c4b916c0ac3301439f30da150737f3d50",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U2_20261116T051319Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U2_20261116T052410Z.json"
+        ],
+        "failed_records": []
+      },
+      "U3": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U3_20261116T052415Z.json",
+        "sha256": "57f40e8a1495f7213c4eac9e810e0269bcd860d4495b06f5e31bf3bb478afa68",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U3_20261116T051324Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U3_20261116T052415Z.json"
+        ],
+        "failed_records": []
+      },
+      "U4": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U4_20261116T052423Z.json",
+        "sha256": "3011f8428badbd1d8dc085497f5be8843e18bb2b64cb55ffdac7fca1e61a5ba2",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U4_20261116T051428Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U4_20261116T051518Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U4_20261116T052423Z.json"
+        ],
+        "failed_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U4_20261116T051428Z.json"
+        ]
+      },
+      "U5": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U5_20261116T052423Z.json",
+        "sha256": "6d4be44a66b7afda6bbbcd39d0b6ff2c68dc30957fcd72678d2bb907f7291717",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U5_20261116T051104Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U5_20261116T052423Z.json"
+        ],
+        "failed_records": []
+      },
+      "U6": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U6_20261116T052427Z.json",
+        "sha256": "b2cc2af9b407147227daa1cce45f5fa7a3ea339f45cdde87ab370045068a2f15",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U6_20261116T051328Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U6_20261116T052427Z.json"
+        ],
+        "failed_records": []
+      },
+      "U7": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U7_20261116T052445Z.json",
+        "sha256": "ea031b0d58853b3db294f55552a28263e1682385eaee8cfc577d886f4cec0498",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U7_20261116T051346Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U7_20261116T052445Z.json"
+        ],
+        "failed_records": []
+      },
+      "U8": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U8_20261116T052446Z.json",
+        "sha256": "5a8cb6e9abc354ddc93dc5b8bc1daf5cd9079edcc91a9577d9b8e054933d20c5",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U8_20261116T051106Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U8_20261116T052446Z.json"
+        ],
+        "failed_records": []
+      },
+      "U9": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U9_20261116T052446Z.json",
+        "sha256": "f80015bbd1922f428db6eac8eb24b42c8b097af97067cbbe160b2d3f4c5b058c",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U9_20261116T051106Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U9_20261116T052446Z.json"
+        ],
+        "failed_records": []
+      },
+      "U10_SMOKE": {
+        "latest_passing": "results/hope_cad/scrc_p1_lite_00/tests/U10_SMOKE_20261116T052956Z.json",
+        "sha256": "fb72903e6fcdeba42ea37929041220f2311d962cbb449d691d05b869080bc06b",
+        "all_records": [
+          "results/hope_cad/scrc_p1_lite_00/tests/U10_SMOKE_20261116T052216Z.json",
+          "results/hope_cad/scrc_p1_lite_00/tests/U10_SMOKE_20261116T052956Z.json"
+        ],
+        "failed_records": []
+      }
+    }
+  },
+  "measured": {
+    "pv5_brute_metric_gpu_s_per_query": 0.46054625511169434,
+    "u4_screen_error_ratio_euclid": 0.02955807784362323,
+    "u4_screen_error_ratio_M12_zspace": 0.016658031940034675,
+    "u4_vram_peak_gb": 1.436155904,
+    "u10_phase_S_cpu_s": 288.63470363616943,
+    "u10_phase_L_cpu_s": 19.198907136917114
+  },
+  "gpu_ledger_A3": {
+    "entries": [
+      {
+        "test": "U4",
+        "utc": "20261116T051428Z",
+        "gpu_wall_s": 3.622912645339966
+      },
+      {
+        "test": "U4",
+        "utc": "20261116T051518Z",
+        "gpu_wall_s": 3.274909496307373
+      },
+      {
+        "test": "U4",
+        "utc": "20261116T052423Z",
+        "gpu_wall_s": 3.3213870525360107
+      }
+    ],
+    "total_s": 10.21920919418335,
+    "cap_s": 72.0
+  },
+  "c2dom_code_sources_verified": 19,
+  "c2dom_lock_entries_not_opened_E1": [
+    "results/hope_cad/calm02/features/mvtec/MANIFEST.json",
+    "results/hope_cad/nl_sgm_01a_am02/LOCK_r2.json",
+    "results/hope_cad/nl_sgm_01a_am03/AM03_LOCK.json",
+    "results/hope_cad/nl_sgm_01a_am03/DATASET_MANIFEST.json",
+    "results/hope_cad/nl_sgm_01a_am03/METRICS.json",
+    "results/hope_cad/nl_sgm_01a_f2/F2_RESULTS.json",
+    "results/hope_cad/nl_sgm_01a_f2/F2_VERDICT.json"
+  ],
+  "env": {
+    "python": "3.11.17",
+    "torch": "2.10.0+cu126",
+    "cuda_build": "12.6",
+    "numpy": "2.4.6"
+  },
+  "custody": {
+    "phase": "PRE",
+    "test_features_opened": false,
+    "labels_or_masks_opened": false,
+    "visa_opened": false
+  },
+  "blocking_findings": [
+    "E1: prereg \u00a73/PV1 requires D.verify_lock(), which byte-hashes label-bearing AM03 DATASET_MANIFEST.json and historical METRICS.json/F2 results that prereg \u00a713 forbids opening; real Phase S fails closed at PV1 until the owner amends"
+  ],
+  "phase_S_runnable_as_locked": false
+}

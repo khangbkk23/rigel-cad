@@ -1,0 +1,171 @@
+{
+ "files": {
+  "heldout_bottle": {
+   "n": 20,
+   "sha256": "a1942fefa423071966cd096b6fd369a38bf7cf990e56f1b4d731dc0e790087d7",
+   "source": "calm02/bottle_train.pt sha256:d0423d8a8b31e5715859c155b7c124bcd052660784143037c7079599085ae263"
+  },
+  "heldout_carpet": {
+   "n": 20,
+   "sha256": "9504e4837bcf47f9af15028350d385c85f6d6957dca3c76c83c540d5b6e5920f",
+   "source": "calm02/carpet_train.pt sha256:cc367e82c41b482b9b3b55623d6e693b77f04f0379e36471e86a69ea9b7562a7"
+  },
+  "heldout_hazelnut": {
+   "n": 20,
+   "sha256": "06b2a0532d37cfe788246d91d85afba9b7e7550ecdb6a9879bc1fa3f1cb5378b",
+   "source": "calm02/hazelnut_train.pt sha256:19dddedf6341eaedc79394d16b2418400073ea6faddd51a8a402a5f1bed39a3c"
+  },
+  "test_bottle": {
+   "n": 83,
+   "sha256": "d56e0cc692c56028ca7588fab644867702e19e08361afab40a30c9b0c2153066",
+   "source": "calm02/bottle_test.pt sha256:dc88b6736d1bc9d39d5f9275df3932ee9f941f7cb1adc51ed3195262a41587f8"
+  },
+  "test_cable": {
+   "n": 150,
+   "sha256": "3b1d416b5c00871bfb066644424548ae73b4b896c59f80a51676d2eb36c92471",
+   "source": "calm02/cable_test.pt sha256:b94b07156d6ef3e74d5ad5e85492b69d08e663fe8c851cca423a31a2e5b6f2d1"
+  },
+  "test_capsule": {
+   "n": 132,
+   "sha256": "fa8061d4df40c5f28518c4254a0cca0ae6c34fb0ae534592b3117d7ea6e7b47c",
+   "source": "calm02/capsule_test.pt sha256:29dab87e2664f2dc96d83f460e645a2522ab7720a40885f4c03b22aac093f8a4"
+  },
+  "test_carpet": {
+   "n": 117,
+   "sha256": "7ab07fb2f7fbe87e0a4817806c205d5c542c65b7fd85c457f0c0fd8194b0ae3f",
+   "source": "calm02/carpet_test.pt sha256:69c2635691cc570a6d1cdaa286c52ea3a607692fa6ebd31129719ed2884c05f4"
+  },
+  "test_grid": {
+   "n": 78,
+   "sha256": "40f92ed711c9d74d1c1f215ef07ce7bfbb08d6d22e6141d332b631e39c2ac43f",
+   "source": "calm02/grid_test.pt sha256:326158c12a455689bcf5d37d5ef3425a5f220571f581ea034c44a189b58f4eeb"
+  },
+  "test_hazelnut": {
+   "n": 110,
+   "sha256": "47212a764c300bd64e9dd72fafcaad52ac07600b3ea294ee09bdc80600e7ac44",
+   "source": "calm02/hazelnut_test.pt sha256:8bce61673c7deb5d28ca54d209716ffafb1d58e50febbde7a7efcb9170c7c838"
+  },
+  "test_leather": {
+   "n": 124,
+   "sha256": "4bf8430d4c43cdc1cfdd10d0f6c5a2b73b3ba9a54d6d2abba08331f5ef5b3701",
+   "source": "calm02/leather_test.pt sha256:ce272a3a54ab570343f29bab4434b1bdaffc55131ddc5d7a44187340a03d22e5"
+  },
+  "test_metal_nut": {
+   "n": 115,
+   "sha256": "52853e867865149895a2388797c49f69a82107d472b3a4a47f1aef721718ae07",
+   "source": "calm02/metal_nut_test.pt sha256:48f2fd1ce3d8d24f987d182f1ec966cf6deacec9f75c2d387e8ccad0ebe8da68"
+  },
+  "test_pill": {
+   "n": 167,
+   "sha256": "17d5943da1ee38680ef113376f7b68a00029f28f46270cf41c910798edde8521",
+   "source": "calm02/pill_test.pt sha256:10772cce832c7c7dc7ad07fd1a62e2e2f908800f04123e98a1d6e32fe8652fa1"
+  },
+  "test_screw": {
+   "n": 160,
+   "sha256": "5db29d7469412b19f9a383987d7419e571158460a1e9898b3afade97ea7900f6",
+   "source": "calm02/screw_test.pt sha256:5578c0fa7cb37182cfcfce552cc2ea6a37043aa482cdb156f89d73b6a86b633b"
+  },
+  "test_tile": {
+   "n": 117,
+   "sha256": "cda78aa4c982de04f100bc361a7e2dce92722c28ef14b2714fde2c2ca6571676",
+   "source": "calm02/tile_test.pt sha256:3801b32b88c5588e6bcdf72a25fde3cf797d77d1e460f50ed60998a89ce10301"
+  },
+  "test_toothbrush": {
+   "n": 42,
+   "sha256": "1a96b3beec31a7cab534c95c01b567f74ed12d89db8d427e3974fcc2e7d57b09",
+   "source": "calm02/toothbrush_test.pt sha256:dda9ea268bfe391bef6c706466d5f9e2a3c95c502e31cbf2b9830f7d83b7161f"
+  },
+  "test_transistor": {
+   "n": 100,
+   "sha256": "789cdca4609831b45d2a4b7317229252cf3b3f2464d4123b53464bc4175261a5",
+   "source": "calm02/transistor_test.pt sha256:0c7dfb7ec15e85a7d826165e0d92c1f8c1e51cd6fd88811865c9296a1cb48dcc"
+  },
+  "test_wood": {
+   "n": 79,
+   "sha256": "9d1731e4ec0aee689bfdf44aceb6459149a21e0514de6e6d07f14274eb95d330",
+   "source": "calm02/wood_test.pt sha256:040e46f1594eb0f91ec1d4d515e52cee42ac65bf038279f56d4256e7f3241442"
+  },
+  "test_zipper": {
+   "n": 151,
+   "sha256": "025377325d2fd520419be7dd2429e229ea061944dad2e386cf002c621b4e1f8f",
+   "source": "calm02/zipper_test.pt sha256:bdc4d1c77a9632a57c22d98fe81e020f1006db044dfb6a029c3b20bc731276dc"
+  },
+  "train_bottle": {
+   "n": 150,
+   "sha256": "72851978c961715550adb430258c57a2c06cc24011213a75958e9fb52fd9d3c3",
+   "source": "calm02/bottle_train.pt sha256:d0423d8a8b31e5715859c155b7c124bcd052660784143037c7079599085ae263"
+  },
+  "train_cable": {
+   "n": 224,
+   "sha256": "6e4bb9872e15dbed76bf2be7bd0e3935e66382b1b627181ae60096b60395d53a",
+   "source": "calm02/cable_train.pt sha256:5e65d1d079051a0630520f2baf720a1cd55e38951a5977ef55b59a8a70a7a8fd"
+  },
+  "train_capsule": {
+   "n": 219,
+   "sha256": "023d89fc1ada6b0bf9943fe9f0a6d2b9f99e3a75562a3f029f9a7b25dc03abc1",
+   "source": "calm02/capsule_train.pt sha256:ce2e3021f304907b1f71de938688cccc540f24cdc034abceaa565496f357afaf"
+  },
+  "train_carpet": {
+   "n": 100,
+   "sha256": "7ab50b9114a5fa65c913f3c03901cb3411c3ad2023113844570753e238b8a976",
+   "source": "calm02/carpet_train.pt sha256:cc367e82c41b482b9b3b55623d6e693b77f04f0379e36471e86a69ea9b7562a7"
+  },
+  "train_grid": {
+   "n": 264,
+   "sha256": "2974c15757acc3a0d634924388817c2ad2ea04750abffd732a7f62c67db3ada0",
+   "source": "calm02/grid_train.pt sha256:3612117fd2fad69e6faa059c98fcdf53707d181a8e089b1226f118c42ccfdda1"
+  },
+  "train_hazelnut": {
+   "n": 100,
+   "sha256": "702cb62e98f9305ae8fdb97dc3729bd30be4c7bea0eb3fe0807cb9932b782e84",
+   "source": "calm02/hazelnut_train.pt sha256:19dddedf6341eaedc79394d16b2418400073ea6faddd51a8a402a5f1bed39a3c"
+  },
+  "train_leather": {
+   "n": 245,
+   "sha256": "6a87f479e838333a924de2fb948f7960e6c8535ba86141c5129f6b869d79a759",
+   "source": "calm02/leather_train.pt sha256:e2861a928a63e66a2b1405fcbadd2428d8692e659c05ba67671ddefeac982e2b"
+  },
+  "train_metal_nut": {
+   "n": 220,
+   "sha256": "ba325d9b05e83f96451ecf48917f8ad4e819872988a741f8643605c3da39d680",
+   "source": "calm02/metal_nut_train.pt sha256:ff3e7f22efa1ef91c3f28169c56f69554bf0d86818c66f4001e6acef071c8389"
+  },
+  "train_pill": {
+   "n": 267,
+   "sha256": "d2b7e2e1f2a6ba42939b0f34a32bf7cd5c6696b96fa4982b436bf5813ec634f3",
+   "source": "calm02/pill_train.pt sha256:cc81c3dbaa943390121a1a25b6f334e89f328d999e50f433f5c3962d5893155c"
+  },
+  "train_screw": {
+   "n": 320,
+   "sha256": "1fc205223c12fe51de78bf23013bdbf5e6a5d99ae7a00acc5cf66b0433a3b48b",
+   "source": "calm02/screw_train.pt sha256:8b532824beacefdec922eb2445d0589e60c4c990ea4fe2202055c7f68b9d2bfe"
+  },
+  "train_tile": {
+   "n": 230,
+   "sha256": "9447aedf57a59b285320b7f5f0d66fcd56d1371ddd6c586c13b073e89a89ab73",
+   "source": "calm02/tile_train.pt sha256:fc19191e0aa103e3831a9168dc41e26c482a7280cd1907cf0122713c916808d7"
+  },
+  "train_toothbrush": {
+   "n": 60,
+   "sha256": "30b39abe4bdb3656f81811f7a1a1f2b8541f85d96cb23c0c71df81e9d147c58d",
+   "source": "calm02/toothbrush_train.pt sha256:4a31b3861b5cf4dcff96928e22657f3fa6591333c137fa83f370d6f3fe732390"
+  },
+  "train_transistor": {
+   "n": 213,
+   "sha256": "b8e2b39cf8935e0d29e9c1a8907d950d6468a53dbbb22e60f3acb54125d31988",
+   "source": "calm02/transistor_train.pt sha256:6386f7de6651cfadc87dd3139be5e2bb72faf2c3f7f0daa9788fb3d40ce676cc"
+  },
+  "train_wood": {
+   "n": 247,
+   "sha256": "b29719c18af882c1270f18971500e95d25cb768d7dc5d900472df4548ece3611",
+   "source": "calm02/wood_train.pt sha256:6da6f9129575b7d78323b4c1f724c80b2b019a39e58557cfbbedae94ca95f78d"
+  },
+  "train_zipper": {
+   "n": 240,
+   "sha256": "a0f50bc340f3f831b6d0c1def47f1c6ce33918b843459c4a535dfe1b09f1afc4",
+   "source": "calm02/zipper_train.pt sha256:1962da32dd26272f43d9297f7e7a56f0d2d55502f101f372afdcf5afadb17003"
+  }
+ },
+ "note": "exact FP32 row subsets of the frozen CALM-02 ViT-B/8 layer-9 cache",
+ "utc": "2026-11-06T16:53:24.619284+00:00"
+}

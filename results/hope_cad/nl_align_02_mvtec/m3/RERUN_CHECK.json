@@ -1,0 +1,8 @@
+{
+ "bitwise": true,
+ "max_abs_diff": 0.0,
+ "pass": true,
+ "reference": "965738a348faa38399f6ea1126638a3bc5a0c36517db2c920234cd4d3088f133",
+ "seconds": 740.2461584650009,
+ "utc": "2026-11-05T02:52:52.260361+00:00"
+}

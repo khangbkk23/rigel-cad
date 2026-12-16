@@ -1,0 +1,817 @@
+{
+  "protocol_md": {
+    "match": true,
+    "pin": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+    "sha256": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622"
+  },
+  "byte_budget_dry_run": {
+    "c_bytes": 1941285,
+    "chosen_count": 632,
+    "e_bytes": 1942660,
+    "method": "minimize |serialized_E(n) - serialized_C(2500)| over integer n",
+    "ratio": 1.0007082937332745
+  },
+  "cache_rows": {
+    "cache_files": {
+      "bottle": {
+        "bytes": 503408225,
+        "path": "results/hope_cad/frozen_features_v1/clean/bottle_train.pt",
+        "rows": 209,
+        "sha256": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3"
+      },
+      "carpet": {
+        "bytes": 674421025,
+        "path": "results/hope_cad/frozen_features_v1/clean/carpet_train.pt",
+        "rows": 280,
+        "sha256": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179"
+      },
+      "hazelnut": {
+        "bytes": 941779823,
+        "path": "results/hope_cad/frozen_features_v1/clean/hazelnut_train.pt",
+        "rows": 391,
+        "sha256": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180"
+      }
+    },
+    "checked_rows": 409,
+    "path_and_content_match": true,
+    "witness_rows": 59,
+    "writer_rows": 350
+  },
+  "checkpoint": {
+    "bytes": 343282995,
+    "expected_bytes": 343282995,
+    "expected_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+    "match": true,
+    "path": "checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+    "sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415"
+  },
+  "environment": {
+    "cuda_available": true,
+    "deterministic_algorithms": false,
+    "gpu": {
+      "name": "deferred",
+      "note": "G0 records availability only; full device/memory probe is deferred to G2 preflight so protocol locking does not create a CUDA context"
+    },
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "python": "3.11.17",
+    "timm": "1.0.30",
+    "torch": "2.10.0+cu126",
+    "torch_cuda": "12.6",
+    "torch_threads": 6
+  },
+  "feature_cache": {
+    "bottle": {
+      "bytes": 503408225,
+      "path": "results/hope_cad/frozen_features_v1/clean/bottle_train.pt",
+      "rows": 209,
+      "sha256": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3"
+    },
+    "carpet": {
+      "bytes": 674421025,
+      "path": "results/hope_cad/frozen_features_v1/clean/carpet_train.pt",
+      "rows": 280,
+      "sha256": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179"
+    },
+    "hazelnut": {
+      "bytes": 941779823,
+      "path": "results/hope_cad/frozen_features_v1/clean/hazelnut_train.pt",
+      "rows": 391,
+      "sha256": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180"
+    }
+  },
+  "feature_geometry": {
+    "cache_metadata": {
+      "bottle": {
+        "block_index": 8,
+        "checkpoint_path": "./checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+        "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+        "cls_removed": true,
+        "feature_normalization": "none",
+        "feature_shape_per_image": [
+          784,
+          768
+        ],
+        "image_size": 224,
+        "layer_indexing": "one_based",
+        "layer_number": 9,
+        "model_name": "vit_base_patch8_224",
+        "patch_size": 8,
+        "preprocessing": {
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "resize": [
+            224,
+            224
+          ],
+          "resize_rule": "PIL direct square bilinear",
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ]
+        },
+        "pretraining": "ImageNet-21k compatibility metadata"
+      },
+      "carpet": {
+        "block_index": 8,
+        "checkpoint_path": "./checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+        "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+        "cls_removed": true,
+        "feature_normalization": "none",
+        "feature_shape_per_image": [
+          784,
+          768
+        ],
+        "image_size": 224,
+        "layer_indexing": "one_based",
+        "layer_number": 9,
+        "model_name": "vit_base_patch8_224",
+        "patch_size": 8,
+        "preprocessing": {
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "resize": [
+            224,
+            224
+          ],
+          "resize_rule": "PIL direct square bilinear",
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ]
+        },
+        "pretraining": "ImageNet-21k compatibility metadata"
+      },
+      "hazelnut": {
+        "block_index": 8,
+        "checkpoint_path": "./checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+        "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+        "cls_removed": true,
+        "feature_normalization": "none",
+        "feature_shape_per_image": [
+          784,
+          768
+        ],
+        "image_size": 224,
+        "layer_indexing": "one_based",
+        "layer_number": 9,
+        "model_name": "vit_base_patch8_224",
+        "patch_size": 8,
+        "preprocessing": {
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "resize": [
+            224,
+            224
+          ],
+          "resize_rule": "PIL direct square bilinear",
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ]
+        },
+        "pretraining": "ImageNet-21k compatibility metadata"
+      }
+    },
+    "capture": "block 8 output / layer 9 / CLS removed / no normalization / no projection",
+    "dim": 768,
+    "dtype": "float32",
+    "patch_grid": [
+      28,
+      28
+    ]
+  },
+  "git": {
+    "branch": "dikhang_space",
+    "diff_stat": [],
+    "head": "4cd6bcb30f8fc65db31346df368f5c2c5e19187a",
+    "head_subject": "update npim",
+    "status_short": [
+      "?? exps/khang/csg00/",
+      "?? exps/khang/csg01/",
+      "?? exps/khang/npim_cad/forensic/",
+      "?? exps/khang/npim_cad/uncertainty/",
+      "?? scripts/exps/npim_cad/npim01_evaluate.py"
+    ]
+  },
+  "historical_hashes": {
+    "PROTOCOL.local.md": "95e561e425e712953785d7e1d4beb3ab132cc995cc2aa1d5c32523ef8b25c41f",
+    "PROTOCOL.md": "b88393815586295209c2704a6e16262730f2aba4000a6904b7c5c6d2b65ed622",
+    "protocols/reports/task_cs_lrnsm_01_compact_support.md": "3900accbe1557680e7dea131095ec7ed2a8c16f37ae83cc497cf7d6694e1b12e",
+    "protocols/reports/task_csg00_compact_geometry.md": "4858d577c98d8e431f7c9fac613a688d4a427bafa514f1590bd2582c03f8580c",
+    "protocols/reports/task_npim_01_real_anomaly_dev.md": "98c06b85e7fd9379b581dda020bd3502981df5b0a34dab5957688a3bc78a68d5",
+    "protocols/reports/task_npim_02_forensic.md": "37c215dd322929c361ca76ef6e8aaf3c10ee693e90ea6927c3a559ab685cc3d0",
+    "protocols/reports/task_npim_03_uncertainty.md": "bd500181e4900f061cf8def00a91ef8033548e4f30fc4d5851b01835916aafc0",
+    "protocols/reports/task_p_p1_anomaly_signal_validation.md": "563f8705a3db249f727ea1256a76b505710eaf48d60ec63beb80fa079dab4bc1",
+    "protocols/CSG00_current_task.md": "0e89ba5869c6124abfd50baacfdfd646b5c9bc4a5eaec67323e53aa0f52a8b80",
+    "protocols/task_csg01_distance_preserving_compression.md": "5bdb900d7e422b1125df7e783db14905e6e9ef1d9dae2830c5416ba5274ed1f7",
+    "checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+    "results/hope_cad/csg00/csg00_g0g2_20261021_r3/G0_LOCK.json": "984cb47122f7d2323cb064afb3ad9b152efe19fcc48c978587fd08390b6808fb",
+    "results/hope_cad/csg00/csg00_g0g2_20261021_r3/G2_SEAL.json": "b72e39e9a9b2861fd417217767833b0aa49eb63bf9c51ab9896e3612875a1a2b",
+    "results/hope_cad/frozen_features_v1/clean/bottle_train.pt": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+    "results/hope_cad/frozen_features_v1/clean/carpet_train.pt": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+    "results/hope_cad/frozen_features_v1/clean/hazelnut_train.pt": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180",
+    "results/hope_cad/frozen_features_v1/source_manifest.json": "bfa2a454b6d121cfd711f98c40ebba030e9308483ea9c9c4e3e872d85e3b54b7",
+    "results/hope_cad/task_p/p0c/protocol_resolved.json": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+    "results/hope_cad/task_p/p1/protocol_resolved.json": "11c1cc03b20cb1f79a6e8b7e472bb6f44758b43046b61043368ea11b4ce1e08f"
+  },
+  "locked_utc": "2026-10-21T18:14:03Z",
+  "no_anomaly_attestation": "G0 read only PROTOCOL.md, task/report metadata, the P0c normal stream protocol, normal train/good identities and the frozen normal feature cache. No MVTec test image, ground-truth mask, anomaly label, consumed DEV anomaly or sealed confirmation payload was opened, hashed or decoded.",
+  "normal_only_guard": {
+    "cases": {
+      "bottle/ground_truth/crack/000_mask.png": "denied: CSG-00 default-deny: identity not whitelisted: 'bottle/ground_truth/crack/000_mask.png'",
+      "bottle/test/crack/000.png": "denied: CSG-00 default-deny: identity not whitelisted: 'bottle/test/crack/000.png'",
+      "bottle/train/good/000.png": "allowed",
+      "carpet/test/good/000.png": "denied: CSG-00 default-deny: identity not whitelisted: 'carpet/test/good/000.png'"
+    },
+    "passed": true
+  },
+  "p0c_protocol": {
+    "expected": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+    "match": true,
+    "sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182"
+  },
+  "protocol": {
+    "arms": {
+      "A": {
+        "name": "FULL_SPATIAL_NN_REFERENCE",
+        "role": "empirical reference, not a Pixel-AP upper bound",
+        "score": "min unsquared Euclidean distance in the query bin",
+        "support": "all causal writer-prefix descriptors in the bin"
+      },
+      "B": {
+        "count": 2500,
+        "extra_quota_rule": "all bins have exactly 16*t causal descriptors, so the largest-candidate-count tie always resolves to the lowest bin index; the extra descriptor is bin 0 for B/C/D, and bins 0..43 receive +1 for E",
+        "fps_exclude": "selected candidates are masked out of subsequent argmax",
+        "fps_init": "descriptor closest to the bin mean (medoid); ties -> lowest candidate index",
+        "fps_tie": "argmax over min-distance-to-selected; ties -> lowest candidate index",
+        "name": "SELECTED_FP32_SUPPORT",
+        "quotas": [
+          52,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        "selection": "deterministic farthest-first (FPS)",
+        "storage": "float32 descriptors + int32 per-bin counts/offsets"
+      },
+      "C": {
+        "count": 2500,
+        "name": "SELECTED_UINT8_SUPPORT",
+        "quantizer": "per-vector affine min/max: xmin=min(x), xmax=max(x), step=(xmax-xmin)/255; q=clamp(rint((x-xmin)/step),0,255) with round-half-to-even (numpy.rint); xhat=xmin+step*q; xmin and step stored as float32 and used in decode; constant vectors use step=0, q=0, xhat=xmin",
+        "selection": "exact same identities and order as Arm B",
+        "storage": "uint8[768] + float32 xmin + float32 step + counts/offsets"
+      },
+      "D": {
+        "count": 2500,
+        "name": "RANDOM_UINT8_SUPPORT",
+        "priority": "splitmix64((seed + global_descriptor_id * GOLDEN) mod 2^64); smallest priority first; ties by global descriptor id",
+        "quantizer": "per-vector affine min/max: xmin=min(x), xmax=max(x), step=(xmax-xmin)/255; q=clamp(rint((x-xmin)/step),0,255) with round-half-to-even (numpy.rint); xhat=xmin+step*q; xmin and step stored as float32 and used in decode; constant vectors use step=0, q=0, xhat=xmin",
+        "quotas": [
+          52,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        "seed": 20261022,
+        "selection": "deterministic hash-random priority",
+        "storage": "same schema as C"
+      },
+      "E": {
+        "count": 632,
+        "name": "BYTE_MATCHED_SELECTED_FP32",
+        "note": "C vs E is a storage-efficiency trade-off, not a pure quantization ablation",
+        "quotas": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "selection": "same deterministic FPS policy as B with fewer descriptors",
+        "storage": "float32 descriptors + counts/offsets"
+      }
+    },
+    "byte_budget": {
+      "c_bytes": 1941285,
+      "chosen_count": 632,
+      "e_bytes": 1942660,
+      "method": "minimize |serialized_E(n) - serialized_C(2500)| over integer n",
+      "ratio": 1.0007082937332745
+    },
+    "data": {
+      "boundaries": [
+        100,
+        200,
+        300,
+        350
+      ],
+      "eligible_witness_prefix": {
+        "100": 19,
+        "200": 39,
+        "300": 59,
+        "350": 59
+      },
+      "role": "MVTec AD v1 train/good normal identities only",
+      "stream_source": "results/hope_cad/task_p/p0c/protocol_resolved.json",
+      "stream_source_sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+      "witness_blocks": [
+        [
+          "bottle",
+          19
+        ],
+        [
+          "carpet",
+          20
+        ],
+        [
+          "hazelnut",
+          20
+        ]
+      ],
+      "witnesses": 59,
+      "writer_blocks": [
+        [
+          "bottle",
+          100
+        ],
+        [
+          "carpet",
+          100
+        ],
+        [
+          "hazelnut",
+          100
+        ],
+        [
+          "bottle",
+          50
+        ]
+      ],
+      "writer_events": 350
+    },
+    "evaluation": {
+      "bootstrap": {
+        "ci": [
+          2.5,
+          97.5
+        ],
+        "other_boundaries_replicates": 2000,
+        "resampling": "whole images, category-stratified, paired",
+        "seed": 20261022,
+        "t350_replicates": 10000
+      },
+      "boundaries": [
+        100,
+        200,
+        300,
+        350
+      ],
+      "categories": [
+        "bottle",
+        "carpet",
+        "hazelnut"
+      ],
+      "comparisons": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "C",
+          "B"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "E",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "C",
+          "E"
+        ]
+      ],
+      "top_fractions": [
+        0.01,
+        0.05
+      ],
+      "witness_eligibility": "category must have appeared by the boundary"
+    },
+    "feature": {
+      "backbone": "vit_base_patch8_224 (timm), ImageNet-21k augreg",
+      "capture": "block 8 output (zero-based) = layer 9 (one-based), before final backbone normalization; CLS removed",
+      "checkpoint": "checkpoints/cadic/vit_base_patch8_224_augreg_in21k_state_dict.pth",
+      "checkpoint_bytes": 343282995,
+      "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+      "dim": 768,
+      "dtype": "float32",
+      "grid": [
+        28,
+        28
+      ],
+      "post_normalization": "none",
+      "preprocessing": "PIL direct square bilinear 224x224, uint8/255, mean (0.485,0.456,0.406), std (0.229,0.224,0.225)",
+      "projection": "none"
+    },
+    "gates": {
+      "memory_efficiency": {
+        "C_D_same_cardinality_and_schema": true,
+        "C_vs_D_byte_ratio": [
+          0.95,
+          1.05
+        ],
+        "C_vs_E_byte_ratio": [
+          0.95,
+          1.05
+        ],
+        "category_loss_max": 0.1,
+        "co_primary_endpoint": "top-5% patch precision against Arm A (macro)",
+        "meaningful_advantage_min": 0.05,
+        "meaningful_advantage_rule": "C - competitor >= 0.05 on primary or co-primary, paired whole-image bootstrap 95% CI lower > 0, and no category loss > 0.10 on the chosen endpoint",
+        "primary_endpoint": "image-max Spearman against Arm A (macro)"
+      },
+      "quantization_C_vs_B": {
+        "image_max_spearman_min_each_category": 0.99,
+        "note": "every observed |s_C-s_B| must be <= delta_bin + QUANT_TOL; a violation beyond numerical tolerance is an integrity failure, not a tuning signal",
+        "observed_error_within_delta": true,
+        "tail5_mean_abs_error_max_factor": 2.0,
+        "top5_precision_min": 0.95
+      },
+      "selection_B_vs_A": {
+        "image_max_spearman_min_each_category": 0.8,
+        "report_epsilon_usefulness": true,
+        "top5_precision_min": 0.65
+      }
+    },
+    "run_id": "csg01_g0g2_20261022",
+    "schema": "csg01_protocol_v1",
+    "scoring": {
+      "image": "max over 784 patch scores",
+      "orientation": "high = more anomalous; unsquared Euclidean distance",
+      "patch": "min unsquared Euclidean distance inside the query bin",
+      "precision": "CPU float64 canonical; CUDA float32 candidates + float64 winner recompute",
+      "ties": "deterministic first-index minimum; stable top-k order"
+    },
+    "spatial": {
+      "bin": "b(p)=(row//4)*7+(col//4), p=28*row+col",
+      "bins": 49,
+      "eligibility": "all primary arms use only descriptors from the query patch's bin",
+      "global_diagnostic": "report-only; never a primary arm",
+      "tokens_per_bin": 16
+    },
+    "stop_criteria": [
+      "G0 integrity, stream identity, feature provenance or historical-hash failure",
+      "any G1 test failure",
+      "theoretical inequality violation beyond QUANT_TOL (implementation/mathematical failure)",
+      "non-finite score, selected identity or quantization value",
+      "C/D or C/E persistent-byte ratio outside [0.95, 1.05]",
+      "FPS selection infeasible within the preregistered resource cap",
+      "CPU/CUDA score parity max abs difference > 1.0e-3",
+      "any anomaly, test, ground-truth, sealed or consumed-DEV payload access"
+    ]
+  },
+  "quota_vectors": {
+    "B": [
+      52,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "E": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "run_id": "csg01_g0g2_20261022",
+  "schema": "csg01_g0_lock_v1",
+  "source_hashes": {
+    "exps/khang/csg01/contract.py": "fc7dcacdc694f0d2fd60e1d1d60d9bef8b459005f53560f108ea80d452e4c622",
+    "exps/khang/csg01/diagnostics.py": "16d09919443a714bb50a57658e5d35f442080d67322d772a8da5db9040de4b3d",
+    "exps/khang/csg01/g0.py": "e5142613017bbe281ee4878f68638fb905d50129b991d601b2b3ca4ca4abbb7d",
+    "exps/khang/csg01/g3_design.py": "3fe2e954e416e47540f240ecf54ada0da262304df140fc0bd09ed407e6ab4d4c",
+    "exps/khang/csg01/quantize.py": "56f07f731ecfbe1618178d09352add5c547f0a3ba52236114de99a21a44214a4",
+    "exps/khang/csg01/run.py": "3d7b1b56a669dadb1b7e68f844cc52662b8fee8f013abb2f19a4dfb6aa4fd129",
+    "exps/khang/csg01/scoring.py": "5ea7779cf05c3b5bb9e64ac7a48fbe752e1301f9bc4b8a3571ce72d6476e8805",
+    "exps/khang/csg01/select.py": "2037a9cc917300e4b83f845d5c41ca3b732b8b24ff3d00889ec6169a95bb7470",
+    "exps/khang/csg01/test_g3_design.py": "65383c9df22e252452e44d62dc49d36083636348ca4dd99856eaf011dd2cf9e5",
+    "exps/khang/csg01/test_math_bounds.py": "5a534e765728de48c06e98afa15bdd1a905497461190c30971ef2b2bb0e778cc",
+    "exps/khang/csg01/test_metrics_and_decision.py": "af691b5cebc92de7175ba4b5b555f419e759c08baaadc01816655dd39742ba44",
+    "exps/khang/csg01/test_selection_quantization.py": "0c2f0045cb4de45716352dd3e695df27c1c624894759eb5788ea1f82b071b332",
+    "exps/khang/csg01/test_state_and_integrity.py": "6ef32ffec4a0b734302a7345f82ed4eb6519ea88de65eb6540414bd564db0c26"
+  },
+  "stream": {
+    "distinct_writer_contents": 350,
+    "distinct_writer_paths": 350,
+    "schedule": {
+      "100": {
+        "categories_seen": [
+          "bottle"
+        ],
+        "eligible_witness_prefix": 19,
+        "eligible_witnesses_by_category": {
+          "bottle": 19,
+          "carpet": 0,
+          "hazelnut": 0
+        }
+      },
+      "200": {
+        "categories_seen": [
+          "bottle",
+          "carpet"
+        ],
+        "eligible_witness_prefix": 39,
+        "eligible_witnesses_by_category": {
+          "bottle": 19,
+          "carpet": 20,
+          "hazelnut": 0
+        }
+      },
+      "300": {
+        "categories_seen": [
+          "bottle",
+          "carpet",
+          "hazelnut"
+        ],
+        "eligible_witness_prefix": 59,
+        "eligible_witnesses_by_category": {
+          "bottle": 19,
+          "carpet": 20,
+          "hazelnut": 20
+        }
+      },
+      "350": {
+        "categories_seen": [
+          "bottle",
+          "carpet",
+          "hazelnut"
+        ],
+        "eligible_witness_prefix": 59,
+        "eligible_witnesses_by_category": {
+          "bottle": 19,
+          "carpet": 20,
+          "hazelnut": 20
+        }
+      }
+    },
+    "stream_digest": "208ba69c0f7fee1976b87e9beaf81ad91735463f2fe199f423f0d557b9b267d4",
+    "witness_digest": "ffa1f51e8457e93ff501db674156ab6f64020432a7c6dc4ce0f4de3154375ed7",
+    "witnesses": 59,
+    "writer_events": 350,
+    "writer_witness_content_disjoint": true,
+    "writer_witness_path_disjoint": true
+  },
+  "task_record": {
+    "path": "protocols/task_csg01_distance_preserving_compression.md",
+    "sha256": "5bdb900d7e422b1125df7e783db14905e6e9ef1d9dae2830c5416ba5274ed1f7"
+  }
+}

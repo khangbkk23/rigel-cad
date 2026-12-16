@@ -1,0 +1,138 @@
+{
+  "branch": "dikhang_space",
+  "constants": {
+    "eps_abs": 1e-08,
+    "rho": 0.1,
+    "tau": 0.01
+  },
+  "created_utc": "2026-10-21T04:10:39Z",
+  "data_access": {
+    "anomaly_images": false,
+    "dev_records": false,
+    "masks": false,
+    "normal_probes_only": true,
+    "sealed": false,
+    "writer_stream": false
+  },
+  "head": "4cd6bcb30f8fc65db31346df368f5c2c5e19187a",
+  "lineage": {
+    "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+    "protocol_sha256": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
+    "state_file_sha256": {
+      "C1@100": "159f834563391df8ccfe2675496f7bfcfecd1c79f0b3c4e123461ecdc135f1f6",
+      "C1@200": "c3f780dc88f180b887255f9ee6d6677c58c4875e7ff8d0dc067ef204322683dc",
+      "C1@300": "8376713e0cd952736067d4234dc3bbf2a4bcdff27df1e6c4fbdd2c5fb34de993",
+      "C1@350": "0422b417df7cf24c57674ef8ef33925e35698ebb98779edf1e98de8430b50c3e",
+      "C2@100": "6df5e6cfd413be03a347e369dd37adcf38429ed7385458ed0b6c5bca689d84e3",
+      "C2@200": "5428672189575f9749f3c46c325658e9f40932522a80834d7c914c72c7edd7ea",
+      "C2@300": "00aa754b13867302d0e146a36ccd08add2e7c4c557988a1d36ff4e19d7d88766",
+      "C2@350": "599ff8fc4a749c25fe4938afa001a9a6740d11ec649b830705b7fe4644b0380a",
+      "C3@100": "df8699c56f0a76c76f83d9c4f548c0c07ec8158a135842b00d910c6406f554e5",
+      "C3@200": "8af71237794ce4b19894a18eb96d045538ca91c3e2216f32421094a4c4d05417",
+      "C3@300": "02ca0adbc4d60576d5b6dbc36205094a0e662ce4c762ff0a60a14dbf17162e7c",
+      "C3@350": "be03f5c06ea9054d5d95661d74b542eaada0d11a2afab57b48772b31272c3d1b"
+    }
+  },
+  "probe_audit": {
+    "all_train_good": true,
+    "category_split_counts": {
+      "bottle:fit": 9,
+      "bottle:witness": 10,
+      "carpet:fit": 10,
+      "carpet:witness": 10,
+      "hazelnut:fit": 10,
+      "hazelnut:witness": 10
+    },
+    "dev_sealed_disjoint_prior_audit": "verified in NPIM-01; probes are train/good, DEV/sealed are test/",
+    "fit_witness_by_boundary": {
+      "100": {
+        "categories": [
+          "bottle"
+        ],
+        "fit": 9,
+        "witness": 10
+      },
+      "200": {
+        "categories": [
+          "bottle",
+          "carpet"
+        ],
+        "fit": 19,
+        "witness": 20
+      },
+      "300": {
+        "categories": [
+          "bottle",
+          "carpet",
+          "hazelnut"
+        ],
+        "fit": 29,
+        "witness": 30
+      },
+      "350": {
+        "categories": [
+          "bottle",
+          "carpet",
+          "hazelnut"
+        ],
+        "fit": 29,
+        "witness": 30
+      }
+    },
+    "prior_exposure": "the 59 probes were used read-only for NPIM-00 normal telemetry; they are not fresh confirmation",
+    "probe_count": 59,
+    "source_protocol": "results/hope_cad/task_p/p0c/protocol_resolved.json",
+    "source_protocol_sha256": "0090f697518587e51eda91a3bd5def44b5ceb2c572b49eb75f5b9a0dfd4fb182",
+    "split_digest": "cd48133d885383bcfb9d9026327293cc2d4416b91cc884d5b49fc822527c10bf",
+    "writer_disjoint": true
+  },
+  "resource": {
+    "calibration_seconds": 23.889960991000407,
+    "device": "cuda",
+    "encode_seconds": 8.343041840998922,
+    "encoded_images": 59,
+    "gpu_peak_allocated_bytes": 394156032,
+    "gpu_peak_reserved_bytes": 446693376,
+    "peak_rss_kib": 2070596
+  },
+  "rng_after": "4c0e35ff3a26e2e0d0bae83088272fbafc3b07f054ff23e51fabfd7f71e7c8ab",
+  "rng_before": "4c0e35ff3a26e2e0d0bae83088272fbafc3b07f054ff23e51fabfd7f71e7c8ab",
+  "run_id": "npim03_calib_20261021_r1",
+  "schema": "npim03_manifest_v1",
+  "source_sha256": {
+    "exps/khang/npim_cad/uncertainty/calibrate.py": "ac7eda7396c3a51354d0efafcb5538da0efb7349504b9ab12c8e5251f218633e",
+    "exps/khang/npim_cad/uncertainty/cohort.py": "8e04ae7fbee2fb06cc84f98f5a86431bd70cfca33b96c1a0b290d90aea692db9",
+    "exps/khang/npim_cad/uncertainty/math_contract.py": "bb181d23813cf5dea344a6a0f9cc6f6a66ef934c310525524237b659b103b9f9",
+    "exps/khang/npim_cad/uncertainty/moments.py": "4ffd0389f3166cb9b31711c8b8f5b791d11acebd9f953bcc71c4d95fd166d262",
+    "exps/khang/npim_cad/uncertainty/readout.py": "be590da49b84d5845f466901dd0c5d9a739a74f47d59644e2268187a4e3d942b"
+  },
+  "state_hashes_after": {
+    "C1@100": "c6917e021ad46e5167fa928cb3e7dad0b05d5987af8d447e15f5b50e1054aebe",
+    "C1@200": "8dea3c124ec85ee6ecc59ef3e6c031b6e6963d17239c70999b77d81e5a4f7e20",
+    "C1@300": "b5fc53f0bbf1a8fdcf6abeeea509f244bf9da5783a112f9e26a1d660aa254e83",
+    "C1@350": "cac7cb82d8ed3c54683b1a7be5c0898a667018737615194671fce8f8c3b90222",
+    "C2@100": "f7a7c23ac3f0232361eefe7fd958e0ddc5c17baea94dc4af908234a93a34204e",
+    "C2@200": "69041a65ae25e4f7ee46312cce18472596b20cee5d058105c5f1214c402c6463",
+    "C2@300": "269a9bf4b742143a2de1cfd8a1a6afb0fae3ac3d1c114fca4b151ab576a1e9c4",
+    "C2@350": "2097d2d417ef3a963dff2cf0f593d8577ca172757a1dc97d25d7e210cf07359e",
+    "C3@100": "4f0952385b21bddae5da70c02368d68739dd1586a75139f99530ae62f90f1bef",
+    "C3@200": "5bc1a87335cfecc2af8b2c60bd4301c04091df4b242d9c9181af3ae04b50a0fc",
+    "C3@300": "80554fade42761da69421a2054c00b519c1342ddd4ee1c9dbfeb07145fbc680c",
+    "C3@350": "f3651beba2344d412445cfa35325b31ecbd6201c8124f57ea8d3b031f611fb97"
+  },
+  "state_hashes_before": {
+    "C1@100": "c6917e021ad46e5167fa928cb3e7dad0b05d5987af8d447e15f5b50e1054aebe",
+    "C1@200": "8dea3c124ec85ee6ecc59ef3e6c031b6e6963d17239c70999b77d81e5a4f7e20",
+    "C1@300": "b5fc53f0bbf1a8fdcf6abeeea509f244bf9da5783a112f9e26a1d660aa254e83",
+    "C1@350": "cac7cb82d8ed3c54683b1a7be5c0898a667018737615194671fce8f8c3b90222",
+    "C2@100": "f7a7c23ac3f0232361eefe7fd958e0ddc5c17baea94dc4af908234a93a34204e",
+    "C2@200": "69041a65ae25e4f7ee46312cce18472596b20cee5d058105c5f1214c402c6463",
+    "C2@300": "269a9bf4b742143a2de1cfd8a1a6afb0fae3ac3d1c114fca4b151ab576a1e9c4",
+    "C2@350": "2097d2d417ef3a963dff2cf0f593d8577ca172757a1dc97d25d7e210cf07359e",
+    "C3@100": "4f0952385b21bddae5da70c02368d68739dd1586a75139f99530ae62f90f1bef",
+    "C3@200": "5bc1a87335cfecc2af8b2c60bd4301c04091df4b242d9c9181af3ae04b50a0fc",
+    "C3@300": "80554fade42761da69421a2054c00b519c1342ddd4ee1c9dbfeb07145fbc680c",
+    "C3@350": "f3651beba2344d412445cfa35325b31ecbd6201c8124f57ea8d3b031f611fb97"
+  },
+  "stats_sha256": "08a290c1c53194ea5d6680cf47b06d0a4578324873511fe32729e8d056fb22c0"
+}

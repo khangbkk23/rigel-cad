@@ -1,0 +1,73 @@
+{
+ "tasks": {
+  "mpdd/bracket_black": {
+   "n_t": 224310,
+   "images": 289,
+   "weight_pooled": 0.32545155659891445,
+   "weight_uniform": 0.16666666666666666,
+   "trace_Ct": 0.3899532612662121,
+   "rel_fro_Ct_vs_pooled": 0.3013362218105882,
+   "whitened_trace_pooled": 0.7260695994615047,
+   "whitened_trace_uniform": 0.7390130348845162
+  },
+  "mpdd/bracket_brown": {
+   "n_t": 143589,
+   "images": 185,
+   "weight_pooled": 0.208333393787533,
+   "weight_uniform": 0.16666666666666666,
+   "trace_Ct": 0.3163945139897993,
+   "rel_fro_Ct_vs_pooled": 0.3472277629099685,
+   "whitened_trace_pooled": 0.5715651606166504,
+   "whitened_trace_uniform": 0.5720235082247199
+  },
+  "mpdd/bracket_white": {
+   "n_t": 85377,
+   "images": 110,
+   "weight_pooled": 0.1238735568978,
+   "weight_uniform": 0.16666666666666666,
+   "trace_Ct": 0.3626496570005698,
+   "rel_fro_Ct_vs_pooled": 0.431090593400923,
+   "whitened_trace_pooled": 0.6680232304808067,
+   "whitened_trace_uniform": 0.6551164439474787
+  },
+  "mpdd/connector": {
+   "n_t": 99348,
+   "images": 128,
+   "weight_pooled": 0.14414409185943092,
+   "weight_uniform": 0.16666666666666666,
+   "trace_Ct": 0.38388192389698816,
+   "rel_fro_Ct_vs_pooled": 0.462085541474509,
+   "whitened_trace_pooled": 0.7064777928276619,
+   "whitened_trace_uniform": 0.6950103521732071
+  },
+  "mpdd/metal_plate": {
+   "n_t": 41912,
+   "images": 54,
+   "weight_pooled": 0.06081015398410103,
+   "weight_uniform": 0.16666666666666666,
+   "trace_Ct": 0.4474487128721929,
+   "rel_fro_Ct_vs_pooled": 1.0471424519176589,
+   "whitened_trace_pooled": 0.8953073016055608,
+   "whitened_trace_uniform": 0.7987023894372407
+  },
+  "mpdd/tubes": {
+   "n_t": 94691,
+   "images": 122,
+   "weight_pooled": 0.13738724687222062,
+   "weight_uniform": 0.16666666666666666,
+   "trace_Ct": 0.4169218060765344,
+   "rel_fro_Ct_vs_pooled": 0.8578763758716059,
+   "whitened_trace_pooled": 0.828109001705916,
+   "whitened_trace_uniform": 0.7917067359668349
+  }
+ },
+ "T": 6,
+ "n_total": 689227,
+ "weight_max_over_min": 5.351927848826112,
+ "weight_effective_tasks": 4.807303415176664,
+ "trace_pooled": 0.37757261720456897,
+ "cond_pooled_shrunk": 26.452839176119728,
+ "eig_top10_share": 0.1891537481983833,
+ "rel_fro_uniform_vs_pooled_moment": 0.14222213809628462,
+ "rel_fro_W_uniform_vs_pooled": 0.03412207525093048
+}

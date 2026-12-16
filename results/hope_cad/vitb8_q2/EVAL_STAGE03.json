@@ -1,0 +1,47 @@
+{
+ "checkpoint_sha256": "0cef259c43dde011c7c7d22c6892a4b9e0ac8476b38025f7565acca8950ff4f4",
+ "lock_sha256": "00ca1d2e79f063f37258685c49844906538edd500a7c979ea7ea9530d62db9ff",
+ "macro_image_auroc": 0.9662604404802112,
+ "macro_pixel_ap": 0.5070436605138953,
+ "per_category": {
+  "bottle": {
+   "anomalous_image_score_mean": 0.9680628180503845,
+   "good_image_score_mean": 0.04952837899327278,
+   "good_image_score_q99": 0.08787008374929428,
+   "image_auroc": 0.9984126984126984,
+   "map_max": 1.6679497957229614,
+   "map_min": 0.0011134797241538763,
+   "map_std": 0.144712433218956,
+   "n": 83,
+   "n_anomalous": 63,
+   "pixel_ap": 0.8003884541069121
+  },
+  "cable": {
+   "anomalous_image_score_mean": 0.3464328348636627,
+   "good_image_score_mean": 0.1101219430565834,
+   "good_image_score_q99": 0.1400710940361023,
+   "image_auroc": 0.9737631184407796,
+   "map_max": 1.4464290142059326,
+   "map_min": 0.005947845987975597,
+   "map_std": 0.04826846718788147,
+   "n": 150,
+   "n_anomalous": 92,
+   "pixel_ap": 0.284114768570401
+  },
+  "capsule": {
+   "anomalous_image_score_mean": 0.07942229509353638,
+   "good_image_score_mean": 0.032847482711076736,
+   "good_image_score_q99": 0.047022998332977295,
+   "image_auroc": 0.926605504587156,
+   "map_max": 1.3715906143188477,
+   "map_min": 0.0019434437854215503,
+   "map_std": 0.01415158435702324,
+   "n": 132,
+   "n_anomalous": 109,
+   "pixel_ap": 0.43662775886437283
+  }
+ },
+ "seconds": 76.05903927399777,
+ "stage": 3,
+ "utc": "2026-11-06T17:44:27.588947+00:00"
+}

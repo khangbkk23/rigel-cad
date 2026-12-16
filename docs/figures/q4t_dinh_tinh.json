@@ -1,0 +1,99 @@
+{
+ "arms": [
+  "E",
+  "Q4T"
+ ],
+ "rule": "per dataset: category with the largest gain and the largest loss of Q4T over FP16 at 8 MiB (final AP); image (illustrative) = among visible defects (0.5-10 %) whose per-image AP differs by >= 0.1 in the direction of the category difference, the clearest map of the better arm",
+ "rows": [
+  {
+   "dataset": "mvtec",
+   "category": "capsule",
+   "chosen_as": "largest Q4T gain",
+   "category_delta_ap": 0.10254848003387451,
+   "image": "capsule/test/scratch/010.png",
+   "image_ap": {
+    "E": 0.7659675478935242,
+    "Q4T": 0.9278770685195923
+   },
+   "category_ap": {
+    "E": 0.47223448753356934,
+    "Q4T": 0.5747829675674438
+   }
+  },
+  {
+   "dataset": "mvtec",
+   "category": "tile",
+   "chosen_as": "largest Q4T loss",
+   "category_delta_ap": -0.005687296390533447,
+   "image": "tile/test/gray_stroke/000.png",
+   "image_ap": {
+    "E": 0.8510411381721497,
+    "Q4T": 0.787318229675293
+   },
+   "category_ap": {
+    "E": 0.7251074314117432,
+    "Q4T": 0.7194201350212097
+   }
+  },
+  {
+   "dataset": "visa",
+   "category": "cashew",
+   "chosen_as": "largest Q4T gain",
+   "category_delta_ap": 0.05165809392929077,
+   "image": "cashew/Data/Images/Anomaly/033.JPG",
+   "image_ap": {
+    "E": 0.5517072677612305,
+    "Q4T": 0.9144532084465027
+   },
+   "category_ap": {
+    "E": 0.651757001876831,
+    "Q4T": 0.7034150958061218
+   }
+  },
+  {
+   "dataset": "visa",
+   "category": "pcb2",
+   "chosen_as": "largest Q4T loss",
+   "category_delta_ap": -0.013550817966461182,
+   "image": "pcb2/Data/Images/Anomaly/040.JPG",
+   "image_ap": {
+    "E": 0.781466007232666,
+    "Q4T": 0.5300317406654358
+   },
+   "category_ap": {
+    "E": 0.41654568910598755,
+    "Q4T": 0.40299487113952637
+   }
+  },
+  {
+   "dataset": "mpdd",
+   "category": "bracket_brown",
+   "chosen_as": "largest Q4T gain",
+   "category_delta_ap": 0.052652597427368164,
+   "image": "bracket_brown/test/bend_and_parts_mismatch/001.png",
+   "image_ap": {
+    "E": 0.5955234169960022,
+    "Q4T": 0.7080428004264832
+   },
+   "category_ap": {
+    "E": 0.3831247091293335,
+    "Q4T": 0.43577730655670166
+   }
+  },
+  {
+   "dataset": "mpdd",
+   "category": "connector",
+   "chosen_as": "largest Q4T loss",
+   "category_delta_ap": -0.019401192665100098,
+   "image": "connector/test/parts_mismatch/011.png",
+   "image_ap": {
+    "E": 0.8789561986923218,
+    "Q4T": 0.7782278060913086
+   },
+   "category_ap": {
+    "E": 0.7666935920715332,
+    "Q4T": 0.7472923994064331
+   }
+  }
+ ]
+}

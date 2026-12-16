@@ -1,0 +1,37 @@
+{
+  "preprocess": {
+    "p50_ms": 78.19048450005539,
+    "p95_ms": 99.1143183500526,
+    "mean_ms": 78.57085000002826,
+    "n": 20
+  },
+  "encoder": {
+    "p50_ms": 30.60982699980741,
+    "p95_ms": 36.249028950169304,
+    "mean_ms": 31.34064724995369,
+    "n": 20
+  },
+  "detector": {
+    "p50_ms": 475.0513585001954,
+    "p95_ms": 554.3995230500741,
+    "mean_ms": 488.1768625500172,
+    "n": 20
+  },
+  "end_to_end": {
+    "p50_ms": 577.2599330000503,
+    "p95_ms": 677.9523305994417,
+    "mean_ms": 598.0883597999991,
+    "n": 20
+  },
+  "cuda_peak_bytes": 723061760,
+  "persistent_bytes": {
+    "shared_encoder": 343231488,
+    "shared_decoder": 245701632,
+    "archive": 50872320,
+    "policy": 3391760
+  },
+  "total_persistent_bytes": 643197200,
+  "serialized_deployment_bytes": 643577536,
+  "query_source": "first20 bottle/train/good; canonical 15-expert detector; batch1; three warmups",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

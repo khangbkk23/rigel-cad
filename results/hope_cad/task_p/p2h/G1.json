@@ -1,0 +1,231 @@
+{
+  "G3_untouched": true,
+  "details": {
+    "E_parameter_count": 165056,
+    "E_parity_cycles": 16,
+    "G3_seed_use": 0,
+    "finite_differences": [
+      {
+        "absolute_error": 8.435486646896822e-12,
+        "analytical": 6.932407317071893e-06,
+        "block": 0,
+        "cycles": 2,
+        "numerical": 6.93241575255854e-06,
+        "relative_error": 1.2168177656949593e-06
+      },
+      {
+        "absolute_error": 7.84161390487791e-12,
+        "analytical": 5.299751818619182e-06,
+        "block": 1,
+        "cycles": 2,
+        "numerical": 5.299743977005277e-06,
+        "relative_error": 1.4796190790158538e-06
+      },
+      {
+        "absolute_error": 4.690268684640628e-12,
+        "analytical": 2.0549574015073557e-05,
+        "block": 2,
+        "cycles": 2,
+        "numerical": 2.0549578705342242e-05,
+        "relative_error": 2.28241598131708e-07
+      },
+      {
+        "absolute_error": 3.192539921390968e-12,
+        "analytical": 5.507537439932228e-05,
+        "block": 3,
+        "cycles": 2,
+        "numerical": 5.50753775918622e-05,
+        "relative_error": 5.796673687921642e-08
+      },
+      {
+        "absolute_error": 1.5202348467536694e-11,
+        "analytical": -6.662693875163697e-05,
+        "block": 4,
+        "cycles": 2,
+        "numerical": -6.662695395398543e-05,
+        "relative_error": 2.2817114644076165e-07
+      },
+      {
+        "absolute_error": 2.866688142292087e-12,
+        "analytical": 0.00018362081568347937,
+        "block": 5,
+        "cycles": 2,
+        "numerical": 0.00018362081855016751,
+        "relative_error": 1.5611999581130674e-08
+      },
+      {
+        "absolute_error": 4.3044317313652896e-12,
+        "analytical": -6.5161807917129305e-06,
+        "block": 0,
+        "cycles": 4,
+        "numerical": -6.516176487281199e-06,
+        "relative_error": 6.605758601479455e-07
+      },
+      {
+        "absolute_error": 7.837054478141738e-12,
+        "analytical": -3.412516054067796e-05,
+        "block": 1,
+        "cycles": 4,
+        "numerical": -3.4125152703623485e-05,
+        "relative_error": 2.2965619366976432e-07
+      },
+      {
+        "absolute_error": 1.5202626484078774e-12,
+        "analytical": 0.0002707611786230903,
+        "block": 2,
+        "cycles": 4,
+        "numerical": 0.00027076118014335293,
+        "relative_error": 5.614773312787982e-09
+      },
+      {
+        "absolute_error": 6.021906680719804e-12,
+        "analytical": -4.14983154239364e-05,
+        "block": 3,
+        "cycles": 4,
+        "numerical": -4.149832144584308e-05,
+        "relative_error": 1.4511205443763854e-07
+      },
+      {
+        "absolute_error": 8.152902615174429e-12,
+        "analytical": 7.104250816127662e-05,
+        "block": 4,
+        "cycles": 4,
+        "numerical": 7.104251631417924e-05,
+        "relative_error": 1.1476089302804167e-07
+      },
+      {
+        "absolute_error": 1.0652792016563328e-11,
+        "analytical": 0.002269577153541016,
+        "block": 5,
+        "cycles": 4,
+        "numerical": 0.002269577142888224,
+        "relative_error": 4.693734249105716e-09
+      },
+      {
+        "absolute_error": 1.287566045976411e-12,
+        "analytical": 6.906107730424001e-06,
+        "block": 0,
+        "cycles": 16,
+        "numerical": 6.906109017990047e-06,
+        "relative_error": 1.8643870848583043e-07
+      },
+      {
+        "absolute_error": 2.3006306542727294e-11,
+        "analytical": -3.248181643407265e-05,
+        "block": 1,
+        "cycles": 16,
+        "numerical": -3.248183944037919e-05,
+        "relative_error": 7.082821336197924e-07
+      },
+      {
+        "absolute_error": 1.3036880094614931e-12,
+        "analytical": -2.4454328755594017e-05,
+        "block": 2,
+        "cycles": 16,
+        "numerical": -2.4454327451906007e-05,
+        "relative_error": 5.3311134502649954e-08
+      },
+      {
+        "absolute_error": 2.0045583248862187e-11,
+        "analytical": -0.0016155923133259265,
+        "block": 3,
+        "cycles": 16,
+        "numerical": -0.0016155922932803433,
+        "relative_error": 1.2407575279679008e-08
+      },
+      {
+        "absolute_error": 4.7959957755411634e-11,
+        "analytical": 0.0002216418084605038,
+        "block": 4,
+        "cycles": 16,
+        "numerical": 0.00022164176050054604,
+        "relative_error": 2.1638497758403743e-07
+      },
+      {
+        "absolute_error": 5.401904791535461e-11,
+        "analytical": 0.008314971809593211,
+        "block": 5,
+        "cycles": 16,
+        "numerical": 0.008314971755574163,
+        "relative_error": 6.496600247403287e-09
+      }
+    ],
+    "graph_break": {
+      "broken": 0.0,
+      "intact": 0.9926400000000001
+    },
+    "guard_fallback_lambda": 0.0,
+    "known_value_benefit": {
+      "acquisition_regression": 0.0,
+      "benefit": 0.19999999999999996,
+      "excess_E": 1.4499999999999997,
+      "lower": 0.19999999999999996,
+      "n": 10,
+      "paired_p": 0.0,
+      "passed": true,
+      "per_seed": [
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.19999999999999996
+      ],
+      "required_benefit": 0.0725,
+      "upper": 0.19999999999999996
+    },
+    "mid_window_resume_cycle": 6
+  },
+  "device": "cpu",
+  "passed": true,
+  "seconds": 5.080896334000045,
+  "tests": [
+    {
+      "error": null,
+      "seconds": 0.005386065000038798,
+      "status": "PASS",
+      "test": "metric_orientation"
+    },
+    {
+      "error": null,
+      "seconds": 1.9669700569999122,
+      "status": "PASS",
+      "test": "exact_E_and_zero_memory"
+    },
+    {
+      "error": null,
+      "seconds": 0.018423914999971203,
+      "status": "PASS",
+      "test": "bounds_guard_versions"
+    },
+    {
+      "error": null,
+      "seconds": 2.031317240999897,
+      "status": "PASS",
+      "test": "finite_difference_hypergradients"
+    },
+    {
+      "error": null,
+      "seconds": 0.0009774760000027527,
+      "status": "PASS",
+      "test": "cross_cycle_break"
+    },
+    {
+      "error": null,
+      "seconds": 1.0387467890000153,
+      "status": "PASS",
+      "test": "pass_parity_and_resume"
+    },
+    {
+      "error": null,
+      "seconds": 0.018524037000020144,
+      "status": "PASS",
+      "test": "causal_access_and_rng"
+    }
+  ],
+  "verdict": null
+}

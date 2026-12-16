@@ -1,0 +1,12 @@
+{
+ "deterministic": true,
+ "resume_bitwise": true,
+ "resume_energy_equal": true,
+ "file_bytes_after3": 2951666,
+ "payload_bytes_after3": 2949072,
+ "final_state_sig": [
+  "d918198537aa989945cbca62",
+  "81c98a8717d5d83f41217b20",
+  696192
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "2711": {
+  "1": {
+   "displacement_from_bottle_acq": 0.0
+  },
+  "2": {
+   "displacement_from_bottle_acq": 0.4669437275707618,
+   "loss_first50_last50": [
+    0.09718889120966195,
+    0.04148985393345356
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.47195163884315877,
+    "decoder.0": 0.5314690762170361,
+    "decoder.1": 0.414159051261884,
+    "decoder.2": 0.34110435625548036,
+    "decoder.3": 0.27934956397046323,
+    "decoder.4": 0.36371776203023953,
+    "decoder.5": 0.46372029915110685,
+    "decoder.6": 0.503222528453254,
+    "decoder.7": 0.6671796145902288
+   },
+   "rel_drift": 0.4669437275707618
+  },
+  "3": {
+   "displacement_from_bottle_acq": 0.8071357221241894,
+   "loss_first50_last50": [
+    0.07092078275978565,
+    0.03478812467306852
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.47313999247375965,
+    "decoder.0": 0.44356572572161423,
+    "decoder.1": 0.5292993527812111,
+    "decoder.2": 0.5452155380625673,
+    "decoder.3": 0.5371673401689002,
+    "decoder.4": 0.4661115430074436,
+    "decoder.5": 0.4773441921233405,
+    "decoder.6": 0.5112270513052268,
+    "decoder.7": 0.6244673046664303
+   },
+   "rel_drift": 0.5199099741512827
+  },
+  "4": {
+   "displacement_from_bottle_acq": 0.9368293283792077,
+   "displacement_from_carpet_acq": 0.0,
+   "loss_first50_last50": [
+    0.09602325677871704,
+    0.04170061849057674
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.3297252872088186,
+    "decoder.0": 0.3615035464740785,
+    "decoder.1": 0.3351629682648123,
+    "decoder.2": 0.3091128592977212,
+    "decoder.3": 0.27896456183433255,
+    "decoder.4": 0.3069210491692735,
+    "decoder.5": 0.33792756218887493,
+    "decoder.6": 0.3522642466960545,
+    "decoder.7": 0.39410113416158954
+   },
+   "rel_drift": 0.342737876387969
+  },
+  "5": {
+   "displacement_from_bottle_acq": 1.0483790250764298,
+   "displacement_from_carpet_acq": 0.2971782339017742,
+   "loss_first50_last50": [
+    0.09324471674859523,
+    0.03384158756583929
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.20320890040061018,
+    "decoder.0": 0.29516896565090367,
+    "decoder.1": 0.28994912956083074,
+    "decoder.2": 0.2795833221376857,
+    "decoder.3": 0.26234780826502885,
+    "decoder.4": 0.2555403057581284,
+    "decoder.5": 0.30128222701058865,
+    "decoder.6": 0.33034387303552265,
+    "decoder.7": 0.3262362504191037
+   },
+   "rel_drift": 0.2971782339017742
+  },
+  "6": {
+   "displacement_from_bottle_acq": 1.1518869183941685,
+   "displacement_from_carpet_acq": 0.44657604527728506,
+   "displacement_from_hazelnut_acq": 0.0,
+   "loss_first50_last50": [
+    0.07232926040887833,
+    0.03552468840032816
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.27675393447994784,
+    "decoder.0": 0.3317162506488948,
+    "decoder.1": 0.2948858913627137,
+    "decoder.2": 0.3214570550880153,
+    "decoder.3": 0.3135273649530939,
+    "decoder.4": 0.285055791307904,
+    "decoder.5": 0.30429083649351574,
+    "decoder.6": 0.3081056376759306,
+    "decoder.7": 0.3370732993732218
+   },
+   "rel_drift": 0.3126991559258749
+  },
+  "7": {
+   "displacement_from_bottle_acq": 1.3820370196588583,
+   "displacement_from_carpet_acq": 0.6590561810705251,
+   "displacement_from_hazelnut_acq": 0.41620429432961376,
+   "loss_first50_last50": [
+    0.06667126778513194,
+    0.04412064101547003
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.5301183606098839,
+    "decoder.0": 0.47646288983691126,
+    "decoder.1": 0.4888547599562602,
+    "decoder.2": 0.4682898881091527,
+    "decoder.3": 0.45188628128406527,
+    "decoder.4": 0.4009501897882938,
+    "decoder.5": 0.38123630423180954,
+    "decoder.6": 0.37449359788615183,
+    "decoder.7": 0.34608629718328365
+   },
+   "rel_drift": 0.41620429432961376
+  },
+  "8": {
+   "displacement_from_bottle_acq": 1.4808183413459364,
+   "displacement_from_carpet_acq": 0.7568430499875582,
+   "displacement_from_hazelnut_acq": 0.524924360893026,
+   "loss_first50_last50": [
+    0.07452106591314077,
+    0.0380412968993187
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.30484278936913367,
+    "decoder.0": 0.3773906564482221,
+    "decoder.1": 0.3159364190239374,
+    "decoder.2": 0.318594374904518,
+    "decoder.3": 0.3303351982088866,
+    "decoder.4": 0.2973120835723639,
+    "decoder.5": 0.3101355092580363,
+    "decoder.6": 0.3217360101602129,
+    "decoder.7": 0.3086306684893377
+   },
+   "rel_drift": 0.3200476013543749
+  },
+  "9": {
+   "displacement_from_bottle_acq": 1.6920442451613242,
+   "displacement_from_carpet_acq": 0.9301320956846066,
+   "displacement_from_hazelnut_acq": 0.706156324934971,
+   "loss_first50_last50": [
+    0.05891169004142285,
+    0.03994485534727574
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.3492144227584678,
+    "decoder.0": 0.4125581340527306,
+    "decoder.1": 0.4369820424063916,
+    "decoder.2": 0.42528068425742166,
+    "decoder.3": 0.4459490939957085,
+    "decoder.4": 0.4018646748135324,
+    "decoder.5": 0.3662974991524178,
+    "decoder.6": 0.34929989963565494,
+    "decoder.7": 0.3333611229054875
+   },
+   "rel_drift": 0.38664460579507653
+  },
+  "10": {
+   "displacement_from_bottle_acq": 1.8838591155116045,
+   "displacement_from_carpet_acq": 1.0829839853599124,
+   "displacement_from_hazelnut_acq": 0.8569286462170623,
+   "loss_first50_last50": [
+    0.06757484693080187,
+    0.040360217168927195
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.3087899141708535,
+    "decoder.0": 0.4055973769129488,
+    "decoder.1": 0.38795360288885183,
+    "decoder.2": 0.39796883451291615,
+    "decoder.3": 0.40163517918830716,
+    "decoder.4": 0.3744131813291368,
+    "decoder.5": 0.3411545277881385,
+    "decoder.6": 0.33150398998867564,
+    "decoder.7": 0.3507744594308909
+   },
+   "rel_drift": 0.3662924977792304
+  },
+  "11": {
+   "displacement_from_bottle_acq": 1.9323874533386924,
+   "displacement_from_carpet_acq": 1.1266809192660219,
+   "displacement_from_hazelnut_acq": 0.9025132189415759,
+   "loss_first50_last50": [
+    0.08496563784778118,
+    0.048852217532694336
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.2592642062313861,
+    "decoder.0": 0.3080863217585102,
+    "decoder.1": 0.30090251951625685,
+    "decoder.2": 0.2625685741655558,
+    "decoder.3": 0.24501947480223124,
+    "decoder.4": 0.2254013174224006,
+    "decoder.5": 0.224422424450349,
+    "decoder.6": 0.22059507948495757,
+    "decoder.7": 0.21688167045113269
+   },
+   "rel_drift": 0.24615205891791056
+  },
+  "12": {
+   "displacement_from_bottle_acq": 2.0377489121718524,
+   "displacement_from_carpet_acq": 1.2146916424761731,
+   "displacement_from_hazelnut_acq": 0.9890441430660889,
+   "loss_first50_last50": [
+    0.06583017367869616,
+    0.032191276662051675
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.21009465578402148,
+    "decoder.0": 0.31486522933701955,
+    "decoder.1": 0.3002085635025276,
+    "decoder.2": 0.3048704703778783,
+    "decoder.3": 0.32547185885144986,
+    "decoder.4": 0.2617018838984286,
+    "decoder.5": 0.2669387279392115,
+    "decoder.6": 0.2794468329913945,
+    "decoder.7": 0.3008864479639316
+   },
+   "rel_drift": 0.29059278920144366
+  },
+  "13": {
+   "displacement_from_bottle_acq": 2.0806680630539183,
+   "displacement_from_carpet_acq": 1.2546649593909165,
+   "displacement_from_hazelnut_acq": 1.029853567678024,
+   "loss_first50_last50": [
+    0.08381893899291754,
+    0.03898910611867905
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.20106415611153275,
+    "decoder.0": 0.2941753899387482,
+    "decoder.1": 0.27617014771227966,
+    "decoder.2": 0.23967204283150617,
+    "decoder.3": 0.22757322852359763,
+    "decoder.4": 0.21358740656726952,
+    "decoder.5": 0.20736709773124967,
+    "decoder.6": 0.21057487940922603,
+    "decoder.7": 0.23789411223188908
+   },
+   "rel_drift": 0.23466935953040843
+  },
+  "14": {
+   "displacement_from_bottle_acq": 2.116043136323285,
+   "displacement_from_carpet_acq": 1.2865731363143935,
+   "displacement_from_hazelnut_acq": 1.0618497241755378,
+   "loss_first50_last50": [
+    0.07828075923025608,
+    0.044666750207543376
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.20622866240171128,
+    "decoder.0": 0.2650904657859566,
+    "decoder.1": 0.23944783783746632,
+    "decoder.2": 0.2102377080761372,
+    "decoder.3": 0.19180577659028566,
+    "decoder.4": 0.20638441433871382,
+    "decoder.5": 0.18346301357251524,
+    "decoder.6": 0.1808572656917068,
+    "decoder.7": 0.19034957556886642
+   },
+   "rel_drift": 0.20446376507868566
+  },
+  "15": {
+   "displacement_from_bottle_acq": 2.250304147566442,
+   "displacement_from_carpet_acq": 1.3878971236837858,
+   "displacement_from_hazelnut_acq": 1.1581468192860958,
+   "loss_first50_last50": [
+    0.0660640812292695,
+    0.03297675296664238
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.29236289001014876,
+    "decoder.0": 0.34615192924682225,
+    "decoder.1": 0.33814184236057954,
+    "decoder.2": 0.31892642272190064,
+    "decoder.3": 0.2761024036542016,
+    "decoder.4": 0.24660819237659343,
+    "decoder.5": 0.22727909285683753,
+    "decoder.6": 0.22384089526330855,
+    "decoder.7": 0.2216795450770239
+   },
+   "rel_drift": 0.26848232638924896
+  }
+ },
+ "2712": {
+  "1": {
+   "displacement_from_bottle_acq": 0.0
+  },
+  "2": {
+   "displacement_from_bottle_acq": 0.4769104390254025,
+   "loss_first50_last50": [
+    0.09631147649139166,
+    0.04127506036311388
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.4755572672667587,
+    "decoder.0": 0.5149472810655765,
+    "decoder.1": 0.42310189256729724,
+    "decoder.2": 0.3546311751618565,
+    "decoder.3": 0.2838799575282984,
+    "decoder.4": 0.37472180746912476,
+    "decoder.5": 0.4638253879195472,
+    "decoder.6": 0.5356441774321596,
+    "decoder.7": 0.6922364719066704
+   },
+   "rel_drift": 0.4769104390254025
+  },
+  "3": {
+   "displacement_from_bottle_acq": 0.859888776901851,
+   "loss_first50_last50": [
+    0.07103067629039288,
+    0.03658246770501137
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.5551763611261167,
+    "decoder.0": 0.48237508706248033,
+    "decoder.1": 0.5590993104154107,
+    "decoder.2": 0.6024729407690987,
+    "decoder.3": 0.596326185964258,
+    "decoder.4": 0.5071032063184118,
+    "decoder.5": 0.5071272081497689,
+    "decoder.6": 0.5527487707966778,
+    "decoder.7": 0.6844374917101325
+   },
+   "rel_drift": 0.5650262079538992
+  },
+  "4": {
+   "displacement_from_bottle_acq": 0.9797582071021542,
+   "displacement_from_carpet_acq": 0.0,
+   "loss_first50_last50": [
+    0.1005993389338255,
+    0.042508069835603235
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.33598450135971863,
+    "decoder.0": 0.38397024216889236,
+    "decoder.1": 0.35146577263502704,
+    "decoder.2": 0.306706130006677,
+    "decoder.3": 0.24985844514390582,
+    "decoder.4": 0.29383620880422207,
+    "decoder.5": 0.3098622988202347,
+    "decoder.6": 0.3355059528354604,
+    "decoder.7": 0.3821618579785738
+   },
+   "rel_drift": 0.3344539525746884
+  },
+  "5": {
+   "displacement_from_bottle_acq": 1.090615115121226,
+   "displacement_from_carpet_acq": 0.29752570266495226,
+   "loss_first50_last50": [
+    0.09693778686225414,
+    0.034520713090896604
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.1958067697477437,
+    "decoder.0": 0.2892137967143713,
+    "decoder.1": 0.2983860171712258,
+    "decoder.2": 0.29663927452917277,
+    "decoder.3": 0.27292172591684927,
+    "decoder.4": 0.2603177889122691,
+    "decoder.5": 0.2874076173300606,
+    "decoder.6": 0.32912841516035957,
+    "decoder.7": 0.32380453377404145
+   },
+   "rel_drift": 0.29752570266495226
+  },
+  "6": {
+   "displacement_from_bottle_acq": 1.3294191781159304,
+   "displacement_from_carpet_acq": 0.568482197440589,
+   "displacement_from_hazelnut_acq": 0.0,
+   "loss_first50_last50": [
+    0.07281799267977476,
+    0.04542533431202173
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.5029178920244168,
+    "decoder.0": 0.48475890495760793,
+    "decoder.1": 0.47077687535918894,
+    "decoder.2": 0.4816200001504048,
+    "decoder.3": 0.5004990819046831,
+    "decoder.4": 0.44079994443715914,
+    "decoder.5": 0.4217165884913883,
+    "decoder.6": 0.4137180184463898,
+    "decoder.7": 0.416712581660063
+   },
+   "rel_drift": 0.4475177898134169
+  },
+  "7": {
+   "displacement_from_bottle_acq": 1.3994915575941018,
+   "displacement_from_carpet_acq": 0.6333537478654169,
+   "displacement_from_hazelnut_acq": 0.2539514436330707,
+   "loss_first50_last50": [
+    0.07675265770405532,
+    0.03804432604461908
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.27571554538861653,
+    "decoder.0": 0.30986372418551117,
+    "decoder.1": 0.2873611496124441,
+    "decoder.2": 0.27392394000110054,
+    "decoder.3": 0.24253537221375382,
+    "decoder.4": 0.21601929488300056,
+    "decoder.5": 0.22106363168458718,
+    "decoder.6": 0.24282942725264756,
+    "decoder.7": 0.24868308536211556
+   },
+   "rel_drift": 0.2539514436330707
+  },
+  "8": {
+   "displacement_from_bottle_acq": 1.5900961969455785,
+   "displacement_from_carpet_acq": 0.8009508730798492,
+   "displacement_from_hazelnut_acq": 0.47448310274578354,
+   "loss_first50_last50": [
+    0.07046626403927803,
+    0.04459405478090048
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.3623527764917481,
+    "decoder.0": 0.4283914010351119,
+    "decoder.1": 0.42854831706022667,
+    "decoder.2": 0.4232666643203506,
+    "decoder.3": 0.41248271099319217,
+    "decoder.4": 0.3813469479358666,
+    "decoder.5": 0.35426624029129233,
+    "decoder.6": 0.3641003003384466,
+    "decoder.7": 0.34947483601038637
+   },
+   "rel_drift": 0.3849761129530536
+  },
+  "9": {
+   "displacement_from_bottle_acq": 1.7359030655016956,
+   "displacement_from_carpet_acq": 0.9193158144614197,
+   "displacement_from_hazelnut_acq": 0.5996342423224434,
+   "loss_first50_last50": [
+    0.06360029339790345,
+    0.03738011047244072
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.280534773355377,
+    "decoder.0": 0.38973582949187696,
+    "decoder.1": 0.36431959935636055,
+    "decoder.2": 0.36866762791356955,
+    "decoder.3": 0.3568198915409431,
+    "decoder.4": 0.3115632763614747,
+    "decoder.5": 0.29990475281798634,
+    "decoder.6": 0.2902771037897151,
+    "decoder.7": 0.28900842244829933
+   },
+   "rel_drift": 0.3248047101087659
+  },
+  "10": {
+   "displacement_from_bottle_acq": 1.9062961771440001,
+   "displacement_from_carpet_acq": 1.0560724525501022,
+   "displacement_from_hazelnut_acq": 0.7354447401363464,
+   "loss_first50_last50": [
+    0.06418377049267292,
+    0.03915027093142271
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.3020481279101303,
+    "decoder.0": 0.39828189272541253,
+    "decoder.1": 0.3797437539952418,
+    "decoder.2": 0.34469415172149437,
+    "decoder.3": 0.3608137033406816,
+    "decoder.4": 0.34637643469772555,
+    "decoder.5": 0.3281638731252383,
+    "decoder.6": 0.3305335699818612,
+    "decoder.7": 0.3238165748727956
+   },
+   "rel_drift": 0.3451063845650215
+  },
+  "11": {
+   "displacement_from_bottle_acq": 1.9554044739441423,
+   "displacement_from_carpet_acq": 1.1008795405730165,
+   "displacement_from_hazelnut_acq": 0.7856882089856209,
+   "loss_first50_last50": [
+    0.08446006547659636,
+    0.04884399693459272
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.24572864047614268,
+    "decoder.0": 0.3092106353924213,
+    "decoder.1": 0.3064678203016132,
+    "decoder.2": 0.252669798149185,
+    "decoder.3": 0.2457745179988458,
+    "decoder.4": 0.22330626508509355,
+    "decoder.5": 0.21176635799324645,
+    "decoder.6": 0.21468853912978006,
+    "decoder.7": 0.20830865584259958
+   },
+   "rel_drift": 0.24159849885365164
+  },
+  "12": {
+   "displacement_from_bottle_acq": 2.169454898170821,
+   "displacement_from_carpet_acq": 1.2627758690468198,
+   "displacement_from_hazelnut_acq": 0.9336626669676034,
+   "loss_first50_last50": [
+    0.06470765862613917,
+    0.03720373392105102
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.3164847142748797,
+    "decoder.0": 0.41269879609729326,
+    "decoder.1": 0.40259904047674977,
+    "decoder.2": 0.40279125707766866,
+    "decoder.3": 0.3865949025705759,
+    "decoder.4": 0.3745209501028231,
+    "decoder.5": 0.3425522062001379,
+    "decoder.6": 0.334606455820641,
+    "decoder.7": 0.32300953129711163
+   },
+   "rel_drift": 0.363618317571145
+  },
+  "13": {
+   "displacement_from_bottle_acq": 2.219586108805756,
+   "displacement_from_carpet_acq": 1.3067201293620312,
+   "displacement_from_hazelnut_acq": 0.9782310294749375,
+   "loss_first50_last50": [
+    0.08853613823652268,
+    0.04117810171097517
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.2081253815276149,
+    "decoder.0": 0.2982784528867025,
+    "decoder.1": 0.27249600976271315,
+    "decoder.2": 0.24053935359080572,
+    "decoder.3": 0.2500687040952545,
+    "decoder.4": 0.20858318667824732,
+    "decoder.5": 0.21249449147611882,
+    "decoder.6": 0.21108346399909486,
+    "decoder.7": 0.23831457771534792
+   },
+   "rel_drift": 0.23815615609118404
+  },
+  "14": {
+   "displacement_from_bottle_acq": 2.252333871445016,
+   "displacement_from_carpet_acq": 1.3360062371351693,
+   "displacement_from_hazelnut_acq": 1.0079913084915497,
+   "loss_first50_last50": [
+    0.08173591371625662,
+    0.04687350623309612
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.20311742689651452,
+    "decoder.0": 0.26649306212852747,
+    "decoder.1": 0.23162221823225138,
+    "decoder.2": 0.1996847046522502,
+    "decoder.3": 0.19101561397668096,
+    "decoder.4": 0.19360249395383472,
+    "decoder.5": 0.17685676862572589,
+    "decoder.6": 0.1681087921074206,
+    "decoder.7": 0.18350009087015112
+   },
+   "rel_drift": 0.19831795356873974
+  },
+  "15": {
+   "displacement_from_bottle_acq": 2.328769522231467,
+   "displacement_from_carpet_acq": 1.3949211448285108,
+   "displacement_from_hazelnut_acq": 1.062576877580885,
+   "loss_first50_last50": [
+    0.06883672118186951,
+    0.03204168263822794
+   ],
+   "module_rel_drift": {
+    "bottleneck.0": 0.16780526768027532,
+    "decoder.0": 0.2525643707413969,
+    "decoder.1": 0.22650853208088034,
+    "decoder.2": 0.26455629444908685,
+    "decoder.3": 0.21831311729923228,
+    "decoder.4": 0.19308169364652528,
+    "decoder.5": 0.18805636541089477,
+    "decoder.6": 0.1882262856014484,
+    "decoder.7": 0.19943424805855767
+   },
+   "rel_drift": 0.21214239051548625
+  }
+ }
+}

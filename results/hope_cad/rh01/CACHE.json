@@ -1,0 +1,77 @@
+{
+ "bottle": {
+  "n": 150,
+  "sha256": "0afcd3cf2cbddbf7984d5ea961ac0d934878677834d33baecdb95a5896546579",
+  "source": "DRF-01 frozen copy"
+ },
+ "cable": {
+  "n": 224,
+  "seconds": 35.564421670998854,
+  "sha256": "3ea845ee72dbc8e19fcdb687f3bb5e463d31ab8df8971adac4ac206670550abd"
+ },
+ "capsule": {
+  "n": 219,
+  "seconds": 32.04565616999753,
+  "sha256": "df996e9c74ecdec1c6f2bb7bd5df7612de4d896127fe2ae1b882fc87df3f4aca"
+ },
+ "carpet": {
+  "n": 100,
+  "sha256": "243a0943995b416204002b775cdcc0b94bb5a458be237227f8b97e5595c2bba7",
+  "source": "DRF-01 frozen copy"
+ },
+ "grid": {
+  "n": 264,
+  "seconds": 25.24267178900118,
+  "sha256": "06600e8def26ae002568cd1c9fc9f37ba7cd0dc0fd00d60173c4045bf774ca2f"
+ },
+ "hazelnut": {
+  "n": 100,
+  "sha256": "753bb65fd5462d4e20fc2139d0193133e09b8e225344f7261b4983b8215b80e0",
+  "source": "DRF-01 frozen copy"
+ },
+ "leather": {
+  "n": 245,
+  "seconds": 36.198442128999886,
+  "sha256": "0d69c60bd5de2d05d69aba89e754a0968b7a173aaa6ce627c00ff125e15278aa"
+ },
+ "metal_nut": {
+  "n": 220,
+  "seconds": 21.25305722399935,
+  "sha256": "9038854eb62592f948a935cdf78434a5587a4340b9713bef3310d04d94fde68f"
+ },
+ "pill": {
+  "n": 267,
+  "seconds": 29.186711774997093,
+  "sha256": "77715f08b86c01a15b853a33e38981db8b96695aac0e6d98ee5445b650c5fa0b"
+ },
+ "screw": {
+  "n": 320,
+  "seconds": 29.58763524599999,
+  "sha256": "f16ac8a5ce24ae18c575ddd516d97bbd8617fefab2a3463101ee5f716f4f8b1b"
+ },
+ "tile": {
+  "n": 230,
+  "seconds": 30.124339877002058,
+  "sha256": "d9c1abeeb983327e55603bff4a1ea163db61e1c085ed35881e6988ba79b31540"
+ },
+ "toothbrush": {
+  "n": 60,
+  "seconds": 8.926339708999876,
+  "sha256": "97c38d18901e228ca2432820449ea7c730a8c0796adf894457873a6d3bf5ab48"
+ },
+ "transistor": {
+  "n": 213,
+  "seconds": 31.836151720999624,
+  "sha256": "236a972a62cf10e96cd44ca38c2b9421056d4a39b9fa066d1dbb245e84d9bf51"
+ },
+ "wood": {
+  "n": 247,
+  "seconds": 40.21042114699958,
+  "sha256": "33b737412c80b89d8568c1ee81f203ef1e95a6afd07bcf199ef0f1eda7f6e687"
+ },
+ "zipper": {
+  "n": 240,
+  "seconds": 21.82915222200245,
+  "sha256": "3c7515ee62aaa8584f09f6c7618be034e2af0f19aaeff3c69ab7c7bb9ad4795b"
+ }
+}

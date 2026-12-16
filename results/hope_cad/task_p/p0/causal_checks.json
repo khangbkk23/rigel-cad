@@ -1,0 +1,18 @@
+[
+  {
+    "arm": "FROZEN_FIRST",
+    "no_write_state_unchanged": true
+  },
+  {
+    "arm": "RESERVOIR",
+    "no_write_state_unchanged": true
+  },
+  {
+    "arm": "STREAM_GREEDY",
+    "no_write_state_unchanged": true
+  },
+  {
+    "arm": "WITNESS_PROTECTED",
+    "no_write_state_unchanged": true
+  }
+]

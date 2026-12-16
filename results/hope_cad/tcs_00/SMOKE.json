@@ -1,0 +1,8 @@
+{
+  "seconds_30_steps": 4.0065931450008065,
+  "wall": 6.8112934210003,
+  "projected_training_seconds": 2884.7470644005807,
+  "cuda_peak": 775178240,
+  "descriptor": 0.06849493528716266,
+  "passed": true
+}

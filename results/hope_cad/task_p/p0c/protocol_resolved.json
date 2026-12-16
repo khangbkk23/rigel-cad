@@ -1,0 +1,3934 @@
+{
+  "schema": "task_p_p0c_v1",
+  "root": ".",
+  "locked_utc": "2026-10-17T09:38:24Z",
+  "checkpoint_sha256": "755e9f5f74fcb6d0d8f23228d9a36328bffe183b192004f5e9ef7b3f0a2ea415",
+  "cache_sha256": {
+    "clean/bottle_train.pt": "ef4f3180d2381b64b4cdafea447b9df254b7522b9338f24992f4a857114ad6b3",
+    "clean/carpet_train.pt": "f3b1957d7b9d12add45c4ff9c33a5f9f5e237ff7ce6dbdb7693c81527c89b179",
+    "clean/hazelnut_train.pt": "7bd97accb4a927285881d8c8b61cbc5db8106e57e2ceee1fe623f5903f62d180"
+  },
+  "source_canonical_digest": "060579457d344992eef159b1d4f1a86c34dd9283b97b70d3c3a386006b0f4dcc",
+  "input_document_sha256": {
+    "source_manifest.json": "bfa2a454b6d121cfd711f98c40ebba030e9308483ea9c9c4e3e872d85e3b54b7",
+    "extractor_contract.json": "b0f3d8c75c66e9d2bc904fd8797b30ac0c17eb4986786601d85729cfc69d7864",
+    "checkpoint_provenance.json": "6c53feeb88593bb3a3eb16226ae0168cc0e2411c86eeb67379e0f3c3a5561be1",
+    "cache_integrity.json": "5d0748af696e9683db331227314ea4a52324918fa5c35735e8451e73a39c34d1",
+    "independent_verification.json": "c1b90f03eb9f7119a5148d13d01c09a6069513189baa55aeadd9956930ff19ca"
+  },
+  "p0_protocol_sha256": "e406745aebdbda6b96f7abe4a917baa79db246001f682cfc69f9d2f6e9a8e980",
+  "source_code_sha256": {
+    "exps/khang/task_p/p0c_protocol.py": "845437462019b7c5e5e3bb201691ef3d349020c722f1af70a05c5288692d3d6e",
+    "exps/khang/task_p/analyze_p0c.py": "f63c69ccf5bc5022ce7bb610987edc79d2d9a5d9407c1299d0875c8d2166ea48",
+    "exps/khang/task_p/test_p0c.py": "cdd89fcb8f91646a509668371f7406f33124e37dfe2d07f3edabc7d6c8719704"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "torch": "2.10.0",
+    "numpy": "2.4.3",
+    "device": "cpu",
+    "threads": 4,
+    "deterministic": true
+  },
+  "updates": [
+    {
+      "category": "bottle",
+      "cache_index": 44,
+      "relative_path": "bottle/train/good/044.png",
+      "event": 1,
+      "raw_png_sha256": "4ec7f7015c79583007984f83a57df369c6f81551d095386d3c3e9a4554be3aee"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 19,
+      "relative_path": "bottle/train/good/019.png",
+      "event": 2,
+      "raw_png_sha256": "a12a98cfa582797afce9dd170f5f6795747df8672deaed80d03c7e26406c1aa0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 93,
+      "relative_path": "bottle/train/good/093.png",
+      "event": 3,
+      "raw_png_sha256": "6e3c4a472fca99a3e843fa141a0fdf5190b63e492cc58ec711437701f899bf80"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 90,
+      "relative_path": "bottle/train/good/090.png",
+      "event": 4,
+      "raw_png_sha256": "3237e873613706a97f28c8279f1b78188a51318c39b1d1ce019ab01cf170ceab"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 71,
+      "relative_path": "bottle/train/good/071.png",
+      "event": 5,
+      "raw_png_sha256": "ae1e456faaa780be0379f6ae80207d27be94369deef26e26d4cc9a62fc0dc872"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 69,
+      "relative_path": "bottle/train/good/069.png",
+      "event": 6,
+      "raw_png_sha256": "40802acb289937ab895aa716810049c5fa1a6d3f7129820eb55dc48ba63c4324"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 37,
+      "relative_path": "bottle/train/good/037.png",
+      "event": 7,
+      "raw_png_sha256": "3575e4f0785d679737e5d870d4ab308be47ea1565c0b4b6c8d76af502f9a080b"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 95,
+      "relative_path": "bottle/train/good/095.png",
+      "event": 8,
+      "raw_png_sha256": "3c7a20d8570806e20856fc9abde069a46cfdf9a51c7176bf9c1f49246a3de6f8"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 53,
+      "relative_path": "bottle/train/good/053.png",
+      "event": 9,
+      "raw_png_sha256": "60b6cc8478b5638a07677159ddb2d9310eafb8ec86458661ad9163693a0dbab8"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 91,
+      "relative_path": "bottle/train/good/091.png",
+      "event": 10,
+      "raw_png_sha256": "f12a6e2cc58c98b93b6aba11e6bda12af38b75216f876709e6544733072dfb68"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 81,
+      "relative_path": "bottle/train/good/081.png",
+      "event": 11,
+      "raw_png_sha256": "7cb0735f9914baa21ceda3699215a8e15665639b181703f3cec94b8f27e1b1a6"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 42,
+      "relative_path": "bottle/train/good/042.png",
+      "event": 12,
+      "raw_png_sha256": "034e70851f06468c7c48fee1845a890074f96887beaa08c0d72b86b10aa4343c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 80,
+      "relative_path": "bottle/train/good/080.png",
+      "event": 13,
+      "raw_png_sha256": "8c9594232eb77990d314c9cccc953bc375917f677b9abf283417f2e26c1d0bd8"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 85,
+      "relative_path": "bottle/train/good/085.png",
+      "event": 14,
+      "raw_png_sha256": "8d93da99228a622b5be23bbd3edc5e434648bcd86b7b803c67fee86160c587dc"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 74,
+      "relative_path": "bottle/train/good/074.png",
+      "event": 15,
+      "raw_png_sha256": "0db6035ac38a14a842ca2fb4d9f761dcf0b633437b73b1e1de89d53cfb859b76"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 56,
+      "relative_path": "bottle/train/good/056.png",
+      "event": 16,
+      "raw_png_sha256": "ccd542b186751026009fc32ecbd8f9f48fee61cf6274ecd0b4c8ca2b4e53f1f4"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 76,
+      "relative_path": "bottle/train/good/076.png",
+      "event": 17,
+      "raw_png_sha256": "446fa2757b9850abe43f25a02c97fee4e187f7ba093e4684adfb227a4f70ae94"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 63,
+      "relative_path": "bottle/train/good/063.png",
+      "event": 18,
+      "raw_png_sha256": "28ce3e5c3cbc27ecd934bf1eb3117122baa2fd4c37a036b128771b910920b3b9"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 82,
+      "relative_path": "bottle/train/good/082.png",
+      "event": 19,
+      "raw_png_sha256": "ea1e99464a55dffd111a3de3a415e8a2e0191e045cfc8a8fd8f52408f5680cb0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 40,
+      "relative_path": "bottle/train/good/040.png",
+      "event": 20,
+      "raw_png_sha256": "0981ee2efcd397b9881f46d2bf9a568b94f31b5905e8cd787116e9e4cea47603"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 26,
+      "relative_path": "bottle/train/good/026.png",
+      "event": 21,
+      "raw_png_sha256": "8c9ae9da77c9a3add73dae83d25abbd444ee9445d4e4c6f1d27d946421fa6542"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 92,
+      "relative_path": "bottle/train/good/092.png",
+      "event": 22,
+      "raw_png_sha256": "aef55a3c7a99c440ec4b449236be122888dab71ec5bed8d1b8bcd97b92a8591b"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 57,
+      "relative_path": "bottle/train/good/057.png",
+      "event": 23,
+      "raw_png_sha256": "ff41fa6adf5452d5f2d3abf0939aacac53779b4f70de4db2a816843a3179a171"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 10,
+      "relative_path": "bottle/train/good/010.png",
+      "event": 24,
+      "raw_png_sha256": "ad500d6c2c625ecc17f8b276a597f76ce5cabfece6326fd39682b5d6b9192db0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 16,
+      "relative_path": "bottle/train/good/016.png",
+      "event": 25,
+      "raw_png_sha256": "92a6d4b311360bcd5c96ae630a377ea2ebcb29d9b9a39e2f0c1c3ad1f1b88a9a"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 66,
+      "relative_path": "bottle/train/good/066.png",
+      "event": 26,
+      "raw_png_sha256": "534a0841762a1bc90995a3e59ab7de332b127daed8208644819e9d28de706450"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 89,
+      "relative_path": "bottle/train/good/089.png",
+      "event": 27,
+      "raw_png_sha256": "e9861f73abb873306db658ae65a7c240974c4ee5453d22ecbe6dd460c7762979"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 41,
+      "relative_path": "bottle/train/good/041.png",
+      "event": 28,
+      "raw_png_sha256": "52c84bab48a67573f1bf589366ad7a882b1c7c866c09e3f4fffa3693bf4a69c3"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 97,
+      "relative_path": "bottle/train/good/097.png",
+      "event": 29,
+      "raw_png_sha256": "c56961852e48d230edf7edb841f5ca8644cf0c37c6669ac9e604fb674b6e4ada"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 8,
+      "relative_path": "bottle/train/good/008.png",
+      "event": 30,
+      "raw_png_sha256": "fbdca6b40932e967780ba859bb752eeed1996e874581c47d29da7d23f33048be"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 31,
+      "relative_path": "bottle/train/good/031.png",
+      "event": 31,
+      "raw_png_sha256": "47980ffc9411c7ef921b750051640587d829f34b2326e08144b0ac3a5e28c106"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 24,
+      "relative_path": "bottle/train/good/024.png",
+      "event": 32,
+      "raw_png_sha256": "0e59918793e8ad42caa415776b381f5366afbd11a9fff2511970dbc1389b8ddf"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 35,
+      "relative_path": "bottle/train/good/035.png",
+      "event": 33,
+      "raw_png_sha256": "1ee9369e10c7f3d73b6a03e2bf3e648ccf29b52e47de99141cbd74603fbd76f0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 30,
+      "relative_path": "bottle/train/good/030.png",
+      "event": 34,
+      "raw_png_sha256": "2ae6e2e8ca1e90f4e0804e28faeb9bb51cd3c130bda50ed0bafe05fb4533cfd0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 65,
+      "relative_path": "bottle/train/good/065.png",
+      "event": 35,
+      "raw_png_sha256": "e3e3f61e8377655bef0a6f54c775f128d37160ddb78bc53da0a360aac572a21a"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 7,
+      "relative_path": "bottle/train/good/007.png",
+      "event": 36,
+      "raw_png_sha256": "070d4cbe696071aabc660f9362273d79f0cf36b2b60084f6d545902fa455c254"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 98,
+      "relative_path": "bottle/train/good/098.png",
+      "event": 37,
+      "raw_png_sha256": "d11ced0126ff870d2a31c52f0884d1f7fdc8db3c6a6d7ebbef00b3eaecd1cdef"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 23,
+      "relative_path": "bottle/train/good/023.png",
+      "event": 38,
+      "raw_png_sha256": "5bebcd96862ca137cf0a1be85230cffb0098bd06636747c98dd3109c223dd3a0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 20,
+      "relative_path": "bottle/train/good/020.png",
+      "event": 39,
+      "raw_png_sha256": "96a7e24ec9ca27a9ff389ccba0260d6d78d6762968803260804aef65f26fe077"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 29,
+      "relative_path": "bottle/train/good/029.png",
+      "event": 40,
+      "raw_png_sha256": "b8253d5c07aaf8c58f8d0d4a1884ea4e7e7f26b8529b27e6b55e9392db97f67f"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 78,
+      "relative_path": "bottle/train/good/078.png",
+      "event": 41,
+      "raw_png_sha256": "fb3190cddbc2de31ae046c672fe9959c02dcce3b7942795bbd3a1b294418ed5d"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 61,
+      "relative_path": "bottle/train/good/061.png",
+      "event": 42,
+      "raw_png_sha256": "f40106f40a441d24b6ef04228cab8572b81ef0daaad134b65bfe07aefa622322"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 94,
+      "relative_path": "bottle/train/good/094.png",
+      "event": 43,
+      "raw_png_sha256": "60d532f4ed02d61a11b1f27f729adada0f39b793cca317f5d39a8deb794a3b16"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 15,
+      "relative_path": "bottle/train/good/015.png",
+      "event": 44,
+      "raw_png_sha256": "8ce929a477e23b50c37913300541f324eaf6073155e4abea524a3fdd9d7c49b2"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 4,
+      "relative_path": "bottle/train/good/004.png",
+      "event": 45,
+      "raw_png_sha256": "e322ab1ce2714be77610b25209d5ce91df9ef3f434403cf3dc5041f469d2ade3"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 52,
+      "relative_path": "bottle/train/good/052.png",
+      "event": 46,
+      "raw_png_sha256": "af57768856d61b24bfdd780989cc5a6623a14c3fd66be2d755af16560fe0e8db"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 59,
+      "relative_path": "bottle/train/good/059.png",
+      "event": 47,
+      "raw_png_sha256": "1ba282c78f37753d7036a8d36c79a37707f46108346e88051d84e18d924cee2e"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 5,
+      "relative_path": "bottle/train/good/005.png",
+      "event": 48,
+      "raw_png_sha256": "ce025f228af389707430c4ff417bb0a4ccf4324b9cef4f60e4ad87ed75c735b6"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 54,
+      "relative_path": "bottle/train/good/054.png",
+      "event": 49,
+      "raw_png_sha256": "7ed6a41a7d4b684bfbfb89fbe3989ce90c7ea1179bbf4abec4964d15a91f28ec"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 46,
+      "relative_path": "bottle/train/good/046.png",
+      "event": 50,
+      "raw_png_sha256": "1adba5092ba0706b293e0ce283629a1af776e46d8c809acb2cd084cf9d49d127"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 3,
+      "relative_path": "bottle/train/good/003.png",
+      "event": 51,
+      "raw_png_sha256": "83a8754d0215c4512cdba27caa15d478f21e4314ac85efa639d4d31d1a82122d"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 28,
+      "relative_path": "bottle/train/good/028.png",
+      "event": 52,
+      "raw_png_sha256": "20ad78aefe7af62b170a569a2c96b95f12621af240e259bb1b32ba142d87638e"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 2,
+      "relative_path": "bottle/train/good/002.png",
+      "event": 53,
+      "raw_png_sha256": "7de0414f1744aaf5cec488928ee3b761509e4bad4f607dc4f6d41ad7862dab69"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 70,
+      "relative_path": "bottle/train/good/070.png",
+      "event": 54,
+      "raw_png_sha256": "3689f72faebef73b1697dd8cf5e62614d06c305c84befe0655eefd0e6a4f7d45"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 6,
+      "relative_path": "bottle/train/good/006.png",
+      "event": 55,
+      "raw_png_sha256": "037acb142ec7494e749da9a46de367df92df345ea3c9c4d0e0e5fe24f8b93461"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 60,
+      "relative_path": "bottle/train/good/060.png",
+      "event": 56,
+      "raw_png_sha256": "d325b1ada72a37bae2b950f5e5077637144f30ab4c91ce31768f0edfddd76dab"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 49,
+      "relative_path": "bottle/train/good/049.png",
+      "event": 57,
+      "raw_png_sha256": "59233798220711bc931bbb9f4c88a7a42e933e831749df316f949b7572f3f5a1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 68,
+      "relative_path": "bottle/train/good/068.png",
+      "event": 58,
+      "raw_png_sha256": "93ade48246691fc145a13d531819652b915eeb5da738add2615c40f5590bcc5f"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 55,
+      "relative_path": "bottle/train/good/055.png",
+      "event": 59,
+      "raw_png_sha256": "7e2044cf73cb8df6b2d728553ab2a5d0366e93374beabe22a3e412ddd9d9907e"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 72,
+      "relative_path": "bottle/train/good/072.png",
+      "event": 60,
+      "raw_png_sha256": "e5f4084f3a58ea10d75f9baa674e830ab07658920d10dcd90f25d332fdc650c8"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 79,
+      "relative_path": "bottle/train/good/079.png",
+      "event": 61,
+      "raw_png_sha256": "408802ee90d3dadd130284d54bd702d2d3e79bd1ffbf4c3c6668731229e5cf06"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 77,
+      "relative_path": "bottle/train/good/077.png",
+      "event": 62,
+      "raw_png_sha256": "f37ab3e128c33f16326fc701a53a91afd2a7787e8686ca6efdbe78efe22fdcd5"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 45,
+      "relative_path": "bottle/train/good/045.png",
+      "event": 63,
+      "raw_png_sha256": "e49f59e90918e7d94cd5439eb595e019722a3b254e12ea6ccf901bab2a25112a"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 1,
+      "relative_path": "bottle/train/good/001.png",
+      "event": 64,
+      "raw_png_sha256": "ba13b82fc8c732a02277816521fe93a0fee00c524f2742bbb3feed0a31cda8df"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 32,
+      "relative_path": "bottle/train/good/032.png",
+      "event": 65,
+      "raw_png_sha256": "22ea2f7d08c0a5ba4f1494737bdc198375760ce42eed8fe29b68436acf2ceb7c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 34,
+      "relative_path": "bottle/train/good/034.png",
+      "event": 66,
+      "raw_png_sha256": "4a44f447a81d1a9c18577b667e5dd3131b10205d2a739deedf45490f277a402b"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 11,
+      "relative_path": "bottle/train/good/011.png",
+      "event": 67,
+      "raw_png_sha256": "8493f6eb590418997ff950e1a2cfbe5f31ebbf49a8d075b838a98abfe851ae26"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 0,
+      "relative_path": "bottle/train/good/000.png",
+      "event": 68,
+      "raw_png_sha256": "8a25eb07475a5102f4823fefd82662dd65f8f2a0a333bf958124ceeee38f0e38"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 22,
+      "relative_path": "bottle/train/good/022.png",
+      "event": 69,
+      "raw_png_sha256": "f8e1ece1086cc7e75dcacffdb7ac5485f767a7a53cb2f92033fc29f58e2708ba"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 12,
+      "relative_path": "bottle/train/good/012.png",
+      "event": 70,
+      "raw_png_sha256": "0c45f021e169dc8b27120c4c70ea09c0a4e3391482ed4dda4a04baf7b2098b85"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 87,
+      "relative_path": "bottle/train/good/087.png",
+      "event": 71,
+      "raw_png_sha256": "d90d26b8cf6ae5684cc3d15a7f1648a2bc7bac59af7646d933a8b8f0924a2999"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 50,
+      "relative_path": "bottle/train/good/050.png",
+      "event": 72,
+      "raw_png_sha256": "fe999421df95604555b3c253f524e4a6328f16dc8dfe24de6eb66a34fda43d97"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 25,
+      "relative_path": "bottle/train/good/025.png",
+      "event": 73,
+      "raw_png_sha256": "311f88b86169b4516486999726e702ebca6c8f12c2500cc0449158ffbe0f929b"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 47,
+      "relative_path": "bottle/train/good/047.png",
+      "event": 74,
+      "raw_png_sha256": "87038a5973815117ec24b5cca8cd798dc31d738a0cb6f2efd5803d62f6ef9f1c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 36,
+      "relative_path": "bottle/train/good/036.png",
+      "event": 75,
+      "raw_png_sha256": "9302580815770c06ed9fccad8512b25d3e80053c35dfeb35d743dd5c907761ee"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 96,
+      "relative_path": "bottle/train/good/096.png",
+      "event": 76,
+      "raw_png_sha256": "4fb0a3c26dc80d417473f52c3d6d5c7c410bac411b8e86391b0e23a5b0eec5cb"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 9,
+      "relative_path": "bottle/train/good/009.png",
+      "event": 77,
+      "raw_png_sha256": "935dd12766cf96bbdeb48ba5801a896cbd7047212f601077d1adef0db9a6ae57"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 83,
+      "relative_path": "bottle/train/good/083.png",
+      "event": 78,
+      "raw_png_sha256": "2ad85b709cd69e57a816f46ef33da97056a47ed4311a4c6b1d81878bf169fe4e"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 62,
+      "relative_path": "bottle/train/good/062.png",
+      "event": 79,
+      "raw_png_sha256": "bfafe9b9838a8668983da26610405ea0e5f31c3564a4746e80a79722085f56a2"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 84,
+      "relative_path": "bottle/train/good/084.png",
+      "event": 80,
+      "raw_png_sha256": "bb3c89c1d05c96c49283f1143b56695e0374741d18e40902b7d5cb857a778e0c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 18,
+      "relative_path": "bottle/train/good/018.png",
+      "event": 81,
+      "raw_png_sha256": "83b1d0683d6c9dbf41ab72464838991bbb931dff24d644cd8e4bf7582ef784ce"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 17,
+      "relative_path": "bottle/train/good/017.png",
+      "event": 82,
+      "raw_png_sha256": "7d546aa84dbfe0c37b19346fa88e579d6b45b3075073e0ba3f1e2e8657e6cefb"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 75,
+      "relative_path": "bottle/train/good/075.png",
+      "event": 83,
+      "raw_png_sha256": "1f87cfa2cc3e2152ee3593e2092cc48e23132c4aaea23de20ef4547a2bb612a9"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 67,
+      "relative_path": "bottle/train/good/067.png",
+      "event": 84,
+      "raw_png_sha256": "0dff6a5f0dbc1cff776a090aa6fac8943497081470e6c454d38239b625bc8daa"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 13,
+      "relative_path": "bottle/train/good/013.png",
+      "event": 85,
+      "raw_png_sha256": "13d287cd1cc8b7e7e09ecb74594f7a30d94c35fd5e95b9421b2081d9ead6aa36"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 48,
+      "relative_path": "bottle/train/good/048.png",
+      "event": 86,
+      "raw_png_sha256": "15fa6566a8c01bfcd546f0cf2b34f7e351c9f10126b77ea3ad6ddb9200e21398"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 39,
+      "relative_path": "bottle/train/good/039.png",
+      "event": 87,
+      "raw_png_sha256": "663b485f3c271b3c7fd83c3312339c09010e7bc81dcb95d5a4f5646bb776aaaf"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 21,
+      "relative_path": "bottle/train/good/021.png",
+      "event": 88,
+      "raw_png_sha256": "92fe0a4a396df3bc95852130a063c241486dccb21ac54017145265a1a5dd72f2"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 64,
+      "relative_path": "bottle/train/good/064.png",
+      "event": 89,
+      "raw_png_sha256": "7d8468608a182806104633419bb09162dbc314247e1040226199f594ee6b6e8e"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 88,
+      "relative_path": "bottle/train/good/088.png",
+      "event": 90,
+      "raw_png_sha256": "53c201c39528e848f3b046eb2c29ff7f02c6bd4933c330a5394ab3a1af5b1879"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 38,
+      "relative_path": "bottle/train/good/038.png",
+      "event": 91,
+      "raw_png_sha256": "905e9e23f2c982de65f7687ad31d35c750f4812cf681b7263b6cd072548d474d"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 27,
+      "relative_path": "bottle/train/good/027.png",
+      "event": 92,
+      "raw_png_sha256": "c3d7ae38ba8602d8effc716068bb71a4e67d4c0acddd9caf5ec761d3f2853372"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 14,
+      "relative_path": "bottle/train/good/014.png",
+      "event": 93,
+      "raw_png_sha256": "a8826579631c43c66b2e0d33f00cf6d5beac3dcab0cadf50bec3c8837a329288"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 73,
+      "relative_path": "bottle/train/good/073.png",
+      "event": 94,
+      "raw_png_sha256": "afdbf14a9e365688685b3bf1ece84ae649927fa96a14cbf8fa546b481aa6af78"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 33,
+      "relative_path": "bottle/train/good/033.png",
+      "event": 95,
+      "raw_png_sha256": "16e52b8b32fcaa6295840300340287fed67abcaf1d4ee9d8edd5e674e46b17ca"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 58,
+      "relative_path": "bottle/train/good/058.png",
+      "event": 96,
+      "raw_png_sha256": "af31fae36d103e0142ba02f91359e963a50277d8af341d738e8463560dafdf86"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 86,
+      "relative_path": "bottle/train/good/086.png",
+      "event": 97,
+      "raw_png_sha256": "b440fd1c2dc1b8621dae3697a59b75be7046675045c8bc91715f755962435738"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 43,
+      "relative_path": "bottle/train/good/043.png",
+      "event": 98,
+      "raw_png_sha256": "6174ef1513643d78ff3228e0e117208b55febcd10b2b86e16c65c26ad9df3c0c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 99,
+      "relative_path": "bottle/train/good/099.png",
+      "event": 99,
+      "raw_png_sha256": "e1a4c992c162158ced8b193ba0a9f6633fa2ed317f345946db4d46733de9eddb"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 51,
+      "relative_path": "bottle/train/good/051.png",
+      "event": 100,
+      "raw_png_sha256": "0e3eeb97862eaa2125829f6f6336036b3ce72ab6e8bcf8795bce2c28d8ea425f"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 12,
+      "relative_path": "carpet/train/good/012.png",
+      "event": 101,
+      "raw_png_sha256": "acd4c9828e485067ad2d3e9ac23c7917a9ce4969717cf76bcdfcb962beeb86dc"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 42,
+      "relative_path": "carpet/train/good/042.png",
+      "event": 102,
+      "raw_png_sha256": "996eb457a5e8a7d245f8e74d6d7681e5f22ba26c5587e8484ee84005bbfc5976"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 28,
+      "relative_path": "carpet/train/good/028.png",
+      "event": 103,
+      "raw_png_sha256": "7bc973fd6488ab32d2cbebca0db1ec57cb59299fc04b4ea643d7117fb3d007ef"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 68,
+      "relative_path": "carpet/train/good/068.png",
+      "event": 104,
+      "raw_png_sha256": "85bd2c8481eb6eec32ca1b2451ad24826e5f14fce5e0c572aeeb2fa03ebe9535"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 79,
+      "relative_path": "carpet/train/good/079.png",
+      "event": 105,
+      "raw_png_sha256": "8576b1041d14a8d67e08a482909cf068e0343a1ba2daa194df51c422cd2dc22b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 89,
+      "relative_path": "carpet/train/good/089.png",
+      "event": 106,
+      "raw_png_sha256": "ef81b3f58f31220a432b456f136fe0cc8fc8c1045026de76d6eec5608659ed33"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 72,
+      "relative_path": "carpet/train/good/072.png",
+      "event": 107,
+      "raw_png_sha256": "b60cd8431fd680a2d7a50a661a47c2758eb42b58f29f4841757dee12bf62dcfe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 61,
+      "relative_path": "carpet/train/good/061.png",
+      "event": 108,
+      "raw_png_sha256": "85fabd8d55f20ec137d6dee465576b8194704010768128435380cadb8c763c49"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 15,
+      "relative_path": "carpet/train/good/015.png",
+      "event": 109,
+      "raw_png_sha256": "07238397645af0b2072bff3476debb46b3cb9a3504b515c6018fc389fa727186"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 88,
+      "relative_path": "carpet/train/good/088.png",
+      "event": 110,
+      "raw_png_sha256": "5036ee492bc75d1995a04c8941fa1965f2119fa827c7a8070ca7f98fea4b6eca"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 18,
+      "relative_path": "carpet/train/good/018.png",
+      "event": 111,
+      "raw_png_sha256": "feb358329e99472d2b51c9caffbdf6efd470249bf5f66fb374a116a2c1292799"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 99,
+      "relative_path": "carpet/train/good/099.png",
+      "event": 112,
+      "raw_png_sha256": "33ace2eba8566fbdd95bf3e9952bf4c8f44b8405aff6cae60a1c1bb8763417b8"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 16,
+      "relative_path": "carpet/train/good/016.png",
+      "event": 113,
+      "raw_png_sha256": "9de57d9cb40aeba7007d7884c66d8135737d8129a04c44340a9f1d3228092fde"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 8,
+      "relative_path": "carpet/train/good/008.png",
+      "event": 114,
+      "raw_png_sha256": "f8bb03175ad9a71851601d99ea05b4b773e5ec8159efea7d3a315e16cdd44f67"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 86,
+      "relative_path": "carpet/train/good/086.png",
+      "event": 115,
+      "raw_png_sha256": "f509c49382594823650924a4733411031ae7c1d134a1eb3fe4fba9fcae67cb74"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 29,
+      "relative_path": "carpet/train/good/029.png",
+      "event": 116,
+      "raw_png_sha256": "41d2e86e59f79b1efb379ab24ae12033d20a9e37fc77fa746f245efa8629c220"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 34,
+      "relative_path": "carpet/train/good/034.png",
+      "event": 117,
+      "raw_png_sha256": "a129ebd71ec50199517d7d837a905df19eed4d7eaf7860506b6cfed073f34d2b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 0,
+      "relative_path": "carpet/train/good/000.png",
+      "event": 118,
+      "raw_png_sha256": "9fd2420a125701bb31dc8025cbf62cc7152dc04505fe5f151b782493e303f39e"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 80,
+      "relative_path": "carpet/train/good/080.png",
+      "event": 119,
+      "raw_png_sha256": "f26d90791537181c869fe3ae12de756bdcc6cc4c8a68a1865b08c4eae4708389"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 74,
+      "relative_path": "carpet/train/good/074.png",
+      "event": 120,
+      "raw_png_sha256": "9449940739741ad86a307c9791b8f7c737b0601e3eda8f6fef6fde7f49504a88"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 94,
+      "relative_path": "carpet/train/good/094.png",
+      "event": 121,
+      "raw_png_sha256": "662ab5bf0a7881fe9353e9a2efb738ae4cc910f39095e529d58e151259c8234f"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 83,
+      "relative_path": "carpet/train/good/083.png",
+      "event": 122,
+      "raw_png_sha256": "ee89e464aeb193b54c06889e82729a07184b04d9ad8971b30e6039321aefbcd7"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 53,
+      "relative_path": "carpet/train/good/053.png",
+      "event": 123,
+      "raw_png_sha256": "6ed850f5b07566bda5632ed34c69d66c248da43ec087eb885a0aee73b3fbcb85"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 52,
+      "relative_path": "carpet/train/good/052.png",
+      "event": 124,
+      "raw_png_sha256": "a5c024af8d016ba7574abba1035fa59309bf3419a675f9556c06bd765e324bf4"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 37,
+      "relative_path": "carpet/train/good/037.png",
+      "event": 125,
+      "raw_png_sha256": "bec2fe2ffe8042dc6d4199fb54527b502f1d3b0a48dd6221165396705b5641ad"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 21,
+      "relative_path": "carpet/train/good/021.png",
+      "event": 126,
+      "raw_png_sha256": "b3728949d05fde3385128d3ecffb548681450d379eae98b75f1c62e6a4ba8bd9"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 66,
+      "relative_path": "carpet/train/good/066.png",
+      "event": 127,
+      "raw_png_sha256": "34d6797ac06ee2332d64b8ad7552ab5ba4e868a0b29179816ceea2d6f4f47d5a"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 35,
+      "relative_path": "carpet/train/good/035.png",
+      "event": 128,
+      "raw_png_sha256": "804d6e67c896e5195a21b4b7e827cb94abeb157257a9ede332496e56cab00d6c"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 65,
+      "relative_path": "carpet/train/good/065.png",
+      "event": 129,
+      "raw_png_sha256": "b195e9ad89a2ee1df8328a03b29707bf969d71c3e7044b4fb32b4039bb25f55b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 75,
+      "relative_path": "carpet/train/good/075.png",
+      "event": 130,
+      "raw_png_sha256": "60365626b57e1f0c61114de21491bb1f6336d552ea4ce7b6a001013534b6c551"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 31,
+      "relative_path": "carpet/train/good/031.png",
+      "event": 131,
+      "raw_png_sha256": "5690f9fd2e6790c82259fa78c287251d3971a71b8522d82ba0a803b1ada4853b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 5,
+      "relative_path": "carpet/train/good/005.png",
+      "event": 132,
+      "raw_png_sha256": "1007848bf17b90f34c6d4b0212ad5244eee37c20b13e69254d061468e8489766"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 67,
+      "relative_path": "carpet/train/good/067.png",
+      "event": 133,
+      "raw_png_sha256": "a775cd5b68a2ec80eae9677fe93d92405e1b0b9cd730aca7736f97f70003150f"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 63,
+      "relative_path": "carpet/train/good/063.png",
+      "event": 134,
+      "raw_png_sha256": "662e521bb5b75cd05120a0e946375af1d3476a79843cf2cdee2ca816bffa23e0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 44,
+      "relative_path": "carpet/train/good/044.png",
+      "event": 135,
+      "raw_png_sha256": "36dd2b08970d9c91a146a74453447315e601e9cca88e5c140bcc600884bffddf"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 59,
+      "relative_path": "carpet/train/good/059.png",
+      "event": 136,
+      "raw_png_sha256": "cca8bf0ef5173b3068284b3578653a921306591cddd4756e657d59dfba103de2"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 85,
+      "relative_path": "carpet/train/good/085.png",
+      "event": 137,
+      "raw_png_sha256": "7ee19caddad0678aa819fc738cd1039076c937bd9ed92fb3d196506393649dc3"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 69,
+      "relative_path": "carpet/train/good/069.png",
+      "event": 138,
+      "raw_png_sha256": "534f1ceb0f1325e239db783dbb8e8cf57ca5163fe257e4cd75b828994cedf7cf"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 58,
+      "relative_path": "carpet/train/good/058.png",
+      "event": 139,
+      "raw_png_sha256": "182bd84c19b72927346e5b61a0bfdd7826fef5d207bf7d79a3d195b18914b15b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 48,
+      "relative_path": "carpet/train/good/048.png",
+      "event": 140,
+      "raw_png_sha256": "c9b4ce7d337aa2ce252579dea23278c8e48c227412c5465d68b53d617ac51f8b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 17,
+      "relative_path": "carpet/train/good/017.png",
+      "event": 141,
+      "raw_png_sha256": "05b6a02b6147c1655e7aa6f56f1f434d37a338ed9abdb8027c5fbb4aba780031"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 87,
+      "relative_path": "carpet/train/good/087.png",
+      "event": 142,
+      "raw_png_sha256": "8a091ede75ead9b27af46e935de54424e80f981afc658961d7c18d8bc2f090cf"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 27,
+      "relative_path": "carpet/train/good/027.png",
+      "event": 143,
+      "raw_png_sha256": "3b2dadb2b7078f53542d720fdfd46a8752664ca96e9c65e28cb16384df06266f"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 43,
+      "relative_path": "carpet/train/good/043.png",
+      "event": 144,
+      "raw_png_sha256": "bcc997a698ec80b26e845ed6dcf783d63970dd6741a2f4cb9c1a17e0e774d635"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 78,
+      "relative_path": "carpet/train/good/078.png",
+      "event": 145,
+      "raw_png_sha256": "a7565666c16d085d71ab5cd3dda61c4b9be709c310a70ae685521d0fce94723a"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 14,
+      "relative_path": "carpet/train/good/014.png",
+      "event": 146,
+      "raw_png_sha256": "5a282731a7250b3d20c45cf8346d928b9b46d9248c4fb794fd7dd918a0fb24fb"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 92,
+      "relative_path": "carpet/train/good/092.png",
+      "event": 147,
+      "raw_png_sha256": "c328ea00b56c1a872ef4e1ba4e23ca47cb669921920d7d4ec590cb0e955ce684"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 23,
+      "relative_path": "carpet/train/good/023.png",
+      "event": 148,
+      "raw_png_sha256": "b50b4f2357daee11d89b44cbd24e9498c419d41183c421d3eb115fc6ae409f41"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 22,
+      "relative_path": "carpet/train/good/022.png",
+      "event": 149,
+      "raw_png_sha256": "607b5650677c45a0057c1ea135768501edcd789f22a5674037cb6493c6bb851d"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 30,
+      "relative_path": "carpet/train/good/030.png",
+      "event": 150,
+      "raw_png_sha256": "5b96ce8d388924b090fb4017cdc04c9e13a3eb23779d3b4c9bbffcac19cf4f97"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 11,
+      "relative_path": "carpet/train/good/011.png",
+      "event": 151,
+      "raw_png_sha256": "01f6b96a0697df5100b75a93f84e84bb051134ac8932bb1e49df35e0d386808a"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 76,
+      "relative_path": "carpet/train/good/076.png",
+      "event": 152,
+      "raw_png_sha256": "eebfbab836f8c83471deb6d39b53f2cd9838573179575ae196d6ad7051f21403"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 62,
+      "relative_path": "carpet/train/good/062.png",
+      "event": 153,
+      "raw_png_sha256": "d87b4cb335668ed98bc0af75643638d5aad9e56b88d54a749f0422c2c3871c93"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 10,
+      "relative_path": "carpet/train/good/010.png",
+      "event": 154,
+      "raw_png_sha256": "c9856854833d85470e17dd30d96919a9140ed5904d9404e50cc58f6c09d4f942"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 36,
+      "relative_path": "carpet/train/good/036.png",
+      "event": 155,
+      "raw_png_sha256": "64235c5772f9fd8cc4f7a476232155897545cdec0db3edbfeae8f64375ef4b35"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 50,
+      "relative_path": "carpet/train/good/050.png",
+      "event": 156,
+      "raw_png_sha256": "9636d3fa39388a899af02cbbaa5cbfdcaa203c9f1631f86bd227eb77e25544cd"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 4,
+      "relative_path": "carpet/train/good/004.png",
+      "event": 157,
+      "raw_png_sha256": "63a3b9eda6c5aa7fcda75d0298089d98357d23071ef8dd51a05a3bde58474b46"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 91,
+      "relative_path": "carpet/train/good/091.png",
+      "event": 158,
+      "raw_png_sha256": "ecbb8594c1aefad166564dd790d0a462017e2b52276c89074d3858565078ebb3"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 81,
+      "relative_path": "carpet/train/good/081.png",
+      "event": 159,
+      "raw_png_sha256": "16c90bb15fcaa6d35b230a494efa559050ec7e9fd0c8248d917909d226f7fdf3"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 6,
+      "relative_path": "carpet/train/good/006.png",
+      "event": 160,
+      "raw_png_sha256": "57c414a078cf2520cd548fb0aa8c8be08d574f8f43c673796a3e08e92e16ff95"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 93,
+      "relative_path": "carpet/train/good/093.png",
+      "event": 161,
+      "raw_png_sha256": "4ad9716d7abcc8d7447833260e0e842aada7fcdf93af50ef6b852bc424e98cdf"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 39,
+      "relative_path": "carpet/train/good/039.png",
+      "event": 162,
+      "raw_png_sha256": "8aa0c026dcbfcac13d06bcb471102c637d508bb500fb3976c4254b12ed3a9041"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 84,
+      "relative_path": "carpet/train/good/084.png",
+      "event": 163,
+      "raw_png_sha256": "7cc8e6a77d2eded214e173eb4daf6352d07939a286624856aace84229b9404f0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 77,
+      "relative_path": "carpet/train/good/077.png",
+      "event": 164,
+      "raw_png_sha256": "bd11b72e9da5ea73722349866bf5ee1b59a0cf05512e397be86fb517b8e5eae6"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 26,
+      "relative_path": "carpet/train/good/026.png",
+      "event": 165,
+      "raw_png_sha256": "30ec8d82297dfc9cfa56f02a443d3b3156d175047da32344d8571335cfd8d1a3"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 20,
+      "relative_path": "carpet/train/good/020.png",
+      "event": 166,
+      "raw_png_sha256": "5781046fd3d09c1fee7b74632d276bcdfdd2bd693443b3db2659b27353464a27"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 54,
+      "relative_path": "carpet/train/good/054.png",
+      "event": 167,
+      "raw_png_sha256": "a6843194719f7e9c414d50c4e69b23e457f3e1250f96a391bdfe4b2023c50a6b"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 51,
+      "relative_path": "carpet/train/good/051.png",
+      "event": 168,
+      "raw_png_sha256": "f0c6ca5ca5ef9f3d9dc96fdcf0ab1106d6a6c83388a6d54c7b5982bf3ca36f1d"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 82,
+      "relative_path": "carpet/train/good/082.png",
+      "event": 169,
+      "raw_png_sha256": "ff68127939ca6ce5dce7ea29c8897bd86a5bd2cd80675b0a55a885d52d2aca6c"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 71,
+      "relative_path": "carpet/train/good/071.png",
+      "event": 170,
+      "raw_png_sha256": "c48f8bfc7d3c9d6dbf66f9ac65e60192534022d0d7d191060eaecc961573fe7a"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 7,
+      "relative_path": "carpet/train/good/007.png",
+      "event": 171,
+      "raw_png_sha256": "8b4a30605880bdce60e7725e7665dd4a2a83e2bfe9238f9bdbae2998aabc3a2d"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 64,
+      "relative_path": "carpet/train/good/064.png",
+      "event": 172,
+      "raw_png_sha256": "106baa24b5ff12b919e972cbfccf1d5bec46a23fe4318dfc89bc3fe9674f6b6d"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 90,
+      "relative_path": "carpet/train/good/090.png",
+      "event": 173,
+      "raw_png_sha256": "540dd15971b39853e472444a45961cf64b9972522d22408b8b1f744b18d9e9f1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 60,
+      "relative_path": "carpet/train/good/060.png",
+      "event": 174,
+      "raw_png_sha256": "f842a150c7bcf3702c48155883cc9705b810e782180d9a0c2fb2ef2ed463c437"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 1,
+      "relative_path": "carpet/train/good/001.png",
+      "event": 175,
+      "raw_png_sha256": "beff2c083b8b9213ea6560296dc9295592e9e209f31316df06ea829f082ea51a"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 32,
+      "relative_path": "carpet/train/good/032.png",
+      "event": 176,
+      "raw_png_sha256": "23e9a01e3141e4e8038f545f9b3a8bd96129f3aecfa0ffc19493ec34b0a61344"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 2,
+      "relative_path": "carpet/train/good/002.png",
+      "event": 177,
+      "raw_png_sha256": "716386180b348b1f0397cbc18fd4435aa0a17287c0b22e6d1ea895e867829743"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 13,
+      "relative_path": "carpet/train/good/013.png",
+      "event": 178,
+      "raw_png_sha256": "28988eb2d6a65434acc79c5c32977f0ca35731d61d1445141b47f53fa731bfe6"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 19,
+      "relative_path": "carpet/train/good/019.png",
+      "event": 179,
+      "raw_png_sha256": "7457ae1f21367f853d46d379677dbeffca9e7133665133b364aa4aded79b8856"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 45,
+      "relative_path": "carpet/train/good/045.png",
+      "event": 180,
+      "raw_png_sha256": "30596752a28d066451fc97e9a601b5b0adcd6c4445ad585e3a1be3f7d6f85309"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 40,
+      "relative_path": "carpet/train/good/040.png",
+      "event": 181,
+      "raw_png_sha256": "9e35f34233a30f41ea231e487e0d63bb23244014b83a27c56941a743ee468793"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 56,
+      "relative_path": "carpet/train/good/056.png",
+      "event": 182,
+      "raw_png_sha256": "fe0974c4c0e9fa162f85539a5c5de7d8cacdb74a71ad16010537e11007f31d28"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 3,
+      "relative_path": "carpet/train/good/003.png",
+      "event": 183,
+      "raw_png_sha256": "eea9fefe64679fa744362a95ba8873ecb8ff70cf40cf795080d2e6631811f918"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 33,
+      "relative_path": "carpet/train/good/033.png",
+      "event": 184,
+      "raw_png_sha256": "b696f52430caf941d8004ff2f0c7cc3412a80557d6f5ca3785128d1c05ab1daf"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 38,
+      "relative_path": "carpet/train/good/038.png",
+      "event": 185,
+      "raw_png_sha256": "a156e35953a3d9a23bfabe7d113015bbc5bf2d72c66e278aa9d664d38a2d13f4"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 97,
+      "relative_path": "carpet/train/good/097.png",
+      "event": 186,
+      "raw_png_sha256": "a2cc881423459fa29489b218f9261762e38851ab0656161228c5ace8884cb54f"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 25,
+      "relative_path": "carpet/train/good/025.png",
+      "event": 187,
+      "raw_png_sha256": "e064a0d5f2893989bc3ddff4bb59b4ab6c336de23965a5f2d7201f71a8d41f17"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 96,
+      "relative_path": "carpet/train/good/096.png",
+      "event": 188,
+      "raw_png_sha256": "23f1edf6fcd461293d1b23a6ec1e46c7455e1194a7e438965c4559e176c04b0e"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 70,
+      "relative_path": "carpet/train/good/070.png",
+      "event": 189,
+      "raw_png_sha256": "75a78f4ed5b24b0c6509afe4f90fdb1bcbfcecb39438a17cf4af935af09b3cc4"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 46,
+      "relative_path": "carpet/train/good/046.png",
+      "event": 190,
+      "raw_png_sha256": "04d2f756efdbf507c9bf54a1adb731087f8c4aebc0f3694300bd503085143955"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 98,
+      "relative_path": "carpet/train/good/098.png",
+      "event": 191,
+      "raw_png_sha256": "bccaa9ba45dc7b07a679474fc6a4ba6eb76fafd090b18e2ddc38afc4bc4a6612"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 55,
+      "relative_path": "carpet/train/good/055.png",
+      "event": 192,
+      "raw_png_sha256": "538e816cb0a423b9c2eca0ace533e909c77bed6e0d57567d44504a802dc34031"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 9,
+      "relative_path": "carpet/train/good/009.png",
+      "event": 193,
+      "raw_png_sha256": "606989c99e13c6efcf650ec2e8aa5aa0f492f59c04e7086b2cb61182d4003e9a"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 73,
+      "relative_path": "carpet/train/good/073.png",
+      "event": 194,
+      "raw_png_sha256": "abd857fdca93d10d841c234ece01a2ed81c487c65e819de216a787674bba1b66"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 24,
+      "relative_path": "carpet/train/good/024.png",
+      "event": 195,
+      "raw_png_sha256": "b421b6c3c70c61a52063a9c11d0770d3af683169d01a2afce1a61c439eb5dbcc"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 47,
+      "relative_path": "carpet/train/good/047.png",
+      "event": 196,
+      "raw_png_sha256": "a8e578e586dacc41f2e2ab852fa9907a2a7b6896f29e2d4301f3e78d95724848"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 41,
+      "relative_path": "carpet/train/good/041.png",
+      "event": 197,
+      "raw_png_sha256": "695904bdc54e253844a66fd0dbd0ccaebf2c283881128b817c35702f16d08fee"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 57,
+      "relative_path": "carpet/train/good/057.png",
+      "event": 198,
+      "raw_png_sha256": "87e1b924baf6381c87e24d0336e15714618c1ceb641afeb66ef22143ca76f5ee"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 95,
+      "relative_path": "carpet/train/good/095.png",
+      "event": 199,
+      "raw_png_sha256": "7242e687c9247559993ad472fe9eb492d45c7d1e2e9a4dc70a9f5fa49181ffef"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 49,
+      "relative_path": "carpet/train/good/049.png",
+      "event": 200,
+      "raw_png_sha256": "31a0ebf879d6e6022e2aab73d8424147809b6110bc3fe83925106fa270de841c"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 42,
+      "relative_path": "hazelnut/train/good/042.png",
+      "event": 201,
+      "raw_png_sha256": "4eb69f3e9fb8d1761137a7120c76e2b65ae0cd3df838059283511172f982766b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 0,
+      "relative_path": "hazelnut/train/good/000.png",
+      "event": 202,
+      "raw_png_sha256": "5e28a714fa36ef5198c683058b607435b792974cdd23f3e0810b887dbdfe7112"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 13,
+      "relative_path": "hazelnut/train/good/013.png",
+      "event": 203,
+      "raw_png_sha256": "511fb2e58ff750e69aea2aab59b95301e409ca923645e08452e06614b12688a4"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 34,
+      "relative_path": "hazelnut/train/good/034.png",
+      "event": 204,
+      "raw_png_sha256": "8de5ed5e444b4eebc879e4f7d01b3273e992a9ddd573a399102341101a538870"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 7,
+      "relative_path": "hazelnut/train/good/007.png",
+      "event": 205,
+      "raw_png_sha256": "b2679a80a85894a7a7bb465a7fb53f5f03d40d5b5b2fe8e0e516a4624802abb7"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 61,
+      "relative_path": "hazelnut/train/good/061.png",
+      "event": 206,
+      "raw_png_sha256": "066d3e7756c99787530861d4665c1c6dc31cafef89c47b3b84174e99077fdff4"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 98,
+      "relative_path": "hazelnut/train/good/098.png",
+      "event": 207,
+      "raw_png_sha256": "d32ce1eb75301e8234c7384f8f18b8c638804b3b7ae1729cb3f3c2826b55036e"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 72,
+      "relative_path": "hazelnut/train/good/072.png",
+      "event": 208,
+      "raw_png_sha256": "488e59bbf74e717b100afc0f1a095cacd1d5af15750c1e8d034ac530c7b74990"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 9,
+      "relative_path": "hazelnut/train/good/009.png",
+      "event": 209,
+      "raw_png_sha256": "1502087011ec6a5ec6e089e64506526f1f46fa9e852aba88b2add9b02f99f0ec"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 65,
+      "relative_path": "hazelnut/train/good/065.png",
+      "event": 210,
+      "raw_png_sha256": "772d7a9ddf436911372ca95c01b8a75c57efd449612607f177c1f647f31efcc5"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 30,
+      "relative_path": "hazelnut/train/good/030.png",
+      "event": 211,
+      "raw_png_sha256": "18ed753119a42f0f825cb895d5f5de7335ff4d07d8318eddd275622b857fe85b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 74,
+      "relative_path": "hazelnut/train/good/074.png",
+      "event": 212,
+      "raw_png_sha256": "4fdd45c9018f55ebcf1698322a24a94c91a70905c5fad10f2d6deccadf4583f0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 31,
+      "relative_path": "hazelnut/train/good/031.png",
+      "event": 213,
+      "raw_png_sha256": "83932d60362bdd287d2fd67ec8f94e0b385dab0d4bda6e43acd765b312d44ed7"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 18,
+      "relative_path": "hazelnut/train/good/018.png",
+      "event": 214,
+      "raw_png_sha256": "a587db87c9fb3ab62b44cfadd48aa7530eae91b2b06f1f54f86f6f2df74037d9"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 26,
+      "relative_path": "hazelnut/train/good/026.png",
+      "event": 215,
+      "raw_png_sha256": "e82bcfd2e70b5e53fff4f1f9087dcec5f82e4fe81557c55c6a53b9fbefbbc821"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 6,
+      "relative_path": "hazelnut/train/good/006.png",
+      "event": 216,
+      "raw_png_sha256": "0cfed0af8c0d3b69101e01849aea21ddd791a55e1f032c1a235de353190d47fc"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 94,
+      "relative_path": "hazelnut/train/good/094.png",
+      "event": 217,
+      "raw_png_sha256": "8bc2c5692b8dfc9c0e730700afbd515d502771400ba0fa69aef5174ce248f4dc"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 11,
+      "relative_path": "hazelnut/train/good/011.png",
+      "event": 218,
+      "raw_png_sha256": "ac46ac9b51f6af9eaf033f03615270ef9fb59608dbfbd8a386871be3a04f0303"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 64,
+      "relative_path": "hazelnut/train/good/064.png",
+      "event": 219,
+      "raw_png_sha256": "30c89ab11bb7dc860825b44232858af32117020c65044a5ee8ba9e8c13102519"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 2,
+      "relative_path": "hazelnut/train/good/002.png",
+      "event": 220,
+      "raw_png_sha256": "96ec0d30fb80620a0c3dc09173a856cda9681a24c383866272a04f05e360c2d2"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 96,
+      "relative_path": "hazelnut/train/good/096.png",
+      "event": 221,
+      "raw_png_sha256": "5d782722dc4a1e4550a725947bbfea626032c853ef81f1684d9ef4aaead9ebd6"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 14,
+      "relative_path": "hazelnut/train/good/014.png",
+      "event": 222,
+      "raw_png_sha256": "7924bcfefa9736647abdf63409ce279d6df11a8e03b0aaf5bc0f9fb4db5ef601"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 40,
+      "relative_path": "hazelnut/train/good/040.png",
+      "event": 223,
+      "raw_png_sha256": "18a5be656efd03bdf835d9f82447266ddd8286998f50ed1c4f579f61997f89fe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 75,
+      "relative_path": "hazelnut/train/good/075.png",
+      "event": 224,
+      "raw_png_sha256": "129e725e85dbf92f9770a7734d51fe7945d2a37d6a07050fd3fd08589c1135ff"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 52,
+      "relative_path": "hazelnut/train/good/052.png",
+      "event": 225,
+      "raw_png_sha256": "9eea9e5664857778fa69b1a48dfb83c0194e4df6eecc10a17b556262a2818697"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 22,
+      "relative_path": "hazelnut/train/good/022.png",
+      "event": 226,
+      "raw_png_sha256": "cd7bad4679b8ae131c2fae3e1444be8a046d4fe4c05c6fe17920acd2a94fcd18"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 43,
+      "relative_path": "hazelnut/train/good/043.png",
+      "event": 227,
+      "raw_png_sha256": "25b3a8a5ddcaea6ac23c3ecf10cd5d29ea8da76a424f86c381ecb3bf29d7acee"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 20,
+      "relative_path": "hazelnut/train/good/020.png",
+      "event": 228,
+      "raw_png_sha256": "494cc33938368c16c7c5e54a276646094b4692221c223f297cd2ce6140c0ec33"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 48,
+      "relative_path": "hazelnut/train/good/048.png",
+      "event": 229,
+      "raw_png_sha256": "91e023f37d325c9e7c0dbb4095b75e97cbc7f83a3904313d730f3710d65809cb"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 38,
+      "relative_path": "hazelnut/train/good/038.png",
+      "event": 230,
+      "raw_png_sha256": "22c11a735356eb06c02887071130d31d0c577ccb1b124ede99a59964abdc3df4"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 91,
+      "relative_path": "hazelnut/train/good/091.png",
+      "event": 231,
+      "raw_png_sha256": "96fc17dd2aa6caa569d35175e8ab434af58f8b7afec0e312ac02e32ae8155f87"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 68,
+      "relative_path": "hazelnut/train/good/068.png",
+      "event": 232,
+      "raw_png_sha256": "ca58734ba1bdb92ebc58a796563d49cb97c5d1b7fdcf171717d82be65c7b091e"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 8,
+      "relative_path": "hazelnut/train/good/008.png",
+      "event": 233,
+      "raw_png_sha256": "7cc3bc930ceca4b58cc45050dd4aed66e42dbc7270f90a275b692adea1031c2b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 67,
+      "relative_path": "hazelnut/train/good/067.png",
+      "event": 234,
+      "raw_png_sha256": "a230979abc6bf38c939fec720ecc4dd048e5aeca740ff9844eebf4c52033a466"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 80,
+      "relative_path": "hazelnut/train/good/080.png",
+      "event": 235,
+      "raw_png_sha256": "0ed0130049e1e531990f8271a2eb8f66f54523b011ae9a2a08c83808811ad3a9"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 4,
+      "relative_path": "hazelnut/train/good/004.png",
+      "event": 236,
+      "raw_png_sha256": "de53dc392f6cdae2bb25e325de6c159af78552529fc2bdb35a0b8d7d7466e2f3"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 60,
+      "relative_path": "hazelnut/train/good/060.png",
+      "event": 237,
+      "raw_png_sha256": "62a0ba45bcd84f8d7543dc1ed15404631d8ed22642cbb15f3edb40325d36131d"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 16,
+      "relative_path": "hazelnut/train/good/016.png",
+      "event": 238,
+      "raw_png_sha256": "beb6c9bc9657b1af2e73254cf26dd42c4730ac774e3bbf5330ae765bf97591ee"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 10,
+      "relative_path": "hazelnut/train/good/010.png",
+      "event": 239,
+      "raw_png_sha256": "4b3cc485775daaf8512305aae869799b6f5659833a4b1176df181c9ff7d9d102"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 45,
+      "relative_path": "hazelnut/train/good/045.png",
+      "event": 240,
+      "raw_png_sha256": "6ed17d5e35bdd633329cfc306f70f64e6aff7237f8db0c23cb4e0b962b9208e6"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 57,
+      "relative_path": "hazelnut/train/good/057.png",
+      "event": 241,
+      "raw_png_sha256": "0f00cfb28fe427a614d4e0efc531e32dbb1f7c69c00547f1d113efc546f80e26"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 46,
+      "relative_path": "hazelnut/train/good/046.png",
+      "event": 242,
+      "raw_png_sha256": "cf96b346e6f0c42848213dd5ad21ccc0522e65a5ded251c29b354630646571fc"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 44,
+      "relative_path": "hazelnut/train/good/044.png",
+      "event": 243,
+      "raw_png_sha256": "87d7922417c797664d349fae40d053fc91ae654661d961e15f9b59fdd40357f1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 53,
+      "relative_path": "hazelnut/train/good/053.png",
+      "event": 244,
+      "raw_png_sha256": "0168ba32104cae80e89badf8a99b6156709d2188b49704313ea303999c8f0541"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 15,
+      "relative_path": "hazelnut/train/good/015.png",
+      "event": 245,
+      "raw_png_sha256": "8f7016b3f534a3c985794d13ba3b0671b9d6a5c99cedf365c44211e67fb93100"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 93,
+      "relative_path": "hazelnut/train/good/093.png",
+      "event": 246,
+      "raw_png_sha256": "0aa0d7360b89831df97282708ea7481d56d5e37dea0fd420c9e16c46507de19c"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 29,
+      "relative_path": "hazelnut/train/good/029.png",
+      "event": 247,
+      "raw_png_sha256": "9d2d1961563fad4154122c8df531fd344b969f079e67239f7ada16df4c6449b5"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 99,
+      "relative_path": "hazelnut/train/good/099.png",
+      "event": 248,
+      "raw_png_sha256": "047606d80b09c5127dfaee903892b36ee3da4f2465ff22944b4f3133f9c0f4ba"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 32,
+      "relative_path": "hazelnut/train/good/032.png",
+      "event": 249,
+      "raw_png_sha256": "a3b61d6441085765fffee76d58ee4d0d53994834df88cf017dbc015f0521abd6"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 36,
+      "relative_path": "hazelnut/train/good/036.png",
+      "event": 250,
+      "raw_png_sha256": "6e83bea3a12d5ddd822864c830ef58c009974598a16c0cdced09b5ae1fd163a9"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 24,
+      "relative_path": "hazelnut/train/good/024.png",
+      "event": 251,
+      "raw_png_sha256": "c61c8d090cef85bcfa841c5646570e6b8662a8b057e923781eadd96362610e02"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 84,
+      "relative_path": "hazelnut/train/good/084.png",
+      "event": 252,
+      "raw_png_sha256": "d1dfecfccff58de00ac478d803137821bb66c7a1fe6f11a5572e9e565f6eebc8"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 79,
+      "relative_path": "hazelnut/train/good/079.png",
+      "event": 253,
+      "raw_png_sha256": "53f6615931fcfa9637e883d7fb016d1b0b3072666af0a4eb98f9f192520a2d8b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 62,
+      "relative_path": "hazelnut/train/good/062.png",
+      "event": 254,
+      "raw_png_sha256": "e5aeffe866c2e8151ecb81cadd7c13b5130e31cc3044a22b0a5e2d9ea4b38945"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 5,
+      "relative_path": "hazelnut/train/good/005.png",
+      "event": 255,
+      "raw_png_sha256": "90a3f7e86066c8558d81b2c2f71ecbb7ad38de78d195deddbb3d78f0348dbb4d"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 37,
+      "relative_path": "hazelnut/train/good/037.png",
+      "event": 256,
+      "raw_png_sha256": "2e0a42bed3aecbeaf6f8ef95714218fb30414599e49753db5758e3521765ad26"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 69,
+      "relative_path": "hazelnut/train/good/069.png",
+      "event": 257,
+      "raw_png_sha256": "e28645109eda367b25b81a3b8017eb87ac393f06b88284f91c65f1970a3cce07"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 12,
+      "relative_path": "hazelnut/train/good/012.png",
+      "event": 258,
+      "raw_png_sha256": "ac46f6aa2cc8618d5d04b468390a5c9cd2f331dd3cbbfd80f69b9013f05eef0d"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 77,
+      "relative_path": "hazelnut/train/good/077.png",
+      "event": 259,
+      "raw_png_sha256": "32ad7d17941a6af43fe7d5ece2dd63c1bd347e6446f4f8982507b34b5f0b2534"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 47,
+      "relative_path": "hazelnut/train/good/047.png",
+      "event": 260,
+      "raw_png_sha256": "57069fc5337366161a88d3ae8a57d24cb719da5370f6a01ec1736f094a52b0dd"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 25,
+      "relative_path": "hazelnut/train/good/025.png",
+      "event": 261,
+      "raw_png_sha256": "e24ccc4a25de3a8e29a7525c83bb26b82479a8cb7f56546aa1a15ab6d9fdea99"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 66,
+      "relative_path": "hazelnut/train/good/066.png",
+      "event": 262,
+      "raw_png_sha256": "d80b10bf14426186b55b13ffb85458db9bae8d391af5c917fb8b48b868b0359a"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 97,
+      "relative_path": "hazelnut/train/good/097.png",
+      "event": 263,
+      "raw_png_sha256": "40fbb6924ea6dfd6eba0f739a128dde1d2a4a529534918323003b15251f74efe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 17,
+      "relative_path": "hazelnut/train/good/017.png",
+      "event": 264,
+      "raw_png_sha256": "69afd4367cd59aa28925a4b51762f312452538c2d99ee24da5bda03bd7e613ab"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 63,
+      "relative_path": "hazelnut/train/good/063.png",
+      "event": 265,
+      "raw_png_sha256": "51dcbd0ebcb09fa53a8580f612cfe75f4de94de364588a417f5668a182d3f583"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 58,
+      "relative_path": "hazelnut/train/good/058.png",
+      "event": 266,
+      "raw_png_sha256": "941ba13184d646b1d0ff4597e77cdde0417633d9b6473ebce527ba5a85f862e8"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 35,
+      "relative_path": "hazelnut/train/good/035.png",
+      "event": 267,
+      "raw_png_sha256": "eb04fc36b4c0ae79618083768bea5ae29576f7668c57e0eb07cfc035a7789888"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 19,
+      "relative_path": "hazelnut/train/good/019.png",
+      "event": 268,
+      "raw_png_sha256": "f322442e8fa1090958394de84b7779831fef1075d2620e7add58b95ee0ef709b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 50,
+      "relative_path": "hazelnut/train/good/050.png",
+      "event": 269,
+      "raw_png_sha256": "ce8c41dfbffa358397855acfb78eb921ff6a82b5afc8d82c4cf2ea8255397c59"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 86,
+      "relative_path": "hazelnut/train/good/086.png",
+      "event": 270,
+      "raw_png_sha256": "32ddf0b83ddd5002cbc9f428957f092e41cfb9b130830c79cb0c31cf4b71c8b0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 23,
+      "relative_path": "hazelnut/train/good/023.png",
+      "event": 271,
+      "raw_png_sha256": "ad4e4bbbb4b7b3fb8feec207171f31a9cf7b3aa81fbcfc94559ab2c16059b441"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 88,
+      "relative_path": "hazelnut/train/good/088.png",
+      "event": 272,
+      "raw_png_sha256": "81600b80994cc3a8d1eab62763e7a12666b6ed245b72230cd5a23918fd4da692"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 28,
+      "relative_path": "hazelnut/train/good/028.png",
+      "event": 273,
+      "raw_png_sha256": "bfb9cd351d329652e40da9bbbde26f222cbedb071b5fa718fc27847bca0ae8ee"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 85,
+      "relative_path": "hazelnut/train/good/085.png",
+      "event": 274,
+      "raw_png_sha256": "b4e290a9cd857fc7e29154b4004d3acc68e60e6c8e6341308b61cb27d50585c5"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 59,
+      "relative_path": "hazelnut/train/good/059.png",
+      "event": 275,
+      "raw_png_sha256": "0086140dd1cfb2429c8c0297c78c50b1eb1aabcdf3515ee45d7a4f0e78783a4b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 78,
+      "relative_path": "hazelnut/train/good/078.png",
+      "event": 276,
+      "raw_png_sha256": "16b7a5e1de6bb2f30f013a118316d36a23e88a391ac66350305788565ea75161"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 3,
+      "relative_path": "hazelnut/train/good/003.png",
+      "event": 277,
+      "raw_png_sha256": "7c20b778f1226beb943485c0489373a8185fa5debbc8c371398e2d5762189cf4"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 27,
+      "relative_path": "hazelnut/train/good/027.png",
+      "event": 278,
+      "raw_png_sha256": "d3dc1ae45d7e30a003fb6d6594e8aea3b0962148e09dafa03112845dd7849a5b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 87,
+      "relative_path": "hazelnut/train/good/087.png",
+      "event": 279,
+      "raw_png_sha256": "fd1c39a5c23181ff0ad59077ba37b632ac7d9411a91f5c76caf630c9d3ce4696"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 51,
+      "relative_path": "hazelnut/train/good/051.png",
+      "event": 280,
+      "raw_png_sha256": "e06aacdfaef72de9018e74d3635f0d604043b0a3345dd8d64b8d301dd02d4aef"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 70,
+      "relative_path": "hazelnut/train/good/070.png",
+      "event": 281,
+      "raw_png_sha256": "1c08bef49ab9525cd481f8863397b2f62b83ebed71754a1d4af4561166ebc8ad"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 21,
+      "relative_path": "hazelnut/train/good/021.png",
+      "event": 282,
+      "raw_png_sha256": "786230e31458269c8aa6923596ca1b0612ef9db7443289ced6370070f2a4fe20"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 83,
+      "relative_path": "hazelnut/train/good/083.png",
+      "event": 283,
+      "raw_png_sha256": "6dd0d47338aae4c506fcd0d7b9d741405eda47a0181bbb34d247fdf78cae24fd"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 81,
+      "relative_path": "hazelnut/train/good/081.png",
+      "event": 284,
+      "raw_png_sha256": "fc0565151b436ec068300777f058d76c35bf1b98fe0d3c79d149b8ca67cc1c67"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 55,
+      "relative_path": "hazelnut/train/good/055.png",
+      "event": 285,
+      "raw_png_sha256": "96399a843e97213e31eda9a5ae1c72b5ed4e06a4b057adb89397e7842c11d0cb"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 33,
+      "relative_path": "hazelnut/train/good/033.png",
+      "event": 286,
+      "raw_png_sha256": "13d073c307a9feb5076a5ac1ae84273db65af44eed438d5b85d9d22a5b313914"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 92,
+      "relative_path": "hazelnut/train/good/092.png",
+      "event": 287,
+      "raw_png_sha256": "b83b459296538ee94c2920d64ed74b3f1e217a09390a90f1e9c4b3951052338c"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 73,
+      "relative_path": "hazelnut/train/good/073.png",
+      "event": 288,
+      "raw_png_sha256": "0eae96bb9f7ac8ce9eae5552570d70f5b5ffd6c67a5f95c2347df451ac99f52e"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 49,
+      "relative_path": "hazelnut/train/good/049.png",
+      "event": 289,
+      "raw_png_sha256": "ca68c6dafcf5a5f1d2352687db72f9062a31634f00fe2dd6f524aa1a20420f8c"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 76,
+      "relative_path": "hazelnut/train/good/076.png",
+      "event": 290,
+      "raw_png_sha256": "4a80b58814f47f201b8e3a17007cb077ccb05680979488a879ef157644a63175"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 89,
+      "relative_path": "hazelnut/train/good/089.png",
+      "event": 291,
+      "raw_png_sha256": "2662e06c87173d48438aa4e484c680d4f0e786331b34400c47c6acf92eff2697"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 82,
+      "relative_path": "hazelnut/train/good/082.png",
+      "event": 292,
+      "raw_png_sha256": "0d9219baec610361e3d733acc4329ce742a5b0abe64b848a40d48b343da38fac"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 90,
+      "relative_path": "hazelnut/train/good/090.png",
+      "event": 293,
+      "raw_png_sha256": "131ba0d5d20f27da4a8e1c8292a8cea09e86a60067d3417213e9bd77bf8a1458"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 41,
+      "relative_path": "hazelnut/train/good/041.png",
+      "event": 294,
+      "raw_png_sha256": "e8f821c1c0b300fb0108360e48397bc79d34eb7104ef3af4fd5e7679a29a949b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 71,
+      "relative_path": "hazelnut/train/good/071.png",
+      "event": 295,
+      "raw_png_sha256": "6faa9036b613944c7c1d1d0671d9aef2b5afafd50ccc70ea1cc261d87a363651"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 1,
+      "relative_path": "hazelnut/train/good/001.png",
+      "event": 296,
+      "raw_png_sha256": "612e2884069ce4ca26c96b9e885d54cee1cf3f16256c83a74b985966c4098c4f"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 54,
+      "relative_path": "hazelnut/train/good/054.png",
+      "event": 297,
+      "raw_png_sha256": "0ecae93f321fc4d5d8dcf4b6e809c8b750c882e43da90d82918537b8c4f30e46"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 39,
+      "relative_path": "hazelnut/train/good/039.png",
+      "event": 298,
+      "raw_png_sha256": "d866fb87108075e90160efea2e4812232a40b46cc55c12f1cc7b4db6e06449ad"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 95,
+      "relative_path": "hazelnut/train/good/095.png",
+      "event": 299,
+      "raw_png_sha256": "cf6ca17d952b2cf4a89f59465ebfe746a8194d15683f7252947e7108e8eff48b"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 56,
+      "relative_path": "hazelnut/train/good/056.png",
+      "event": 300,
+      "raw_png_sha256": "66458c5980494274552836c04f0d157ab4876f4be631db1e0b53707d5627df1c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 146,
+      "relative_path": "bottle/train/good/146.png",
+      "event": 301,
+      "raw_png_sha256": "227c97eca0417a674392776fd7656d30a52af454835b84fdfb021dcbcdae5ec4"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 142,
+      "relative_path": "bottle/train/good/142.png",
+      "event": 302,
+      "raw_png_sha256": "a814867244980bcb110736f1dde7dcca3eb17e710f0a7bae4d2b1f5efe06f005"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 139,
+      "relative_path": "bottle/train/good/139.png",
+      "event": 303,
+      "raw_png_sha256": "1072c0c297215735147490bdc7cf954a3d2703a897d7455b67e8684f353e4ed9"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 115,
+      "relative_path": "bottle/train/good/115.png",
+      "event": 304,
+      "raw_png_sha256": "458a7e5623885f31ec175d1bd517e3e60b21f1e06de113573c00f6c917f8bd69"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 122,
+      "relative_path": "bottle/train/good/122.png",
+      "event": 305,
+      "raw_png_sha256": "31d47d2f89ce2d347e5bf13a30263e57845a2afa1ce942b8b7c09a5d5d3b0828"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 134,
+      "relative_path": "bottle/train/good/134.png",
+      "event": 306,
+      "raw_png_sha256": "ce3d2d784e15987c508213c87ea538e4dd82639856ce1ffd5701b175143249d4"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 114,
+      "relative_path": "bottle/train/good/114.png",
+      "event": 307,
+      "raw_png_sha256": "36d4e92d88ef92c638b5dbf17667a001b98beb6213acd7eeaf411be54c930bca"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 108,
+      "relative_path": "bottle/train/good/108.png",
+      "event": 308,
+      "raw_png_sha256": "c2af50f74c6d58638e645a9fb055ab56439d0e67a4da8daa63d00e61220c47b0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 123,
+      "relative_path": "bottle/train/good/123.png",
+      "event": 309,
+      "raw_png_sha256": "3b43b81d89c9e3ba46c91ba2eef5c86c932626d91e8ed1ecf53b2a657075f0cd"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 113,
+      "relative_path": "bottle/train/good/113.png",
+      "event": 310,
+      "raw_png_sha256": "8799b98307e89010a0266eaccdacc20c72048b5866d2e9c01119375cd94c8d03"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 143,
+      "relative_path": "bottle/train/good/143.png",
+      "event": 311,
+      "raw_png_sha256": "ec15d8a9a4d1a476b96e03ffbaf3607362f6f80f42c6f968a17d7984c63d3794"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 105,
+      "relative_path": "bottle/train/good/105.png",
+      "event": 312,
+      "raw_png_sha256": "c4de3ba2c7d63be43db74b68fa16188f3e00cb4a2c7d51a8e37b84ab02c1b4d2"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 147,
+      "relative_path": "bottle/train/good/147.png",
+      "event": 313,
+      "raw_png_sha256": "effbfa26216c3804c353abf7fa8a15b802612706fc929d6176bef6ce17882652"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 104,
+      "relative_path": "bottle/train/good/104.png",
+      "event": 314,
+      "raw_png_sha256": "e5647ac4f4f8bd8b2a717efabfa810e88760718a3e9e402e130db44b2f0bc58a"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 124,
+      "relative_path": "bottle/train/good/124.png",
+      "event": 315,
+      "raw_png_sha256": "6a58ec43b155b45b76d076437925e4f167f04091748a508048d5ff96c1104136"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 109,
+      "relative_path": "bottle/train/good/109.png",
+      "event": 316,
+      "raw_png_sha256": "21762b7de09dcabc7934dc0c493575036cf26830ebf23492ecd6f6ce15c056c9"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 133,
+      "relative_path": "bottle/train/good/133.png",
+      "event": 317,
+      "raw_png_sha256": "7406eeb9d09eacdcf9ea6c54637e5586d188a0be44615cba24723bafbd547029"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 103,
+      "relative_path": "bottle/train/good/103.png",
+      "event": 318,
+      "raw_png_sha256": "46ca5e6ad7e75e3289a64eb6e8ac045253c9b6fe730dc1a0c913ec3a89c54803"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 121,
+      "relative_path": "bottle/train/good/121.png",
+      "event": 319,
+      "raw_png_sha256": "e776eef773529b358c1c300eabb3840115b8d30bf9e4c0e349d7c84fe0360433"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 137,
+      "relative_path": "bottle/train/good/137.png",
+      "event": 320,
+      "raw_png_sha256": "73af601ed1d53e3ef2d320bf9e9d37f66190b372ee12a183a0e163d4b7301e4b"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 107,
+      "relative_path": "bottle/train/good/107.png",
+      "event": 321,
+      "raw_png_sha256": "a5a5db9a4c258216dfdfef27343b7b51bb866556927f08c2aa475be9afd00ab9"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 110,
+      "relative_path": "bottle/train/good/110.png",
+      "event": 322,
+      "raw_png_sha256": "319d8fecca8a1c0f16a3e809598c8fead6716184b74d29a43a8de4dd0d4d6408"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 131,
+      "relative_path": "bottle/train/good/131.png",
+      "event": 323,
+      "raw_png_sha256": "0c3bd83326c85b3ecec654964a8fec78e16010777146ac5709028ff3c430db76"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 135,
+      "relative_path": "bottle/train/good/135.png",
+      "event": 324,
+      "raw_png_sha256": "0340069a42fff669cc7b902d001cad76c636a65cbd47e521dfe21172fcc244fb"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 116,
+      "relative_path": "bottle/train/good/116.png",
+      "event": 325,
+      "raw_png_sha256": "4ddfaaeec9edb8483cd037577e3f78a1642737f2894189b128327c3bf19fa485"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 129,
+      "relative_path": "bottle/train/good/129.png",
+      "event": 326,
+      "raw_png_sha256": "0c4c543d0d3f770119334e438b619b649fa84316225ee323bd3c2a558ce35c4f"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 132,
+      "relative_path": "bottle/train/good/132.png",
+      "event": 327,
+      "raw_png_sha256": "fb22cbb08c73151c8aa89c415d88b23688dccf394444243f04e9c192f2de83b1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 130,
+      "relative_path": "bottle/train/good/130.png",
+      "event": 328,
+      "raw_png_sha256": "dd2b011340ba2b28f471e25c24cd70e86cf5501f6a7d4f413c568503a15721fe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 127,
+      "relative_path": "bottle/train/good/127.png",
+      "event": 329,
+      "raw_png_sha256": "f21003dd0ed9f30ed6dee799023e198c5acd034c96c0b902acb6f71ca978cd2d"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 141,
+      "relative_path": "bottle/train/good/141.png",
+      "event": 330,
+      "raw_png_sha256": "3ae2b333497d25fb2bc7833a9cf99591c85c0ce8b857eb13c84fe6ff8fa99886"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 145,
+      "relative_path": "bottle/train/good/145.png",
+      "event": 331,
+      "raw_png_sha256": "964f0ba0b2bd34352267b72b4d8d4aa5bc447b7accdb3ac30c30b3f59d73c5fa"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 112,
+      "relative_path": "bottle/train/good/112.png",
+      "event": 332,
+      "raw_png_sha256": "54f1cbac4964908eea641c2c61a283c98055b5330a7ae85596abb75b883041ec"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 106,
+      "relative_path": "bottle/train/good/106.png",
+      "event": 333,
+      "raw_png_sha256": "3a2700ef2b72514e52b11af74a2b1e9a8bc22155391e6dd2a45540b91c682e53"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 136,
+      "relative_path": "bottle/train/good/136.png",
+      "event": 334,
+      "raw_png_sha256": "dee19a0c68ba61c18615ed8516ece0b6f072427e77ba57b93aca4798cfb1b979"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 128,
+      "relative_path": "bottle/train/good/128.png",
+      "event": 335,
+      "raw_png_sha256": "80de6ae7a48146eb91e9e8cc51d107f6fa1d2114598156e625b7ba1ab2d894bc"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 101,
+      "relative_path": "bottle/train/good/101.png",
+      "event": 336,
+      "raw_png_sha256": "2d7c15f07db47803d9f631772b08b32d33df095df5d51c32a2ace9c1c7883568"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 117,
+      "relative_path": "bottle/train/good/117.png",
+      "event": 337,
+      "raw_png_sha256": "94ce4a1ae16cea15ec2cd49deb1fde4461ad3b17956019c428904d1480fac2c2"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 119,
+      "relative_path": "bottle/train/good/119.png",
+      "event": 338,
+      "raw_png_sha256": "cf1cdb1de9963e0acb7d97d8f26d7b78902026d65408b5d43b2e851aaffb81d4"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 118,
+      "relative_path": "bottle/train/good/118.png",
+      "event": 339,
+      "raw_png_sha256": "786cbe4aa69cdba4b0f1dcc1aecb37b47cd6f8e0558c2fd73b9a8c811efddae1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 100,
+      "relative_path": "bottle/train/good/100.png",
+      "event": 340,
+      "raw_png_sha256": "f3b65510a1f6480b73b7072ccd05d154cd66dda782de1628ea68045a50c129d0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 125,
+      "relative_path": "bottle/train/good/125.png",
+      "event": 341,
+      "raw_png_sha256": "8d3909fa8bf034d1cdb026bcb216a498debc272c20d5f78f2ad6a0a788be7eb3"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 111,
+      "relative_path": "bottle/train/good/111.png",
+      "event": 342,
+      "raw_png_sha256": "141e42f26599992fea73fa005382ad25bb75518aeabbfd8d705ac83bfca1ecae"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 144,
+      "relative_path": "bottle/train/good/144.png",
+      "event": 343,
+      "raw_png_sha256": "73891507bcb540604d8bf4269ec73bb8121cd088813b70857f386330c07ce1ed"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 126,
+      "relative_path": "bottle/train/good/126.png",
+      "event": 344,
+      "raw_png_sha256": "944059e23461e9720ccf90348e03ae5d401bc470d96e5f2ff6f2609a851c5afb"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 148,
+      "relative_path": "bottle/train/good/148.png",
+      "event": 345,
+      "raw_png_sha256": "23b47753e2badee3fa340475d4896b2a17677c3d11d276a9a251c10e155bd36c"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 120,
+      "relative_path": "bottle/train/good/120.png",
+      "event": 346,
+      "raw_png_sha256": "b569d619e8e419448ff8ea6e708a3f999e348efed72d19895cd947a25c398315"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 138,
+      "relative_path": "bottle/train/good/138.png",
+      "event": 347,
+      "raw_png_sha256": "be3e7df715fd4d0072670f7058c70c7374475700272b8af7c95846d0eed75766"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 149,
+      "relative_path": "bottle/train/good/149.png",
+      "event": 348,
+      "raw_png_sha256": "444a2d7be71e2cc32928cbdbe379c3f3c9e219362e4c6189ac188e5029e404d4"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 102,
+      "relative_path": "bottle/train/good/102.png",
+      "event": 349,
+      "raw_png_sha256": "5386d806e16ce5d9d015cd90fe1b191c335b6b6e64026f41fa7bf14e603dc65e"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 140,
+      "relative_path": "bottle/train/good/140.png",
+      "event": 350,
+      "raw_png_sha256": "f2719c759aefc178d546217dc97640fb0f641b3dbba5735f3ce5629249cb3c47"
+    }
+  ],
+  "probes": [
+    {
+      "category": "bottle",
+      "cache_index": 190,
+      "relative_path": "bottle/train/good/190.png",
+      "raw_png_sha256": "817fbc9e317c1f5072fb3b39af398e951a6432b01ddd049daa3af264d1b56095",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 191,
+      "relative_path": "bottle/train/good/191.png",
+      "raw_png_sha256": "aa2be01b4b501f33fa2b9c69b150774255302f39c29ed517326b9fce7fe4ece8",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 192,
+      "relative_path": "bottle/train/good/192.png",
+      "raw_png_sha256": "465ba527bdf40e00325285abe7b6028813661a7420a59e3dadd287c0290c8f87",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 193,
+      "relative_path": "bottle/train/good/193.png",
+      "raw_png_sha256": "1c1a127ff79f2de3391a8cb1bf93e87a4bd396b73fdacee8990b297e97c0601b",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 194,
+      "relative_path": "bottle/train/good/194.png",
+      "raw_png_sha256": "bf8a182c3a5396d584aabc9c46e8f1bc422536eabb462306439d616770958fd8",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 195,
+      "relative_path": "bottle/train/good/195.png",
+      "raw_png_sha256": "9fa40de41750f9e07991f2b81e157b0a24778cc3a0f891a4a4a3b66a6dac5f47",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 196,
+      "relative_path": "bottle/train/good/196.png",
+      "raw_png_sha256": "5b2178c5d9c14f180faa21a3ed4f1f5210b8b9b539eeb31df44df5bb71b181ed",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 197,
+      "relative_path": "bottle/train/good/197.png",
+      "raw_png_sha256": "852d1cf77861a48bfd88ebc23a0667fc062786e527ecbd385cfa5692213c96dc",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 198,
+      "relative_path": "bottle/train/good/198.png",
+      "raw_png_sha256": "4646f9fbdec0168c37f122a338968ad7b97db18ccaa35c4281a997e0d2f4cb67",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 199,
+      "relative_path": "bottle/train/good/199.png",
+      "raw_png_sha256": "b2f9680e1c915daf3d8f705834f32382e0ddd2bf1196d228993e9644adeb7a00",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 200,
+      "relative_path": "bottle/train/good/200.png",
+      "raw_png_sha256": "62ff9c208bd7f59f04a1efe090f78aeb94507de20f6a71b80f31706677048338",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 201,
+      "relative_path": "bottle/train/good/201.png",
+      "raw_png_sha256": "0e17e4c4825b1a2b44d605dcd5dee4d6cd0030c48d6cd407892e5ffc7af8e774",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 202,
+      "relative_path": "bottle/train/good/202.png",
+      "raw_png_sha256": "b8b4c42700a70431f50627b0f2d92ba6d2ba5505a4f17d2c8e54a07323e91cd2",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 203,
+      "relative_path": "bottle/train/good/203.png",
+      "raw_png_sha256": "d67173e677dc3934521819b986d131f158e776e6c22935b516a97d821f82385a",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 204,
+      "relative_path": "bottle/train/good/204.png",
+      "raw_png_sha256": "503dfd1395d4ae17446c55bf77d9b611d2923ac4d44f80167fe7d4424c15614d",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 205,
+      "relative_path": "bottle/train/good/205.png",
+      "raw_png_sha256": "ebf6d056a9534420d51d13516ee3b46468b5d1c2a5198823b577f8e00bace25a",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 206,
+      "relative_path": "bottle/train/good/206.png",
+      "raw_png_sha256": "d8c79bc8793403ad4a731bfda783b34126396f27ded0268392c2eea6ba6d3280",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 207,
+      "relative_path": "bottle/train/good/207.png",
+      "raw_png_sha256": "8d3a37405af7d2713754db40c487a6f7d6abcc5968cabb36870ddafdfd682303",
+      "role": "probe"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 208,
+      "relative_path": "bottle/train/good/208.png",
+      "raw_png_sha256": "87bd5efa31f4d982b18104060c2a105c3981fa91f47b28b6be8fac2170b1b80d",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 140,
+      "relative_path": "carpet/train/good/140.png",
+      "raw_png_sha256": "d7aae8b5c98fae8a04dc61c52b887b192ab257d4e85e8d388ea90d499f5d65c5",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 141,
+      "relative_path": "carpet/train/good/141.png",
+      "raw_png_sha256": "9f1f17178b9eb57347ed832b3b5f8fb9252ac01425b942f81946cab229165eab",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 142,
+      "relative_path": "carpet/train/good/142.png",
+      "raw_png_sha256": "b4b20c85ceb49a13f81a3411933279ccb7fb951a53a675967f99f0fa796ecad9",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 143,
+      "relative_path": "carpet/train/good/143.png",
+      "raw_png_sha256": "dc6b8b6c10a6fba322e972b5e56c9d50c4306e56574af48818b06c229cf2cf38",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 144,
+      "relative_path": "carpet/train/good/144.png",
+      "raw_png_sha256": "0db7194f5b6e9d349a075505c27da0b4c8e970ec3383f9e9b0d642802ace40e3",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 145,
+      "relative_path": "carpet/train/good/145.png",
+      "raw_png_sha256": "8126b0711e65b435daa9380b5b7cb24f7bcdcd9b3aa0213f1a42abaf9a7cf38c",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 146,
+      "relative_path": "carpet/train/good/146.png",
+      "raw_png_sha256": "5b50995027013e25801c58ebc864f0090035273f5800d5af9cafbe444ed1078a",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 147,
+      "relative_path": "carpet/train/good/147.png",
+      "raw_png_sha256": "a88a4f8c2d83eae99c746d2e0878b50a2db0b8e8414a1f332c850caf748e33f7",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 148,
+      "relative_path": "carpet/train/good/148.png",
+      "raw_png_sha256": "7408c8650dd02d6926e4082a9221f3238411ee62fb0d416573c8ec26cb22800c",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 149,
+      "relative_path": "carpet/train/good/149.png",
+      "raw_png_sha256": "2dc5ccb57c1808cce43383e1ae5807abf3f63592a815c6840265da790e421f71",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 150,
+      "relative_path": "carpet/train/good/150.png",
+      "raw_png_sha256": "23bfd9cba65ac3ed53d0fe893493d8fbedd3916edf5f95bdb0ac52bbf021828a",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 151,
+      "relative_path": "carpet/train/good/151.png",
+      "raw_png_sha256": "44b574162f49b1dad109bf37307a264af1f50b4fea1f035e6a11483a7401f1cd",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 152,
+      "relative_path": "carpet/train/good/152.png",
+      "raw_png_sha256": "7dec9fa4e14f23145784e6e8cd3425c66a51e375436f0dc65b4761a715141fc1",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 153,
+      "relative_path": "carpet/train/good/153.png",
+      "raw_png_sha256": "f4bb76c64967a4d36e76fc4b6c03f04537fadd9e85493846d8934f698632486f",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 154,
+      "relative_path": "carpet/train/good/154.png",
+      "raw_png_sha256": "2701b049022b16681bf055c4a1068f1130e23454457995392d5e5befd993fb21",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 155,
+      "relative_path": "carpet/train/good/155.png",
+      "raw_png_sha256": "e4138c5d665c9e06cddeac318e6604d31b94ba2f554d3ebb06fa25886157a293",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 156,
+      "relative_path": "carpet/train/good/156.png",
+      "raw_png_sha256": "9d1c1146e6d5a8fb16182d137a8c318fadc8e41bdabbead924d6e960e5ea6b1e",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 157,
+      "relative_path": "carpet/train/good/157.png",
+      "raw_png_sha256": "5779d6337872e1ac0727b382404591d32e565a8dbd88ff583f763525376c9b2b",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 158,
+      "relative_path": "carpet/train/good/158.png",
+      "raw_png_sha256": "69238d750e1ee73fc0379c26941aeefc1ffd47f0ecdedca75f41265c0e5d6c62",
+      "role": "probe"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 159,
+      "relative_path": "carpet/train/good/159.png",
+      "raw_png_sha256": "3cdc1f7ea7586fc4d623563b51c2f2ed96bd5bf97399695ec15a88d43cb11bbd",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 140,
+      "relative_path": "hazelnut/train/good/140.png",
+      "raw_png_sha256": "97d008b5a3ba356508fea2d2f4f48a509ed73f8dabed7384c1103359eee43ddb",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 141,
+      "relative_path": "hazelnut/train/good/141.png",
+      "raw_png_sha256": "3e5628a984ccc608f35e63d85f61042b01895f6d1eb6fd8cc0391960e61a5fe3",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 142,
+      "relative_path": "hazelnut/train/good/142.png",
+      "raw_png_sha256": "e647504580f90704536d74e1e8f97e5d509785d46ce6564aa105fbe012e2817e",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 143,
+      "relative_path": "hazelnut/train/good/143.png",
+      "raw_png_sha256": "11695de5d82d6024902a1e568d02adb2548bb37ffd501a4a1a395036f24ad098",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 144,
+      "relative_path": "hazelnut/train/good/144.png",
+      "raw_png_sha256": "b769dfc9678bb09670b4ca7c933607b727c936da320e47b5f32a8b2c4fb45baf",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 145,
+      "relative_path": "hazelnut/train/good/145.png",
+      "raw_png_sha256": "87d1120480e7b382e6b559352eae663f80e96d73cdffd2d29fba0fb22f96fd13",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 146,
+      "relative_path": "hazelnut/train/good/146.png",
+      "raw_png_sha256": "4d856dfcd1cbea334edb1a4d65a4035404571b1d96e3004aca1f0e1dcd5042d3",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 147,
+      "relative_path": "hazelnut/train/good/147.png",
+      "raw_png_sha256": "b16bb9390ab6484c876461bd7aace3362447ca610450e9a86726f3644704013b",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 148,
+      "relative_path": "hazelnut/train/good/148.png",
+      "raw_png_sha256": "8b14b3b009bf179db8982983318355abdc28166a6e6ae545b724238c2d2dacba",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 149,
+      "relative_path": "hazelnut/train/good/149.png",
+      "raw_png_sha256": "c74d90179d009e6590dd917c7a5e5c7e1e069718bde65f4c4d7f8107a4d74709",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 150,
+      "relative_path": "hazelnut/train/good/150.png",
+      "raw_png_sha256": "76c28e0a46ce2b4b08cec1fcb328fa4f2c3f180c056f0798409dced889601cbe",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 151,
+      "relative_path": "hazelnut/train/good/151.png",
+      "raw_png_sha256": "6140c0c005c22f55dabf8ddd4a308ac86cf1c76e09db57b8ee88285b7f1c9419",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 152,
+      "relative_path": "hazelnut/train/good/152.png",
+      "raw_png_sha256": "cde4cb729729c45ca8ba6d096fa4b9bbfe492d4cfbb7423c95413c531e653bd0",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 153,
+      "relative_path": "hazelnut/train/good/153.png",
+      "raw_png_sha256": "7ab43810f6b60f96f2f8f626ab1c2a40d997d80628c39d06aa3e1519e69a35b2",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 154,
+      "relative_path": "hazelnut/train/good/154.png",
+      "raw_png_sha256": "fa955e4564bced76183a4cb535c6696ba4fc5942a1c3075de658cfe459b0d9bd",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 155,
+      "relative_path": "hazelnut/train/good/155.png",
+      "raw_png_sha256": "ce59ed1870803d605cc65e39323ccd7052d5996321c60a11de62a22e3e52e05c",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 156,
+      "relative_path": "hazelnut/train/good/156.png",
+      "raw_png_sha256": "9db55c100161e0b35ea7e729cbdc4869fef5e47d6af895c2c3093298929529d2",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 157,
+      "relative_path": "hazelnut/train/good/157.png",
+      "raw_png_sha256": "d88e59a05cff8858af656af1b45cf978516bf5850fb7caeb457d8ada88751475",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 158,
+      "relative_path": "hazelnut/train/good/158.png",
+      "raw_png_sha256": "af79a8a431110fe6abce1d57ae7ad5ec3772b807cca422458c36f00cfd3c58d6",
+      "role": "probe"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 159,
+      "relative_path": "hazelnut/train/good/159.png",
+      "raw_png_sha256": "fdff36df9918fe544589b443133dec05d626425c621f49fb42a992cec86e974d",
+      "role": "probe"
+    }
+  ],
+  "excluded_r1_probes": [
+    {
+      "category": "bottle",
+      "cache_index": 150,
+      "relative_path": "bottle/train/good/150.png",
+      "raw_png_sha256": "7933da0e3fe172474fe04c5e7fc75f5121275c5d04d539a9af8d212a89e8034b",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 151,
+      "relative_path": "bottle/train/good/151.png",
+      "raw_png_sha256": "9963bf9ef414a7e822b51a61dc817c113c309c661d4d619a24771da1a25e52b3",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 152,
+      "relative_path": "bottle/train/good/152.png",
+      "raw_png_sha256": "ba7d31e40f6a3eed3dfb2d38ddc14785bbe81ad579b16368e3208a748d8da84c",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 153,
+      "relative_path": "bottle/train/good/153.png",
+      "raw_png_sha256": "4efc403ad8589117d6707151da82beb4a0f2d50ba96c35beabbd4a88fc4798d8",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 154,
+      "relative_path": "bottle/train/good/154.png",
+      "raw_png_sha256": "240f78d67c686abbbd1e96066a1e4d2d128778431e9088a26ab20807247dd75f",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 155,
+      "relative_path": "bottle/train/good/155.png",
+      "raw_png_sha256": "c931f3c7a8335fa857f2b0573bd5e261ec27ee1292f76f085132a2b4b03181de",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 156,
+      "relative_path": "bottle/train/good/156.png",
+      "raw_png_sha256": "8c49d86dee53b3ce63e8269c8c2ee2c83258ec34528b082e5ccb4b7e1fb61fb6",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 157,
+      "relative_path": "bottle/train/good/157.png",
+      "raw_png_sha256": "e4a5c2f8ddb99cb6836996835134ce3a112dbc6ea7e124607263a7a6e310ee16",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 158,
+      "relative_path": "bottle/train/good/158.png",
+      "raw_png_sha256": "395472854e57a8a7209202e88bbf76247a3ce2a434b015ee47ef53cde574da77",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 159,
+      "relative_path": "bottle/train/good/159.png",
+      "raw_png_sha256": "1d01990504bc24efb343097f16c83ff63563cd71a9257e35d1226774b1c84d50",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 160,
+      "relative_path": "bottle/train/good/160.png",
+      "raw_png_sha256": "041466aef5f025bef0f0f39a73caae2ba4bc78fbfc1158391bb45fdd98deaa62",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 161,
+      "relative_path": "bottle/train/good/161.png",
+      "raw_png_sha256": "c701921f9544bf7e6025faf7947357cdaacdb469cee2dd8757f33107c3370e63",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 162,
+      "relative_path": "bottle/train/good/162.png",
+      "raw_png_sha256": "867f712355bb3b48debff36ae7aa6959a04c2886ce1fee7dbde8966302ac8b61",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 163,
+      "relative_path": "bottle/train/good/163.png",
+      "raw_png_sha256": "88821dc57a174f12252872f3bfd03dde2acc0c941bc9425035911ce969523249",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 164,
+      "relative_path": "bottle/train/good/164.png",
+      "raw_png_sha256": "27eda00fe8bd67fe8fb723ad5bd6074782d618f099c8831d3b365dc12c45f756",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 165,
+      "relative_path": "bottle/train/good/165.png",
+      "raw_png_sha256": "a8d92b29bad7077db7eded58bed35b8fe1e49faf3bc3d0886f01144d03d551ae",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 166,
+      "relative_path": "bottle/train/good/166.png",
+      "raw_png_sha256": "e182aaaada3d6b701fa542289bb70854036b7183a9b8749342f50f51a75e3590",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 167,
+      "relative_path": "bottle/train/good/167.png",
+      "raw_png_sha256": "17655246a2a4e78f10854ffb65786de5b9ca49bbe1a38e1e0149c6235b6942ad",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 168,
+      "relative_path": "bottle/train/good/168.png",
+      "raw_png_sha256": "79cc0a25256a33f2091c6e28c0092b6747105f7498cedea841f500c12e7eb0e7",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 169,
+      "relative_path": "bottle/train/good/169.png",
+      "raw_png_sha256": "1bf3ad96b67849c864e3efac2e90cda2d2cc51a9299c2ea3af4c39cd03366a4d",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 100,
+      "relative_path": "carpet/train/good/100.png",
+      "raw_png_sha256": "2171dcd64c8ed8e6587552667d2127749d0145e74d3cfc24ddce164843ea2e76",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 101,
+      "relative_path": "carpet/train/good/101.png",
+      "raw_png_sha256": "93d60cbdcf91c8f6a83f7a278bb97b3af11a93c5b1ff44f8e700246a56133599",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 102,
+      "relative_path": "carpet/train/good/102.png",
+      "raw_png_sha256": "224075f5e5a1f973f6d7785d5409814290998b5e36810108decd3ce77280a928",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 103,
+      "relative_path": "carpet/train/good/103.png",
+      "raw_png_sha256": "6ba0599a62181d471fb6bfa06978528e9c94017b2bbb168b332cfb42034fb710",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 104,
+      "relative_path": "carpet/train/good/104.png",
+      "raw_png_sha256": "e5c2a8d915f5f677c60bccb0c52cea53210010e2763facf50e5d4680ab9c8672",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 105,
+      "relative_path": "carpet/train/good/105.png",
+      "raw_png_sha256": "f86145ff182e50e2e90ab1dc61e21409d59578a5f1c98ec20714ef77649c4986",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 106,
+      "relative_path": "carpet/train/good/106.png",
+      "raw_png_sha256": "0767ac7f8d3cf1fbe5410c77b9fa5244cd90140847b2508bac2a317ef858934a",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 107,
+      "relative_path": "carpet/train/good/107.png",
+      "raw_png_sha256": "79e3ceda32bd5d363ba5f0d97fe74e0b3de94b0b0ac6bf01a92d4754286a2717",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 108,
+      "relative_path": "carpet/train/good/108.png",
+      "raw_png_sha256": "4de66ba3ab1fadfaf00ec904cd87ad47ccb2d7860221454b572a6c4d0908323e",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 109,
+      "relative_path": "carpet/train/good/109.png",
+      "raw_png_sha256": "50ab85b8a03d80a33111a211b9e041c784fa8ad647107f564008f6942d127acc",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 110,
+      "relative_path": "carpet/train/good/110.png",
+      "raw_png_sha256": "6b6ded3c5fde15e721ef8e5cfa3e75e4bf05faefc78c6f6a3c4cf7c221980d61",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 111,
+      "relative_path": "carpet/train/good/111.png",
+      "raw_png_sha256": "7c7f5c6c827a5c62fdcf438a8600ba585210c40fdc7a466eff2b50a43574d5e9",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 112,
+      "relative_path": "carpet/train/good/112.png",
+      "raw_png_sha256": "3f5b1927c8b19c10ddc6b144b549fce58dfce339a8fc51c32d0b0288babe7380",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 113,
+      "relative_path": "carpet/train/good/113.png",
+      "raw_png_sha256": "a5f74417da0fd95fe6c98aac76f6f1c315c780a21e2406a32563b3927e0c0860",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 114,
+      "relative_path": "carpet/train/good/114.png",
+      "raw_png_sha256": "88de2867eefd6125003a66903c92a7ab1afdf524db6932dd66dcb01d868468ef",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 115,
+      "relative_path": "carpet/train/good/115.png",
+      "raw_png_sha256": "a1168ad1839e7198fd8e6a26a8521c317e74208dfc9d22fa58320e8072b9adce",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 116,
+      "relative_path": "carpet/train/good/116.png",
+      "raw_png_sha256": "d94ccafc5f93f1181b636ee2045eccf46645694bfe5d8383a45c95f79eb11097",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 117,
+      "relative_path": "carpet/train/good/117.png",
+      "raw_png_sha256": "c54d7544b8171d01d83dbba8565b23389c67ad9d57820c506b4a77b280e4c9c4",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 118,
+      "relative_path": "carpet/train/good/118.png",
+      "raw_png_sha256": "d841ecef64ac0b31f3bef67abfcb22990846b9b2608cbb0566891f2dcdc01bbd",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 119,
+      "relative_path": "carpet/train/good/119.png",
+      "raw_png_sha256": "b2cb03cb812ce3944f91a1372292ad584141c75feb04eb028e140356f6d1e4c1",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 100,
+      "relative_path": "hazelnut/train/good/100.png",
+      "raw_png_sha256": "2e9e052867a1aa92414ee69cc4b727476d97b9874b278ca0328785e542c2b6fb",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 101,
+      "relative_path": "hazelnut/train/good/101.png",
+      "raw_png_sha256": "ad411f96841183267d31cad9f497be6b1ca1db6a689f379104e7cd5c7e571bd3",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 102,
+      "relative_path": "hazelnut/train/good/102.png",
+      "raw_png_sha256": "625246fb326199c92b46952b819fc6d889d85a61ba2c797d7ad16273f5ee20db",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 103,
+      "relative_path": "hazelnut/train/good/103.png",
+      "raw_png_sha256": "6d0744df9e62a363d8d5a13bc9cab9fe82007e042fa18db2a40c9c28b1165299",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 104,
+      "relative_path": "hazelnut/train/good/104.png",
+      "raw_png_sha256": "b1a69dd9764c269b30dfcf46ea4847765d5685ec1d6cd62eeb492ada6e3ac02d",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 105,
+      "relative_path": "hazelnut/train/good/105.png",
+      "raw_png_sha256": "c7e2a4096b988555bf91e2f4cd7ec40917ae0fa29ff8b1a063d8024cd3c5363e",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 106,
+      "relative_path": "hazelnut/train/good/106.png",
+      "raw_png_sha256": "7c776d93a48e526225620eeabc76b521b7c0065272ef6831a99cf112f42eb9c8",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 107,
+      "relative_path": "hazelnut/train/good/107.png",
+      "raw_png_sha256": "1b8b45b0d94221430ac44f3e23d4485dc13695219adba2ddaf0e774292196c7b",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 108,
+      "relative_path": "hazelnut/train/good/108.png",
+      "raw_png_sha256": "b65bd4ba62ae2fb0f872b4c4ca2a619ad1e7db296d8edffb121fad3a70a82b09",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 109,
+      "relative_path": "hazelnut/train/good/109.png",
+      "raw_png_sha256": "55bdb24e11a74a7bd64f62559252c1342ba9598d80967b20681c80e2b7445486",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 110,
+      "relative_path": "hazelnut/train/good/110.png",
+      "raw_png_sha256": "b891833372527b8048afb189dd39f28a1a4449bd22beb20cea99bf915f859c68",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 111,
+      "relative_path": "hazelnut/train/good/111.png",
+      "raw_png_sha256": "58c581937ffd861bccb537c0a4c1b7a59210eea65f7454518e18cada08cf05a3",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 112,
+      "relative_path": "hazelnut/train/good/112.png",
+      "raw_png_sha256": "39ec7e2bbe10273004713d854fa5e4cbc2198318cfd72e421e81a5328dc28986",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 113,
+      "relative_path": "hazelnut/train/good/113.png",
+      "raw_png_sha256": "60a261567c9b38ca80393e9800145abec117bdde2b058c74d8344a8e2d7c7d50",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 114,
+      "relative_path": "hazelnut/train/good/114.png",
+      "raw_png_sha256": "94e7e1e457f7cf6469c29e13250358d4b9532e7a98418ff343e83b6066fa27eb",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 115,
+      "relative_path": "hazelnut/train/good/115.png",
+      "raw_png_sha256": "e67d5866753bbc572f30cdee15dc1cd6506d200ce8f56133bb704449d01a3b06",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 116,
+      "relative_path": "hazelnut/train/good/116.png",
+      "raw_png_sha256": "aae42e85b39908128278535649d16d98dd9b514f76fd9d14383cd4e79c922297",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 117,
+      "relative_path": "hazelnut/train/good/117.png",
+      "raw_png_sha256": "16509b06340ee5ea5121c4003ea7886cc6e6da52f2cc2edaf927c17a97064c77",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 118,
+      "relative_path": "hazelnut/train/good/118.png",
+      "raw_png_sha256": "486b7cf67ffb9aa2e176b7c5b4a8923af01cce175fca8880d395dded6639da2e",
+      "role": "excluded_r1"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 119,
+      "relative_path": "hazelnut/train/good/119.png",
+      "raw_png_sha256": "da5ffe4b6843eae7998e5691d9191edcc24700412255d739fedf41b2b1708afd",
+      "role": "excluded_r1"
+    }
+  ],
+  "excluded_p0_probes": [
+    {
+      "category": "bottle",
+      "cache_index": 170,
+      "relative_path": "bottle/train/good/170.png",
+      "raw_png_sha256": "f5656d35f7bcfffd99c88b525d62964e60950143fce0c7fee7a76be09448e656",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 171,
+      "relative_path": "bottle/train/good/171.png",
+      "raw_png_sha256": "b16c0230ee604e6dd068ce3a43e21c81c6db9686e291cfa12c5848dd8d69b335",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 172,
+      "relative_path": "bottle/train/good/172.png",
+      "raw_png_sha256": "7b045f9d28f363ab8a73a86b06deb41f80533a46ebc07c5c803a36fe92c72b71",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 173,
+      "relative_path": "bottle/train/good/173.png",
+      "raw_png_sha256": "e5b4469783dba8533f176214f2cc98f888c7a500f0246ddfc3c3edd88f00f87b",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 174,
+      "relative_path": "bottle/train/good/174.png",
+      "raw_png_sha256": "2fc95a18e00634fd3ccb286cf04ce92f945d817368caf7865462434103f820b8",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 175,
+      "relative_path": "bottle/train/good/175.png",
+      "raw_png_sha256": "99c43c84a67ee65a17a25d324fef1853dc04459eaf6d0e03fa7ebc20962918ca",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 176,
+      "relative_path": "bottle/train/good/176.png",
+      "raw_png_sha256": "342f28d113515dcb2bd68a71e33112377c95b9fe78bde3612db290f58e96e971",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 177,
+      "relative_path": "bottle/train/good/177.png",
+      "raw_png_sha256": "6701c975a0815a9cda6b56967a252c50a88ea03fdd95f945849611f836d45db0",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 178,
+      "relative_path": "bottle/train/good/178.png",
+      "raw_png_sha256": "2f0bb978b83cf3bd2ff5f991a2978343d9604090d7255ff27557ab3888e49692",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 179,
+      "relative_path": "bottle/train/good/179.png",
+      "raw_png_sha256": "e54b7f1f22c1ed5795b3a09a426c15eac516fd712df3744223a0cd6440321c48",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 180,
+      "relative_path": "bottle/train/good/180.png",
+      "raw_png_sha256": "4abbc0205890a0501807ffedcd2525d554ec057c8f57bc9dbb906144b4d5563b",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 181,
+      "relative_path": "bottle/train/good/181.png",
+      "raw_png_sha256": "066c05b681ca052fbe526ed2a60e6f21009e2858afe3066ad4d9f1809e9a093a",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 182,
+      "relative_path": "bottle/train/good/182.png",
+      "raw_png_sha256": "74d3e9c93703ce8d8e75cc27bacd72a7cb6ae3b02c3ef24594dc557a22af335e",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 183,
+      "relative_path": "bottle/train/good/183.png",
+      "raw_png_sha256": "dfa04efa0b98ce6a73981b1bc971ee1e3ede3b43741cf6366e785454513dd5c4",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 184,
+      "relative_path": "bottle/train/good/184.png",
+      "raw_png_sha256": "e6a95fe96793a6eb825151968f468aea0d6bbc243f415cf53e70a487e74901c1",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 185,
+      "relative_path": "bottle/train/good/185.png",
+      "raw_png_sha256": "0769d698118a46bcab667178818940ffc7984f7cc0f2d356c539ae810bbd510e",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 186,
+      "relative_path": "bottle/train/good/186.png",
+      "raw_png_sha256": "16e4ef828af6867ac5592a1c70cf0412518316d9d5ba90db98d9b3222db46b20",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 187,
+      "relative_path": "bottle/train/good/187.png",
+      "raw_png_sha256": "e10abf9d218aeac81d3cced1fd6367e7728c3abfb7072e003c8de3ea1a71eb34",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 188,
+      "relative_path": "bottle/train/good/188.png",
+      "raw_png_sha256": "e8b29ec37dae399f398c4792aa8bf9821023a512ba49eb8936198ce8789f8353",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "bottle",
+      "cache_index": 189,
+      "relative_path": "bottle/train/good/189.png",
+      "raw_png_sha256": "3da89d6594be3ec58b05f9135b08dc7cbddf4326597c4f204fa4b61efb45f24c",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 120,
+      "relative_path": "carpet/train/good/120.png",
+      "raw_png_sha256": "df0193e4b4274320e33afc528636854f693ca93b51a6304b1e15e5a994a5454f",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 121,
+      "relative_path": "carpet/train/good/121.png",
+      "raw_png_sha256": "b4313f59cb967136a9dbe32f6d86633d4b969175335370248782140502ff373c",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 122,
+      "relative_path": "carpet/train/good/122.png",
+      "raw_png_sha256": "9fc43c73eb1db538e4ebff160edd3164b1c8066e2db044f7a2b98c443f6b2e7f",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 123,
+      "relative_path": "carpet/train/good/123.png",
+      "raw_png_sha256": "30b48e51b767e9e9693f4f1086168a6409dc8c943d4c98850b2f148725e4000a",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 124,
+      "relative_path": "carpet/train/good/124.png",
+      "raw_png_sha256": "e4231ee93c1b7151bc6274a730cae88dbd47c020af7a3a9425552f256238b6df",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 125,
+      "relative_path": "carpet/train/good/125.png",
+      "raw_png_sha256": "eeca20dfc76fe7bc21997b86acda2b120704fa936b65091ada0f0e2f0d350d43",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 126,
+      "relative_path": "carpet/train/good/126.png",
+      "raw_png_sha256": "219eb90d3ea9cc9a935d32320bad1f5e09b95ec37b1831673f02af7284ef3b20",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 127,
+      "relative_path": "carpet/train/good/127.png",
+      "raw_png_sha256": "36018c1a837c6813bff525ea4ea6d0da50ebec12c20ac720dc22ae6c5d49a2a0",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 128,
+      "relative_path": "carpet/train/good/128.png",
+      "raw_png_sha256": "25c9d023d4119cf93791e496a9878bc81cb72154006b557f095ff0d33ec17e5f",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 129,
+      "relative_path": "carpet/train/good/129.png",
+      "raw_png_sha256": "c19ff1db746c79841ecae5bee50b4ef2c9c71c9cdd1bbd238c973fe1ec2c72af",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 130,
+      "relative_path": "carpet/train/good/130.png",
+      "raw_png_sha256": "1c07dcd8f3e9c7124e17630a8c96914cff4ef962f08ef7a355f52ba421131801",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 131,
+      "relative_path": "carpet/train/good/131.png",
+      "raw_png_sha256": "4910394ca83feed6ec9dfc2e8e84c5ff9742503d2cee079f03793329e36d1e81",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 132,
+      "relative_path": "carpet/train/good/132.png",
+      "raw_png_sha256": "a34ffc573c006cd3bb76d4ab04faddeb7a28d1119ad97a49f7e1e844fa55ecf1",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 133,
+      "relative_path": "carpet/train/good/133.png",
+      "raw_png_sha256": "d3235a291193874c221a45c7d6a3cdf833c7b3ad205ebcfdb6e8dac10224c144",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 134,
+      "relative_path": "carpet/train/good/134.png",
+      "raw_png_sha256": "5b6104f0d2a2d402a5aab4142a5b4aabffab97d2001b89472d8125b47eae1912",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 135,
+      "relative_path": "carpet/train/good/135.png",
+      "raw_png_sha256": "f2585aed44114c2d19759e6f8b8c38daffca6a7f96844d7a3eee5ffdfba5dbe1",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 136,
+      "relative_path": "carpet/train/good/136.png",
+      "raw_png_sha256": "1958e600d920193185e433ee6a3323ae5c7c79344dd9626441ad3f5908dad79f",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 137,
+      "relative_path": "carpet/train/good/137.png",
+      "raw_png_sha256": "8f0ecd81ef82bc885566f8ae111816f810aa68db97c62c37847e2e930cd82be9",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 138,
+      "relative_path": "carpet/train/good/138.png",
+      "raw_png_sha256": "c6f0c87c4868543536ad8732bb1fbea69781fb1fb1d2e1d112f1a32b3d6ee36d",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "carpet",
+      "cache_index": 139,
+      "relative_path": "carpet/train/good/139.png",
+      "raw_png_sha256": "bef4b60cd3d7a05462d70849c9b702f5c1bf7a0a5dbc42ed5f95e5bde1bfa12d",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 120,
+      "relative_path": "hazelnut/train/good/120.png",
+      "raw_png_sha256": "46b6ac53bdde0f9757233c1c564ee2d2e416da598cba38654a14f18dd40c67d6",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 121,
+      "relative_path": "hazelnut/train/good/121.png",
+      "raw_png_sha256": "d133edd27ec87da2b1455813173d8741e23b7072d75eaee5aa9f5c69bb529085",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 122,
+      "relative_path": "hazelnut/train/good/122.png",
+      "raw_png_sha256": "a8e845732905c9c559847999683ee95d6410204a0da0b21bc5acf966e0605abd",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 123,
+      "relative_path": "hazelnut/train/good/123.png",
+      "raw_png_sha256": "e3e393ece949a2ccade526271d22fe6b2a2bbe4c64f3f817016abe1765a8a28b",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 124,
+      "relative_path": "hazelnut/train/good/124.png",
+      "raw_png_sha256": "fad563ebce609ec230e9df2f0a6e4d1054134683240718c988e50f0b5b121fff",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 125,
+      "relative_path": "hazelnut/train/good/125.png",
+      "raw_png_sha256": "ef48ce0ad2d543ef1af5a3dc595cb7812d7904e8e4403550ce557b1afd95a46c",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 126,
+      "relative_path": "hazelnut/train/good/126.png",
+      "raw_png_sha256": "f5fab73a84e57a85f4f6296a914d6af4c5a12b367ca873340d434590fb6c5da1",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 127,
+      "relative_path": "hazelnut/train/good/127.png",
+      "raw_png_sha256": "529581f69fed6dbbedc087fd3675b547273352d7d928d98fd206b7e9cf9bc1aa",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 128,
+      "relative_path": "hazelnut/train/good/128.png",
+      "raw_png_sha256": "fc02796b620958e5b1bb5e77292390ca71457d3d661bcc5ed611ca7cb91fdcf3",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 129,
+      "relative_path": "hazelnut/train/good/129.png",
+      "raw_png_sha256": "a06c3602f05bc7fcc7b3a184f4c5f798952f1b294b28c564f9120bb309a059a8",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 130,
+      "relative_path": "hazelnut/train/good/130.png",
+      "raw_png_sha256": "3e341099c5e5c04846dc75d4eedc6d5f70d028951a20dfaca3f6452f46759624",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 131,
+      "relative_path": "hazelnut/train/good/131.png",
+      "raw_png_sha256": "54f6553cf498c74de6584132a90bd49a8b8539c7929117c502a89eec2fb415ad",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 132,
+      "relative_path": "hazelnut/train/good/132.png",
+      "raw_png_sha256": "13c28856621e6d0a2297203736279f722dc1878991a8f157f1a22faa24fa879e",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 133,
+      "relative_path": "hazelnut/train/good/133.png",
+      "raw_png_sha256": "56c6a904024dbf3d777ebd3b7dc07f493666026a7cd93b5bc782a664b58e7f14",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 134,
+      "relative_path": "hazelnut/train/good/134.png",
+      "raw_png_sha256": "47e95d7b85ef702e5c3d8060431a5f13c46493793e1bbec34c9177feb059acf2",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 135,
+      "relative_path": "hazelnut/train/good/135.png",
+      "raw_png_sha256": "c7398a4a9a9462a3b9af23a3e9f83ea116757b5632c941eb0249132f17ba9bca",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 136,
+      "relative_path": "hazelnut/train/good/136.png",
+      "raw_png_sha256": "1902174d06b40af57562a5b7055931c9c881c2df075806f44d42b353797833fe",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 137,
+      "relative_path": "hazelnut/train/good/137.png",
+      "raw_png_sha256": "51679e33b3c69ed4e49a8cefb1e9cecb181b4b2118e97653302cf8c2da5b84b2",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 138,
+      "relative_path": "hazelnut/train/good/138.png",
+      "raw_png_sha256": "62d7e0375876eded2d1cd735a8f978c97d74c87d7c44d5158569a02fc7e5e0f3",
+      "role": "excluded_p0"
+    },
+    {
+      "category": "hazelnut",
+      "cache_index": 139,
+      "relative_path": "hazelnut/train/good/139.png",
+      "raw_png_sha256": "8758c3627118f0b9288905065d805b3afcfb05819df1210f127a0b2c327ea9fd",
+      "role": "excluded_p0"
+    }
+  ],
+  "disjointness": {
+    "counts": {
+      "updates": 350,
+      "probes": 59,
+      "excluded_r1": 60,
+      "excluded_p0": 60
+    },
+    "filename_content_disjoint": true,
+    "probe_counts_by_category": {
+      "bottle": 19,
+      "carpet": 20,
+      "hazelnut": 20
+    }
+  },
+  "availability": {
+    "bottle": 209,
+    "carpet": 280,
+    "hazelnut": 391
+  },
+  "train_grid": [
+    87,
+    94,
+    101,
+    108,
+    283,
+    290,
+    297,
+    304,
+    479,
+    486,
+    493,
+    500,
+    675,
+    682,
+    689,
+    696
+  ],
+  "full_grid": "all 784 row-major ViT patch positions",
+  "probe_grid": [
+    29,
+    32,
+    36,
+    39,
+    43,
+    46,
+    50,
+    54,
+    113,
+    116,
+    120,
+    123,
+    127,
+    130,
+    134,
+    138,
+    225,
+    228,
+    232,
+    235,
+    239,
+    242,
+    246,
+    250,
+    309,
+    312,
+    316,
+    319,
+    323,
+    326,
+    330,
+    334,
+    421,
+    424,
+    428,
+    431,
+    435,
+    438,
+    442,
+    446,
+    505,
+    508,
+    512,
+    515,
+    519,
+    522,
+    526,
+    530,
+    617,
+    620,
+    624,
+    627,
+    631,
+    634,
+    638,
+    642,
+    729,
+    732,
+    736,
+    739,
+    743,
+    746,
+    750,
+    754
+  ],
+  "arrival_boundaries": [
+    100,
+    200,
+    300,
+    350
+  ],
+  "order_seed": 0,
+  "reservoir_seed": 7202,
+  "budget_bytes": 8388608,
+  "metadata_reserve_bytes": 16384,
+  "capacities": {
+    "GRID16_GREEDY_REFERENCE": 2702,
+    "FULL784_GREEDY": 2702,
+    "FULL784_RESERVOIR": 2716
+  },
+  "arm_grids": {
+    "GRID16_GREEDY_REFERENCE": "train16",
+    "FULL784_GREEDY": "full784",
+    "FULL784_RESERVOIR": "full784"
+  },
+  "arms": {
+    "GRID16_GREEDY_REFERENCE": "unchanged P0 STREAM_GREEDY fed the 16 training-grid positions",
+    "FULL784_GREEDY": "identical algorithm fed all 784 patch positions of the arriving image",
+    "FULL784_RESERVOIR": "Algorithm R over all arriving 784-position descriptors"
+  },
+  "distance": "FP64 accumulated raw Euclidean norm-dot with direct-difference repair at <=64*float64_eps*(sum squared norms); stable first-index min ties",
+  "risk": "mean largest 7 of 64 probe patch distances; per image then mean images; equal-category macro",
+  "scale_formula": "median of 150 L2 differences between consecutive row-major candidate positions from first ten admitted images per category; evaluator-only; 16-position grid retained for exact comparability with P0",
+  "primary": "FULL784_GREEDY versus GRID16_GREEDY_REFERENCE at event 350 on new P0c probes",
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 9201,
+    "unit": "whole source image; paired stratified within category",
+    "interval": "percentile 2.5/97.5; fixed training/order seed"
+  },
+  "gates": {
+    "final_gain": 0.08,
+    "ci_lower": 0.0,
+    "per_category_final_deterioration": 0.1,
+    "near_zero_normalized_risk": 1e-10,
+    "all_integrity_required": true,
+    "offline_calibration_within": 0.15
+  },
+  "calibration": "offline full-grid farthest-point bank at the same 8-MiB budget, plus unbounded proposal and full-grid oracles; evaluator-only, never learner inputs",
+  "stop_rules": {
+    "computation_seconds": 3600,
+    "peak_rss_bytes": 6442450944,
+    "output_bytes": 536870912,
+    "no_recovery_training_or_tuning": true
+  },
+  "decision_rules": {
+    "P0C_GRID_CONFIRMED": "gain >= 8%, bootstrap CI lower > 0, every category within 10%, integrity valid",
+    "P0C_ALLOCATION_TRADEOFF": "gain >= 8% and CI lower > 0, but at least one category worse than -10%",
+    "P0C_STREAMING_SELECTOR_BOTTLENECK": "primary gates fail while the offline evaluator-only full-grid FPS bank improves on the reference arm by >= 8%",
+    "P0C_GRID_NOT_CONFIRMED": "primary gates fail and the offline evaluator-only full-grid FPS bank improves on the reference arm by < 8%",
+    "BLOCKED": "execution/integrity/reproduction gate failure"
+  },
+  "decision_note": "rules were fixed before any new P0c probe tensor was read; the offline calibration is evaluator-only and can never influence a learner",
+  "limitations": [
+    "new probes are disjoint from R1/P0/P0b probe sets but not certified fresh to the historical project",
+    "unknown object/acquisition grouping",
+    "one seed/order",
+    "normal-support metric only; no anomaly claim"
+  ],
+  "preserved_sha256": {
+    ".gitignore": "fa844d12e30d1885139ef47e034d9d1dfc0b19a97caaa6e06fcf5c2a3b122bbc",
+    "pytest.ini": "9967856c61c01559966a75195f5a4e9db078be8e2304e136ff389cde14833b70",
+    "logs_hope_gate3.pid": "e0c18a6a8d48da87994c100bbb324c758d413e95f0fa5135bd0738a692b4d56f",
+    "protocols/task.md": "e56d59f4bda461edbdfa641925f306f6d613e1363f9fad1eb67f7ae5ac934447",
+    "protocols/current_task_p0.md": "cd2ab6e90ce636a029ac64e4efc3c112a8bb641ba861fa26ad4b340ace638cb5",
+    "protocols/reports/hope_cad_r1_conditional_pairing_falsification.md": "bc9d0e4c390e88b24c4ed61b668998174a8cf955884a5d205ccefea83c1bcb20",
+    "protocols/reports/hope_cad_r0_architecture_decision.md": "bb1cd7a53849ff87bf2116a6cf9088960fc382b1d251615095ec52bb470c8656",
+    "protocols/reports/hope_cad_r1_inputs_feature_rebuild.md": "efdbb0730b0f31d8fc3154402d5a89c0194f7fb5a924bef6f61d34f4274097b3",
+    "scripts/hope_cad/rebuild_frozen_features_v1.py": "e3d0926659ead2bfda4b440b7a649058400ff6fbbfd73f9bc91865794f285bfc",
+    "scripts/hope_cad/provision_vit_b8_checkpoint.py": "d6d2e68756f455f40bf0bab969d714a48247466b550b6bd8f0e53a85377c76ca",
+    "exps/khang/r1/run_r1_conditional_pairing.py": "67484c7ce5789e8f8aec37fe819a67fb8868519a705a6274998837f5cace36a7",
+    "exps/khang/r1/test_r1_conditional_pairing.py": "f88cca763e0ee9ae479ba54df9a6ed4faf030072d93cf55c708b15f97d9c9e4c",
+    "exps/khang/r1/analyze_r1_conditional_pairing.py": "8534c658d85f20a2efdbd8657d0eb9362f2f88d116927a97a19256296b8dfed3",
+    "models/cadic_patch_coreset_v1.py": "01381d791e822ad4663c8ce8be616addbe6e158d012abbac84916d89c69a8f67",
+    "models/hope_cad/self_modifying_titans.py": "ffcd8ca7810ade758954effcb708903eb36b182835dac58e0e577cb497e1932c",
+    "models/hope_cad/continuum_memory.py": "920135550843a33d2cc064030bd5155af349dbab0d99cddae213ddc589055581",
+    "models/hope_cad/hope_block.py": "16e9b00cf9bba7e66ceaebe94d2c7f6cf23f95c907bbe59d47d879b16b179437",
+    "exps/khang/ad01/hope_cad_ad01_fast_coreset.py": "6c6e387f0a19485e461853b96122e33528f3a3fb04a1b97814641b8f06111d1a",
+    "scripts/exps/hope_image_synchronous_memory.py": "e5c17153f232a7687a6c8205406c0ec4b88167ba496bdc6d5ed89eb9d434bcf7"
+  },
+  "preflight_events": 12
+}

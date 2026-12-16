@@ -1,0 +1,2272 @@
+{
+  "G1b_passed": true,
+  "G2": {
+    "G3_untouched": true,
+    "first_failure": "wall_time_above_10x_stripped_E",
+    "passed": false,
+    "seconds": 8.837107958999695,
+    "verdict": "RESOURCE_INFEASIBLE",
+    "windows": [
+      {
+        "after_release_allocated_bytes": 94314496,
+        "candidate_seconds": 3.9470240810001087,
+        "checkpoint_bytes": 59820593,
+        "counts": {
+          "image_forward_accesses": 606,
+          "inner_gradient_adjoint_sites": 54,
+          "input_patches": 475104,
+          "loss_forwards": 508,
+          "meta_gradient_calls": 5,
+          "normal_gradient_calls": 196,
+          "queried_patches": 237552
+        },
+        "cycles": 16,
+        "enumerated_persistent_tensor_bytes": 20473216,
+        "forward_parity": true,
+        "host_maxrss_bytes": 1648500736,
+        "peak_allocated_bytes": 1220284416,
+        "peak_reserved_bytes": 1237319680,
+        "reference_seconds": 0.2314373659996818,
+        "replay_host_bytes": 38585344,
+        "resume": true,
+        "tape_tensor_bytes": 67549440,
+        "time_ratio": 17.054394237296737,
+        "unexplained_allocated_bytes": 73841280,
+        "window": 1
+      }
+    ]
+  },
+  "G3_failure_matrix": [
+    {
+      "arm": "E",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "zero_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "candidate",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "immediate_protection",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "extra_replay",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "short_credit",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "reset_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "collapsed_clock",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "single_memory_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M4_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M16_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "disabled_guard",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "norm_matched_random",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "post_onset_only",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "deployed_ablation",
+      "reason": "No valid Execution Lock",
+      "regime": "D8",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "E",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "zero_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "candidate",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "immediate_protection",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "extra_replay",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "short_credit",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "reset_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "collapsed_clock",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "single_memory_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M4_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M16_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "disabled_guard",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "norm_matched_random",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "post_onset_only",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "deployed_ablation",
+      "reason": "No valid Execution Lock",
+      "regime": "D16",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "E",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "zero_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "candidate",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "immediate_protection",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "extra_replay",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "short_credit",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "reset_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "collapsed_clock",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "single_memory_16",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M4_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M16_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "disabled_guard",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "norm_matched_random",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "post_onset_only",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "deployed_ablation",
+      "reason": "No valid Execution Lock",
+      "regime": "R",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "E",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "zero_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "candidate",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "immediate_protection",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "extra_replay",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "short_credit",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "reset_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "collapsed_clock",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "single_memory_16",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M4_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M16_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "disabled_guard",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "norm_matched_random",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "post_onset_only",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "deployed_ablation",
+      "reason": "No valid Execution Lock",
+      "regime": "C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "E",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "zero_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "candidate",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "immediate_protection",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "extra_replay",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "short_credit",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "reset_memory",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "collapsed_clock",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "single_memory_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M4_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "M16_only_16",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "disabled_guard",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "norm_matched_random",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "post_onset_only",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    },
+    {
+      "arm": "deployed_ablation",
+      "reason": "No valid Execution Lock",
+      "regime": "D32",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "G3_untouched": true,
+  "first_failed_gate": {
+    "detail": "wall_time_above_10x_stripped_E",
+    "gate": "G2"
+  },
+  "independent_CI_arithmetic": true,
+  "schema": "p2h_engineering_analysis_v1",
+  "scope": "nonconfirmatory engineering seeds only; no G3 endpoint",
+  "summary": {
+    "D16/candidate": {
+      "MDE": {
+        "absolute": 5.405254770142567e-08,
+        "headroom": 0.0010509340441785752,
+        "passed": true,
+        "relative": 5.143286393740713e-05
+      },
+      "accepted_effective_cycles": 1120,
+      "acquisition_A": {
+        "E": 0.009981919394340366,
+        "candidate": 0.009981876099482178
+      },
+      "acquisition_B": {
+        "E": 0.010091038630343973,
+        "candidate": 0.010091058246325701
+      },
+      "aggregate_counts": {
+        "image_forward_accesses": 48518,
+        "inner_gradient_adjoint_sites": 6780,
+        "input_patches": 38038112,
+        "loss_forwards": 40522,
+        "meta_gradient_calls": 530,
+        "normal_gradient_calls": 16232,
+        "queried_patches": 19019056
+      },
+      "endpoint_old_loss": {
+        "E": 0.011032853438518942,
+        "candidate": 0.011032325896667316
+      },
+      "extra_study_counts_reconstructed_from_call_contract": {
+        "image_forward_accesses": 8600,
+        "input_patches": 6742400,
+        "loss_forwards": 6080,
+        "normal_gradient_calls": 5120,
+        "queried_patches": 3371200
+      },
+      "gradient_diagnostics": [
+        {
+          "parts": [
+            {
+              "acquisition": 0.004445982165634632,
+              "active": 0.006386518012732267,
+              "clock": 80,
+              "cosine": 0.11930749459125241,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.001019280287437141,
+              "milestone": 16,
+              "ratio": 3.249920137616764,
+              "retention": 0.014449086971580982
+            },
+            {
+              "acquisition": 0.004446145612746477,
+              "active": 0.006387921050190926,
+              "clock": 80,
+              "cosine": 0.11929535732828739,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 16,
+              "ratio": 3.249589522440505,
+              "retention": 0.01444814819842577
+            },
+            {
+              "acquisition": 0.004198131617158651,
+              "active": 0.006386518012732267,
+              "clock": 80,
+              "cosine": 0.2828655888624182,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0008138549164868891,
+              "ratio": 1.8937258490148932,
+              "retention": 0.007950110360980034
+            },
+            {
+              "acquisition": 0.004198222421109676,
+              "active": 0.006387921050190926,
+              "clock": 80,
+              "cosine": 0.28291200218240947,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.8937097351328485,
+              "retention": 0.00795021466910839
+            }
+          ],
+          "seed": 1901
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.002270666416734457,
+              "active": 2.2764714231016114e-05,
+              "clock": 52,
+              "cosine": 0.22079001464599643,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0010833537671715021,
+              "milestone": 4,
+              "ratio": 3.5138208517706033,
+              "retention": 0.007978715002536774
+            },
+            {
+              "acquisition": 0.002270587719976902,
+              "active": 2.5345330868731253e-05,
+              "clock": 52,
+              "cosine": 0.22081782045228823,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 3.514265440264148,
+              "retention": 0.007979447953402996
+            },
+            {
+              "acquisition": 0.003512699156999588,
+              "active": 2.2764714231016114e-05,
+              "clock": 64,
+              "cosine": 0.23772618021950614,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.001022246084176004,
+              "ratio": 1.2944529197726669,
+              "retention": 0.004547023680061102
+            },
+            {
+              "acquisition": 0.003512745490297675,
+              "active": 2.5345330868731253e-05,
+              "clock": 64,
+              "cosine": 0.14855792940422377,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.7571899540581848,
+              "retention": 0.0026598155964165926
+            }
+          ],
+          "seed": 1902
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.008158653974533081,
+              "active": 5.566298568737693e-07,
+              "clock": 40,
+              "cosine": 0.08285661415527655,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0010214723879471421,
+              "milestone": 8,
+              "ratio": 1.320243352729956,
+              "retention": 0.010771408677101135
+            },
+            {
+              "acquisition": 0.008160288445651531,
+              "active": 0.0,
+              "clock": 40,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 8,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.011147611774504185,
+              "active": 5.566298568737693e-07,
+              "clock": 48,
+              "cosine": 0.11051185387272744,
+              "harm": 1.3124779485451654e-08,
+              "kind": "actual_long",
+              "memory_norm": 0.0008620775770395994,
+              "ratio": 0.484344914812513,
+              "retention": 0.005399289075285196
+            },
+            {
+              "acquisition": 0.011147989891469479,
+              "active": 0.0,
+              "clock": 48,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.0,
+              "retention": 0.0
+            }
+          ],
+          "seed": 1903
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0057905493304133415,
+              "active": 0.0030325802508741617,
+              "clock": 80,
+              "cosine": 0.0917408530617334,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.000923750048968941,
+              "milestone": 16,
+              "ratio": 1.9127708560680203,
+              "retention": 0.011075993999838829
+            },
+            {
+              "acquisition": 0.005790673196315765,
+              "active": 0.003034083405509591,
+              "clock": 80,
+              "cosine": 0.09173954046327884,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 16,
+              "ratio": 1.912800063303273,
+              "retention": 0.011076400056481361
+            },
+            {
+              "acquisition": 0.006161392200738192,
+              "active": 0.0030325802508741617,
+              "clock": 80,
+              "cosine": 0.21036736336075046,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007753089885227382,
+              "ratio": 1.015357001770549,
+              "retention": 0.006256012711673975
+            },
+            {
+              "acquisition": 0.006161469034850597,
+              "active": 0.003034083405509591,
+              "clock": 80,
+              "cosine": 0.21038003884612977,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.0153711697721237,
+              "retention": 0.006256178021430969
+            }
+          ],
+          "seed": 1904
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.001305958372540772,
+              "active": 0.0012270825682207942,
+              "clock": 68,
+              "cosine": 0.14109803130560497,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.000995983718894422,
+              "milestone": 4,
+              "ratio": 3.070828858049632,
+              "retention": 0.004010374657809734
+            },
+            {
+              "acquisition": 0.0013059767661616206,
+              "active": 0.001227458706125617,
+              "clock": 68,
+              "cosine": 0.1411090092051834,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 3.070782398866847,
+              "retention": 0.004010370466858149
+            },
+            {
+              "acquisition": 0.003883997444063425,
+              "active": 0.007778951432555914,
+              "clock": 80,
+              "cosine": 0.22485129597434192,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007265805033966899,
+              "ratio": 2.175796123666963,
+              "retention": 0.008450786583125591
+            },
+            {
+              "acquisition": 0.0038840039633214474,
+              "active": 0.007781019899994135,
+              "clock": 80,
+              "cosine": 0.2248499169069615,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 2.1758658455658217,
+              "retention": 0.008451071567833424
+            }
+          ],
+          "seed": 1905
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0020232091192156076,
+              "active": 0.00033423167769797146,
+              "clock": 52,
+              "cosine": 0.14527343350582905,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0011000591330230236,
+              "milestone": 4,
+              "ratio": 1.6669052272384386,
+              "retention": 0.003372497856616974
+            },
+            {
+              "acquisition": 0.0020232920069247484,
+              "active": 0.000334419310092926,
+              "clock": 52,
+              "cosine": 0.145284291561858,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 1.6668533952867288,
+              "retention": 0.0033725311513990164
+            },
+            {
+              "acquisition": 0.0032001608051359653,
+              "active": 0.00033423167769797146,
+              "clock": 64,
+              "cosine": 0.08588257096441874,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007960647344589233,
+              "ratio": 0.35128420746903544,
+              "retention": 0.001124165952205658
+            },
+            {
+              "acquisition": 0.003200257895514369,
+              "active": 0.000334419310092926,
+              "clock": 64,
+              "cosine": 0.08588979255123477,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.35127704228220247,
+              "retention": 0.0011241771280765533
+            }
+          ],
+          "seed": 1906
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.002049454255029559,
+              "active": 9.316940463577339e-08,
+              "clock": 52,
+              "cosine": 0.2827674510003574,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0009407408069819212,
+              "milestone": 4,
+              "ratio": 2.1290188891838864,
+              "retention": 0.004363326821476221
+            },
+            {
+              "acquisition": 0.0020494505297392607,
+              "active": 0.0,
+              "clock": 52,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.00297085614874959,
+              "active": 9.316940463577339e-08,
+              "clock": 64,
+              "cosine": 0.1403800021612818,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007132471073418856,
+              "ratio": 0.4895700771097821,
+              "retention": 0.001454442273825407
+            },
+            {
+              "acquisition": 0.0029709828086197376,
+              "active": 0.0,
+              "clock": 64,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.0,
+              "retention": 0.0
+            }
+          ],
+          "seed": 1907
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0062242536805570126,
+              "active": 1.770309268067649e-07,
+              "clock": 44,
+              "cosine": 0.1133586899756825,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0011233292752876878,
+              "milestone": 12,
+              "ratio": 2.4995013273125024,
+              "retention": 0.015557530336081982
+            },
+            {
+              "acquisition": 0.006225244142115116,
+              "active": 0.0,
+              "clock": 44,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 12,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.0030859948601573706,
+              "active": 0.0006815433735027909,
+              "clock": 64,
+              "cosine": 0.23963723032281226,
+              "harm": 2.069431515039355e-09,
+              "kind": "actual_long",
+              "memory_norm": 0.0006861317669972777,
+              "ratio": 0.5828199821536448,
+              "retention": 0.0017985794693231583
+            },
+            {
+              "acquisition": 0.0030859550461173058,
+              "active": 0.0006813564687035978,
+              "clock": 64,
+              "cosine": 0.24186740695796527,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.5502824565062099,
+              "retention": 0.0016981469234451652
+            }
+          ],
+          "seed": 1908
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0036276867613196373,
+              "active": 0.0010252328356727958,
+              "clock": 52,
+              "cosine": 0.24683138265367735,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0010501514188945293,
+              "milestone": 4,
+              "ratio": 1.8344802152598623,
+              "retention": 0.006654919590801001
+            },
+            {
+              "acquisition": 0.0036277358885854483,
+              "active": 0.0010252328356727958,
+              "clock": 52,
+              "cosine": 0.2311672938873757,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 1.7126482261384004,
+              "retention": 0.006213035434484482
+            },
+            {
+              "acquisition": 0.00264024012722075,
+              "active": 0.0010252328356727958,
+              "clock": 64,
+              "cosine": 0.1922442776059172,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007042149663902819,
+              "ratio": 0.8401912035940844,
+              "retention": 0.002218306530267
+            },
+            {
+              "acquisition": 0.0026404187083244324,
+              "active": 0.0010252328356727958,
+              "clock": 64,
+              "cosine": 0.1796027808172294,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.7843498600415925,
+              "retention": 0.002071012044325471
+            }
+          ],
+          "seed": 1909
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0019530857680365443,
+              "active": 9.349845697670389e-08,
+              "clock": 52,
+              "cosine": 0.19462983226219144,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.000985519029200077,
+              "milestone": 4,
+              "ratio": 2.045817461042665,
+              "retention": 0.003995656967163086
+            },
+            {
+              "acquisition": 0.0019530807621777058,
+              "active": 0.0,
+              "clock": 52,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.0018770737806335092,
+              "active": 5.977015462121926e-05,
+              "clock": 64,
+              "cosine": 0.2647124426115491,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0008373763412237167,
+              "ratio": 1.8433428899299495,
+              "retention": 0.003460090607404709
+            },
+            {
+              "acquisition": 0.0018770620226860046,
+              "active": 6.069826486054808e-05,
+              "clock": 64,
+              "cosine": 0.21293211294318762,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.642335820747415,
+              "retention": 0.0030827661976218224
+            }
+          ],
+          "seed": 1910
+        }
+      ],
+      "max_host_RSS": 2231963648,
+      "median_correction_ratio": 7.651992053807328e-05,
+      "peak_allocated": 1161341440,
+      "peak_reserved": 1201668096,
+      "relative_benefit": 0.0004607777206569644,
+      "seeds": [
+        1901,
+        1902,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1908,
+        1909,
+        1910
+      ],
+      "total_seconds": 375.95933353700025,
+      "witness_contrast": {
+        "acquisition_regression": 1.925246369823293e-06,
+        "benefit": 4.842469934374094e-07,
+        "excess_E": 0.0010509340441785752,
+        "lower": 4.453746405959684e-07,
+        "n": 10,
+        "paired_p": 4.3381813899488094e-10,
+        "passed": false,
+        "per_seed": [
+          4.525063559412956e-07,
+          3.7782592698931694e-07,
+          4.964531399309635e-07,
+          4.84054908156395e-07,
+          5.868496373295784e-07,
+          5.31377736479044e-07,
+          4.872563295066357e-07,
+          4.494795575737953e-07,
+          4.951725713908672e-07,
+          4.814937710762024e-07
+        ],
+        "required_benefit": 5.254670220892876e-05,
+        "upper": 5.231193462788503e-07
+      }
+    },
+    "D8/candidate": {
+      "MDE": {
+        "absolute": 6.115754830205617e-08,
+        "headroom": 0.0010761917510535568,
+        "passed": true,
+        "relative": 5.6827743050608696e-05
+      },
+      "accepted_effective_cycles": 1120,
+      "acquisition_A": {
+        "E": 0.009981919394340366,
+        "candidate": 0.009981876099482178
+      },
+      "acquisition_B": {
+        "E": 0.01000204257434234,
+        "candidate": 0.010002029046881944
+      },
+      "aggregate_counts": {
+        "image_forward_accesses": 48494,
+        "inner_gradient_adjoint_sites": 6780,
+        "input_patches": 38019296,
+        "loss_forwards": 40506,
+        "meta_gradient_calls": 530,
+        "normal_gradient_calls": 16216,
+        "queried_patches": 19009648
+      },
+      "endpoint_old_loss": {
+        "E": 0.011058111145393923,
+        "candidate": 0.011057616904145107
+      },
+      "extra_study_counts_reconstructed_from_call_contract": {
+        "image_forward_accesses": 8600,
+        "input_patches": 6742400,
+        "loss_forwards": 6080,
+        "normal_gradient_calls": 5120,
+        "queried_patches": 3371200
+      },
+      "gradient_diagnostics": [
+        {
+          "parts": [
+            {
+              "acquisition": 0.014170399866998196,
+              "active": 0.03333504870533943,
+              "clock": 76,
+              "cosine": -0.577915283403985,
+              "harm": 1.6892432341819585e-08,
+              "kind": "actual_short",
+              "memory_norm": 0.0010188581654801965,
+              "milestone": 12,
+              "ratio": 2.436948579102776,
+              "retention": 0.03453253582119942
+            },
+            {
+              "acquisition": 0.01417060848325491,
+              "active": 0.03333841636776924,
+              "clock": 76,
+              "cosine": -0.5779336678814375,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 12,
+              "ratio": 2.437037049207802,
+              "retention": 0.03453429788351059
+            },
+            {
+              "acquisition": 0.006724896840751171,
+              "active": 0.11500296741724014,
+              "clock": 80,
+              "cosine": -0.08089516978796116,
+              "harm": 9.171223780413129e-09,
+              "kind": "actual_long",
+              "memory_norm": 0.0008138549164868891,
+              "ratio": 6.654386776650741,
+              "retention": 0.044750064611434937
+            },
+            {
+              "acquisition": 0.006724662147462368,
+              "active": 0.11501824110746384,
+              "clock": 80,
+              "cosine": -0.08092383242308418,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 6.6552344827977805,
+              "retention": 0.04475420340895653
+            }
+          ],
+          "seed": 1901
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.002270666416734457,
+              "active": 2.2764714231016114e-05,
+              "clock": 52,
+              "cosine": 0.22079001464599643,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0010833537671715021,
+              "milestone": 4,
+              "ratio": 3.5138208517706033,
+              "retention": 0.007978715002536774
+            },
+            {
+              "acquisition": 0.002270587719976902,
+              "active": 2.5345330868731253e-05,
+              "clock": 52,
+              "cosine": 0.22081782045228823,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 3.514265440264148,
+              "retention": 0.007979447953402996
+            },
+            {
+              "acquisition": 0.003512699156999588,
+              "active": 2.2764714231016114e-05,
+              "clock": 64,
+              "cosine": 0.23772618021950614,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.001022246084176004,
+              "ratio": 1.2944529197726669,
+              "retention": 0.004547023680061102
+            },
+            {
+              "acquisition": 0.003512745490297675,
+              "active": 2.5345330868731253e-05,
+              "clock": 64,
+              "cosine": 0.14855792940422377,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.7571899540581848,
+              "retention": 0.0026598155964165926
+            }
+          ],
+          "seed": 1902
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.008158653974533081,
+              "active": 5.566298568737693e-07,
+              "clock": 40,
+              "cosine": 0.08285661415527655,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0010214723879471421,
+              "milestone": 8,
+              "ratio": 1.320243352729956,
+              "retention": 0.010771408677101135
+            },
+            {
+              "acquisition": 0.008160288445651531,
+              "active": 0.0,
+              "clock": 40,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 8,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.011147611774504185,
+              "active": 5.566298568737693e-07,
+              "clock": 48,
+              "cosine": 0.11051185387272744,
+              "harm": 1.3124779485451654e-08,
+              "kind": "actual_long",
+              "memory_norm": 0.0008620775770395994,
+              "ratio": 0.484344914812513,
+              "retention": 0.005399289075285196
+            },
+            {
+              "acquisition": 0.011147989891469479,
+              "active": 0.0,
+              "clock": 48,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.0,
+              "retention": 0.0
+            }
+          ],
+          "seed": 1903
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.011515570804476738,
+              "active": 0.02662411704659462,
+              "clock": 76,
+              "cosine": -0.49081895390682073,
+              "harm": 2.1964208229974247e-08,
+              "kind": "actual_short",
+              "memory_norm": 0.0009218496852554381,
+              "milestone": 12,
+              "ratio": 2.6079417699508682,
+              "retention": 0.03003193810582161
+            },
+            {
+              "acquisition": 0.011515660211443901,
+              "active": 0.026628533378243446,
+              "clock": 76,
+              "cosine": -0.49083347973519154,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 12,
+              "ratio": 2.608091034858016,
+              "retention": 0.030033890157938004
+            },
+            {
+              "acquisition": 0.04141583666205406,
+              "active": 0.0912121832370758,
+              "clock": 80,
+              "cosine": 0.016438308950794626,
+              "harm": 1.973148222589316e-08,
+              "kind": "actual_long",
+              "memory_norm": 0.0007753089885227382,
+              "ratio": 1.122993531177347,
+              "retention": 0.04650971665978432
+            },
+            {
+              "acquisition": 0.041415564715862274,
+              "active": 0.09123025089502335,
+              "clock": 80,
+              "cosine": 0.016393480019000185,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.1231059655462794,
+              "retention": 0.04651406779885292
+            }
+          ],
+          "seed": 1904
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.001305958372540772,
+              "active": 0.0012270825682207942,
+              "clock": 68,
+              "cosine": 0.14109803130560497,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.000995983718894422,
+              "milestone": 4,
+              "ratio": 3.070828858049632,
+              "retention": 0.004010374657809734
+            },
+            {
+              "acquisition": 0.0013059767661616206,
+              "active": 0.001227458706125617,
+              "clock": 68,
+              "cosine": 0.1411090092051834,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 3.070782398866847,
+              "retention": 0.004010370466858149
+            },
+            {
+              "acquisition": 0.026155781000852585,
+              "active": 0.11370664089918137,
+              "clock": 80,
+              "cosine": -0.03421283059312456,
+              "harm": 3.737993026220465e-08,
+              "kind": "actual_long",
+              "memory_norm": 0.0007265805033966899,
+              "ratio": 1.6467504773798098,
+              "retention": 0.04307204484939575
+            },
+            {
+              "acquisition": 0.026155715808272362,
+              "active": 0.11372413486242294,
+              "clock": 80,
+              "cosine": -0.03424300329919779,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.6468581265827689,
+              "retention": 0.043074753135442734
+            }
+          ],
+          "seed": 1905
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0020232091192156076,
+              "active": 0.00033423167769797146,
+              "clock": 52,
+              "cosine": 0.14527343350582905,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0011000591330230236,
+              "milestone": 4,
+              "ratio": 1.6669052272384386,
+              "retention": 0.003372497856616974
+            },
+            {
+              "acquisition": 0.0020232920069247484,
+              "active": 0.000334419310092926,
+              "clock": 52,
+              "cosine": 0.145284291561858,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 1.6668533952867288,
+              "retention": 0.0033725311513990164
+            },
+            {
+              "acquisition": 0.0032001608051359653,
+              "active": 0.00033423167769797146,
+              "clock": 64,
+              "cosine": 0.08588257096441874,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007960647344589233,
+              "ratio": 0.35128420746903544,
+              "retention": 0.001124165952205658
+            },
+            {
+              "acquisition": 0.003200257895514369,
+              "active": 0.000334419310092926,
+              "clock": 64,
+              "cosine": 0.08588979255123477,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.35127704228220247,
+              "retention": 0.0011241771280765533
+            }
+          ],
+          "seed": 1906
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.002049454255029559,
+              "active": 9.316940463577339e-08,
+              "clock": 52,
+              "cosine": 0.2827674510003574,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0009407408069819212,
+              "milestone": 4,
+              "ratio": 2.1290188891838864,
+              "retention": 0.004363326821476221
+            },
+            {
+              "acquisition": 0.0020494505297392607,
+              "active": 0.0,
+              "clock": 52,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.00297085614874959,
+              "active": 9.316940463577339e-08,
+              "clock": 64,
+              "cosine": 0.1403800021612818,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007132471073418856,
+              "ratio": 0.4895700771097821,
+              "retention": 0.001454442273825407
+            },
+            {
+              "acquisition": 0.0029709828086197376,
+              "active": 0.0,
+              "clock": 64,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.0,
+              "retention": 0.0
+            }
+          ],
+          "seed": 1907
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0062242536805570126,
+              "active": 1.770309268067649e-07,
+              "clock": 44,
+              "cosine": 0.1133586899756825,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0011233292752876878,
+              "milestone": 12,
+              "ratio": 2.4995013273125024,
+              "retention": 0.015557530336081982
+            },
+            {
+              "acquisition": 0.006225244142115116,
+              "active": 0.0,
+              "clock": 44,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 12,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.0030859948601573706,
+              "active": 0.0006815433735027909,
+              "clock": 64,
+              "cosine": 0.23963723032281226,
+              "harm": 2.069431515039355e-09,
+              "kind": "actual_long",
+              "memory_norm": 0.0006861317669972777,
+              "ratio": 0.5828199821536448,
+              "retention": 0.0017985794693231583
+            },
+            {
+              "acquisition": 0.0030859550461173058,
+              "active": 0.0006813564687035978,
+              "clock": 64,
+              "cosine": 0.24186740695796527,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.5502824565062099,
+              "retention": 0.0016981469234451652
+            }
+          ],
+          "seed": 1908
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0036276867613196373,
+              "active": 0.0010252328356727958,
+              "clock": 52,
+              "cosine": 0.24683138265367735,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0010501514188945293,
+              "milestone": 4,
+              "ratio": 1.8344802152598623,
+              "retention": 0.006654919590801001
+            },
+            {
+              "acquisition": 0.0036277358885854483,
+              "active": 0.0010252328356727958,
+              "clock": 52,
+              "cosine": 0.2311672938873757,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 1.7126482261384004,
+              "retention": 0.006213035434484482
+            },
+            {
+              "acquisition": 0.00264024012722075,
+              "active": 0.0010252328356727958,
+              "clock": 64,
+              "cosine": 0.1922442776059172,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0007042149663902819,
+              "ratio": 0.8401912035940844,
+              "retention": 0.002218306530267
+            },
+            {
+              "acquisition": 0.0026404187083244324,
+              "active": 0.0010252328356727958,
+              "clock": 64,
+              "cosine": 0.1796027808172294,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.7843498600415925,
+              "retention": 0.002071012044325471
+            }
+          ],
+          "seed": 1909
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0019530857680365443,
+              "active": 9.349845697670389e-08,
+              "clock": 52,
+              "cosine": 0.19462983226219144,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.000985519029200077,
+              "milestone": 4,
+              "ratio": 2.045817461042665,
+              "retention": 0.003995656967163086
+            },
+            {
+              "acquisition": 0.0019530807621777058,
+              "active": 0.0,
+              "clock": 52,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.0018770737806335092,
+              "active": 5.977015462121926e-05,
+              "clock": 64,
+              "cosine": 0.2647124426115491,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.0008373763412237167,
+              "ratio": 1.8433428899299495,
+              "retention": 0.003460090607404709
+            },
+            {
+              "acquisition": 0.0018770620226860046,
+              "active": 6.069826486054808e-05,
+              "clock": 64,
+              "cosine": 0.21293211294318762,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.642335820747415,
+              "retention": 0.0030827661976218224
+            }
+          ],
+          "seed": 1910
+        }
+      ],
+      "max_host_RSS": 2231963648,
+      "median_correction_ratio": 7.122438451417786e-05,
+      "peak_allocated": 1161341440,
+      "peak_reserved": 1201668096,
+      "relative_benefit": 0.0004190204860679826,
+      "seeds": [
+        1901,
+        1902,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1908,
+        1909,
+        1910
+      ],
+      "total_seconds": 401.386428853,
+      "witness_contrast": {
+        "acquisition_regression": -1.3456181565805713e-06,
+        "benefit": 4.509463906288147e-07,
+        "excess_E": 0.0010761917510535568,
+        "lower": 4.0696441572456253e-07,
+        "n": 10,
+        "paired_p": 2.44924981335718e-09,
+        "passed": false,
+        "per_seed": [
+          4.611210897564888e-07,
+          3.4854747354984283e-07,
+          4.3353065848350525e-07,
+          5.356851033866405e-07,
+          4.984322004020214e-07,
+          5.460460670292377e-07,
+          4.4517219066619873e-07,
+          4.0227314457297325e-07,
+          4.304456524550915e-07,
+          4.0821032598614693e-07
+        ],
+        "required_benefit": 5.380958755267784e-05,
+        "upper": 4.949283655330668e-07
+      }
+    },
+    "D8/relaxed_cap": {
+      "MDE": {
+        "absolute": 1.0083478216818373e-06,
+        "headroom": 0.0010761917510535568,
+        "passed": true,
+        "relative": 0.0009369592553508216
+      },
+      "accepted_effective_cycles": 1115,
+      "acquisition_A": {
+        "E": 0.009981919394340366,
+        "candidate": 0.00998123034951277
+      },
+      "acquisition_B": {
+        "E": 0.01000204257434234,
+        "candidate": 0.010001808288507164
+      },
+      "aggregate_counts": {
+        "image_forward_accesses": 48992,
+        "inner_gradient_adjoint_sites": 6780,
+        "input_patches": 38409728,
+        "loss_forwards": 41012,
+        "meta_gradient_calls": 530,
+        "normal_gradient_calls": 16200,
+        "queried_patches": 19204864
+      },
+      "endpoint_old_loss": {
+        "E": 0.011058111145393923,
+        "candidate": 0.011050295934546739
+      },
+      "extra_study_counts_reconstructed_from_call_contract": {
+        "image_forward_accesses": 8600,
+        "input_patches": 6742400,
+        "loss_forwards": 6080,
+        "normal_gradient_calls": 5120,
+        "queried_patches": 3371200
+      },
+      "gradient_diagnostics": [
+        {
+          "parts": [
+            {
+              "acquisition": 0.006091950461268425,
+              "active": 1.8781359756303573e-07,
+              "clock": 68,
+              "cosine": 0.08295672066616526,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.004037262871861458,
+              "milestone": 4,
+              "ratio": 2.8556719565362956,
+              "retention": 0.017396612092852592
+            },
+            {
+              "acquisition": 0.006094496697187424,
+              "active": 0.0,
+              "clock": 68,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.02689998410642147,
+              "active": 0.11431105434894562,
+              "clock": 80,
+              "cosine": -0.07922600580860832,
+              "harm": 1.0884261882893043e-06,
+              "kind": "actual_long",
+              "memory_norm": 0.0032485565170645714,
+              "ratio": 6.626158657714793,
+              "retention": 0.17824356257915497
+            },
+            {
+              "acquisition": 0.026885002851486206,
+              "active": 0.1145518496632576,
+              "clock": 80,
+              "cosine": -0.07990980661924141,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 6.630633591653355,
+              "retention": 0.17826460301876068
+            }
+          ],
+          "seed": 1901
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.009076924063265324,
+              "active": 4.2769359424710274e-05,
+              "clock": 52,
+              "cosine": 0.22012248569314316,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.004322522785514593,
+              "milestone": 4,
+              "ratio": 3.505903025700183,
+              "retention": 0.0318228155374527
+            },
+            {
+              "acquisition": 0.009071861393749714,
+              "active": 8.314216393046081e-05,
+              "clock": 52,
+              "cosine": 0.22056073184132968,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 3.5130061205212653,
+              "retention": 0.03186950460076332
+            },
+            {
+              "acquisition": 0.01401884388178587,
+              "active": 4.2769359424710274e-05,
+              "clock": 64,
+              "cosine": 0.2307769046592292,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.00408222246915102,
+              "ratio": 1.4141493915444217,
+              "retention": 0.019824739545583725
+            },
+            {
+              "acquisition": 0.014021605253219604,
+              "active": 8.314216393046081e-05,
+              "clock": 64,
+              "cosine": 0.14868472604649768,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.7576285317128847,
+              "retention": 0.01062316820025444
+            }
+          ],
+          "seed": 1902
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.032441284507513046,
+              "active": 1.0019224646384828e-05,
+              "clock": 40,
+              "cosine": 0.0839719652409696,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.004078410100191832,
+              "milestone": 8,
+              "ratio": 1.3243664644823596,
+              "retention": 0.0429641492664814
+            },
+            {
+              "acquisition": 0.03254358470439911,
+              "active": 0.0,
+              "clock": 40,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 8,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.04447473585605621,
+              "active": 1.0019224646384828e-05,
+              "clock": 48,
+              "cosine": 0.35541333013513093,
+              "harm": 1.71876956756023e-06,
+              "kind": "actual_long",
+              "memory_norm": 0.0034436401911079884,
+              "ratio": 0.8585630169577729,
+              "retention": 0.03818436339497566
+            },
+            {
+              "acquisition": 0.04449765756726265,
+              "active": 0.0,
+              "clock": 48,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.0,
+              "retention": 0.0
+            }
+          ],
+          "seed": 1903
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.04599526524543762,
+              "active": 0.02634383738040924,
+              "clock": 76,
+              "cosine": -0.4886134247446235,
+              "harm": 1.886173663478985e-06,
+              "kind": "actual_short",
+              "memory_norm": 0.0036770266015082598,
+              "milestone": 12,
+              "ratio": 2.5912931003761313,
+              "retention": 0.11918721348047256
+            },
+            {
+              "acquisition": 0.046000782400369644,
+              "active": 0.026411857455968857,
+              "clock": 76,
+              "cosine": -0.48884468632248534,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 12,
+              "ratio": 2.5936507070116304,
+              "retention": 0.11930996179580688
+            },
+            {
+              "acquisition": 0.1655644178390503,
+              "active": 0.09044622629880905,
+              "clock": 80,
+              "cosine": 0.017176956519628268,
+              "harm": 4.022824214189313e-06,
+              "kind": "actual_long",
+              "memory_norm": 0.003096348140388727,
+              "ratio": 1.1179063869158408,
+              "retention": 0.18508552014827728
+            },
+            {
+              "acquisition": 0.16554690897464752,
+              "active": 0.09073051810264587,
+              "clock": 80,
+              "cosine": 0.016473331132662316,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.119690737749518,
+              "retention": 0.1853613406419754
+            }
+          ],
+          "seed": 1904
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.0052047111093997955,
+              "active": 0.001205013133585453,
+              "clock": 68,
+              "cosine": 0.1405745742643747,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.003974386025220156,
+              "milestone": 4,
+              "ratio": 3.066866409615719,
+              "retention": 0.015962153673171997
+            },
+            {
+              "acquisition": 0.005205892492085695,
+              "active": 0.0012090564705431461,
+              "clock": 68,
+              "cosine": 0.14075131260800822,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 3.06610854139368,
+              "retention": 0.01596183143556118
+            },
+            {
+              "acquisition": 0.10452943295240402,
+              "active": 0.11294259130954742,
+              "clock": 80,
+              "cosine": -0.033427586918250464,
+              "harm": 4.680764050135622e-06,
+              "kind": "actual_long",
+              "memory_norm": 0.0029002793598920107,
+              "ratio": 1.6413948320930243,
+              "retention": 0.17157407104969025
+            },
+            {
+              "acquisition": 0.10452493280172348,
+              "active": 0.11321951448917389,
+              "clock": 80,
+              "cosine": -0.03390015112514574,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.6431023831252456,
+              "retention": 0.171745166182518
+            }
+          ],
+          "seed": 1905
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.008017296902835369,
+              "active": 0.0003070310049224645,
+              "clock": 52,
+              "cosine": 0.14446328696706587,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.004388120956718922,
+              "milestone": 4,
+              "ratio": 1.6703322655136368,
+              "retention": 0.013391549699008465
+            },
+            {
+              "acquisition": 0.008022479712963104,
+              "active": 0.0003102204645983875,
+              "clock": 52,
+              "cosine": 0.14463933829378392,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 1.669508334734142,
+              "retention": 0.01339359674602747
+            },
+            {
+              "acquisition": 0.012728105299174786,
+              "active": 0.0003070310049224645,
+              "clock": 64,
+              "cosine": 0.08564782820170483,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.003176882630214095,
+              "ratio": 0.35070813369051296,
+              "retention": 0.004463850054889917
+            },
+            {
+              "acquisition": 0.01273387297987938,
+              "active": 0.0003102204645983875,
+              "clock": 64,
+              "cosine": 0.08575707667394684,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.35060285709855676,
+              "retention": 0.004464532248675823
+            }
+          ],
+          "seed": 1906
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.00817799847573042,
+              "active": 7.453925263689598e-07,
+              "clock": 52,
+              "cosine": 0.3110902731843045,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.0037549296393990517,
+              "milestone": 4,
+              "ratio": 2.295536335651543,
+              "retention": 0.018772892653942108
+            },
+            {
+              "acquisition": 0.008177700452506542,
+              "active": 0.0,
+              "clock": 52,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.011845252476632595,
+              "active": 7.453925263689598e-07,
+              "clock": 64,
+              "cosine": 0.18854637223663062,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.002847792813554406,
+              "ratio": 0.5282818042632043,
+              "retention": 0.006257631350308657
+            },
+            {
+              "acquisition": 0.011853143572807312,
+              "active": 0.0,
+              "clock": 64,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.0,
+              "retention": 0.0
+            }
+          ],
+          "seed": 1907
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.02472139336168766,
+              "active": 2.478925352988881e-06,
+              "clock": 44,
+              "cosine": 0.11438264691438109,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.004481226205825806,
+              "milestone": 12,
+              "ratio": 2.5110890080971524,
+              "retention": 0.06207761913537979
+            },
+            {
+              "acquisition": 0.024783790111541748,
+              "active": 0.0,
+              "clock": 44,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 12,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.012361797504127026,
+              "active": 0.0006965222419239581,
+              "clock": 64,
+              "cosine": 0.24007308367413763,
+              "harm": 4.090568666015315e-07,
+              "kind": "actual_long",
+              "memory_norm": 0.002738947980105877,
+              "ratio": 0.580644687385179,
+              "retention": 0.007177812047302723
+            },
+            {
+              "acquisition": 0.012359168380498886,
+              "active": 0.0006944656488485634,
+              "clock": 64,
+              "cosine": 0.2423378099054674,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.5483633466450087,
+              "retention": 0.006777314934879541
+            }
+          ],
+          "seed": 1908
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.014448094181716442,
+              "active": 0.000992598943412304,
+              "clock": 52,
+              "cosine": 0.24657969109750053,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.004192125052213669,
+              "milestone": 4,
+              "ratio": 1.8350008569942495,
+              "retention": 0.0265122652053833
+            },
+            {
+              "acquisition": 0.014451110735535622,
+              "active": 0.0009941940661519766,
+              "clock": 52,
+              "cosine": 0.2308291108013596,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 1.7129685948653464,
+              "retention": 0.024754298850893974
+            },
+            {
+              "acquisition": 0.01050680223852396,
+              "active": 0.000992598943412304,
+              "clock": 64,
+              "cosine": 0.1925584977981283,
+              "harm": 0.0,
+              "kind": "actual_long",
+              "memory_norm": 0.002812716644257307,
+              "ratio": 0.8411142823535648,
+              "retention": 0.008837421424686909
+            },
+            {
+              "acquisition": 0.010517844930291176,
+              "active": 0.0009941940661519766,
+              "clock": 64,
+              "cosine": 0.17991602399589568,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 0.7845174857992907,
+              "retention": 0.00825143326073885
+            }
+          ],
+          "seed": 1909
+        },
+        {
+          "parts": [
+            {
+              "acquisition": 0.007787329610437155,
+              "active": 2.1505304630409228e-06,
+              "clock": 52,
+              "cosine": 0.1950818059726222,
+              "harm": 0.0,
+              "kind": "actual_short",
+              "memory_norm": 0.003931981045752764,
+              "milestone": 4,
+              "ratio": 2.0446892731955075,
+              "retention": 0.0159226693212986
+            },
+            {
+              "acquisition": 0.007786920294165611,
+              "active": 0.0,
+              "clock": 52,
+              "cosine": 0.0,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_short",
+              "memory_norm": 0.0,
+              "milestone": 4,
+              "ratio": 0.0,
+              "retention": 0.0
+            },
+            {
+              "acquisition": 0.007481317035853863,
+              "active": 2.3390273781842552e-05,
+              "clock": 64,
+              "cosine": 0.26488092127361373,
+              "harm": 1.568144547547945e-08,
+              "kind": "actual_long",
+              "memory_norm": 0.0033450424671173096,
+              "ratio": 1.8440543343504292,
+              "retention": 0.01379595510661602
+            },
+            {
+              "acquisition": 0.007480444386601448,
+              "active": 4.028324838145636e-05,
+              "clock": 64,
+              "cosine": 0.21257229064628666,
+              "harm": 0.0,
+              "kind": "zero_counterfactual_long",
+              "memory_norm": 0.0,
+              "ratio": 1.6428485522902825,
+              "retention": 0.012289237231016159
+            }
+          ],
+          "seed": 1910
+        }
+      ],
+      "max_host_RSS": 2231963648,
+      "median_correction_ratio": 0.0011378153402884254,
+      "peak_allocated": 1161341440,
+      "peak_reserved": 1201668096,
+      "relative_benefit": 0.006621650846712423,
+      "seeds": [
+        1901,
+        1902,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1908,
+        1909,
+        1910
+      ],
+      "total_seconds": 425.68794047300025,
+      "witness_contrast": {
+        "acquisition_regression": -2.331870873833588e-05,
+        "benefit": 7.126166019588709e-06,
+        "excess_E": 0.0010761917510535568,
+        "lower": 6.4010040433608815e-06,
+        "n": 10,
+        "paired_p": 3.567043233598657e-09,
+        "passed": false,
+        "per_seed": [
+          7.300172001123428e-06,
+          5.372217856347561e-06,
+          6.900459993630648e-06,
+          8.491275366395712e-06,
+          7.904600352048874e-06,
+          8.657807484269142e-06,
+          7.06635182723403e-06,
+          6.248359568417072e-06,
+          6.843358278274536e-06,
+          6.477057468146086e-06
+        ],
+        "required_benefit": 5.380958755267784e-05,
+        "upper": 7.851327995816537e-06
+      }
+    }
+  },
+  "verdict": "RESOURCE_INFEASIBLE"
+}

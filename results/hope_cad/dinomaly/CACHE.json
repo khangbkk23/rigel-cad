@@ -1,0 +1,32 @@
+{
+ "heldout_bottle": {
+  "n": 20,
+  "seconds": 2.4568661640005303,
+  "sha256": "77b4703ddd5eb50dd601ca17dde0307a51aa4d4103d0c511b6596a4f76d6f0a7"
+ },
+ "heldout_carpet": {
+  "n": 20,
+  "seconds": 3.283447179999712,
+  "sha256": "62eef1a06d1d55e7e17e8866316b9ffdb4b4688527d9ce7f5a7d2382005c2b1a"
+ },
+ "heldout_hazelnut": {
+  "n": 20,
+  "seconds": 2.9089986640010466,
+  "sha256": "af5c4d4e1a7ecd55e7f412c9ea4b389013278f72777def7a70ea1971046f528f"
+ },
+ "train_bottle": {
+  "n": 150,
+  "seconds": 16.46571785999913,
+  "sha256": "0afcd3cf2cbddbf7984d5ea961ac0d934878677834d33baecdb95a5896546579"
+ },
+ "train_carpet": {
+  "n": 100,
+  "seconds": 16.795277794000867,
+  "sha256": "243a0943995b416204002b775cdcc0b94bb5a458be237227f8b97e5595c2bba7"
+ },
+ "train_hazelnut": {
+  "n": 100,
+  "seconds": 15.930891340000016,
+  "sha256": "753bb65fd5462d4e20fc2139d0193133e09b8e225344f7261b4983b8215b80e0"
+ }
+}

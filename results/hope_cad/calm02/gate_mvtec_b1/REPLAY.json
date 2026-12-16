@@ -1,0 +1,11 @@
+{
+  "arm": "CALM_L2_B1",
+  "bitwise_equal": {
+    "bottle": true,
+    "cable": true,
+    "capsule": true
+  },
+  "cache_device": "cuda",
+  "prefix_tasks": 3,
+  "threads": 3
+}

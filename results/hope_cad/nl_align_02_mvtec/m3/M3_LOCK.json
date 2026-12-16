@@ -1,0 +1,50 @@
+{
+ "arms": [
+  "FS_B",
+  "CN"
+ ],
+ "authorization": "owner, 2026-11-05, after M2 = Q2_MVTEC_EARLY_INCONCLUSIVE (answer: 'Ch\u1ea1y M3'); exploratory, selection-influenced; not a pass of the M2 rule",
+ "bank_ext": {
+  "2711": "efceaa9b0a9b52ed053d1f71f9a6969f8cebc0b1f3ca85c372ceea8f5f54c267",
+  "2712": "255dccc0357b95393a4f23df85fffde0c920e0c2ef3627b0aeccefc4445951f9",
+  "2713": "fc57df6212fa2b7ea3a74238e5bef815e26868dc6c35e3ccfbc2dd7a66c433ac"
+ },
+ "budget_gpu_h": 12.0,
+ "formula": "unchanged G1: K_SYN=1, rho=0.25 norm-matched mixing before the 0.1 clip, StableAdamW, tau=0.05, 64 negatives, 4 current + 4 replay OPT items; FS_B trains Q2, CN uses the normal loss on the same hosts' clean images; per-stage fresh optimizer/scheduler and R15 stage seeds",
+ "m2_decision_sha": "d936cb260d88933b3bc244d8271c3a30f2434d2d6fed950552280fb643f82d05",
+ "seeds": [
+  2711,
+  2712,
+  2713
+ ],
+ "sources": {
+  "exps/khang/dinomaly/official.py": "2feed446da29bbfa072c24aabca0a04851d34f3bcca0304d3909e6fc586a29d2",
+  "exps/khang/dinomaly/run.py": "7fe6a261dbb5506ea203fb85ae2ea0db7fac38cdfc66e485b25bd98b3ef6644c",
+  "exps/khang/nl_align_01/build_bank.py": "a084ccf26686e52d146133a0fe5fd21eb833ec88c2c9a80978c5a297de81335f",
+  "exps/khang/nl_align_01/g1.py": "434f02aacf0220ddc583a2787c8bf4a252d35e87511f37048abe26c26b519543",
+  "exps/khang/nl_align_02/m3.py": "26b9994af9a3f4ff731a2d9b4e8593223447ae27fb1761ea6137251013d98575",
+  "exps/khang/nlcad/bank.py": "b10ce1e2722a9b1431ffc483e21f8f0b3849d558b3a220e0cf4f3c9a1590a35c",
+  "exps/khang/nlcad/fast.py": "1f998b12ded63942b1f32a0e8620048ccb5a662a5b44fb5b6939fcef2cf9a04d",
+  "exps/khang/nlcad/objectives.py": "5ff9761c428eb5c15495281fd9f1d899caf37f837b250b878a481c37c23bbdba",
+  "exps/khang/nlcad/run.py": "bfe1f0a6101a706c8095a65c3f0b01b567441fa0a31a730635d07d863bc6a08e",
+  "exps/khang/ptag/synth.py": "69469e961cd29aa3110b8c15e63dad338007732a83670d85eac4aaccc849e7bf",
+  "exps/khang/rh01/common.py": "a361854531e9350723f9d651155842d0b4d931890b64fab6b535b48a6de4069e",
+  "exps/khang/rh01/run.py": "9ab573887264ac8d2beb9b467f7995e6682422a9b8e622f3c6239b339cf0583f",
+  "exps/khang/rh01b/common.py": "cb78a7589498fd47b49cebf6025c7912e8e3e5a39ebbc07a90fc18265726b9de",
+  "exps/khang/rh01b/run.py": "c3d68ebcb202bea1400b80b8fce43123bfd029510dfdc49eb7d016ef18660a21"
+ },
+ "stages": [
+  10,
+  15
+ ],
+ "start_checkpoints_stage9": {
+  "CN|2711": "d62f95566f6fa218b77b5e2cae5ae15a1475971eb3e81f89ed443f2a1dd23490",
+  "CN|2712": "156b4223395b9068b1a108f1bcd745efb07607beca34d0c3cca2256e1381aa5f",
+  "CN|2713": "139f1788c92295b7c2eafb01271ebf68975116aec639e96d1f043e69567149e6",
+  "FS_B|2711": "965738a348faa38399f6ea1126638a3bc5a0c36517db2c920234cd4d3088f133",
+  "FS_B|2712": "bee54342b1efc276cee01956128418434370be3a307e3ff4b8c67447106132d8",
+  "FS_B|2713": "d9c2c20557fa04138b952bcff277e2e47c68273efb0ba9ddf3e08bd910c0ef94"
+ },
+ "stop_rules": "non-finite parameters or > G1 MAX_SKIPS skips -> stop; no recipe change after any test read",
+ "utc": "2026-11-05T02:39:41.432921+00:00"
+}

@@ -1,0 +1,327 @@
+{
+ "utc_start": "2026-11-06T00:30:28Z",
+ "checks": [
+  {
+   "file": "mvtec/bottle_train.pt",
+   "expected": "d0423d8a8b31e5715859c155b7c124bcd052660784143037c7079599085ae263",
+   "got": "d0423d8a8b31e5715859c155b7c124bcd052660784143037c7079599085ae263",
+   "match": true,
+   "n": 209
+  },
+  {
+   "file": "mvtec/bottle_test.pt",
+   "expected": "dc88b6736d1bc9d39d5f9275df3932ee9f941f7cb1adc51ed3195262a41587f8",
+   "got": "dc88b6736d1bc9d39d5f9275df3932ee9f941f7cb1adc51ed3195262a41587f8",
+   "match": true,
+   "n": 83
+  },
+  {
+   "file": "mvtec/cable_train.pt",
+   "expected": "5e65d1d079051a0630520f2baf720a1cd55e38951a5977ef55b59a8a70a7a8fd",
+   "got": "5e65d1d079051a0630520f2baf720a1cd55e38951a5977ef55b59a8a70a7a8fd",
+   "match": true,
+   "n": 224
+  },
+  {
+   "file": "mvtec/cable_test.pt",
+   "expected": "b94b07156d6ef3e74d5ad5e85492b69d08e663fe8c851cca423a31a2e5b6f2d1",
+   "got": "b94b07156d6ef3e74d5ad5e85492b69d08e663fe8c851cca423a31a2e5b6f2d1",
+   "match": true,
+   "n": 150
+  },
+  {
+   "file": "mvtec/capsule_train.pt",
+   "expected": "ce2e3021f304907b1f71de938688cccc540f24cdc034abceaa565496f357afaf",
+   "got": "ce2e3021f304907b1f71de938688cccc540f24cdc034abceaa565496f357afaf",
+   "match": true,
+   "n": 219
+  },
+  {
+   "file": "mvtec/capsule_test.pt",
+   "expected": "29dab87e2664f2dc96d83f460e645a2522ab7720a40885f4c03b22aac093f8a4",
+   "got": "29dab87e2664f2dc96d83f460e645a2522ab7720a40885f4c03b22aac093f8a4",
+   "match": true,
+   "n": 132
+  },
+  {
+   "file": "mvtec/carpet_train.pt",
+   "expected": "cc367e82c41b482b9b3b55623d6e693b77f04f0379e36471e86a69ea9b7562a7",
+   "got": "cc367e82c41b482b9b3b55623d6e693b77f04f0379e36471e86a69ea9b7562a7",
+   "match": true,
+   "n": 280
+  },
+  {
+   "file": "mvtec/carpet_test.pt",
+   "expected": "69c2635691cc570a6d1cdaa286c52ea3a607692fa6ebd31129719ed2884c05f4",
+   "got": "69c2635691cc570a6d1cdaa286c52ea3a607692fa6ebd31129719ed2884c05f4",
+   "match": true,
+   "n": 117
+  },
+  {
+   "file": "mvtec/grid_train.pt",
+   "expected": "3612117fd2fad69e6faa059c98fcdf53707d181a8e089b1226f118c42ccfdda1",
+   "got": "3612117fd2fad69e6faa059c98fcdf53707d181a8e089b1226f118c42ccfdda1",
+   "match": true,
+   "n": 264
+  },
+  {
+   "file": "mvtec/grid_test.pt",
+   "expected": "326158c12a455689bcf5d37d5ef3425a5f220571f581ea034c44a189b58f4eeb",
+   "got": "326158c12a455689bcf5d37d5ef3425a5f220571f581ea034c44a189b58f4eeb",
+   "match": true,
+   "n": 78
+  },
+  {
+   "file": "mvtec/hazelnut_train.pt",
+   "expected": "19dddedf6341eaedc79394d16b2418400073ea6faddd51a8a402a5f1bed39a3c",
+   "got": "19dddedf6341eaedc79394d16b2418400073ea6faddd51a8a402a5f1bed39a3c",
+   "match": true,
+   "n": 391
+  },
+  {
+   "file": "mvtec/hazelnut_test.pt",
+   "expected": "8bce61673c7deb5d28ca54d209716ffafb1d58e50febbde7a7efcb9170c7c838",
+   "got": "8bce61673c7deb5d28ca54d209716ffafb1d58e50febbde7a7efcb9170c7c838",
+   "match": true,
+   "n": 110
+  },
+  {
+   "file": "mvtec/leather_train.pt",
+   "expected": "e2861a928a63e66a2b1405fcbadd2428d8692e659c05ba67671ddefeac982e2b",
+   "got": "e2861a928a63e66a2b1405fcbadd2428d8692e659c05ba67671ddefeac982e2b",
+   "match": true,
+   "n": 245
+  },
+  {
+   "file": "mvtec/leather_test.pt",
+   "expected": "ce272a3a54ab570343f29bab4434b1bdaffc55131ddc5d7a44187340a03d22e5",
+   "got": "ce272a3a54ab570343f29bab4434b1bdaffc55131ddc5d7a44187340a03d22e5",
+   "match": true,
+   "n": 124
+  },
+  {
+   "file": "mvtec/metal_nut_train.pt",
+   "expected": "ff3e7f22efa1ef91c3f28169c56f69554bf0d86818c66f4001e6acef071c8389",
+   "got": "ff3e7f22efa1ef91c3f28169c56f69554bf0d86818c66f4001e6acef071c8389",
+   "match": true,
+   "n": 220
+  },
+  {
+   "file": "mvtec/metal_nut_test.pt",
+   "expected": "48f2fd1ce3d8d24f987d182f1ec966cf6deacec9f75c2d387e8ccad0ebe8da68",
+   "got": "48f2fd1ce3d8d24f987d182f1ec966cf6deacec9f75c2d387e8ccad0ebe8da68",
+   "match": true,
+   "n": 115
+  },
+  {
+   "file": "mvtec/pill_train.pt",
+   "expected": "cc81c3dbaa943390121a1a25b6f334e89f328d999e50f433f5c3962d5893155c",
+   "got": "cc81c3dbaa943390121a1a25b6f334e89f328d999e50f433f5c3962d5893155c",
+   "match": true,
+   "n": 267
+  },
+  {
+   "file": "mvtec/pill_test.pt",
+   "expected": "10772cce832c7c7dc7ad07fd1a62e2e2f908800f04123e98a1d6e32fe8652fa1",
+   "got": "10772cce832c7c7dc7ad07fd1a62e2e2f908800f04123e98a1d6e32fe8652fa1",
+   "match": true,
+   "n": 167
+  },
+  {
+   "file": "mvtec/screw_train.pt",
+   "expected": "8b532824beacefdec922eb2445d0589e60c4c990ea4fe2202055c7f68b9d2bfe",
+   "got": "8b532824beacefdec922eb2445d0589e60c4c990ea4fe2202055c7f68b9d2bfe",
+   "match": true,
+   "n": 320
+  },
+  {
+   "file": "mvtec/screw_test.pt",
+   "expected": "5578c0fa7cb37182cfcfce552cc2ea6a37043aa482cdb156f89d73b6a86b633b",
+   "got": "5578c0fa7cb37182cfcfce552cc2ea6a37043aa482cdb156f89d73b6a86b633b",
+   "match": true,
+   "n": 160
+  },
+  {
+   "file": "mvtec/tile_train.pt",
+   "expected": "fc19191e0aa103e3831a9168dc41e26c482a7280cd1907cf0122713c916808d7",
+   "got": "fc19191e0aa103e3831a9168dc41e26c482a7280cd1907cf0122713c916808d7",
+   "match": true,
+   "n": 230
+  },
+  {
+   "file": "mvtec/tile_test.pt",
+   "expected": "3801b32b88c5588e6bcdf72a25fde3cf797d77d1e460f50ed60998a89ce10301",
+   "got": "3801b32b88c5588e6bcdf72a25fde3cf797d77d1e460f50ed60998a89ce10301",
+   "match": true,
+   "n": 117
+  },
+  {
+   "file": "mvtec/toothbrush_train.pt",
+   "expected": "4a31b3861b5cf4dcff96928e22657f3fa6591333c137fa83f370d6f3fe732390",
+   "got": "4a31b3861b5cf4dcff96928e22657f3fa6591333c137fa83f370d6f3fe732390",
+   "match": true,
+   "n": 60
+  },
+  {
+   "file": "mvtec/toothbrush_test.pt",
+   "expected": "dda9ea268bfe391bef6c706466d5f9e2a3c95c502e31cbf2b9830f7d83b7161f",
+   "got": "dda9ea268bfe391bef6c706466d5f9e2a3c95c502e31cbf2b9830f7d83b7161f",
+   "match": true,
+   "n": 42
+  },
+  {
+   "file": "mvtec/transistor_train.pt",
+   "expected": "6386f7de6651cfadc87dd3139be5e2bb72faf2c3f7f0daa9788fb3d40ce676cc",
+   "got": "6386f7de6651cfadc87dd3139be5e2bb72faf2c3f7f0daa9788fb3d40ce676cc",
+   "match": true,
+   "n": 213
+  },
+  {
+   "file": "mvtec/transistor_test.pt",
+   "expected": "0c7dfb7ec15e85a7d826165e0d92c1f8c1e51cd6fd88811865c9296a1cb48dcc",
+   "got": "0c7dfb7ec15e85a7d826165e0d92c1f8c1e51cd6fd88811865c9296a1cb48dcc",
+   "match": true,
+   "n": 100
+  },
+  {
+   "file": "mvtec/wood_train.pt",
+   "expected": "6da6f9129575b7d78323b4c1f724c80b2b019a39e58557cfbbedae94ca95f78d",
+   "got": "6da6f9129575b7d78323b4c1f724c80b2b019a39e58557cfbbedae94ca95f78d",
+   "match": true,
+   "n": 247
+  },
+  {
+   "file": "mvtec/wood_test.pt",
+   "expected": "040e46f1594eb0f91ec1d4d515e52cee42ac65bf038279f56d4256e7f3241442",
+   "got": "040e46f1594eb0f91ec1d4d515e52cee42ac65bf038279f56d4256e7f3241442",
+   "match": true,
+   "n": 79
+  },
+  {
+   "file": "mvtec/zipper_train.pt",
+   "expected": "1962da32dd26272f43d9297f7e7a56f0d2d55502f101f372afdcf5afadb17003",
+   "got": "1962da32dd26272f43d9297f7e7a56f0d2d55502f101f372afdcf5afadb17003",
+   "match": true,
+   "n": 240
+  },
+  {
+   "file": "mvtec/zipper_test.pt",
+   "expected": "bdc4d1c77a9632a57c22d98fe81e020f1006db044dfb6a029c3b20bc731276dc",
+   "got": "bdc4d1c77a9632a57c22d98fe81e020f1006db044dfb6a029c3b20bc731276dc",
+   "match": true,
+   "n": 151
+  }
+ ],
+ "manifest_sha256": "fcfaf66c25999aaf1605e277157928093a31e058c50221f87494b2211767ce86",
+ "calm_l1_b1": [
+  {
+   "file": "task_00.pt",
+   "expected": null,
+   "got": "7f8d824b849166dc9c3ce0602724598360b1c689845378fb4d1ce8db025f2ec1",
+   "match": true,
+   "expected_gate_lock": "7f8d824b849166dc9c3ce0602724598360b1c689845378fb4d1ce8db025f2ec1"
+  },
+  {
+   "file": "task_01.pt",
+   "expected": null,
+   "got": "e5bd97b1bec091d198f4dfe74138ae5e142950e52bbb6560484aabb1659929b2",
+   "match": true,
+   "expected_gate_lock": "e5bd97b1bec091d198f4dfe74138ae5e142950e52bbb6560484aabb1659929b2"
+  },
+  {
+   "file": "task_02.pt",
+   "expected": null,
+   "got": "fdad31d35e50de092f15d3319aa31280be60bbc31d64a6b3b4711b9d76339ba1",
+   "match": true,
+   "expected_gate_lock": "fdad31d35e50de092f15d3319aa31280be60bbc31d64a6b3b4711b9d76339ba1"
+  },
+  {
+   "file": "task_03.pt",
+   "expected": null,
+   "got": "e4ad2c485a7e1945aa6353c36c44e28f0cec527838ec422b86f992e6fffa5178",
+   "match": true,
+   "expected_gate_lock": "e4ad2c485a7e1945aa6353c36c44e28f0cec527838ec422b86f992e6fffa5178"
+  },
+  {
+   "file": "task_04.pt",
+   "expected": null,
+   "got": "96f84fcedd2c0ae9043ace018b14d86b54b3e042093afaa2c5fa898b1a718cbb",
+   "match": true,
+   "expected_gate_lock": "96f84fcedd2c0ae9043ace018b14d86b54b3e042093afaa2c5fa898b1a718cbb"
+  },
+  {
+   "file": "task_05.pt",
+   "expected": null,
+   "got": "694796ce0d31fac3e1d9b20c108a25cca046bbd023103952812603aa409507a8",
+   "match": true,
+   "expected_gate_lock": "694796ce0d31fac3e1d9b20c108a25cca046bbd023103952812603aa409507a8"
+  },
+  {
+   "file": "task_06.pt",
+   "expected": null,
+   "got": "e3c88b0fcd09a2e3c27418ff634bc147a11af728f9c4483134cb594f6d71dacf",
+   "match": true,
+   "expected_gate_lock": "e3c88b0fcd09a2e3c27418ff634bc147a11af728f9c4483134cb594f6d71dacf"
+  },
+  {
+   "file": "task_07.pt",
+   "expected": null,
+   "got": "088f9f362de447df48ecf3b0c97117f63bfe8464c5fa2c66368ba7405289dae8",
+   "match": true,
+   "expected_gate_lock": "088f9f362de447df48ecf3b0c97117f63bfe8464c5fa2c66368ba7405289dae8"
+  },
+  {
+   "file": "task_08.pt",
+   "expected": null,
+   "got": "69effe27221ca499645138346c76c4e05fbc44cb55a4b9c64233dddc4e85bc16",
+   "match": true,
+   "expected_gate_lock": "69effe27221ca499645138346c76c4e05fbc44cb55a4b9c64233dddc4e85bc16"
+  },
+  {
+   "file": "task_09.pt",
+   "expected": null,
+   "got": "d084c4c750a35e5c2988560f7095e4b142620ff4c20be36657dc37825a0bb4a6",
+   "match": true,
+   "expected_gate_lock": "d084c4c750a35e5c2988560f7095e4b142620ff4c20be36657dc37825a0bb4a6"
+  },
+  {
+   "file": "task_10.pt",
+   "expected": null,
+   "got": "fdad4952ad14a90ef49aae218133dd2bf75ec0686bf777a0593dfa68d3b07655",
+   "match": true,
+   "expected_gate_lock": "fdad4952ad14a90ef49aae218133dd2bf75ec0686bf777a0593dfa68d3b07655"
+  },
+  {
+   "file": "task_11.pt",
+   "expected": null,
+   "got": "b4cd12a9b66d3605e732e30ef34c06d12f316be922070a0d530eb784b11a58b6",
+   "match": true,
+   "expected_gate_lock": "b4cd12a9b66d3605e732e30ef34c06d12f316be922070a0d530eb784b11a58b6"
+  },
+  {
+   "file": "task_12.pt",
+   "expected": null,
+   "got": "f608a7dd3a1ca37d43640167a22d8c0504f685adb0ebfeeace75c559fd56d6be",
+   "match": true,
+   "expected_gate_lock": "f608a7dd3a1ca37d43640167a22d8c0504f685adb0ebfeeace75c559fd56d6be"
+  },
+  {
+   "file": "task_13.pt",
+   "expected": null,
+   "got": "ef78c6b8512f5c7385998904c2e2e38c76b668d5380a7b9eff9972d85610e39d",
+   "match": true,
+   "expected_gate_lock": "ef78c6b8512f5c7385998904c2e2e38c76b668d5380a7b9eff9972d85610e39d"
+  },
+  {
+   "file": "task_14.pt",
+   "expected": null,
+   "got": "6e782fdea7d7ee861176b8f6fdb5e11c98a53b748735815fe37d3c028427c8d9",
+   "match": true,
+   "expected_gate_lock": "6e782fdea7d7ee861176b8f6fdb5e11c98a53b748735815fe37d3c028427c8d9"
+  }
+ ],
+ "all_feature_match": true,
+ "utc_end": "2026-11-06T00:31:27Z",
+ "calm_l1_b1_reference": "results/hope_cad/calm02/gate_mvtec_b1/GATE_LOCK.json",
+ "calm_l1_b1_all_match": true
+}

@@ -1,0 +1,37 @@
+{
+ "stream": "mvtec (A2 secondary; primary verdict = VisA)",
+ "verdict_label_by_registered_rules": "COMPRESSION_ONLY",
+ "gates": {
+  "G0-1": {
+   "evicted_total": 13229,
+   "stages_logged": 15,
+   "pass": true
+  },
+  "G0-2": {
+   "delta": 0.02817681218896595,
+   "ci95": [
+    0.022840838879346848,
+    0.0332452692091465
+   ],
+   "pass": true
+  },
+  "G0-3": {
+   "delta": 0.008904644421168784,
+   "ci95": [
+    0.00559226144105196,
+    0.012398118153214455
+   ],
+   "pass": false
+  }
+ },
+ "secondary": {
+  "delta": 0.007463195494243013,
+  "ci95": [
+   0.002937883138656616,
+   0.012116564437747002
+  ],
+  "label": "SLOW_ACCUMULATION_SIGNAL_UNDER_PRESSURE"
+ },
+ "M2_mvtec_all_equal": true,
+ "exposure": "EXPOSED-DEV; diagnostic only"
+}

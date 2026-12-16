@@ -1,0 +1,60 @@
+{
+ "arm": "E (FP16, 8 MiB), final stage",
+ "rule": "per dataset: the two categories with the lowest final AP; among defective images whose defect covers 0.3-25 % of the image, the P10 (hard) and P50 per-image AP",
+ "rows": [
+  {
+   "dataset": "mvtec",
+   "category": "leather",
+   "category_ap": 0.4267740845680237,
+   "P10": "leather/test/cut/008.png",
+   "P10_ap": 0.30892327427864075,
+   "P50": "leather/test/glue/006.png",
+   "P50_ap": 0.6135972142219543
+  },
+  {
+   "dataset": "mvtec",
+   "category": "transistor",
+   "category_ap": 0.44915100932121277,
+   "P10": "transistor/test/cut_lead/008.png",
+   "P10_ap": 0.09067028760910034,
+   "P50": "transistor/test/bent_lead/007.png",
+   "P50_ap": 0.4708755314350128
+  },
+  {
+   "dataset": "visa",
+   "category": "macaroni2",
+   "category_ap": 0.0938115194439888,
+   "P10": "macaroni2/Data/Images/Anomaly/053.JPG",
+   "P10_ap": 0.011241916567087173,
+   "P50": "macaroni2/Data/Images/Anomaly/099.JPG",
+   "P50_ap": 0.1467895656824112
+  },
+  {
+   "dataset": "visa",
+   "category": "macaroni1",
+   "category_ap": 0.1819593459367752,
+   "P10": "macaroni1/Data/Images/Anomaly/013.JPG",
+   "P10_ap": 0.6814322471618652,
+   "P50": "macaroni1/Data/Images/Anomaly/013.JPG",
+   "P50_ap": 0.6814322471618652
+  },
+  {
+   "dataset": "mpdd",
+   "category": "bracket_white",
+   "category_ap": 0.060734882950782776,
+   "P10": "bracket_white/test/defective_painting/003.png",
+   "P10_ap": 0.030492443591356277,
+   "P50": "bracket_white/test/scratches/004.png",
+   "P50_ap": 0.08812301605939865
+  },
+  {
+   "dataset": "mpdd",
+   "category": "bracket_black",
+   "category_ap": 0.18228191137313843,
+   "P10": "bracket_black/test/scratches/026.png",
+   "P10_ap": 0.011926647275686264,
+   "P50": "bracket_black/test/hole/008.png",
+   "P50_ap": 0.2511886954307556
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "exps/khang/hope_s_02/run.py": "8c073503902a2daec39669ea47e15924f7a4b07c4ecef809b7ff831574f918ee",
+    "exps/khang/hope_s_02/test_run.py": "77701d697512284dff4e8bc2c2f6a3cb7690dbc8dfb8b7d92fa0b0b760cf285a",
+    "exps/khang/hope_s_01/run.py": "56be38c56095b1444203267e4b0f1a7eec0b020b5bc41e51843cc6df97c955d7",
+    "exps/khang/nar_lite_01/run.py": "cde2a84f9d8d3249206b468e5ba4c68fe82011c1b6c9929cb2a016d7941bf615",
+    "exps/khang/nar_b14_01/run.py": "0ef330e2d4dbe62f0c32ea613de4790e5d93d047a75c3d2cb000b435bd3c4426",
+    "exps/khang/nar_patch_01/run.py": "eb0ef4730cdfd7cbf608136be2284df5ec62d716e926aaa50e7e0953d4ed82bf",
+    "exps/khang/nar_warm_01/run.py": "04defd041a5aee7dc87fbc8f834e069f21519c4a104e45ff1f611b5b1cdf414f",
+    "exps/khang/nar_pilot_00/core.py": "c2422cc2ec5df511c5bd992eb498725fc6050cfa06f16915e72682518f057a34",
+    "exps/khang/nar_pilot_00/full.py": "4d93f2b5d1786895c0b2351fbad9b4ba36a6fe17105a30a616bfa782fabfaa03",
+    "exps/khang/calm02/native.py": "4e5a67ca5f5d7fc1885d040b7ef5f8ce994ad1d4cb41fe5dcd432c3341748b98",
+    "protocols/task_hope_s_02.md": "4240a47ff56f8ce1a774e914e88b9715234aaf6e9d1819f439b54d6a3e881f1c"
+  },
+  "inputs": {
+    "bottle": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/bottle_train.pt",
+        "sha256": "c307d402a40131df2473af1ab9489e5a7e5331cdc8018d48a82bdb27b7a5c5c4",
+        "metadata_sha256": "7d1a4de1020bf2d97d8046dc919efb1c6d3bf13e244f6cfbbd7162d5476eb0b6",
+        "n": 209
+      }
+    },
+    "cable": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/cable_train.pt",
+        "sha256": "05d8a7c660f86731de53c3991408eab7aeb34940e55e059f28538726774daccf",
+        "metadata_sha256": "030a196ca58648bc65cce301a3b0b789da64e241af4accbf7368d104cfa8bd70",
+        "n": 224
+      }
+    },
+    "capsule": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/capsule_train.pt",
+        "sha256": "0dd53393f7ce782361d749f9becf860536426a41520f113e1474ce7a18b2432f",
+        "metadata_sha256": "ef0909873a641f5dc1575e2690ee89d7c322a994db6b5c6198fff890e9c3915e",
+        "n": 219
+      }
+    },
+    "carpet": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/carpet_train.pt",
+        "sha256": "ce7aba72d15b24598bebec7cd825bf2eec8866093373bb126bfb6b7c538251dc",
+        "metadata_sha256": "15fcca8a7952af6a0f945c20db39761001a342871e36602c26807bbc5460a273",
+        "n": 280
+      }
+    },
+    "grid": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/grid_train.pt",
+        "sha256": "790e9533a0f8bd600748ce3e5005aefdc8f7e0957e54f77ad1612e246ff01089",
+        "metadata_sha256": "d00f705ba1380f0c882281fe64f484018d285f5d865c5470b7b5520138fd0d48",
+        "n": 264
+      }
+    },
+    "hazelnut": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/hazelnut_train.pt",
+        "sha256": "226d2b2ee176be2d8a85716ce0f029e89cfde1ca8a7e84660e55bb4b08421555",
+        "metadata_sha256": "7f61a35e8a66cb7205a6382e9507dbe7bf478cba21f8d9bf26b583643c1e16c9",
+        "n": 391
+      }
+    },
+    "leather": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/leather_train.pt",
+        "sha256": "c20013a14cc5946dd0a554c295d91ec614a5833639195b84ab7562a4f7f5b1f3",
+        "metadata_sha256": "7441fdae66ab7b8556559c951163ed65b62c3e57017c01381c20ad94cd315b14",
+        "n": 245
+      }
+    },
+    "metal_nut": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/metal_nut_train.pt",
+        "sha256": "19c2aa36525bf8a50e22f0579bd3c976c74d4fc1603b69fe840a81544e065229",
+        "metadata_sha256": "3d18222883fe700878ea2b51f7ca60743e7b7b4304778bfc1ee180d608acf68e",
+        "n": 220
+      }
+    },
+    "pill": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/pill_train.pt",
+        "sha256": "dc1faac978fb1f81aff80e6a534cce37bb8f408ecfdf8d453c27022a2bc756d3",
+        "metadata_sha256": "2ed4317a246c5d3519cd28a5ca43cfb63ff9a1bf7f2a04c9fd31c63bf773add2",
+        "n": 267
+      }
+    },
+    "screw": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/screw_train.pt",
+        "sha256": "12d72914769613811934bcc019e6e2232983351e1c4ab26874dd89a61c93c068",
+        "metadata_sha256": "8cf14b65725618795a15564e7546599a7f335feeead0e85261647f91be18c72d",
+        "n": 320
+      }
+    },
+    "tile": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/tile_train.pt",
+        "sha256": "33f69c33218128df625f62281817a6591d3161fbfb8878df523d1eb97a1caf89",
+        "metadata_sha256": "b2ba6d438130b749687b732fca86a9b82f232efef5052edaf07a657d1d337f37",
+        "n": 230
+      }
+    },
+    "toothbrush": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/toothbrush_train.pt",
+        "sha256": "03ad2f629a780316312a284466f5497df377ba8a94d098eed61d5d74ebb31e32",
+        "metadata_sha256": "5afeec329efaacf886d1a7fc66644f7e12578630874ab73308bea7f913a922c3",
+        "n": 60
+      }
+    },
+    "transistor": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/transistor_train.pt",
+        "sha256": "8669694b1c3525803b9d3b59bc6d319682f46dade59581d790216a55e7cae838",
+        "metadata_sha256": "4baf783ad637d060aa79b55fa224e0ddbe1eca5c3e81c3e7c83d39edc915b000",
+        "n": 213
+      }
+    },
+    "wood": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/wood_train.pt",
+        "sha256": "ea25c3014db7e2d02c298b668171702296ec48d55dd44f70ba82d5518a10f00d",
+        "metadata_sha256": "bf80a5cb196c3369f6fb996a20c4ad85d5741b57cb1b40184efed5573d6ef9ba",
+        "n": 247
+      }
+    },
+    "zipper": {
+      "train": {
+        "path": "$RIGEL_CACHE/hope_cad_cache/nar_b14_01/features/zipper_train.pt",
+        "sha256": "41f56c6c9b0a32b65462b32a4ecc3c45da0c4970320947e659d2ccb6bc97b261",
+        "metadata_sha256": "900561960bac9e436ef4995318213514d1b5d2e419f50c39fc287fc22148defa",
+        "n": 240
+      }
+    }
+  },
+  "base_sha256": "dfe6689e34d103c0a8b61931b71701c901cc4e9048ca1d04037bdf633d10cc31",
+  "encoder_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "cfg": {
+    "rank": 8,
+    "steps": 300,
+    "lr": 0.002,
+    "final_ratio": 0.1,
+    "warmup": 20,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0001,
+    "eps": 1e-10,
+    "clip": 0.1,
+    "m": 10,
+    "eta_lam": 0.2,
+    "lam_max": 2.0794415416798357,
+    "beta": 0.5
+  },
+  "seed": 2711,
+  "order": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "gamma_fixed": 2.1,
+  "gamma_classification": "posthoc trajectory-informed diagnostic comparator; not preregistered, not future-task-causal",
+  "lambda": 0,
+  "hope_s_result_sha256": "e8f0392284074c5ae4bea4aeccce4c299741b8837e921f66fb02d3dea58e4e82",
+  "c_result_sha256": "bd66bb7568dd376d363fbcbea87cb5ccc14ac49acec6fc6af9d304c750a668d7",
+  "caps": {
+    "wall_seconds": 2700,
+    "gpu_seconds": 1800,
+    "cuda_bytes": 5368709120,
+    "rss_bytes": 8500000000,
+    "artifact_bytes": 700000000
+  },
+  "diagnostic_threshold": "HOPE-S minus F: +0.010 AP, CI lo > 0, tolerances 0.010 (diagnostic, not confirmatory)",
+  "torch": "2.10.0+cu126"
+}

@@ -1,0 +1,12 @@
+{
+ "amendment": {
+  "protocols/task_nl03_pressure_00_amendment_a3.md": "e24cd4cfc7025ce575ca26be5e37c70b996082cdc422ab1332f5b5af15582ed4"
+ },
+ "code": {
+  "exps/khang/nl03_pressure_00/amend_a3.py": "6fa8d165c41e5c827081791703c3540e4b3307ab76c8d2312afe1c2c18948ead"
+ },
+ "a2_lock_sha256": "2f7fc999871eab101d04ba4fcff88748de94fe636a7752b52f20b210b71409a4",
+ "pool": 2,
+ "owner_decision": "2026-11-24 \"Ch\u1ea1y l\u1ea1i, 2 worker\"",
+ "time": "2026-11-24T10:57:54"
+}

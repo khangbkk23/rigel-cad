@@ -1,0 +1,31 @@
+{
+  "automatic_review_rejection": "Real-normal 350-image fit/checkpoint writes judged beyond synthetic Stages0\u20133; user confirmation not recognized by reviewer.",
+  "confirmation_requested": true,
+  "cuda_correctness_gate": {
+    "chunks": [
+      7,
+      256
+    ],
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "dimensions": 768,
+    "q": [
+      0,
+      0.75
+    ],
+    "status": "PASS"
+  },
+  "cuda_outside_sandbox": "PASS",
+  "intended_output": "results/hope_cad/ecad/r1b/normal_fit_8011_20261018",
+  "normal_feature_values_consumed": false,
+  "planned_normal_images": 350,
+  "runner_sha256": "0f6ea64f027cefb309095ef0455acddfdec6be95f33a667072a4a1e41477e693",
+  "status": "PREPARED_AWAITING_AUTOMATIC_APPROVAL_CLEARANCE",
+  "training_process_launched": false,
+  "unique_writer_content_hashes": 350,
+  "writer_counts": {
+    "bottle": 150,
+    "carpet": 100,
+    "hazelnut": 100
+  },
+  "writer_plan_sha256": "d4f8dec5895a755f607253c0da9dd92dba0f3a2cedbc4c19e7f029214ed7bcbd"
+}

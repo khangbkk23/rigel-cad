@@ -1,0 +1,29 @@
+{
+  "analysis_sha256": "b8e40ae0c516415a64e16e899db293b58c3aa2c90497e36b95d35a0954ee9537",
+  "anomaly_access": false,
+  "decision": "NPIM03_NORMAL_READOUT_STATISTICALLY_UNRELIABLE",
+  "decision_reason": "off-diagonal covariance energy 0.885 > 0.5",
+  "evidence": {
+    "A0_vs_A2_spearman": 0.4117429996477142,
+    "A1_vs_A2_spearman": 0.9374578119594409,
+    "bootstrap_anisotropy_ci95": [
+      4.497141875168153,
+      5.069506769717738
+    ],
+    "bootstrap_channel_variance_cv_mean": 0.0752729111868269,
+    "diagonal_fraction": 0.11547011144763711,
+    "effective_rank_participation": 8.401391190120046,
+    "estimated_variance_anisotropy_p95_over_p5": 4.651226583419934,
+    "fit_witness_A2_ks": 0.023098463523340357,
+    "offdiagonal_covariance_energy_fraction": 0.8845298885523628
+  },
+  "g4_authorized": false,
+  "ledger_sha256": "4da1add6b1ee0708ae03aecff3ae123a0f1cca6a72e8576000580b83b530c42a",
+  "manifest_sha256": "2526f3b566e39575ac58d4bc09fb55b529576f248c7d14d82fe1cf186bd485ea",
+  "next_action": "Do not request G4 anomaly evaluation for diagonal whitening; redesign the predictive objective/representation. The diagonal covariance model captures only 11.5% of residual covariance energy.",
+  "note": "No anomaly image, mask, DEV record, sealed payload or AP/AUROC was used.",
+  "primary_readout": "C3@350",
+  "run_id": "npim03_calib_20261021_r1",
+  "schema": "npim03_g3_complete_v1",
+  "stats_sha256": "08a290c1c53194ea5d6680cf47b06d0a4578324873511fe32729e8d056fb22c0"
+}

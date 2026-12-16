@@ -1,0 +1,92 @@
+{
+ "flags": [],
+ "integrity": [
+  "C0 identical across C2/C3/C4; C4 identities == C1 identities at all 15 boundaries",
+  "historical support of every category is a subset of its previous support (all arms)"
+ ],
+ "lock_sha256": "66c92f5ae2e5c20f07ce99d2c47c1336a434bab77e6153d9d9a78598f7e500bb",
+ "primary": {
+  "A_C1": {
+   "nested": {
+    "hi": 1.2452436036537549,
+    "lo": 0.5180547287387515,
+    "point": 0.8420163330060547
+   },
+   "primary": {
+    "hi": 1.2227607285504736,
+    "lo": 0.5009003924431705,
+    "point": 0.8420163330060547
+   }
+  },
+  "A_C2": {
+   "nested": {
+    "hi": 1.6586967125609349,
+    "lo": 0.7911112745818888,
+    "point": 1.1890767840896115
+   },
+   "primary": {
+    "hi": 1.6420254270444155,
+    "lo": 0.7939777966073273,
+    "point": 1.1890767840896115
+   }
+  },
+  "R_C1": {
+   "nested": {
+    "hi": 0.7989396212914994,
+    "lo": 0.17904394116442435,
+    "point": 0.4503960114670366
+   },
+   "primary": {
+    "hi": 0.724735160455678,
+    "lo": 0.18078319467285492,
+    "point": 0.4503960114670366
+   }
+  },
+  "R_C2": {
+   "nested": {
+    "hi": 0.08153418214913749,
+    "lo": 0.010690478272025431,
+    "point": 0.04254112353046543
+   },
+   "primary": {
+    "hi": 0.07490839714723051,
+    "lo": 0.011143358831082436,
+    "point": 0.04254112353046543
+   }
+  },
+  "dA": {
+   "nested": {
+    "hi": 0.17164849806172744,
+    "lo": -0.7614975064777229,
+    "point": -0.3470604510835571
+   },
+   "primary": {
+    "hi": 0.15912644429068784,
+    "lo": -0.7647300133740934,
+    "point": -0.3470604510835571
+   }
+  },
+  "dR": {
+   "nested": {
+    "hi": 0.7204680129695823,
+    "lo": 0.16348031395151877,
+    "point": 0.4078548879365712
+   },
+   "primary": {
+    "hi": 0.6564813820816514,
+    "lo": 0.16578042212248809,
+    "point": 0.4078548879365712
+   }
+  }
+ },
+ "scope": "bottle-trained fixed-C0 PQ only; normal-support proxy; no anomaly labels used",
+ "task": "NL-SGM-01A-AM02",
+ "thresholds": {
+  "delta": 0.02,
+  "eps": 0.05,
+  "note": "operational normal-support margins, not anomaly-AP thresholds"
+ },
+ "utc": "2026-11-07T00:46:15Z",
+ "verdict": "HEADROOM_NOT_ESTABLISHED",
+ "version": "v2"
+}

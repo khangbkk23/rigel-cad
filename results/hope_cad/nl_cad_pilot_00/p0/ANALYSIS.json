@@ -1,0 +1,110 @@
+{
+ "es_exact_full_search": {
+  "arms": 7,
+  "evals_per_fit": 1922,
+  "fits_per_arm": 4,
+  "gpu_h_all_ES_arms": 11637.878162491863,
+  "gpu_h_per_fit": 415.63850580328085,
+  "query_rows_per_episode": 244258586880,
+  "score_seconds_per_J": 777.2321853398731,
+  "seconds_per_query_row_gpu": 3.977506969497626e-10,
+  "update_seconds_per_J": 1.2790638234000653
+ },
+ "es_p5_route": {
+  "fallback_rate_min_over_grid": 0.012967687100172043,
+  "fallback_rate_real_state_gamma1": 0.9028486609458923,
+  "gpu_h_all_ES_arms_at_real_rate": 10515.145444716321,
+  "gpu_h_per_fit_at_min_rate": 6.279790535035918,
+  "gpu_h_per_fit_at_real_rate": 375.5409087398686,
+  "gpu_h_per_fit_if_fallback_zero": 0.8987757927541107,
+  "max_fallback_rate_for_cap": 0.0
+ },
+ "gpu_cap_h": 6.0,
+ "inference_gpu_end_to_end_ms": {
+  "euclid_gamma0": {
+   "backbone_trunk_ms": 23.703508501057513,
+   "nn_ms": 27.50712350825779,
+   "readout_1024_ms": 0.10493600711924955,
+   "total_ms": 51.315568016434554
+  },
+  "scrc_gamma1": {
+   "backbone_trunk_ms": 23.703508501057513,
+   "nn_ms": 32.69977049785666,
+   "readout_1024_ms": 0.10493600711924955,
+   "total_ms": 56.508215006033424
+  }
+ },
+ "level0_streams_hist_cpu": {
+  "episode_6_boundary_s": 5778.023875713348,
+  "p1_p2_total_h": 65.7483640563488,
+  "stream_15_s": 9143.709302902222,
+  "streams": 40
+ },
+ "replay_reference": {
+  "frozen_encoder_bytes": 346334208,
+  "inference_ms_per_image": 52.0,
+  "persistent_cl_bytes": 258501632,
+  "persistent_cl_bytes_hi": 274701632,
+  "source": "project-measured Dinomaly-B + Replay-24 on the same RTX 4050 Laptop (DRF-01 LATENCY.json, TRAIN; DRF-02 cost table) \u2014 different protocol and accuracy metric; cost context only",
+  "update_s_per_task_est": 383.525
+ },
+ "schema": "nl_cad_p0_analysis_v1",
+ "scrc_costs": {
+  "backbone_file_bytes": 343282995,
+  "backbone_param_bytes": 343231488,
+  "persistent_cl_bytes": 15359973,
+  "update_s_per_boundary_L0_hist_cpu": [
+   3.62396240234375e-05,
+   835.3793370723724,
+   2061.6873877048492,
+   1100.3015189170837,
+   1131.0455787181854,
+   649.6100533008575,
+   702.6591691970825,
+   543.6592540740967,
+   507.99651551246643,
+   503.0510857105255,
+   359.5633316040039,
+   169.64843106269836,
+   210.22162795066833,
+   198.35460829734802,
+   170.5313675403595
+  ],
+  "update_s_per_boundary_L1_cpu": {
+   "prox_svd": [
+    0.5970898859959561,
+    0.5173755989962956,
+    0.5445197130029555,
+    0.6787919619964669,
+    0.5359288939944236,
+    0.5733027149981353,
+    0.5734209869988263,
+    0.5292688949994044,
+    0.586340804991778,
+    0.5465705170063302,
+    0.5912945470045088,
+    0.6308230770082446,
+    0.593176531008794,
+    0.553858933999436,
+    0.5263493820093572
+   ],
+   "residual_nn": [
+    1.4394725549936993,
+    2.5572367179993307,
+    2.8970297659980133,
+    2.769631739007309,
+    2.6403764370043064,
+    2.627784837008221,
+    2.6083114159991965,
+    2.5694677849969594,
+    2.430928795001819,
+    2.4142576169979293,
+    2.2046880239940947,
+    2.2217197050049435,
+    2.0715855510061374,
+    2.02878537599463,
+    1.9477674619993195
+   ]
+  }
+ }
+}

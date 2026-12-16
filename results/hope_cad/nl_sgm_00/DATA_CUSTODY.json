@@ -1,0 +1,41 @@
+{
+ "task": "NL-SGM-00",
+ "this_task_access": {
+  "anomaly_masks_opened": 0,
+  "anomaly_labels_used": 0,
+  "score_files_opened": "none (metadata/shape inventory of results/hope_cad/calm02/gate_mvtec_b1/CALM_L1_scores.npz keys only)",
+  "images_opened": "24 R15 replay train/good PNGs: file sizes only (os.path.getsize)",
+  "feature_payloads_read": "SHA-256 of the 30 CALM-02 MVTec cache files (bytes hashed, tensors not decoded)",
+  "checkpoints_read": "R15 seed 2711 stage 15 decoder: tensor shapes/dtypes only (parameter count); 15 CALM-L1 B1 states: SHA-256 only",
+  "gpu_used": false,
+  "training": false
+ },
+ "cohorts": {
+  "lawful_normal_training": {
+   "definition": "MVTec train/good, R15 training identities (exps/khang/cadfinal/common.benchmark_identities('mvtec'); manifest sha 2fa385fe..., n=3099), minus the NL-SGM-01A probe set",
+   "n_planned": 2919,
+   "arrival_rule": "category order = exps/khang/calm02/data.MVTEC_ORDER; within a category sorted relative_path; one image per update; no image of task k+1 is read before task k ends"
+  },
+  "frozen_development_normal_probes": {
+   "definition": "per category, the 12 R15 training identities with the smallest sha256('NL-SGM-01A/probe/v1|' + relative_path); removed from the writer stream for every arm",
+   "n_planned": 180,
+   "rules": ["never written to any memory, buffer, codebook fit or learned-state objective", "used only for read-only distortion/coverage measurement", "a probe of category c is evaluated only at boundaries k >= acquisition(c)", "probe membership file hashed and locked before any arm runs"]
+  },
+  "offline_diagnostic_oracles": {
+   "definition": "full writer support (all writer patches so far) and category-restricted full support",
+   "rules": ["never charged as memory", "never presented as a detector", "never used as the reference of a certificate claimed for deployable memory"]
+  },
+  "historical_exposed_anomaly_diagnostics": {
+   "definition": "MVTec official test (1,725 images); P1-DEV (60) heavily consumed",
+   "status": "EXPOSED (legacy test-driven selection + repeated P1-DEV reads)",
+   "rules": ["not used in NL-SGM-01A", "later MVTec anomaly results are BENCHMARK_DESCRIPTIVE only", "test/good images are NOT used as normal probes (their 'good' folder is a test label)"]
+  },
+  "independent_confirmation": {
+   "definition": "VisA official test via the locked PROTOCOL_LOCK_v1 split: VisA-DEV 240 (one-shot family selection) and VisA-FINAL 1,922 (one-shot confirmation)",
+   "status": "CONDITIONALLY INDEPENDENT for current candidates; not provably untouched",
+   "rules": ["not opened in NL-SGM-00 or NL-SGM-01A", "VisA feature cache exists (25 GB, images only); masks never read"]
+  },
+  "sealed": "P1 sealed next-10 identities: never open (independence already void at project level)."
+ },
+ "selection_rule": "Every NL-SGM-01A configuration choice (Stage A best selection rule; Stage B go/no-go) uses only probe distortion/coverage computed from normal data, under rules hashed before any arm runs."
+}

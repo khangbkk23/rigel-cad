@@ -1,0 +1,2507 @@
+{
+  "bootstrap": {
+    "bins": 65536,
+    "image_auroc": {
+      "100:bottle": {
+        "C3-C1": {
+          "interval": [
+            -4.2327252813834054e-17,
+            0.06000000000000005
+          ],
+          "mean": 0.01066,
+          "probability_positive": 0.452
+        },
+        "C3-C2": {
+          "interval": [
+            -0.09999999999999998,
+            0.0
+          ],
+          "mean": -0.03014,
+          "probability_positive": 0.018
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.27475,
+              0.8
+            ],
+            "mean": 0.549
+          },
+          "C2": {
+            "interval": [
+              0.30474999999999997,
+              0.8352499999999997
+            ],
+            "mean": 0.5898
+          },
+          "C3": {
+            "interval": [
+              0.28,
+              0.8052499999999998
+            ],
+            "mean": 0.55966
+          }
+        },
+        "reps": 500,
+        "seed": 20261121
+      },
+      "200:bottle": {
+        "C3-C1": {
+          "interval": [
+            -0.03999999999999998,
+            0.06999999999999995
+          ],
+          "mean": 0.012260000000000002,
+          "probability_positive": 0.566
+        },
+        "C3-C2": {
+          "interval": [
+            -0.055249999999999966,
+            1.1102230246251565e-16
+          ],
+          "mean": -0.009300000000000001,
+          "probability_positive": 0.06
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.24,
+              0.74
+            ],
+            "mean": 0.48854
+          },
+          "C2": {
+            "interval": [
+              0.25475000000000003,
+              0.76
+            ],
+            "mean": 0.5101
+          },
+          "C3": {
+            "interval": [
+              0.24475000000000005,
+              0.75
+            ],
+            "mean": 0.5007999999999999
+          }
+        },
+        "reps": 500,
+        "seed": 20261221
+      },
+      "200:carpet": {
+        "C3-C1": {
+          "interval": [
+            -0.13524999999999995,
+            0.17000000000000004
+          ],
+          "mean": 0.015180000000000003,
+          "probability_positive": 0.554
+        },
+        "C3-C2": {
+          "interval": [
+            -0.12,
+            0.05999999999999997
+          ],
+          "mean": -0.02208,
+          "probability_positive": 0.264
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.09999999999999999,
+              0.6052499999999998
+            ],
+            "mean": 0.35129999999999995
+          },
+          "C2": {
+            "interval": [
+              0.09999999999999999,
+              0.6504999999999995
+            ],
+            "mean": 0.38856
+          },
+          "C3": {
+            "interval": [
+              0.09999999999999998,
+              0.6200000000000001
+            ],
+            "mean": 0.36648000000000003
+          }
+        },
+        "reps": 500,
+        "seed": 20261222
+      },
+      "300:bottle": {
+        "C3-C1": {
+          "interval": [
+            -0.06000000000000005,
+            0.04999999999999999
+          ],
+          "mean": -0.009899999999999999,
+          "probability_positive": 0.218
+        },
+        "C3-C2": {
+          "interval": [
+            -0.08999999999999997,
+            0.0
+          ],
+          "mean": -0.0289,
+          "probability_positive": 0.008
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.28,
+              0.8052499999999998
+            ],
+            "mean": 0.54034
+          },
+          "C2": {
+            "interval": [
+              0.29,
+              0.8200000000000001
+            ],
+            "mean": 0.55934
+          },
+          "C3": {
+            "interval": [
+              0.27475,
+              0.7852499999999998
+            ],
+            "mean": 0.53044
+          }
+        },
+        "reps": 500,
+        "seed": 20261321
+      },
+      "300:carpet": {
+        "C3-C1": {
+          "interval": [
+            -0.18,
+            0.040000000000000036
+          ],
+          "mean": -0.05512,
+          "probability_positive": 0.132
+        },
+        "C3-C2": {
+          "interval": [
+            -0.03999999999999998,
+            0.040000000000000036
+          ],
+          "mean": 0.0005400000000000004,
+          "probability_positive": 0.352
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.16475000000000004,
+              0.68
+            ],
+            "mean": 0.40774
+          },
+          "C2": {
+            "interval": [
+              0.11475,
+              0.6100000000000001
+            ],
+            "mean": 0.35208
+          },
+          "C3": {
+            "interval": [
+              0.12999999999999998,
+              0.6052499999999998
+            ],
+            "mean": 0.35262
+          }
+        },
+        "reps": 500,
+        "seed": 20261322
+      },
+      "300:hazelnut": {
+        "C3-C1": {
+          "interval": [
+            0.0,
+            0.08000000000000003
+          ],
+          "mean": 0.019880000000000002,
+          "probability_positive": 0.582
+        },
+        "C3-C2": {
+          "interval": [
+            -0.06,
+            0.0
+          ],
+          "mean": -0.010259999999999998,
+          "probability_positive": 0.006
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.0,
+              0.2952499999999998
+            ],
+            "mean": 0.10638
+          },
+          "C2": {
+            "interval": [
+              0.0,
+              0.33
+            ],
+            "mean": 0.13652
+          },
+          "C3": {
+            "interval": [
+              0.0,
+              0.32
+            ],
+            "mean": 0.12625999999999998
+          }
+        },
+        "reps": 500,
+        "seed": 20261323
+      },
+      "350:bottle": {
+        "C3-C1": {
+          "interval": [
+            -0.040000000000000036,
+            0.04000000000000006
+          ],
+          "mean": 0.0017199999999999993,
+          "probability_positive": 0.364
+        },
+        "C3-C2": {
+          "interval": [
+            -0.11000000000000004,
+            0.0
+          ],
+          "mean": -0.04204000000000001,
+          "probability_positive": 0.01
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.27475000000000005,
+              0.8
+            ],
+            "mean": 0.5274200000000001
+          },
+          "C2": {
+            "interval": [
+              0.31,
+              0.8352499999999997
+            ],
+            "mean": 0.57118
+          },
+          "C3": {
+            "interval": [
+              0.27,
+              0.8
+            ],
+            "mean": 0.5291399999999999
+          }
+        },
+        "reps": 500,
+        "seed": 20261371
+      },
+      "350:carpet": {
+        "C3-C1": {
+          "interval": [
+            -0.18000000000000002,
+            0.14
+          ],
+          "mean": -0.017019999999999997,
+          "probability_positive": 0.394
+        },
+        "C3-C2": {
+          "interval": [
+            -0.05999999999999994,
+            0.0
+          ],
+          "mean": -0.009139999999999999,
+          "probability_positive": 0.014
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.15000000000000002,
+              0.66
+            ],
+            "mean": 0.38222
+          },
+          "C2": {
+            "interval": [
+              0.14,
+              0.6152499999999997
+            ],
+            "mean": 0.37434
+          },
+          "C3": {
+            "interval": [
+              0.12999999999999998,
+              0.61
+            ],
+            "mean": 0.3652
+          }
+        },
+        "reps": 500,
+        "seed": 20261372
+      },
+      "350:hazelnut": {
+        "C3-C1": {
+          "interval": [
+            -0.15,
+            0.05000000000000002
+          ],
+          "mean": -0.024440000000000003,
+          "probability_positive": 0.276
+        },
+        "C3-C2": {
+          "interval": [
+            -0.05999999999999997,
+            0.0
+          ],
+          "mean": -0.008919999999999997,
+          "probability_positive": 0.004
+        },
+        "auroc": {
+          "C1": {
+            "interval": [
+              0.009999999999999998,
+              0.31524999999999975
+            ],
+            "mean": 0.15045999999999998
+          },
+          "C2": {
+            "interval": [
+              0.0,
+              0.3052499999999998
+            ],
+            "mean": 0.13494
+          },
+          "C3": {
+            "interval": [
+              0.0,
+              0.3
+            ],
+            "mean": 0.12602
+          }
+        },
+        "reps": 500,
+        "seed": 20261373
+      }
+    },
+    "pixel_ap_selected": {
+      "100:bottle": {
+        "C3-C1": {
+          "conservative_interval": [
+            -0.29133161522764706,
+            0.07458942377282435
+          ],
+          "point_delta": -0.11703176615146699
+        },
+        "C3-C2": {
+          "conservative_interval": [
+            -0.1927972188717119,
+            0.17624926108142563
+          ],
+          "point_delta": -0.009409262304254373
+        },
+        "arms": {
+          "C1": {
+            "bins": 65536,
+            "lower": 0.35053952943067684,
+            "point_ap": 0.45809749618021744,
+            "reps": 200,
+            "seed": 20261121,
+            "upper": 0.5301886216136961,
+            "within_bin_conservative": true
+          },
+          "C2": {
+            "bins": 65536,
+            "lower": 0.24887969212207556,
+            "point_ap": 0.35047499233300483,
+            "reps": 200,
+            "seed": 20261121,
+            "upper": 0.4316542252577609,
+            "within_bin_conservative": true
+          },
+          "C3": {
+            "bins": 65536,
+            "lower": 0.23885700638604904,
+            "point_ap": 0.34106573002875046,
+            "reps": 200,
+            "seed": 20261121,
+            "upper": 0.4251289532035012,
+            "within_bin_conservative": true
+          }
+        },
+        "bins": 65536,
+        "reps": 200,
+        "seed": 20261121
+      },
+      "200:carpet": {
+        "C3-C1": {
+          "conservative_interval": [
+            -0.09643100604802006,
+            0.06421582299551586
+          ],
+          "point_delta": -0.016031903171432313
+        },
+        "C3-C2": {
+          "conservative_interval": [
+            -0.09585821904876009,
+            0.06458501055651139
+          ],
+          "point_delta": -0.015243584687400877
+        },
+        "arms": {
+          "C1": {
+            "bins": 65536,
+            "lower": 0.03267951373508028,
+            "point_ap": 0.07278703606318082,
+            "reps": 200,
+            "seed": 20261222,
+            "upper": 0.12217855638142283,
+            "within_bin_conservative": true
+          },
+          "C2": {
+            "bins": 65536,
+            "lower": 0.032310326174084754,
+            "point_ap": 0.07199871757914938,
+            "reps": 200,
+            "seed": 20261222,
+            "upper": 0.12160576938216286,
+            "within_bin_conservative": true
+          },
+          "C3": {
+            "bins": 65536,
+            "lower": 0.02574755033340277,
+            "point_ap": 0.05675513289174851,
+            "reps": 200,
+            "seed": 20261222,
+            "upper": 0.09689533673059614,
+            "within_bin_conservative": true
+          }
+        },
+        "bins": 65536,
+        "reps": 200,
+        "seed": 20261222
+      },
+      "300:hazelnut": {
+        "C3-C1": {
+          "conservative_interval": [
+            -0.09471852699901173,
+            0.09040942438829556
+          ],
+          "point_delta": -0.00010003482401592378
+        },
+        "C3-C2": {
+          "conservative_interval": [
+            -0.09894658801254239,
+            0.09250777198496886
+          ],
+          "point_delta": -0.0013571515129952305
+        },
+        "arms": {
+          "C1": {
+            "bins": 65536,
+            "lower": 0.04315084716326305,
+            "point_ap": 0.07675226666792101,
+            "reps": 200,
+            "seed": 20261323,
+            "upper": 0.13324801595261998,
+            "within_bin_conservative": true
+          },
+          "C2": {
+            "bins": 65536,
+            "lower": 0.041052499566589754,
+            "point_ap": 0.07800938335690032,
+            "reps": 200,
+            "seed": 20261323,
+            "upper": 0.13747607696615063,
+            "within_bin_conservative": true
+          },
+          "C3": {
+            "bins": 65536,
+            "lower": 0.038529488953608255,
+            "point_ap": 0.07665223184390509,
+            "reps": 200,
+            "seed": 20261323,
+            "upper": 0.1335602715515586,
+            "within_bin_conservative": true
+          }
+        },
+        "bins": 65536,
+        "reps": 200,
+        "seed": 20261323
+      },
+      "350:bottle": {
+        "C3-C1": {
+          "conservative_interval": [
+            -0.40820636907847707,
+            -0.06796931832153841
+          ],
+          "point_delta": -0.27273093910280466
+        },
+        "C3-C2": {
+          "conservative_interval": [
+            -0.2885703366600244,
+            0.019638058861781216
+          ],
+          "point_delta": -0.14897685122499763
+        },
+        "arms": {
+          "C1": {
+            "bins": 65536,
+            "lower": 0.2924165464472937,
+            "point_ap": 0.4364731414211654,
+            "reps": 200,
+            "seed": 20261371,
+            "upper": 0.5240023907061216,
+            "within_bin_conservative": true
+          },
+          "C2": {
+            "bins": 65536,
+            "lower": 0.20480916926397408,
+            "point_ap": 0.3127190535433584,
+            "reps": 200,
+            "seed": 20261371,
+            "upper": 0.40436635828766904,
+            "within_bin_conservative": true
+          },
+          "C3": {
+            "bins": 65536,
+            "lower": 0.1157960216276446,
+            "point_ap": 0.16374220231836076,
+            "reps": 200,
+            "seed": 20261371,
+            "upper": 0.2244472281257553,
+            "within_bin_conservative": true
+          }
+        },
+        "bins": 65536,
+        "reps": 200,
+        "seed": 20261371
+      },
+      "350:carpet": {
+        "C3-C1": {
+          "conservative_interval": [
+            -0.013659880582942728,
+            0.014154915407200874
+          ],
+          "point_delta": 0.001453132112767163
+        },
+        "C3-C2": {
+          "conservative_interval": [
+            -0.020616907158133108,
+            0.013030232716948364
+          ],
+          "point_delta": -0.0018686704889582378
+        },
+        "arms": {
+          "C1": {
+            "bins": 65536,
+            "lower": 0.0035592422549566784,
+            "point_ap": 0.008882394060703755,
+            "reps": 200,
+            "seed": 20261372,
+            "upper": 0.018637505613759528,
+            "within_bin_conservative": true
+          },
+          "C2": {
+            "bins": 65536,
+            "lower": 0.004683924945209187,
+            "point_ap": 0.012204196662429155,
+            "reps": 200,
+            "seed": 20261372,
+            "upper": 0.025594532188949908,
+            "within_bin_conservative": true
+          },
+          "C3": {
+            "bins": 65536,
+            "lower": 0.004977625030816801,
+            "point_ap": 0.010335526173470918,
+            "reps": 200,
+            "seed": 20261372,
+            "upper": 0.017714157662157552,
+            "within_bin_conservative": true
+          }
+        },
+        "bins": 65536,
+        "reps": 200,
+        "seed": 20261372
+      },
+      "350:hazelnut": {
+        "C3-C1": {
+          "conservative_interval": [
+            -0.005826507985992552,
+            0.011656845371980553
+          ],
+          "point_delta": 0.002888821313883793
+        },
+        "C3-C2": {
+          "conservative_interval": [
+            -0.0071592433910180825,
+            0.010956375626863343
+          ],
+          "point_delta": 0.0019295137050850371
+        },
+        "arms": {
+          "C1": {
+            "bins": 65536,
+            "lower": 0.003469465514258079,
+            "point_ap": 0.006781440275428314,
+            "reps": 200,
+            "seed": 20261373,
+            "upper": 0.011615084446496851,
+            "within_bin_conservative": true
+          },
+          "C2": {
+            "bins": 65536,
+            "lower": 0.004169935259375288,
+            "point_ap": 0.00774074788422707,
+            "reps": 200,
+            "seed": 20261373,
+            "upper": 0.012947819851522381,
+            "within_bin_conservative": true
+          },
+          "C3": {
+            "bins": 65536,
+            "lower": 0.005788576460504299,
+            "point_ap": 0.009670261589312107,
+            "reps": 200,
+            "seed": 20261373,
+            "upper": 0.015126310886238632,
+            "within_bin_conservative": true
+          }
+        },
+        "bins": 65536,
+        "reps": 200,
+        "seed": 20261373
+      }
+    },
+    "pixel_reps": 200,
+    "reps": 500
+  },
+  "cohort_digest": "63d1dbb48e9b6dd4665e50a0fa2702616834adddf95fd9889323804c21875447",
+  "contrasts": {
+    "100": {
+      "C3-C1": {
+        "macro_image_auroc": 0.010000000000000009,
+        "macro_pixel_ap": -0.11703176615146699,
+        "per_category": {
+          "bottle": {
+            "image_auroc": 0.010000000000000009,
+            "pixel_ap": -0.11703176615146699
+          }
+        },
+        "worst_category_pixel_ap": -0.11703176615146699
+      },
+      "C3-C2": {
+        "macro_image_auroc": -0.030000000000000027,
+        "macro_pixel_ap": -0.009409262304254373,
+        "per_category": {
+          "bottle": {
+            "image_auroc": -0.030000000000000027,
+            "pixel_ap": -0.009409262304254373
+          }
+        },
+        "worst_category_pixel_ap": -0.009409262304254373
+      }
+    },
+    "200": {
+      "C3-C1": {
+        "macro_image_auroc": 0.015000000000000013,
+        "macro_pixel_ap": -0.00810174124131664,
+        "per_category": {
+          "bottle": {
+            "image_auroc": 0.010000000000000009,
+            "pixel_ap": -0.00017157931120096587
+          },
+          "carpet": {
+            "image_auroc": 0.020000000000000018,
+            "pixel_ap": -0.016031903171432313
+          }
+        },
+        "worst_category_pixel_ap": -0.016031903171432313
+      },
+      "C3-C2": {
+        "macro_image_auroc": -0.015000000000000013,
+        "macro_pixel_ap": -0.008951012221063932,
+        "per_category": {
+          "bottle": {
+            "image_auroc": -0.010000000000000009,
+            "pixel_ap": -0.002658439754726988
+          },
+          "carpet": {
+            "image_auroc": -0.020000000000000018,
+            "pixel_ap": -0.015243584687400877
+          }
+        },
+        "worst_category_pixel_ap": -0.015243584687400877
+      }
+    },
+    "300": {
+      "C3-C1": {
+        "macro_image_auroc": -0.01666666666666669,
+        "macro_pixel_ap": -0.005516569610233407,
+        "per_category": {
+          "bottle": {
+            "image_auroc": -0.010000000000000009,
+            "pixel_ap": -0.018523583868238234
+          },
+          "carpet": {
+            "image_auroc": -0.06000000000000005,
+            "pixel_ap": 0.0020739098615539363
+          },
+          "hazelnut": {
+            "image_auroc": 0.01999999999999999,
+            "pixel_ap": -0.00010003482401592378
+          }
+        },
+        "worst_category_pixel_ap": -0.018523583868238234
+      },
+      "C3-C2": {
+        "macro_image_auroc": -0.013333333333333308,
+        "macro_pixel_ap": -0.0044368640505441015,
+        "per_category": {
+          "bottle": {
+            "image_auroc": -0.029999999999999916,
+            "pixel_ap": -0.012096547063358935
+          },
+          "carpet": {
+            "image_auroc": 0.0,
+            "pixel_ap": 0.00014310642472186233
+          },
+          "hazelnut": {
+            "image_auroc": -0.010000000000000009,
+            "pixel_ap": -0.0013571515129952305
+          }
+        },
+        "worst_category_pixel_ap": -0.012096547063358935
+      }
+    },
+    "350": {
+      "C3-C1": {
+        "macro_image_auroc": -0.013333333333333345,
+        "macro_pixel_ap": -0.08946299522538458,
+        "per_category": {
+          "bottle": {
+            "image_auroc": 0.0,
+            "pixel_ap": -0.27273093910280466
+          },
+          "carpet": {
+            "image_auroc": -0.020000000000000018,
+            "pixel_ap": 0.001453132112767163
+          },
+          "hazelnut": {
+            "image_auroc": -0.020000000000000018,
+            "pixel_ap": 0.002888821313883793
+          }
+        },
+        "worst_category_pixel_ap": -0.27273093910280466
+      },
+      "C3-C2": {
+        "macro_image_auroc": -0.01999999999999998,
+        "macro_pixel_ap": -0.04963866933629028,
+        "per_category": {
+          "bottle": {
+            "image_auroc": -0.039999999999999925,
+            "pixel_ap": -0.14897685122499763
+          },
+          "carpet": {
+            "image_auroc": -0.010000000000000009,
+            "pixel_ap": -0.0018686704889582378
+          },
+          "hazelnut": {
+            "image_auroc": -0.010000000000000009,
+            "pixel_ap": 0.0019295137050850371
+          }
+        },
+        "worst_category_pixel_ap": -0.14897685122499763
+      }
+    }
+  },
+  "created_utc": "2026-10-21T00:52:56Z",
+  "decision": {
+    "category_deltas": {
+      "bottle": {
+        "image_auroc": -0.039999999999999925,
+        "pixel_ap": -0.14897685122499763
+      },
+      "carpet": {
+        "image_auroc": -0.010000000000000009,
+        "pixel_ap": -0.0018686704889582378
+      },
+      "hazelnut": {
+        "image_auroc": -0.010000000000000009,
+        "pixel_ap": 0.0019295137050850371
+      }
+    },
+    "macro_pixel_ap_C3_minus_C2_at_350": -0.04963866933629028,
+    "reason": "mixed or non-positive category outcomes; pre-registered rule not met",
+    "rule": "macro >= +0.01 and worst >= -0.03",
+    "verdict": "NPIM01_INCONCLUSIVE_DEV",
+    "worst_category_pixel_ap_C3_minus_C2_at_350": -0.14897685122499763
+  },
+  "e1_prediction_sha256": "7c535937b2ff6e2ed5f6f6197a1f84650ab2a046063e5596d584f5cd4f6daa99",
+  "e1_seal_sha256": "7c535937b2ff6e2ed5f6f6197a1f84650ab2a046063e5596d584f5cd4f6daa99",
+  "groups": [
+    {
+      "anomaly_image_score_max": 8.614402770996094,
+      "anomaly_image_score_min": 6.413829803466797,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 100,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.614402770996094,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.413829803466797,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.529644012451172,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6745454545454547,
+      "image_auroc": 0.5499999999999999,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.529644012451172,
+      "normal_image_score_mean": 7.7952244758605955,
+      "normal_image_score_p95": 8.401731395721436,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.0779059410095213,
+      "pixel_ap": 0.45809749618021744,
+      "pixel_auroc": 0.9620867120482384,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 8.918928146362305,
+      "anomaly_image_score_min": 6.549914360046387,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 100,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.918928146362305,
+        "relative_path": "bottle/test/broken_small/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.549914360046387,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.672521591186523,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6984756420050539,
+      "image_auroc": 0.59,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.672521591186523,
+      "normal_image_score_mean": 8.038569784164428,
+      "normal_image_score_p95": 8.584719371795654,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.07776222229003871,
+      "pixel_ap": 0.35047499233300483,
+      "pixel_auroc": 0.9346196389647995,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 8.810741424560547,
+      "anomaly_image_score_min": 6.5447096824646,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 100,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.810741424560547,
+        "relative_path": "bottle/test/broken_small/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.5447096824646,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.691550254821777,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6783916083916085,
+      "image_auroc": 0.5599999999999999,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.691550254821777,
+      "normal_image_score_mean": 7.993648958206177,
+      "normal_image_score_p95": 8.579736471176147,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.0661904811859122,
+      "pixel_ap": 0.34106573002875046,
+      "pixel_auroc": 0.9271660508630561,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 8.531792640686035,
+      "anomaly_image_score_min": 6.44434928894043,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 200,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.531792640686035,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.44434928894043,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.663201332092285,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.5439105339105339,
+      "image_auroc": 0.5,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.663201332092285,
+      "normal_image_score_mean": 7.804208707809448,
+      "normal_image_score_p95": 8.576360845565796,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.06154861450195348,
+      "pixel_ap": 0.04731077547736092,
+      "pixel_auroc": 0.5840516666772342,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 8.834147453308105,
+      "anomaly_image_score_min": 6.885784149169922,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 200,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 8.834147453308105,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.885784149169922,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.035819053649902,
+        "relative_path": "carpet/test/good/004.png"
+      },
+      "image_ap": 0.42713212741850515,
+      "image_auroc": 0.35,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.035819053649902,
+      "normal_image_score_mean": 8.306492137908936,
+      "normal_image_score_p95": 8.999716520309448,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.3247082233428964,
+      "pixel_ap": 0.07278703606318082,
+      "pixel_auroc": 0.9337230440834593,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.682583808898926,
+      "anomaly_image_score_min": 6.551422119140625,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 200,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.682583808898926,
+        "relative_path": "bottle/test/broken_small/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.551422119140625,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.626306533813477,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6066883116883118,
+      "image_auroc": 0.52,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.626306533813477,
+      "normal_image_score_mean": 7.907024383544922,
+      "normal_image_score_p95": 8.526892280578613,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.026240634918212713,
+      "pixel_ap": 0.04979763592088694,
+      "pixel_auroc": 0.6034591107020685,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 9.35218334197998,
+      "anomaly_image_score_min": 7.2364020347595215,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 200,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 9.35218334197998,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.2364020347595215,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.204277038574219,
+        "relative_path": "carpet/test/good/004.png"
+      },
+      "image_ap": 0.508244854560644,
+      "image_auroc": 0.39,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.204277038574219,
+      "normal_image_score_mean": 8.577808570861816,
+      "normal_image_score_p95": 9.203901958465575,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.20948801040649379,
+      "pixel_ap": 0.07199871757914938,
+      "pixel_auroc": 0.932238198789438,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.689530372619629,
+      "anomaly_image_score_min": 6.572052955627441,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 200,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.689530372619629,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.572052955627441,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.712738037109375,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.5566883116883118,
+      "image_auroc": 0.51,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.712738037109375,
+      "normal_image_score_mean": 7.931053590774536,
+      "normal_image_score_p95": 8.587147998809813,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.02245659828186053,
+      "pixel_ap": 0.047139196166159955,
+      "pixel_auroc": 0.5705520440501214,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 9.647834777832031,
+      "anomaly_image_score_min": 7.404426097869873,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 200,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 9.647834777832031,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.404426097869873,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.572348594665527,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.5006116595822478,
+      "image_auroc": 0.37,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.572348594665527,
+      "normal_image_score_mean": 8.801117515563964,
+      "normal_image_score_p95": 9.49707465171814,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.25326437950134206,
+      "pixel_ap": 0.05675513289174851,
+      "pixel_auroc": 0.9092781902455751,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.222688674926758,
+      "anomaly_image_score_min": 5.962216854095459,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 300,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.222688674926758,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 5.962216854095459,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.208795547485352,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6146428571428573,
+      "image_auroc": 0.53,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.208795547485352,
+      "normal_image_score_mean": 7.293633651733399,
+      "normal_image_score_p95": 8.031424498558044,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.030135440826415838,
+      "pixel_ap": 0.055330151892023755,
+      "pixel_auroc": 0.6460128894465786,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 9.352924346923828,
+      "anomaly_image_score_min": 7.135390281677246,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 300,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 9.352924346923828,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.135390281677246,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.27553939819336,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.5168861693861694,
+      "image_auroc": 0.41000000000000003,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.27553939819336,
+      "normal_image_score_mean": 8.225365543365479,
+      "normal_image_score_p95": 9.175384855270385,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.15659022331237793,
+      "pixel_ap": 0.009453408976977178,
+      "pixel_auroc": 0.49683979143239815,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.080633163452148,
+      "anomaly_image_score_min": 5.905267238616943,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 300,
+      "category": "hazelnut",
+      "easiest_anomaly": {
+        "image_score": 8.080633163452148,
+        "relative_path": "hazelnut/test/crack/000.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 5.905267238616943,
+        "relative_path": "hazelnut/test/cut/002.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.819183349609375,
+        "relative_path": "hazelnut/test/good/001.png"
+      },
+      "image_ap": 0.35515467075064594,
+      "image_auroc": 0.10999999999999999,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.819183349609375,
+      "normal_image_score_mean": 7.842081499099732,
+      "normal_image_score_p95": 8.7675772190094,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.9912929058074953,
+      "pixel_ap": 0.07675226666792101,
+      "pixel_auroc": 0.9133595079027769,
+      "pixel_degenerate": null,
+      "positive_pixels": 258350,
+      "prevalence": 0.012319087982177734,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.19091796875,
+      "anomaly_image_score_min": 6.055946350097656,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 300,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.19091796875,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.055946350097656,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.184947967529297,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6230344655344657,
+      "image_auroc": 0.5499999999999999,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.184947967529297,
+      "normal_image_score_mean": 7.35587968826294,
+      "normal_image_score_p95": 8.030447149276734,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.03825540542602468,
+      "pixel_ap": 0.048903115087144455,
+      "pixel_auroc": 0.5946612454321799,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 9.547514915466309,
+      "anomaly_image_score_min": 7.292713165283203,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 300,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 9.547514915466309,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.292713165283203,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.406281471252441,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.4935190248348143,
+      "image_auroc": 0.35,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.406281471252441,
+      "normal_image_score_mean": 8.538998031616211,
+      "normal_image_score_p95": 9.287657022476196,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.22391839027404892,
+      "pixel_ap": 0.011384212413809252,
+      "pixel_auroc": 0.5751947493364267,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.227459907531738,
+      "anomaly_image_score_min": 6.035998821258545,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 300,
+      "category": "hazelnut",
+      "easiest_anomaly": {
+        "image_score": 8.227459907531738,
+        "relative_path": "hazelnut/test/crack/000.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.035998821258545,
+        "relative_path": "hazelnut/test/cut/002.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.977591514587402,
+        "relative_path": "hazelnut/test/good/001.png"
+      },
+      "image_ap": 0.36174557984155503,
+      "image_auroc": 0.13999999999999999,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.977591514587402,
+      "normal_image_score_mean": 7.975323581695557,
+      "normal_image_score_p95": 8.937192296981811,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 1.0013678073883057,
+      "pixel_ap": 0.07800938335690032,
+      "pixel_auroc": 0.9157797548132062,
+      "pixel_degenerate": null,
+      "positive_pixels": 258350,
+      "prevalence": 0.012319087982177734,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.468700408935547,
+      "anomaly_image_score_min": 6.289626121520996,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 300,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.468700408935547,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.289626121520996,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.470813751220703,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.5622438672438673,
+      "image_auroc": 0.52,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.470813751220703,
+      "normal_image_score_mean": 7.622751188278198,
+      "normal_image_score_p95": 8.311373805999756,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.029072856903075817,
+      "pixel_ap": 0.03680656802378552,
+      "pixel_auroc": 0.4342322152899073,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 9.7269926071167,
+      "anomaly_image_score_min": 7.461381912231445,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 300,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 9.7269926071167,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.461381912231445,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.696331024169922,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.4941841491841492,
+      "image_auroc": 0.35,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.696331024169922,
+      "normal_image_score_mean": 8.798482275009155,
+      "normal_image_score_p95": 9.561581134796143,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.2908193588256829,
+      "pixel_ap": 0.011527318838531114,
+      "pixel_auroc": 0.575275313040519,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.21651840209961,
+      "anomaly_image_score_min": 6.007096290588379,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 300,
+      "category": "hazelnut",
+      "easiest_anomaly": {
+        "image_score": 8.21651840209961,
+        "relative_path": "hazelnut/test/crack/000.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.007096290588379,
+        "relative_path": "hazelnut/test/cut/002.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.959671020507812,
+        "relative_path": "hazelnut/test/good/001.png"
+      },
+      "image_ap": 0.35924557984155503,
+      "image_auroc": 0.12999999999999998,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.959671020507812,
+      "normal_image_score_mean": 7.942084789276123,
+      "normal_image_score_p95": 8.92172613143921,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 1.0022648811340336,
+      "pixel_ap": 0.07665223184390509,
+      "pixel_auroc": 0.908632942650439,
+      "pixel_degenerate": null,
+      "positive_pixels": 258350,
+      "prevalence": 0.012319087982177734,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.486719131469727,
+      "anomaly_image_score_min": 6.281847953796387,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 350,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.486719131469727,
+        "relative_path": "bottle/test/contamination/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.281847953796387,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.470614433288574,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6162121212121213,
+      "image_auroc": 0.53,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.470614433288574,
+      "normal_image_score_mean": 7.664860200881958,
+      "normal_image_score_p95": 8.313703060150146,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.07441430091857892,
+      "pixel_ap": 0.4364731414211654,
+      "pixel_auroc": 0.9574271720958215,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 11.621954917907715,
+      "anomaly_image_score_min": 8.735703468322754,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 350,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 11.621954917907715,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 8.735703468322754,
+        "relative_path": "carpet/test/cut/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 11.504253387451172,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.5104239766081872,
+      "image_auroc": 0.38,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 11.504253387451172,
+      "normal_image_score_mean": 10.277941608428955,
+      "normal_image_score_p95": 11.450473594665528,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.328020000457764,
+      "pixel_ap": 0.008882394060703755,
+      "pixel_auroc": 0.4435608588330779,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 12.086162567138672,
+      "anomaly_image_score_min": 9.6958646774292,
+      "anomaly_images": 10,
+      "arm": "C1",
+      "boundary": 350,
+      "category": "hazelnut",
+      "easiest_anomaly": {
+        "image_score": 12.086162567138672,
+        "relative_path": "hazelnut/test/crack/000.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 9.6958646774292,
+        "relative_path": "hazelnut/test/cut/002.png"
+      },
+      "hardest_normal": {
+        "image_score": 12.833820343017578,
+        "relative_path": "hazelnut/test/good/001.png"
+      },
+      "image_ap": 0.3654360560320312,
+      "image_auroc": 0.15,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 12.833820343017578,
+      "normal_image_score_mean": 11.772551727294921,
+      "normal_image_score_p95": 12.775599670410156,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 1.0187054634094235,
+      "pixel_ap": 0.006781440275428314,
+      "pixel_auroc": 0.1338908911605513,
+      "pixel_degenerate": null,
+      "positive_pixels": 258350,
+      "prevalence": 0.012319087982177734,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.76686954498291,
+      "anomaly_image_score_min": 6.4132080078125,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 350,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.76686954498291,
+        "relative_path": "bottle/test/broken_small/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.4132080078125,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.564802169799805,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.6401423086717206,
+      "image_auroc": 0.57,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.564802169799805,
+      "normal_image_score_mean": 7.89085202217102,
+      "normal_image_score_p95": 8.454283571243286,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.0765727519989019,
+      "pixel_ap": 0.3127190535433584,
+      "pixel_auroc": 0.9190195497313676,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 10.42554759979248,
+      "anomaly_image_score_min": 7.8532915115356445,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 350,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 10.42554759979248,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.8532915115356445,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 10.215166091918945,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.5019871794871795,
+      "image_auroc": 0.37,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 10.215166091918945,
+      "normal_image_score_mean": 9.337770080566406,
+      "normal_image_score_p95": 10.212598896026611,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.28538684844970597,
+      "pixel_ap": 0.012204196662429155,
+      "pixel_auroc": 0.5706597736190062,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 9.73703384399414,
+      "anomaly_image_score_min": 7.428670406341553,
+      "anomaly_images": 10,
+      "arm": "C2",
+      "boundary": 350,
+      "category": "hazelnut",
+      "easiest_anomaly": {
+        "image_score": 9.73703384399414,
+        "relative_path": "hazelnut/test/crack/000.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.428670406341553,
+        "relative_path": "hazelnut/test/cut/002.png"
+      },
+      "hardest_normal": {
+        "image_score": 10.531965255737305,
+        "relative_path": "hazelnut/test/good/001.png"
+      },
+      "image_ap": 0.36174557984155503,
+      "image_auroc": 0.13999999999999999,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 10.531965255737305,
+      "normal_image_score_mean": 9.435129928588868,
+      "normal_image_score_p95": 10.476849937438965,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 1.0341451168060303,
+      "pixel_ap": 0.00774074788422707,
+      "pixel_auroc": 0.26551614883758273,
+      "pixel_degenerate": null,
+      "positive_pixels": 258350,
+      "prevalence": 0.012319087982177734,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 8.622093200683594,
+      "anomaly_image_score_min": 6.4402923583984375,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 350,
+      "category": "bottle",
+      "easiest_anomaly": {
+        "image_score": 8.622093200683594,
+        "relative_path": "bottle/test/broken_small/002.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.4402923583984375,
+        "relative_path": "bottle/test/broken_large/001.png"
+      },
+      "hardest_normal": {
+        "image_score": 8.628000259399414,
+        "relative_path": "bottle/test/good/007.png"
+      },
+      "image_ap": 0.5700582750582752,
+      "image_auroc": 0.53,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 8.628000259399414,
+      "normal_image_score_mean": 7.8453680038452145,
+      "normal_image_score_p95": 8.481627178192138,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": -0.04707851409912145,
+      "pixel_ap": 0.16374220231836076,
+      "pixel_auroc": 0.7717772366320064,
+      "pixel_degenerate": null,
+      "positive_pixels": 693088,
+      "prevalence": 0.04278320987654321,
+      "total_pixels": 16200000
+    },
+    {
+      "anomaly_image_score_max": 10.255559921264648,
+      "anomaly_image_score_min": 7.769924163818359,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 350,
+      "category": "carpet",
+      "easiest_anomaly": {
+        "image_score": 10.255559921264648,
+        "relative_path": "carpet/test/thread/001.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 7.769924163818359,
+        "relative_path": "carpet/test/metal_contamination/000.png"
+      },
+      "hardest_normal": {
+        "image_score": 10.17138385772705,
+        "relative_path": "carpet/test/good/006.png"
+      },
+      "image_ap": 0.49835081585081586,
+      "image_auroc": 0.36,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 10.17138385772705,
+      "normal_image_score_mean": 9.236484670639038,
+      "normal_image_score_p95": 10.123826360702514,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 0.3134103298187263,
+      "pixel_ap": 0.010335526173470918,
+      "pixel_auroc": 0.5384663622975515,
+      "pixel_degenerate": null,
+      "positive_pixels": 213331,
+      "prevalence": 0.010172414779663085,
+      "total_pixels": 20971520
+    },
+    {
+      "anomaly_image_score_max": 9.047893524169922,
+      "anomaly_image_score_min": 6.7776594161987305,
+      "anomaly_images": 10,
+      "arm": "C3",
+      "boundary": 350,
+      "category": "hazelnut",
+      "easiest_anomaly": {
+        "image_score": 9.047893524169922,
+        "relative_path": "hazelnut/test/crack/000.png"
+      },
+      "hardest_anomaly": {
+        "image_score": 6.7776594161987305,
+        "relative_path": "hazelnut/test/cut/002.png"
+      },
+      "hardest_normal": {
+        "image_score": 9.820846557617188,
+        "relative_path": "hazelnut/test/good/001.png"
+      },
+      "image_ap": 0.35924557984155503,
+      "image_auroc": 0.12999999999999998,
+      "image_degenerate": null,
+      "images": 20,
+      "normal_image_score_max": 9.820846557617188,
+      "normal_image_score_mean": 8.759037685394286,
+      "normal_image_score_p95": 9.774216032028198,
+      "normal_images": 10,
+      "normal_minus_anomaly_gap": 1.0224636554718014,
+      "pixel_ap": 0.009670261589312107,
+      "pixel_auroc": 0.4297608002541845,
+      "pixel_degenerate": null,
+      "positive_pixels": 258350,
+      "prevalence": 0.012319087982177734,
+      "total_pixels": 20971520
+    }
+  ],
+  "macro": [
+    {
+      "arm": "C1",
+      "boundary": 100,
+      "categories": 1,
+      "image_ap_mean": 0.6745454545454547,
+      "image_auroc_mean": 0.5499999999999999,
+      "pixel_ap_mean": 0.45809749618021744,
+      "pixel_auroc_mean": 0.9620867120482384
+    },
+    {
+      "arm": "C2",
+      "boundary": 100,
+      "categories": 1,
+      "image_ap_mean": 0.6984756420050539,
+      "image_auroc_mean": 0.59,
+      "pixel_ap_mean": 0.35047499233300483,
+      "pixel_auroc_mean": 0.9346196389647995
+    },
+    {
+      "arm": "C3",
+      "boundary": 100,
+      "categories": 1,
+      "image_ap_mean": 0.6783916083916085,
+      "image_auroc_mean": 0.5599999999999999,
+      "pixel_ap_mean": 0.34106573002875046,
+      "pixel_auroc_mean": 0.9271660508630561
+    },
+    {
+      "arm": "C1",
+      "boundary": 200,
+      "categories": 2,
+      "image_ap_mean": 0.4855213306645195,
+      "image_auroc_mean": 0.425,
+      "pixel_ap_mean": 0.060048905770270875,
+      "pixel_auroc_mean": 0.7588873553803468
+    },
+    {
+      "arm": "C2",
+      "boundary": 200,
+      "categories": 2,
+      "image_ap_mean": 0.5574665831244779,
+      "image_auroc_mean": 0.455,
+      "pixel_ap_mean": 0.060898176750018164,
+      "pixel_auroc_mean": 0.7678486547457533
+    },
+    {
+      "arm": "C3",
+      "boundary": 200,
+      "categories": 2,
+      "image_ap_mean": 0.5286499856352798,
+      "image_auroc_mean": 0.44,
+      "pixel_ap_mean": 0.05194716452895423,
+      "pixel_auroc_mean": 0.7399151171478482
+    },
+    {
+      "arm": "C1",
+      "boundary": 300,
+      "categories": 3,
+      "image_ap_mean": 0.4955612324265575,
+      "image_auroc_mean": 0.35000000000000003,
+      "pixel_ap_mean": 0.047178609178973985,
+      "pixel_auroc_mean": 0.6854040629272512
+    },
+    {
+      "arm": "C2",
+      "boundary": 300,
+      "categories": 3,
+      "image_ap_mean": 0.49276635673694497,
+      "image_auroc_mean": 0.3466666666666666,
+      "pixel_ap_mean": 0.046098903619284676,
+      "pixel_auroc_mean": 0.695211916527271
+    },
+    {
+      "arm": "C3",
+      "boundary": 300,
+      "categories": 3,
+      "image_ap_mean": 0.4718911987565239,
+      "image_auroc_mean": 0.3333333333333333,
+      "pixel_ap_mean": 0.04166203956874057,
+      "pixel_auroc_mean": 0.6393801569936217
+    },
+    {
+      "arm": "C1",
+      "boundary": 350,
+      "categories": 3,
+      "image_ap_mean": 0.49735738461744655,
+      "image_auroc_mean": 0.35333333333333333,
+      "pixel_ap_mean": 0.15071232525243247,
+      "pixel_auroc_mean": 0.5116263073631502
+    },
+    {
+      "arm": "C2",
+      "boundary": 350,
+      "categories": 3,
+      "image_ap_mean": 0.501291689333485,
+      "image_auroc_mean": 0.35999999999999993,
+      "pixel_ap_mean": 0.11088799936333821,
+      "pixel_auroc_mean": 0.5850651573959855
+    },
+    {
+      "arm": "C3",
+      "boundary": 350,
+      "categories": 3,
+      "image_ap_mean": 0.47588489025021535,
+      "image_auroc_mean": 0.34,
+      "pixel_ap_mean": 0.06124933002704793,
+      "pixel_auroc_mean": 0.5800014663945808
+    }
+  ],
+  "mask_read_started_utc": "2026-10-21T00:50:52Z",
+  "notes": [
+    "native Pixel AP is non-interpolated tie-aware AP; image score is the max patch score",
+    "no category ID was available to the scorer; no model update occurred",
+    "the 60 identities are historical exposed P1 development images; not independent confirmation",
+    "C3 slow level is not ready at boundary 100; C3 vs C2 at 100 is not a clean schedule comparison"
+  ],
+  "protocol_sha256": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
+  "qualitative": [
+    {
+      "arm": "C1",
+      "category": "bottle",
+      "image_score": 8.323800086975098,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_hard_normal_07.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_hard_normal_07.png",
+      "mask_png": null,
+      "record_index": 7,
+      "relative_path": "bottle/test/good/007.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C1",
+      "category": "bottle",
+      "image_score": 6.173405647277832,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_hard_anomaly_failure_13.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_hard_anomaly_failure_13.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_hard_anomaly_failure_13_mask.png",
+      "record_index": 13,
+      "relative_path": "bottle/test/broken_large/001.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C1",
+      "category": "bottle",
+      "image_score": 8.339859962463379,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_easy_anomaly_18.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_easy_anomaly_18.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C1_easy_anomaly_18_mask.png",
+      "record_index": 18,
+      "relative_path": "bottle/test/contamination/002.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C2",
+      "category": "bottle",
+      "image_score": 8.416887283325195,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_hard_normal_07.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_hard_normal_07.png",
+      "mask_png": null,
+      "record_index": 7,
+      "relative_path": "bottle/test/good/007.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C2",
+      "category": "bottle",
+      "image_score": 6.303143501281738,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_hard_anomaly_failure_13.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_hard_anomaly_failure_13.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_hard_anomaly_failure_13_mask.png",
+      "record_index": 13,
+      "relative_path": "bottle/test/broken_large/001.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C2",
+      "category": "bottle",
+      "image_score": 8.57606315612793,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_easy_anomaly_17.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_easy_anomaly_17.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C2_easy_anomaly_17_mask.png",
+      "record_index": 17,
+      "relative_path": "bottle/test/broken_small/002.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C3",
+      "category": "bottle",
+      "image_score": 8.479805946350098,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_hard_normal_07.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_hard_normal_07.png",
+      "mask_png": null,
+      "record_index": 7,
+      "relative_path": "bottle/test/good/007.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C3",
+      "category": "bottle",
+      "image_score": 6.3308305740356445,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_hard_anomaly_failure_13.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_hard_anomaly_failure_13.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_hard_anomaly_failure_13_mask.png",
+      "record_index": 13,
+      "relative_path": "bottle/test/broken_large/001.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C3",
+      "category": "bottle",
+      "image_score": 8.470969200134277,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_easy_anomaly_18.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_easy_anomaly_18.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/bottle_C3_easy_anomaly_18_mask.png",
+      "record_index": 18,
+      "relative_path": "bottle/test/contamination/002.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C1",
+      "category": "carpet",
+      "image_score": 11.353745460510254,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_hard_normal_26.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_hard_normal_26.png",
+      "mask_png": null,
+      "record_index": 26,
+      "relative_path": "carpet/test/good/006.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C1",
+      "category": "carpet",
+      "image_score": 8.584037780761719,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_hard_anomaly_failure_31.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_hard_anomaly_failure_31.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_hard_anomaly_failure_31_mask.png",
+      "record_index": 31,
+      "relative_path": "carpet/test/cut/000.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C1",
+      "category": "carpet",
+      "image_score": 11.504108428955078,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_easy_anomaly_39.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_easy_anomaly_39.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C1_easy_anomaly_39_mask.png",
+      "record_index": 39,
+      "relative_path": "carpet/test/thread/001.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C2",
+      "category": "carpet",
+      "image_score": 10.06931209564209,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_hard_normal_26.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_hard_normal_26.png",
+      "mask_png": null,
+      "record_index": 26,
+      "relative_path": "carpet/test/good/006.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C2",
+      "category": "carpet",
+      "image_score": 7.743290901184082,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_hard_anomaly_failure_33.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_hard_anomaly_failure_33.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_hard_anomaly_failure_33_mask.png",
+      "record_index": 33,
+      "relative_path": "carpet/test/metal_contamination/000.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C2",
+      "category": "carpet",
+      "image_score": 10.31387710571289,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_easy_anomaly_39.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_easy_anomaly_39.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C2_easy_anomaly_39_mask.png",
+      "record_index": 39,
+      "relative_path": "carpet/test/thread/001.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C3",
+      "category": "carpet",
+      "image_score": 10.023273468017578,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_hard_normal_26.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_hard_normal_26.png",
+      "mask_png": null,
+      "record_index": 26,
+      "relative_path": "carpet/test/good/006.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C3",
+      "category": "carpet",
+      "image_score": 7.658385276794434,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_hard_anomaly_failure_33.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_hard_anomaly_failure_33.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_hard_anomaly_failure_33_mask.png",
+      "record_index": 33,
+      "relative_path": "carpet/test/metal_contamination/000.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C3",
+      "category": "carpet",
+      "image_score": 10.143716812133789,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_easy_anomaly_39.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_easy_anomaly_39.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/carpet_C3_easy_anomaly_39_mask.png",
+      "record_index": 39,
+      "relative_path": "carpet/test/thread/001.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C1",
+      "category": "hazelnut",
+      "image_score": 12.715641975402832,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_hard_normal_41.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_hard_normal_41.png",
+      "mask_png": null,
+      "record_index": 41,
+      "relative_path": "hazelnut/test/good/001.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C1",
+      "category": "hazelnut",
+      "image_score": 9.61746597290039,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_hard_anomaly_failure_59.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_hard_anomaly_failure_59.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_hard_anomaly_failure_59_mask.png",
+      "record_index": 59,
+      "relative_path": "hazelnut/test/cut/002.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C1",
+      "category": "hazelnut",
+      "image_score": 11.979620933532715,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_easy_anomaly_50.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_easy_anomaly_50.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C1_easy_anomaly_50_mask.png",
+      "record_index": 50,
+      "relative_path": "hazelnut/test/crack/000.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C2",
+      "category": "hazelnut",
+      "image_score": 10.418387413024902,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_hard_normal_41.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_hard_normal_41.png",
+      "mask_png": null,
+      "record_index": 41,
+      "relative_path": "hazelnut/test/good/001.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C2",
+      "category": "hazelnut",
+      "image_score": 7.353153228759766,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_hard_anomaly_failure_59.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_hard_anomaly_failure_59.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_hard_anomaly_failure_59_mask.png",
+      "record_index": 59,
+      "relative_path": "hazelnut/test/cut/002.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C2",
+      "category": "hazelnut",
+      "image_score": 9.634015083312988,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_easy_anomaly_50.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_easy_anomaly_50.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C2_easy_anomaly_50_mask.png",
+      "record_index": 50,
+      "relative_path": "hazelnut/test/crack/000.png",
+      "tag": "easy_anomaly"
+    },
+    {
+      "arm": "C3",
+      "category": "hazelnut",
+      "image_score": 9.712148666381836,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_hard_normal_41.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_hard_normal_41.png",
+      "mask_png": null,
+      "record_index": 41,
+      "relative_path": "hazelnut/test/good/001.png",
+      "tag": "hard_normal"
+    },
+    {
+      "arm": "C3",
+      "category": "hazelnut",
+      "image_score": 6.705979347229004,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_hard_anomaly_failure_59.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_hard_anomaly_failure_59.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_hard_anomaly_failure_59_mask.png",
+      "record_index": 59,
+      "relative_path": "hazelnut/test/cut/002.png",
+      "tag": "hard_anomaly_failure"
+    },
+    {
+      "arm": "C3",
+      "category": "hazelnut",
+      "image_score": 8.94937801361084,
+      "map_npy": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_easy_anomaly_50.npy",
+      "map_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_easy_anomaly_50.png",
+      "mask_png": "./results/hope_cad/npim_01/npim01_dev_20261021_cuda/qualitative/hazelnut_C3_easy_anomaly_50_mask.png",
+      "record_index": 50,
+      "relative_path": "hazelnut/test/crack/000.png",
+      "tag": "easy_anomaly"
+    }
+  ],
+  "resource": {
+    "metrics_seconds": 123.365259702,
+    "peak_rss_kib": 2305020
+  },
+  "retention": {
+    "C1": {
+      "bottle": {
+        "acquisition_boundary": 100,
+        "deltas": {
+          "200": {
+            "image_auroc": -0.04999999999999993,
+            "pixel_ap": -0.41078672070285654
+          },
+          "300": {
+            "image_auroc": -0.019999999999999907,
+            "pixel_ap": -0.4027673442881937
+          },
+          "350": {
+            "image_auroc": -0.019999999999999907,
+            "pixel_ap": -0.021624354759052056
+          }
+        },
+        "points": {
+          "100": {
+            "image_auroc": 0.5499999999999999,
+            "normal_image_score_mean": 7.7952244758605955,
+            "pixel_ap": 0.45809749618021744
+          },
+          "200": {
+            "image_auroc": 0.5,
+            "normal_image_score_mean": 7.804208707809448,
+            "pixel_ap": 0.04731077547736092
+          },
+          "300": {
+            "image_auroc": 0.53,
+            "normal_image_score_mean": 7.293633651733399,
+            "pixel_ap": 0.055330151892023755
+          },
+          "350": {
+            "image_auroc": 0.53,
+            "normal_image_score_mean": 7.664860200881958,
+            "pixel_ap": 0.4364731414211654
+          }
+        }
+      },
+      "carpet": {
+        "acquisition_boundary": 200,
+        "deltas": {
+          "300": {
+            "image_auroc": 0.06000000000000005,
+            "pixel_ap": -0.06333362708620364
+          },
+          "350": {
+            "image_auroc": 0.030000000000000027,
+            "pixel_ap": -0.06390464200247707
+          }
+        },
+        "points": {
+          "200": {
+            "image_auroc": 0.35,
+            "normal_image_score_mean": 8.306492137908936,
+            "pixel_ap": 0.07278703606318082
+          },
+          "300": {
+            "image_auroc": 0.41000000000000003,
+            "normal_image_score_mean": 8.225365543365479,
+            "pixel_ap": 0.009453408976977178
+          },
+          "350": {
+            "image_auroc": 0.38,
+            "normal_image_score_mean": 10.277941608428955,
+            "pixel_ap": 0.008882394060703755
+          }
+        }
+      },
+      "hazelnut": {
+        "acquisition_boundary": 300,
+        "deltas": {
+          "350": {
+            "image_auroc": 0.04000000000000001,
+            "pixel_ap": -0.06997082639249269
+          }
+        },
+        "points": {
+          "300": {
+            "image_auroc": 0.10999999999999999,
+            "normal_image_score_mean": 7.842081499099732,
+            "pixel_ap": 0.07675226666792101
+          },
+          "350": {
+            "image_auroc": 0.15,
+            "normal_image_score_mean": 11.772551727294921,
+            "pixel_ap": 0.006781440275428314
+          }
+        }
+      }
+    },
+    "C2": {
+      "bottle": {
+        "acquisition_boundary": 100,
+        "deltas": {
+          "200": {
+            "image_auroc": -0.06999999999999995,
+            "pixel_ap": -0.3006773564121179
+          },
+          "300": {
+            "image_auroc": -0.040000000000000036,
+            "pixel_ap": -0.3015718772458604
+          },
+          "350": {
+            "image_auroc": -0.020000000000000018,
+            "pixel_ap": -0.03775593878964645
+          }
+        },
+        "points": {
+          "100": {
+            "image_auroc": 0.59,
+            "normal_image_score_mean": 8.038569784164428,
+            "pixel_ap": 0.35047499233300483
+          },
+          "200": {
+            "image_auroc": 0.52,
+            "normal_image_score_mean": 7.907024383544922,
+            "pixel_ap": 0.04979763592088694
+          },
+          "300": {
+            "image_auroc": 0.5499999999999999,
+            "normal_image_score_mean": 7.35587968826294,
+            "pixel_ap": 0.048903115087144455
+          },
+          "350": {
+            "image_auroc": 0.57,
+            "normal_image_score_mean": 7.89085202217102,
+            "pixel_ap": 0.3127190535433584
+          }
+        }
+      },
+      "carpet": {
+        "acquisition_boundary": 200,
+        "deltas": {
+          "300": {
+            "image_auroc": -0.040000000000000036,
+            "pixel_ap": -0.06061450516534013
+          },
+          "350": {
+            "image_auroc": -0.020000000000000018,
+            "pixel_ap": -0.05979452091672023
+          }
+        },
+        "points": {
+          "200": {
+            "image_auroc": 0.39,
+            "normal_image_score_mean": 8.577808570861816,
+            "pixel_ap": 0.07199871757914938
+          },
+          "300": {
+            "image_auroc": 0.35,
+            "normal_image_score_mean": 8.538998031616211,
+            "pixel_ap": 0.011384212413809252
+          },
+          "350": {
+            "image_auroc": 0.37,
+            "normal_image_score_mean": 9.337770080566406,
+            "pixel_ap": 0.012204196662429155
+          }
+        }
+      },
+      "hazelnut": {
+        "acquisition_boundary": 300,
+        "deltas": {
+          "350": {
+            "image_auroc": 0.0,
+            "pixel_ap": -0.07026863547267324
+          }
+        },
+        "points": {
+          "300": {
+            "image_auroc": 0.13999999999999999,
+            "normal_image_score_mean": 7.975323581695557,
+            "pixel_ap": 0.07800938335690032
+          },
+          "350": {
+            "image_auroc": 0.13999999999999999,
+            "normal_image_score_mean": 9.435129928588868,
+            "pixel_ap": 0.00774074788422707
+          }
+        }
+      }
+    },
+    "C3": {
+      "bottle": {
+        "acquisition_boundary": 100,
+        "deltas": {
+          "200": {
+            "image_auroc": -0.04999999999999993,
+            "pixel_ap": -0.2939265338625905
+          },
+          "300": {
+            "image_auroc": -0.039999999999999925,
+            "pixel_ap": -0.30425916200496494
+          },
+          "350": {
+            "image_auroc": -0.029999999999999916,
+            "pixel_ap": -0.1773235277103897
+          }
+        },
+        "points": {
+          "100": {
+            "image_auroc": 0.5599999999999999,
+            "normal_image_score_mean": 7.993648958206177,
+            "pixel_ap": 0.34106573002875046
+          },
+          "200": {
+            "image_auroc": 0.51,
+            "normal_image_score_mean": 7.931053590774536,
+            "pixel_ap": 0.047139196166159955
+          },
+          "300": {
+            "image_auroc": 0.52,
+            "normal_image_score_mean": 7.622751188278198,
+            "pixel_ap": 0.03680656802378552
+          },
+          "350": {
+            "image_auroc": 0.53,
+            "normal_image_score_mean": 7.8453680038452145,
+            "pixel_ap": 0.16374220231836076
+          }
+        }
+      },
+      "carpet": {
+        "acquisition_boundary": 200,
+        "deltas": {
+          "300": {
+            "image_auroc": -0.020000000000000018,
+            "pixel_ap": -0.045227814053217394
+          },
+          "350": {
+            "image_auroc": -0.010000000000000009,
+            "pixel_ap": -0.04641960671827759
+          }
+        },
+        "points": {
+          "200": {
+            "image_auroc": 0.37,
+            "normal_image_score_mean": 8.801117515563964,
+            "pixel_ap": 0.05675513289174851
+          },
+          "300": {
+            "image_auroc": 0.35,
+            "normal_image_score_mean": 8.798482275009155,
+            "pixel_ap": 0.011527318838531114
+          },
+          "350": {
+            "image_auroc": 0.36,
+            "normal_image_score_mean": 9.236484670639038,
+            "pixel_ap": 0.010335526173470918
+          }
+        }
+      },
+      "hazelnut": {
+        "acquisition_boundary": 300,
+        "deltas": {
+          "350": {
+            "image_auroc": 0.0,
+            "pixel_ap": -0.06698197025459297
+          }
+        },
+        "points": {
+          "300": {
+            "image_auroc": 0.12999999999999998,
+            "normal_image_score_mean": 7.942084789276123,
+            "pixel_ap": 0.07665223184390509
+          },
+          "350": {
+            "image_auroc": 0.12999999999999998,
+            "normal_image_score_mean": 8.759037685394286,
+            "pixel_ap": 0.009670261589312107
+          }
+        }
+      }
+    }
+  },
+  "run_id": "npim01_dev_20261021_cuda",
+  "schema": "npim01_metrics_v1",
+  "source_sha256": {
+    "exps/khang/npim_cad/npim01_contract.py": "45ff9b1e7da9a533915fbd8326ea86a2c003ca822727c2114026e0bac3a9b5e6",
+    "exps/khang/npim_cad/npim01_evaluate.py": "773ec695fea41533ac19428a1f9adfbd88441d846f42a6ee1c540f10f11af119",
+    "exps/khang/npim_cad/npim01_metrics.py": "8c15faf316756a7cfb67c29324e5d49c4f00d2a14b5dfc410889d10f2188ef9d",
+    "exps/khang/npim_cad/protocol_npim01.md": "75f68db4ddbda68bedb836e8485bc16056fed6b2e70f20dd009115303c54d72d",
+    "models/hope_cad/npim_cad.py": "5ced6af50234e20dfc3c246e4e1e3d6519eb716cd92e3c4717f14211da9ca9e5",
+    "models/hope_cad/npim_context.py": "25d83a640a51dd538430f2735ab1f7a5e362324d40dee411f42465c829584fe4",
+    "models/hope_cad/npim_proximal.py": "14ca0e98ec3a050bac6c7aa2f75af3d4d0f15ef0c8428ce27551517bc68d51b6",
+    "models/hope_cad/npim_state.py": "36be0c2314d20727335ab827b546bc8db6e84eea1fdf1995e985ec42f80344b3"
+  }
+}

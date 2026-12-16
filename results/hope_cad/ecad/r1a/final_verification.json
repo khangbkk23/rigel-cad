@@ -1,0 +1,13 @@
+{
+  "authored_new_file_whitespace": "PASS",
+  "branch": "dikhang_space",
+  "contract_pins": "PASS",
+  "handoff_source_pins": 19,
+  "head": "f6d76f8dba61ca6c45637066dc00ff8058b62158",
+  "historical_files_checked": 217,
+  "historical_mismatches": [],
+  "review_allowed_after_run": true,
+  "normal_or_gpu_execution_admitted": false,
+  "report_fields": "PASS",
+  "tracked_diff": "EMPTY"
+}

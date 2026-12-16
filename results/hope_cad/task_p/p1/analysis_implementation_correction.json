@@ -1,0 +1,14 @@
+{
+  "corrected_upper": "All positives tied before negatives inside each bin: sum(p_b*(TP_before+p_b)/(N_before+p_b))/P. Lower bound retains harmonic negative-first ordering; outward numeric padding 1e-7.",
+  "entrypoint": "OPENBLAS_NUM_THREADS=4 python -m exps.khang.task_p.p1_bootstrap_bounds",
+  "protocol_sha256": "11c1cc03b20cb1f79a6e8b7e472bb6f44758b43046b61043368ea11b4ce1e08f",
+  "reason": "Synthetic AP tie counterexample: ten higher-score negatives then two tied positives; harmonic upper bound for strictly ordered positives misses exact tied AP=1/6. No defect outcomes were inspected to identify or correct this.",
+  "recorded_utc": "2026-10-17T10:36:25.555694+00:00",
+  "regression_log": "bootstrap_bounds_regression_tests.txt",
+  "scope": "Analysis-only implementation correction of preregistered all-within-bin-ranking AP bound; exact point metrics, selectors, scores, bootstrap draws and decision criteria unchanged. Frozen source and protocol preserved.",
+  "source_sha256": {
+    "exps/khang/task_p/p1_bootstrap_bounds.py": "036e3de8ccf7d0fc1be8dfa6ce988a094fa7a7169b0fffa5d8326b29d296d8e3",
+    "exps/khang/task_p/test_p1_bootstrap_bounds.py": "4b2e3fce21c1c3a839570a9f2a7d9e9fd553467fbab7693b86996d1b7097f38f",
+    "exps/khang/task_p/verify_p1.py": "80e28b3829899b441ed5dd3adf3deedb6e96c58a0b22e5af678f260433ff4948"
+  }
+}

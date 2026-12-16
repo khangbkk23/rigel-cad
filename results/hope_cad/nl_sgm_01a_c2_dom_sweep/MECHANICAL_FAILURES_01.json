@@ -1,0 +1,18 @@
+{
+ "events": [
+  {
+   "effect": "none on artifacts; suite re-run later: 12 passed (tests/pytest_post_amendments.txt)",
+   "what": "pytest full-suite runs OOM-killed (pids 28794, 30486, 31378) while streams ran"
+  },
+  {
+   "effect": "cells written before the kill are complete create-exclusive files; evaluation resumes at the first missing cell; concurrency reduced to 2 evaluations",
+   "what": "evaluate arm SEL_FP32_B2 (pid 9546) and SEL_FP32_B4 (pid 16206) OOM-killed (~3.6 GB each) with 3 evaluations + DOM_PQ_B8 FPS running"
+  },
+  {
+   "effect": "none (all 120 cells present from the parallel run)",
+   "what": "evaluate arm SEL_FP32_B1 in chain_wave2 stopped with FileExistsError on EVAL_DONE.json because the parallel chain had already completed that arm"
+  }
+ ],
+ "policy": "PROTOCOL failure_policy (resume per cell)",
+ "utc": "2026-11-11T23:18:22Z"
+}

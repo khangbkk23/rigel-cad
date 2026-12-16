@@ -1,0 +1,23 @@
+{
+ "cpu": {
+  "g0_audit_and_reproduction": "about 1 min",
+  "smoke_test_on_random_synthetic_tables": "6 min (scratchpad)",
+  "tables+validate+align+decide": "23:47:17-23:51:57Z (under 5 min)"
+ },
+ "gpu": {
+  "bench_K2_K4_K8_two_runs": "about 2 min (first run aborted at JSON write; rerun)",
+  "ceiling_gpu_h": 2.0,
+  "gpu_tests": "about 1.5 min over three pytest runs (one ran concurrently with the probe chain for ~20 s; eval-mode, deterministic, no effect on records)",
+  "peak_alloc": "bench 3.7 GiB before AMENDMENT_01 (OOM at 4.5 GiB cap); after: below cap for all 69 states",
+  "probe_attempt1_oom": "about 1 min (seed 2711 ID s=1, no record written; AMENDMENT_01)",
+  "probes_69_states": "23:33:39-23:47:00Z, sum of per-state times 11.1 min, max 19 s/state",
+  "total_gpu_h": 0.3
+ },
+ "optimizer_steps": 0,
+ "storage": {
+  "checkpoint_copies_reused": "~/hope_cad_cache/nl_ret_01a/ckpt (NL-RET-01A, unchanged)",
+  "results_dir": "3.0 MB"
+ },
+ "training": "none",
+ "utc": "2026-11-05T23:53:35Z"
+}

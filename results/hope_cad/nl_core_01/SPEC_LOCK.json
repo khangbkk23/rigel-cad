@@ -1,0 +1,6 @@
+{
+  "schema": "nl_core_01_spec_lock_v1",
+  "spec": "protocols/plans/nl_core_01_spec.md",
+  "sha256": "1c0e8616d4d6cce65bcb1b3ea209e834ec5d0ead91241f9816d92d528b5d45d6",
+  "status": "LOCKED_BEFORE_IMPLEMENTATION"
+}
