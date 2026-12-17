@@ -1,0 +1,19 @@
+# Local project and environment files
+.local/
+.pixi/
+.env
+.env.*
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Python packaging artifacts
+*.egg-info/
+
+# Credentials and sensitive files
+kaggle.json
+
+# Log files
+*.log

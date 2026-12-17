@@ -1,0 +1,8 @@
+.gitattributes text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.toml text eol=lf
+*.json -text
+*.bat -text
+LICENSE -text
+pixi.lock -text merge=binary
