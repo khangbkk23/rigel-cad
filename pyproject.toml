@@ -29,6 +29,8 @@ testpaths = ["rigel_cad/tests"]
 [tool.ruff]
 line-length = 120
 target-version = "py310"
+# exps/tai/ is a separate project (own pyproject.toml / pixi.toml, Python 3.14).
+extend-exclude = ["exps/tai"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B"]
